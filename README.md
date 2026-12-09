@@ -40,7 +40,7 @@ owner auto-reconnected.
 
 **You need:** the ring, one Android phone (8.0+) with Bluetooth.
 
-1. Install the app: `apk/pwnring-0.7.106.apk`.
+1. Install the Android app: `apk/android-app.apk`.
 2. Open it, tap **Connect**, allow the Bluetooth prompt.
 3. Charge the ring to **50%+** (the app gate-checks battery before flashing).
 4. Tap **Ring setup** → pick **FW49 · beta** → one tap flashes the ring over
@@ -83,7 +83,7 @@ owner auto-reconnected.
 
 | Path | Contents |
 |---|---|
-| `apk/pwnring-0.7.106.apk` | App **0.7.106 / versionCode 133** (public build) |
+| `apk/android-app.apk` | Android app |
 | `firmware/original/RT11C_1.00.12_250610.bin` | Original stock firmware — sha256 `cb9cc77ff9db…e968a` |
 | `firmware/beta/RT11C_1.04.49_261208.bin` | Beta **FW49** (same bin the app ships; HID wait-exit safety timers) — sha256 `ab9a01d5…feddf0` |
 | `source/app/` | Full Android app source — Java, programmatic UI, BLE HID + GATT service, OTA flasher, host tests, `build.py` APK driver |
