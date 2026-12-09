@@ -26,11 +26,10 @@ disappears again.
 - **OTA firmware** — flashes and switches ring firmware over BLE from inside the
   app: stock FW routes plus the pinned beta below, one tap, no PC or UART.
 
-## The demo trick (FW48)
+## The demo trick
 
-Demo firmware **FW48** = FW47 + the stock 9600-baud UART fix (FW41–47 drove UART0 at
-2 Mbps while the display decoded 9600 — garbled wire; FW48 restores the stock
--divider values and self-heals the TX latch). FW47 in turn is FW46 + a single runtime block: after the HID payload
+Demo firmware = the stock tree with a 9600-baud UART fix (stock divider
+values, self-healing TX latch) plus one runtime block: after the HID payload
 finishes, the ring **releases on its own** — it leaves keyboard mode and drops
 the paired phone's HOGP link ~1.2 s after the last keystroke, while the owner
 app silently reclaims. The target phone never sees a Disconnect. Proven
@@ -45,7 +44,7 @@ owner auto-reconnected.
 2. Open it, tap **Connect**, allow the Bluetooth prompt.
 3. Charge the ring to **50%+** (the app gate-checks battery before flashing).
 4. Tap **Ring setup** → pick **FW49 · beta** → one tap flashes the ring over
-   BLE and reboots it onto the demo firmware. Stock **FW17 · original** ships
+   BLE and reboots it onto the demo firmware. Stock **original** ships
    too, so you can roll back. No PC, no cable.
 5. When the ring comes back: tap **Restore owner access**, then **hold the
    ring button for 2 seconds**. The app confirms owner within seconds.
@@ -85,11 +84,10 @@ owner auto-reconnected.
 | Path | Contents |
 |---|---|
 | `apk/pwnring-0.7.106.apk` | App **0.7.106 / versionCode 133** (public build) |
-| `firmware/original/RT11C_1.00.12_250610.bin` | Original stock firmware **FW12** — sha256 `cb9cc77ff9db…e968a` |
-| `firmware/beta/RT11C_1.04.48_261208.bin` | Beta **FW48** (rollback target the app bundles) — sha256 `a05e1c87…87ed2` |
+| `firmware/original/RT11C_1.00.12_250610.bin` | Original stock firmware — sha256 `cb9cc77ff9db…e968a` |
 | `firmware/beta/RT11C_1.04.49_261208.bin` | Beta **FW49** (same bin the app ships; HID wait-exit safety timers) — sha256 `ab9a01d5…feddf0` |
 | `source/app/` | Full Android app source — Java, programmatic UI, BLE HID + GATT service, OTA flasher, host tests, `build.py` APK driver |
-| `source/firmware-fw47-buildtree/` | Firmware source that built FW47 (patched runtime-port + owned firmware tree) |
+| `source/firmware-buildtree/` | Firmware build tree for the demo firmware (patched runtime-port + owned firmware tree) |
 | `source/firmware-device-tree/` | Base RT11C device tree stock the overlay patches onto |
 | `source/sdk-reference/` | Vendored Realtek BEE3 SDK_V1.4.1 reference snapshot used by the build |
 
@@ -110,7 +108,7 @@ re-claim owner in the app (**Restore owner access** → hold the ring button
 
 **Experimental software** — the ring firmware and app here are beta: flash and
 use at your own risk. No warranty, no guarantee the beta bins survive every
-ring's quirks. The original FW12 stock bin ships alongside for rollback.
+ring's quirks. The original stock bin ships alongside for rollback.
 
 ---
 
