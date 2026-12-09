@@ -1,0 +1,87 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "selected_functions": [
+    {
+      "role": "calculation driver",
+      "entry": "0x83f5f4",
+      "end_exclusive": "0x83f7f0",
+      "address_bytes": 508,
+      "sha256": "a0446d4beab35d2dc3b7a24bb286ef9e9563b0004d869094a3706b1ec07e9ba6"
+    },
+    {
+      "role": "derived coefficients",
+      "entry": "0x83eb20",
+      "end_exclusive": "0x83ebbc",
+      "address_bytes": 156,
+      "sha256": "2413c4b9f5f70fd0cafaceae669b9564b0fc5e28730463e9bb0ebf568067d4a7"
+    },
+    {
+      "role": "step progress reset",
+      "entry": "0x83f3d0",
+      "end_exclusive": "0x83f3fc",
+      "address_bytes": 44,
+      "sha256": "157566d3ede4e50c6253fff543bb7adc8fbb1363bd6655acfc2b466e019179b5"
+    },
+    {
+      "role": "step progress predicate",
+      "entry": "0x83f400",
+      "end_exclusive": "0x83f422",
+      "address_bytes": 34,
+      "sha256": "ba7b35f610bea54b2576d14fd659adaada4fe781ab3b9cca617bf0fab8386371"
+    },
+    {
+      "role": "pending step emission",
+      "entry": "0x83f068",
+      "end_exclusive": "0x83f0e0",
+      "address_bytes": 120,
+      "sha256": "d824d688e42087deb34738d24a5a3a4012a2a7b8c4a4f19ffd7eba5983b06e7e"
+    }
+  ],
+  "direct_step_output_writes": [
+    {
+      "address": "0x83f0b0",
+      "target": "0x20dbdc"
+    },
+    {
+      "address": "0x83f0c2",
+      "target": "0x20dbdc"
+    }
+  ],
+  "known_emitter_call_chain": [
+    "83f48c -> 83f5f4",
+    "83f734 -> 83f240",
+    "83f3a6 -> 83f068",
+    "83f0b0/83f0c2 -> 20dbdc",
+    "83f5a4 read-clear -> 83315e -> 831a84 total-step increment"
+  ],
+  "unexamined_calculation_entries": [
+    "0x83f240",
+    "0x83f0e8"
+  ],
+  "unexamined_derived_output_entry": "0x83f8e8",
+  "observed_driver_other_outputs": [
+    {
+      "write": "83f77c/83f786",
+      "target": "0x20dbdd"
+    },
+    {
+      "write": "83f68c",
+      "target": "0x20dbde"
+    }
+  ],
+  "driver_clear": {
+    "call": "0x83f7ea",
+    "start": "0x20dbe8",
+    "bytes": 348,
+    "end_exclusive": "0x20dd44",
+    "overlapping_vector_fields": [
+      "0x20dd38",
+      "0x20dd3c",
+      "0x20dd40"
+    ]
+  },
+  "global_writer_or_retained_use_closure": false,
+  "qualified_reclaim_bytes": 0,
+  "canonical_changes": false,
+  "flash_ready": false
+}

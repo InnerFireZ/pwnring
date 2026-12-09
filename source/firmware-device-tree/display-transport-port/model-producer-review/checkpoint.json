@@ -1,0 +1,24 @@
+{
+  "status": "bounded_mutator_sites_and_native_queue_aba_proved_alias_closure_open",
+  "cases": 16,
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "five_selected_functions": [
+    "0x83b1a8",
+    "0x83afe6",
+    "0x828cda",
+    "0x838aca",
+    "0x83af84"
+  ],
+  "native_queue_metadata_required": true,
+  "all_alias_writers_closed": false,
+  "producer_synchronization_proved": false,
+  "source_hooks_installed": false,
+  "files": {
+    "check_producers.py": "0a1a5553088bf25cc2da855c8b19b51a2f7fc02a741c7028fcc3746458311d02",
+    "producer-checks.json": "7f3e2a868221ad5234d2a42fd960bbeef19f31118dc52b6a8317ac78817617b3",
+    "RE-STATE.md": "ebd1146d4be42f1357a605515b8b343602d8e107dcf5732a5765f6a3629a7663"
+  },
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

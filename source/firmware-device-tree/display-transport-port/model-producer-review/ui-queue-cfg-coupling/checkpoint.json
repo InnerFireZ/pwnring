@@ -1,0 +1,19 @@
+{
+  "status": "defer_replay_contract_missing_implementation_stopped",
+  "files": {
+    "check_wake.py": "5c5f01d80b48bb6c4b6efc2e24a0ac265245d4b4562c1fa4baa38765365a5f3d",
+    "wake-checks.json": "27573d5068ecdddf171f2a9ca048dabc5f56835e7b33adf702f7533eda79cbd6",
+    "native-units.txt": "1c62b91531473f25e7e280c588c3d7f32294f779a33ab75e54c7932861a9d677",
+    "RE-STATE.md": "9a2461053661371edbd9e1b3c6d5b133af1d0f4a21a6ee2b00d00bfe2dabcac0"
+  },
+  "counterexamples": 3,
+  "explicit_wake_positive_control": true,
+  "required_wake": "qc_app semaphore208a4c; last-commit/pending handshake absent",
+  "coupling_implemented": false,
+  "new_production_code_bytes": 0,
+  "new_ram_bytes": 0,
+  "core_unchanged": true,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

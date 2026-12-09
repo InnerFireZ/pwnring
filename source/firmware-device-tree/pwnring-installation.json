@@ -1,0 +1,34 @@
+{
+  "installed_at_utc": "2026-11-25T12:14:26.829697+00:00",
+  "phone_serial": "9c8ba04",
+  "package": "com.bako.ringlab",
+  "version": "0.6.0",
+  "version_code": 17,
+  "label": "PWNRing",
+  "apk_sha256": "5e3f48a35269bef00429ce650fc1271e45fb5b391b197bef349444925464483b",
+  "install_result": "Performing Streamed Install\nSuccess",
+  "installed_apk_hash_matches": true,
+  "preferences_sha256_before": "780ff4e715c61d8e2e081d3d3365240c7765e4f4f6b319d9490a158d9561de08",
+  "preferences_sha256_after": "780ff4e715c61d8e2e081d3d3365240c7765e4f4f6b319d9490a158d9561de08",
+  "selected_preferences_before": {
+    "auto_connect": "false",
+    "manual_disconnect": "false",
+    "hid_handoff": "false",
+    "tap_recovery": "false",
+    "button_locked": "true",
+    "hid_name": "ORBIT_KEYS",
+    "hid_target": "2"
+  },
+  "selected_preferences_after": {
+    "auto_connect": "false",
+    "manual_disconnect": "false",
+    "hid_handoff": "false",
+    "tap_recovery": "false",
+    "button_locked": "true",
+    "hid_name": "ORBIT_KEYS",
+    "hid_target": "2"
+  },
+  "launch": "Starting: Intent { cmp=com.bako.ringlab/.MainActivity }\nStatus: ok\nLaunchState: WARM\nActivity: com.bako.ringlab/.MainActivity\nTotalTime: 445\nWaitTime: 454\nComplete",
+  "firmware_written": false,
+  "app_custom_controls_on_stock": false
+}

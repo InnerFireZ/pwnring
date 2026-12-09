@@ -1,0 +1,219 @@
+{
+  "source": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "qualified_for_offline_packing_tests": true,
+  "requires_root_review": true,
+  "qualification_scope": "disable only native directional trajectory engine at cold firmware boot",
+  "overwrite_ranges": [
+    {
+      "start": "0x83864a",
+      "end_exclusive": "0x8386be",
+      "bytes": 116,
+      "sha256": "037462799153db06b2abe572e1b96e31fa7683259d5e69251851d08772670f22",
+      "original_file_offset": "0x1269a",
+      "kind": "code",
+      "packing_input_may_be_code": true
+    },
+    {
+      "start": "0x8386c0",
+      "end_exclusive": "0x838754",
+      "bytes": 148,
+      "sha256": "15fdda03a7df2091201665d7b81d04172d03188e9018aa6ec03b8cedf22fbb08",
+      "original_file_offset": "0x12710",
+      "kind": "code",
+      "packing_input_may_be_code": true
+    },
+    {
+      "start": "0x845454",
+      "end_exclusive": "0x845680",
+      "bytes": 556,
+      "sha256": "b6398a37c0b4fbebdda1e8f58a7654d228d6adf1fb2fc02d2dbb46a15ec3a980",
+      "original_file_offset": "0x1f4a4",
+      "kind": "trajectory data",
+      "packing_input_may_be_code": true
+    }
+  ],
+  "required_disable_patches": [
+    {
+      "address": "0x838648",
+      "expected": "70b5",
+      "replacement": "7047",
+      "meaning": "retain entry as BX LR"
+    },
+    {
+      "address": "0x8386be",
+      "expected": "10b5",
+      "replacement": "7047",
+      "meaning": "retain entry as BX LR"
+    }
+  ],
+  "unchanged_neighbor_guards": [
+    {
+      "address": "0x838646",
+      "expected": "10bd"
+    },
+    {
+      "address": "0x838754",
+      "expected": "10b5"
+    },
+    {
+      "address": "0x838950",
+      "expected": "1cd82000f05484002056840049868300"
+    },
+    {
+      "address": "0x845450",
+      "expected": "ac0d0000"
+    },
+    {
+      "address": "0x845680",
+      "expected": "01d1850e01000000"
+    }
+  ],
+  "all_other_stock_bytes_must_remain_unchanged": true,
+  "raw_capacity_bytes": 820,
+  "capacity_if_each_range_start_aligned4": 818,
+  "all_external_direct_branches": [
+    [
+      8619924,
+      "bl",
+      8619710
+    ]
+  ],
+  "branch_like_matches_classified_report_map_data": [
+    [
+      8673886,
+      "b",
+      8672372
+    ]
+  ],
+  "all_address_word_candidates": [
+    [
+      8620372,
+      8672496
+    ],
+    [
+      8620376,
+      8672800
+    ],
+    [
+      8620380,
+      8619593
+    ]
+  ],
+  "relevant_pc_literal_users": [
+    [
+      8619740,
+      8620372
+    ],
+    [
+      8619748,
+      8620372
+    ],
+    [
+      8619766,
+      8620372
+    ],
+    [
+      8619776,
+      8620376
+    ],
+    [
+      8619796,
+      8620372
+    ],
+    [
+      8619806,
+      8620372
+    ],
+    [
+      8619824,
+      8620372
+    ],
+    [
+      8619834,
+      8620372
+    ],
+    [
+      8619850,
+      8620380
+    ]
+  ],
+  "adr_like_matches_classified_crc_data": [
+    [
+      8671730,
+      8672504
+    ],
+    [
+      8671738,
+      8672512
+    ]
+  ],
+  "trajectory_tables": [
+    {
+      "start": "0x845454",
+      "records": 6,
+      "stride": 6,
+      "bytes": 36
+    },
+    {
+      "start": "0x845478",
+      "records": 6,
+      "stride": 6,
+      "bytes": 36
+    },
+    {
+      "start": "0x84549c",
+      "records": 7,
+      "stride": 6,
+      "bytes": 42
+    },
+    {
+      "start": "0x8454c6",
+      "records": 7,
+      "stride": 6,
+      "bytes": 42
+    },
+    {
+      "start": "0x8454f0",
+      "records": 13,
+      "stride": 8,
+      "bytes": 104
+    },
+    {
+      "start": "0x845558",
+      "records": 13,
+      "stride": 8,
+      "bytes": 104
+    },
+    {
+      "start": "0x8455c0",
+      "records": 12,
+      "stride": 8,
+      "bytes": 96
+    },
+    {
+      "start": "0x845620",
+      "records": 12,
+      "stride": 8,
+      "bytes": 96
+    }
+  ],
+  "preserved_entries": [
+    "838648",
+    "8386be"
+  ],
+  "preserved_literals": [
+    "838950",
+    "838954",
+    "838958",
+    "83895c"
+  ],
+  "unchanged_state": "20d814..20d82d lies in original cold-zero BSS208754..20df68",
+  "direct_call_result_unused": true,
+  "concrete_unresolved_ingress": [],
+  "static_limit": "arbitrary computed interior addresses are not globally disproved; no such ingress was observed",
+  "live_hotpatch_qualified": false,
+  "hardware_tested": false,
+  "production_changes": false,
+  "flash_ready": false
+}

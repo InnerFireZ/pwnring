@@ -1,0 +1,99 @@
+{
+  "scope": "three bounded supplied-SDK checks; no original/ROM body analysis",
+  "checks": [
+    {
+      "check": 1,
+      "name": "API and existing import correspondence",
+      "header": "inc/os/os_timer.h:100\u2013168",
+      "facts": [
+        "software timer expiry invokes supplied callback",
+        "documented void callback(void*) prototype",
+        "periodic reload true",
+        "SDK map: create13635/start13671/restart13695"
+      ],
+      "limitation": "header does not specify callback task/ISR, caller serialization, or blocking legality"
+    },
+    {
+      "check": 2,
+      "name": "SDK source/configuration",
+      "facts": [
+        "system_rtl876x.c:694\u2013704 conditionally copies TIMER_MAX_NUMBER and TIMER_TASK_STACK_SIZE into OTP",
+        "otp.h documents timer-task-stack default1024 bytes",
+        "silent_ota example defines TIMER_MAX_NUMBER32 and TIMER_TASK_STACK_SIZE1024",
+        "ble_peripheral/otp_config.h has neither override",
+        "public source search found no os_timer_create callback-dispatch implementation"
+      ],
+      "limitation": "sample configuration is not this ring configuration; stack setting does not establish callback context"
+    },
+    {
+      "check": 3,
+      "name": "SDK User Guide OSIF/task model",
+      "facts": [
+        "printed page10 OSIF allows vendor-specific RTOS backend implementations",
+        "\u00a74.4 Table4-1: FreeRTOS software-timer task priority6, APP1\u20134",
+        "printed page12: Idle/timer tasks provided by FreeRTOS; task scheduling preemptive"
+      ],
+      "limitation": "documents SDK FreeRTOS architecture, not actual current-ring timer dispatch or patch state"
+    }
+  ],
+  "existing_ring_call_evidence": {
+    "site": "83b19c",
+    "wrapper": "829c90",
+    "arguments": [
+      "20dbbc",
+      "83afe7",
+      500,
+      1
+    ],
+    "new_native_verification": false
+  },
+  "conclusion": "SDK intended FreeRTOS software-timer task is distinct from APP; actual callback83afe7 execution context remains unproved",
+  "proved_callback_context_on_ring": false,
+  "app_serialization_proved": false,
+  "canonical_changes": false,
+  "rom_bodies_read_or_executed": false,
+  "device_actions": 0,
+  "flash_ready": false,
+  "inputs": [
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/os/os_timer.h",
+      "sha256": "88689a5883dc12e1240efdd33f26eaaa38428bb6f1e69265478e6ccaf5f96bc3"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/doc/EN/RTL8762E SDK User Guide EN.pdf",
+      "sha256": "f193cc7a78b35f52fe88e6cd784444d8d59e460a039153de87377e0eae506832"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/rtl876x/system_rtl876x.c",
+      "sha256": "3efbe81124e93c8b7d34d4b6ad6ab864ad8922518bb9acd41707c7962f811234"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/otp.h",
+      "sha256": "29c7c9169fe72f30cd64f5d98cb8aa188274656930d98e878a6c1d2bed3b7b30"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/silent_ota/otp_config.h",
+      "sha256": "b74ff465d2a3d44859730f6d710350cb6c6c1e64bc1b2cce712ad03acf69f892"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/ble_peripheral/otp_config.h",
+      "sha256": "005ef9e965fea2642545c9273d0e9b9d07d58348c14513ec6db6f0cef48ac4f4"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/ble_peripheral/gcc/build/app.map",
+      "sha256": "43d945f520985e00750d4bbbeb645975658941fbc2b47c829b4bb71875e38982"
+    },
+    {
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/caller-context-review/caller-checks.json",
+      "sha256": "e13016a14d8f31d492a12c9332bc9708b08cdee19560a3f2feada07b4e263073"
+    },
+    {
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/clock_timer_check.py",
+      "sha256": "68dabcb778538a3f33a0f9fc14a5f9c7821ae02b252d9a74e50241f9ff5d2814"
+    },
+    {
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/CLOCK-TIMER.md",
+      "sha256": "d394097c222803dc9c46a96c48844054e88521fa9a14ed1f6a465644bbb63ab9"
+    }
+  ]
+}

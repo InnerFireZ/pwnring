@@ -1,0 +1,25 @@
+{
+  "probes": [
+    {
+      "name": "r11c-runtime-lto-probe-m0.o",
+      "sha256": "df920019c798aa8541bd6253c9cdda6cfd32b509c685b2d75a708b8a858d7f06",
+      "selected": false,
+      "abi_qualified": false
+    },
+    {
+      "name": "r11c-runtime-no-inline-probe-m0.o",
+      "sha256": "e5172b180f49abe47067768f4d1440a84fb772c7fc949b56fdb041f1a3d9dc43",
+      "selected": false,
+      "abi_qualified": false
+    },
+    {
+      "name": "r11c-runtime-outliner-probe-m0.o",
+      "sha256": "82b5759942220514e15b7ea2d0a18eaa6cbf3c1d598dd1d5e18d15cc236bcfea",
+      "selected": false,
+      "abi_qualified": false
+    }
+  ],
+  "selected": false,
+  "normal_Oz_retained": true,
+  "full_final_ABI_run_only_for_preferred_object": true
+}

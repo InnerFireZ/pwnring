@@ -1,0 +1,203 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "getter_incoming_bl": [
+    {
+      "address": "0x82af9a",
+      "bytes": "06f054fd"
+    },
+    {
+      "address": "0x82b08c",
+      "bytes": "06f0dbfc"
+    },
+    {
+      "address": "0x82c7fc",
+      "bytes": "05f023f9"
+    },
+    {
+      "address": "0x8309a0",
+      "bytes": "01f051f8"
+    },
+    {
+      "address": "0x830b46",
+      "bytes": "00f07eff"
+    },
+    {
+      "address": "0x830c5e",
+      "bytes": "00f0f2fe"
+    },
+    {
+      "address": "0x830c66",
+      "bytes": "00f0eefe"
+    },
+    {
+      "address": "0x8388f2",
+      "bytes": "f9f7a8f8"
+    }
+  ],
+  "object_address_words": [
+    [
+      "0x831be8",
+      "0x20bb04"
+    ],
+    [
+      "0x831d1c",
+      "0x20bb10"
+    ]
+  ],
+  "object_pc_load_candidates": [
+    [
+      "0x831800",
+      "0x831be8"
+    ],
+    [
+      "0x83182a",
+      "0x831be8"
+    ],
+    [
+      "0x83185a",
+      "0x831be8"
+    ],
+    [
+      "0x8318e8",
+      "0x831be8"
+    ],
+    [
+      "0x831912",
+      "0x831be8"
+    ],
+    [
+      "0x831928",
+      "0x831be8"
+    ],
+    [
+      "0x83197e",
+      "0x831be8"
+    ],
+    [
+      "0x831988",
+      "0x831be8"
+    ],
+    [
+      "0x8319b4",
+      "0x831be8"
+    ],
+    [
+      "0x831a0a",
+      "0x831be8"
+    ],
+    [
+      "0x831a3e",
+      "0x831be8"
+    ],
+    [
+      "0x831a46",
+      "0x831be8"
+    ],
+    [
+      "0x831a4e",
+      "0x831be8"
+    ],
+    [
+      "0x831a56",
+      "0x831be8"
+    ],
+    [
+      "0x831a84",
+      "0x831be8"
+    ],
+    [
+      "0x831aa2",
+      "0x831be8"
+    ],
+    [
+      "0x831aaa",
+      "0x831be8"
+    ],
+    [
+      "0x831ab6",
+      "0x831be8"
+    ],
+    [
+      "0x831ac2",
+      "0x831be8"
+    ],
+    [
+      "0x831ae8",
+      "0x831be8"
+    ],
+    [
+      "0x831af2",
+      "0x831be8"
+    ],
+    [
+      "0x831b1e",
+      "0x831be8"
+    ],
+    [
+      "0x831b98",
+      "0x831be8"
+    ],
+    [
+      "0x831c10",
+      "0x831d1c"
+    ],
+    [
+      "0x831c16",
+      "0x831d1c"
+    ],
+    [
+      "0x831c20",
+      "0x831d1c"
+    ],
+    [
+      "0x831c2c",
+      "0x831d1c"
+    ],
+    [
+      "0x831c3e",
+      "0x831d1c"
+    ],
+    [
+      "0x831c46",
+      "0x831d1c"
+    ],
+    [
+      "0x831c8a",
+      "0x831d1c"
+    ],
+    [
+      "0x831cf6",
+      "0x831d1c"
+    ]
+  ],
+  "selected_producer": {
+    "entry": "0x831a84",
+    "end_exclusive": "0x831aa2",
+    "bytes": 30,
+    "original": "584910b50c314a685b4b12184a609a4200d94b60014601200ef0c8f8a1e6",
+    "sha256": "3221a2d5df1b225e18b49facf4a5e9fd58278f32e16e32013584d874f734668f",
+    "incoming_branch_encodings": [
+      [
+        "0x831a94",
+        "bls",
+        "0x831a98"
+      ],
+      [
+        "0x83315e",
+        "bl",
+        "0x831a84"
+      ]
+    ],
+    "address_words_at_any_byte_alignment": [],
+    "adr_encodings": [],
+    "shared_literal_addresses": [
+      "0x831be8",
+      "0x831bfc"
+    ],
+    "shared_epilogue": "0x8317e6",
+    "shared_history_helper": "0x83fc30"
+  },
+  "qualification_limit": "Observed static references only; producer helper return/side effects and sole caller continuation not qualified; object PC loads are candidates, not a completed writer ownership map.",
+  "qualified_reclaim_bytes": 0,
+  "flash_ready": false
+}

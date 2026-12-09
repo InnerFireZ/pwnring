@@ -1,0 +1,69 @@
+{
+  "native_patch_sites_per_fixture": 19,
+  "valid_temporary_fixtures": [
+    {
+      "fixture": "minimal",
+      "bytes": 135736,
+      "java_parse": true,
+      "approved": false
+    },
+    {
+      "fixture": "large_padding",
+      "bytes": 139832,
+      "java_parse": true,
+      "approved": false
+    },
+    {
+      "fixture": "maximum",
+      "bytes": 147536,
+      "java_parse": true,
+      "approved": false
+    },
+    {
+      "fixture": "odd_padding",
+      "bytes": 135740,
+      "java_parse": true,
+      "approved": false
+    }
+  ],
+  "rejected_cases": [
+    "minimal:header",
+    "minimal:unreviewed_stock",
+    "minimal:hook",
+    "minimal:append",
+    "minimal:checksum",
+    "minimal:truncated",
+    "minimal:extended",
+    "minimal:rechecksummed_stock_change",
+    "large_padding:header",
+    "large_padding:unreviewed_stock",
+    "large_padding:hook",
+    "large_padding:append",
+    "large_padding:checksum",
+    "large_padding:truncated",
+    "large_padding:extended",
+    "large_padding:rechecksummed_stock_change",
+    "maximum:header",
+    "maximum:unreviewed_stock",
+    "maximum:hook",
+    "maximum:append",
+    "maximum:checksum",
+    "maximum:truncated",
+    "maximum:extended",
+    "maximum:rechecksummed_stock_change",
+    "odd_padding:header",
+    "odd_padding:unreviewed_stock",
+    "odd_padding:hook",
+    "odd_padding:append",
+    "odd_padding:checksum",
+    "odd_padding:truncated",
+    "odd_padding:extended",
+    "odd_padding:rechecksummed_stock_change",
+    "production_ET_REL"
+  ],
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "temporary_fixtures_removed": true,
+  "production_candidate_created": false,
+  "install_approved": false,
+  "flash_ready": false
+}

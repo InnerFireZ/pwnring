@@ -1,0 +1,148 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "881a625375aab02a8b6f7f40bdfcf8c68a39b53fd63692c2f48168be134fae07",
+  "entry": "0x83e918",
+  "code_end_exclusive": "0x83e93e",
+  "helper_code_sha256": "5e84d592a5f14d1557f8fcde68116b2f4d6cebc8c3176a45f63ca5892d13079d",
+  "cases": [
+    {
+      "magnitude": -4000,
+      "result": 125
+    },
+    {
+      "magnitude": -3751,
+      "result": 125
+    },
+    {
+      "magnitude": -3750,
+      "result": 125
+    },
+    {
+      "magnitude": -3000,
+      "result": 100
+    },
+    {
+      "magnitude": -2550,
+      "result": 85
+    },
+    {
+      "magnitude": -2549,
+      "result": 85
+    },
+    {
+      "magnitude": 0,
+      "result": 85
+    },
+    {
+      "magnitude": 2549,
+      "result": 85
+    },
+    {
+      "magnitude": 2550,
+      "result": 85
+    },
+    {
+      "magnitude": 3000,
+      "result": 100
+    },
+    {
+      "magnitude": 3750,
+      "result": 125
+    },
+    {
+      "magnitude": 3751,
+      "result": 125
+    },
+    {
+      "magnitude": 4000,
+      "result": 125
+    }
+  ],
+  "actual_native_arithmetic": true,
+  "instruction_addresses": [
+    "0x83d592",
+    "0x83d594",
+    "0x83d596",
+    "0x83d598",
+    "0x83d59a",
+    "0x83d59c",
+    "0x83d59e",
+    "0x83d5a0",
+    "0x83d5a2",
+    "0x83d5a4",
+    "0x83d5a6",
+    "0x83d5a8",
+    "0x83d5aa",
+    "0x83d5b0",
+    "0x83d5b2",
+    "0x83d5b4",
+    "0x83d5ba",
+    "0x83d5bc",
+    "0x83d5be",
+    "0x83d5c0",
+    "0x83d5c2",
+    "0x83d5c4",
+    "0x83d5c6",
+    "0x83d5c8",
+    "0x83d5ca",
+    "0x83d5cc",
+    "0x83d5ce",
+    "0x83d5d0",
+    "0x83d5d2",
+    "0x83d5d4",
+    "0x83d5d6",
+    "0x83d5d8",
+    "0x83d5da",
+    "0x83d5dc",
+    "0x83d5de",
+    "0x83d5e0",
+    "0x83d5e2",
+    "0x83d5e4",
+    "0x83d5e6",
+    "0x83d5e8",
+    "0x83d5ea",
+    "0x83d5ec",
+    "0x83d5ee",
+    "0x83d5f0",
+    "0x83d5f2",
+    "0x83d5f4",
+    "0x83d5f6",
+    "0x83d5f8",
+    "0x83d5fa",
+    "0x83d5fc",
+    "0x83d602",
+    "0x83d604",
+    "0x83d606",
+    "0x83d608",
+    "0x83d60a",
+    "0x83d60c",
+    "0x83d60e",
+    "0x83e918",
+    "0x83e91a",
+    "0x83e91e",
+    "0x83e920",
+    "0x83e922",
+    "0x83e924",
+    "0x83e926",
+    "0x83e928",
+    "0x83e92a",
+    "0x83e92c",
+    "0x83e92e",
+    "0x83e930",
+    "0x83e932",
+    "0x83e934",
+    "0x83e936",
+    "0x83e938",
+    "0x83e93c",
+    "0x83f594",
+    "0x83f596",
+    "0x83f598",
+    "0x83f59a",
+    "0x83f59c",
+    "0x83f59e"
+  ],
+  "observed_data_read": "synthetic signed word20dc28 plus original literals",
+  "observed_writes": "scratch stack only",
+  "no_peripheral_or_rom_code": true,
+  "flash_ready": false
+}

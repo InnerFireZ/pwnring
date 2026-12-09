@@ -1,0 +1,1135 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "selected_functions": [
+    {
+      "start": "0x83b1a8",
+      "end_exclusive": "0x83b26a",
+      "role": "menu page/cancel mutation",
+      "sha256": "04c18b8d659cb2698444c64519133784b89080667322081a2e2096f550ceb6be",
+      "references": {
+        "branches": [
+          "0x82a248",
+          "0x838a4a",
+          "0x83b4f8"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x83afe6",
+      "end_exclusive": "0x83b184",
+      "role": "periodic owner mutation",
+      "sha256": "9a84e840a1873b864dbd97280eeabc1c91cf0234d1fd71c88aed2dd649556bdb",
+      "references": {
+        "branches": [],
+        "words": [
+          "0x83b1f8"
+        ]
+      }
+    },
+    {
+      "start": "0x828cda",
+      "end_exclusive": "0x828cf6",
+      "role": "charging bit setter",
+      "sha256": "f2d86e97ff0afcfc9793d94a61d491a4f0d524f5b27bfe2206cc107ad4e70b4a",
+      "references": {
+        "branches": [
+          "0x82923e"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x838aca",
+      "end_exclusive": "0x838b24",
+      "role": "two-record native publisher",
+      "sha256": "676c3b42d08f2c780d3b8600e2088d73996b529581e40fddfc7f1d01ba8c0794",
+      "references": {
+        "branches": [
+          "0x83376a",
+          "0x8338a0",
+          "0x8338e8",
+          "0x83395a",
+          "0x83b218",
+          "0x83b4dc",
+          "0x83b506"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x83af84",
+      "end_exclusive": "0x83afc4",
+      "role": "measurement control",
+      "sha256": "0cb7c576f34a60bb1ca072db6cdfa0bd128dc048c3bd79f3ff6af428f20574d9",
+      "references": {
+        "branches": [
+          "0x83afd2",
+          "0x83b040",
+          "0x83b066",
+          "0x83b082"
+        ],
+        "words": []
+      }
+    }
+  ],
+  "existing_store_pins": {
+    "0x83b2a8": "4170",
+    "0x83afd8": "6070",
+    "0x83afda": "a070",
+    "0x83b044": "b570",
+    "0x83b074": "b070",
+    "0x83b088": "b570",
+    "0x83b1ba": "6870",
+    "0x83b210": "4c70",
+    "0x83b228": "4870",
+    "0x83b238": "4a70",
+    "0x83b240": "4b70",
+    "0x83b266": "4870"
+  },
+  "literal_words": {
+    "0x828ac4": "0x209a9c",
+    "0x828d10": "0x209a9c",
+    "0x82a598": "0x20dbc0",
+    "0x838960": "0x20dbc0",
+    "0x83b1dc": "0x20dbc0",
+    "0x83b2c8": "0x20dbc0",
+    "0x83b6e4": "0x20dbc0"
+  },
+  "literal_load_inventory": [
+    {
+      "load": "0x8288a8",
+      "literal": "0x828ac4",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x8289bc",
+      "literal": "0x828ac4",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828a00",
+      "literal": "0x828ac4",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828a1c",
+      "literal": "0x828ac4",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828a30",
+      "literal": "0x828ac4",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828a64",
+      "literal": "0x828ac4",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828b3a",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828b56",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828b64",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828b74",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828bec",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828bf0",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828bfe",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828cce",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828cda",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828cf6",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x828d08",
+      "literal": "0x828d10",
+      "base": "0x209a9c"
+    },
+    {
+      "load": "0x82a23a",
+      "literal": "0x82a598",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x8387de",
+      "literal": "0x838960",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83adfa",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae0a",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae10",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae18",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae1e",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae24",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae4a",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae5c",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83ae64",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83aebc",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83aedc",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83af3e",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83af92",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83afc6",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83afdc",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83aff8",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b016",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b0ec",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b184",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b190",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b1a2",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b1b4",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b1c8",
+      "literal": "0x83b1dc",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b2a0",
+      "literal": "0x83b2c8",
+      "base": "0x20dbc0"
+    },
+    {
+      "load": "0x83b4fe",
+      "literal": "0x83b6e4",
+      "base": "0x20dbc0"
+    }
+  ],
+  "charge_cases": [
+    {
+      "old_byte": 164,
+      "input": 0,
+      "new_byte": 164,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x828cec",
+          "address": "0x209aa4",
+          "size": 1,
+          "value": 164
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "old_byte": 164,
+      "input": 1,
+      "new_byte": 165,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x828cec",
+          "address": "0x209aa4",
+          "size": 1,
+          "value": 165
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "old_byte": 165,
+      "input": 2,
+      "new_byte": 164,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x828cec",
+          "address": "0x209aa4",
+          "size": 1,
+          "value": 164
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "old_byte": 164,
+      "input": 3,
+      "new_byte": 165,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x828cec",
+          "address": "0x209aa4",
+          "size": 1,
+          "value": 165
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740
+          ]
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "menu_cases": [
+    {
+      "current": 1,
+      "saved": 1,
+      "action": 17,
+      "charging": 0,
+      "result_page": 2,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b1ba",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b228",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "kind": "publish_entry",
+          "cause": 15,
+          "page_arg": 2
+        },
+        {
+          "kind": "store",
+          "pc": "0x838ae8",
+          "address": "0x20d82e",
+          "size": 1,
+          "value": 15
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aea",
+          "address": "0x20d830",
+          "size": 2,
+          "value": 2
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aec",
+          "address": "0x20d832",
+          "size": 2,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x827128",
+          "args": [
+            0,
+            971
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 2,
+      "saved": 2,
+      "action": 5,
+      "charging": 0,
+      "result_page": 5,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b1ba",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b210",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "kind": "publish_entry",
+          "cause": 15,
+          "page_arg": 5
+        },
+        {
+          "kind": "store",
+          "pc": "0x838ae8",
+          "address": "0x20d82e",
+          "size": 1,
+          "value": 15
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aea",
+          "address": "0x20d830",
+          "size": 2,
+          "value": 5
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aec",
+          "address": "0x20d832",
+          "size": 2,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x827128",
+          "args": [
+            0,
+            971
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 5,
+      "saved": 5,
+      "action": 2,
+      "charging": 0,
+      "result_page": 2,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b1ba",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b210",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "kind": "publish_entry",
+          "cause": 15,
+          "page_arg": 2
+        },
+        {
+          "kind": "store",
+          "pc": "0x838ae8",
+          "address": "0x20d82e",
+          "size": 1,
+          "value": 15
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aea",
+          "address": "0x20d830",
+          "size": 2,
+          "value": 2
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aec",
+          "address": "0x20d832",
+          "size": 2,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x827128",
+          "args": [
+            0,
+            971
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 2,
+      "saved": 5,
+      "action": 15,
+      "charging": 0,
+      "result_page": 5,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b1ba",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b266",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "kind": "publish_entry",
+          "cause": 15,
+          "page_arg": 5
+        },
+        {
+          "kind": "store",
+          "pc": "0x838ae8",
+          "address": "0x20d82e",
+          "size": 1,
+          "value": 15
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aea",
+          "address": "0x20d830",
+          "size": 2,
+          "value": 5
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aec",
+          "address": "0x20d832",
+          "size": 2,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x827128",
+          "args": [
+            0,
+            971
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 12,
+      "saved": 12,
+      "action": 17,
+      "charging": 0,
+      "result_page": 12,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b1ba",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "publish_entry",
+          "cause": 15,
+          "page_arg": 12
+        },
+        {
+          "kind": "store",
+          "pc": "0x838ae8",
+          "address": "0x20d82e",
+          "size": 1,
+          "value": 15
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aea",
+          "address": "0x20d830",
+          "size": 2,
+          "value": 12
+        },
+        {
+          "kind": "store",
+          "pc": "0x838aec",
+          "address": "0x20d832",
+          "size": 2,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x827128",
+          "args": [
+            0,
+            971
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 2,
+      "saved": 2,
+      "action": 17,
+      "charging": 1,
+      "result_page": 2,
+      "events": [],
+      "passed": true
+    }
+  ],
+  "periodic_cases": [
+    {
+      "current": 7,
+      "active": 0,
+      "mode": 0,
+      "counter": 6,
+      "charging": 0,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b04e",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x833dca",
+          "args": [
+            32,
+            7
+          ]
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b074",
+          "address": "0x20dbb6",
+          "size": 1,
+          "value": 7
+        },
+        {
+          "kind": "frame_capture"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 3,
+      "active": 0,
+      "mode": 3,
+      "counter": 0,
+      "charging": 0,
+      "events": [
+        {
+          "kind": "boundary",
+          "pc": "0x833db0",
+          "args": [
+            1,
+            3
+          ]
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b044",
+          "address": "0x20dbb6",
+          "size": 1,
+          "value": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 3,
+      "active": 1,
+      "mode": 3,
+      "counter": 6,
+      "charging": 0,
+      "events": [
+        {
+          "kind": "boundary",
+          "pc": "0x833db0",
+          "args": [
+            1,
+            3
+          ]
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b086",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b088",
+          "address": "0x20dbb6",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x829cbc",
+          "args": [
+            2153404,
+            3
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "current": 3,
+      "active": 1,
+      "mode": 3,
+      "counter": 0,
+      "charging": 1,
+      "events": [
+        {
+          "kind": "boundary",
+          "pc": "0x833db0",
+          "args": [
+            1,
+            3
+          ]
+        },
+        {
+          "kind": "store",
+          "pc": "0x83afd8",
+          "address": "0x20dbb5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x83afda",
+          "address": "0x20dbb6",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "boundary",
+          "pc": "0x829cbc",
+          "args": [
+            2153404,
+            3
+          ]
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "queue_case": {
+    "snapshots": [
+      "0f0002000000000000000000",
+      "0f0005000000000000000000",
+      "1100010000000f0005000000",
+      "0f0002000000110001000000"
+    ],
+    "events": [
+      {
+        "kind": "publish_entry",
+        "cause": 15,
+        "page_arg": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838ae8",
+        "address": "0x20d82e",
+        "size": 1,
+        "value": 15
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aea",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aec",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      },
+      {
+        "kind": "boundary",
+        "pc": "0x827128",
+        "args": [
+          0,
+          971
+        ]
+      },
+      {
+        "kind": "publish_entry",
+        "cause": 15,
+        "page_arg": 5
+      },
+      {
+        "kind": "store",
+        "pc": "0x838b14",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 5
+      },
+      {
+        "kind": "store",
+        "pc": "0x838b16",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      },
+      {
+        "kind": "publish_entry",
+        "cause": 17,
+        "page_arg": 1
+      },
+      {
+        "kind": "record_copy",
+        "src": "0x20d82e",
+        "dest": "0x20d834",
+        "bytes": 6
+      },
+      {
+        "kind": "store",
+        "pc": "0x838ae8",
+        "address": "0x20d82e",
+        "size": 1,
+        "value": 17
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aea",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 1
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aec",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      },
+      {
+        "kind": "boundary",
+        "pc": "0x827128",
+        "args": [
+          0,
+          971
+        ]
+      },
+      {
+        "kind": "publish_entry",
+        "cause": 15,
+        "page_arg": 2
+      },
+      {
+        "kind": "record_copy",
+        "src": "0x20d82e",
+        "dest": "0x20d834",
+        "bytes": 6
+      },
+      {
+        "kind": "store",
+        "pc": "0x838ae8",
+        "address": "0x20d82e",
+        "size": 1,
+        "value": 15
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aea",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aec",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      },
+      {
+        "kind": "boundary",
+        "pc": "0x827128",
+        "args": [
+          0,
+          971
+        ]
+      }
+    ],
+    "passed": true
+  },
+  "native_aba_case": {
+    "initial_final_page": 2,
+    "initial_final_queue": "0f0002000000000000000000",
+    "events": [
+      {
+        "kind": "publish_entry",
+        "cause": 15,
+        "page_arg": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838ae8",
+        "address": "0x20d82e",
+        "size": 1,
+        "value": 15
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aea",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838aec",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      },
+      {
+        "kind": "boundary",
+        "pc": "0x827128",
+        "args": [
+          0,
+          971
+        ]
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b1ba",
+        "address": "0x20dbb5",
+        "size": 1,
+        "value": 0
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b210",
+        "address": "0x20dbc1",
+        "size": 1,
+        "value": 5
+      },
+      {
+        "kind": "publish_entry",
+        "cause": 15,
+        "page_arg": 5
+      },
+      {
+        "kind": "store",
+        "pc": "0x838b14",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 5
+      },
+      {
+        "kind": "store",
+        "pc": "0x838b16",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b1ba",
+        "address": "0x20dbb5",
+        "size": 1,
+        "value": 0
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b210",
+        "address": "0x20dbc1",
+        "size": 1,
+        "value": 2
+      },
+      {
+        "kind": "publish_entry",
+        "cause": 15,
+        "page_arg": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838b14",
+        "address": "0x20d830",
+        "size": 2,
+        "value": 2
+      },
+      {
+        "kind": "store",
+        "pc": "0x838b16",
+        "address": "0x20d832",
+        "size": 2,
+        "value": 0
+      }
+    ],
+    "passed": true
+  },
+  "cases": 16,
+  "reused_reference_entries": {
+    "0x83afc4": {
+      "branches": [
+        "0x82b4c2",
+        "0x83b00e"
+      ],
+      "words": []
+    },
+    "0x83b29e": {
+      "branches": [
+        "0x8272b0"
+      ],
+      "words": []
+    }
+  },
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/check_producers.py": "0a1a5553088bf25cc2da855c8b19b51a2f7fc02a741c7028fcc3746458311d02",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-ownership-review/model-checks.json": "12ac6af9e538f357669592df35242f6b4f692761bcb27aab1c282a33ea791fcc",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/writer-closure-review/writer-checks.json": "9907594d6028efade19d3431872f79bb74be5fa9b76307dd44db981ed37d4786",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/resource-gate-review/resource-checks.json": "fe3d8b0d492df2798bc629971b76e81a03fcd97aa903aacbbca7b5223a871596"
+  },
+  "substitutions": [
+    "Opaque time/mode/readiness getters return controlled values",
+    "Notification/wakeup/timer/sensor boundaries record arguments without executing implementation",
+    "ROM6-byte copy modeled exactly",
+    "Finalframe captured before peripheral"
+  ],
+  "all_alias_writers_closed": false,
+  "source_hooks_installed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

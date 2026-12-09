@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-11-25T21:44:02.604395+00:00",
+  "object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "allocated_incoming_relocations": {
+    "pwn_uart_write": [],
+    "pwn_uart_notify_observe": [],
+    "qring_runtime_lifecycle_produce": []
+  },
+  "native_patch_targets": [
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "pwn_stock17_button_release",
+    "pwn_stock17_menu_next",
+    "pwn_stock17_menu_restore",
+    "pwn_stock17_heart_request_gate"
+  ],
+  "signal_producer_call_sites": [
+    {
+      "file": "analysis/r11c-1304-stock/runtime-port/hid_runtime.c",
+      "line": 31,
+      "source": "static void timer_tick(void *ignored){(void)ignored;(void)qring_signal_produce(RUNTIME_TICK,runtime_current_epoch(),0,0);}"
+    }
+  ],
+  "uninstalled_entrypoints_confirmed": true,
+  "all_workers_terminal": true,
+  "phone_unavailable_by_user_request": true,
+  "native_origin_completion_contracts_unqualified": true,
+  "prior_native_lifecycle_auth_scope_restriction_preserved": true,
+  "flash_ready": false,
+  "signal_producer_allocated_incoming_relocations": [
+    {
+      "section": ".text.timer_tick",
+      "offset": "0xe"
+    }
+  ],
+  "previous_goal_turn_classification": "progress",
+  "this_goal_turn_classification": "No implementation progress; unchanged artifact and missing native integration/transition evidence revalidated.",
+  "consecutive_goal_turns_with_same_blocker": 3,
+  "goal_status": "blocked"
+}

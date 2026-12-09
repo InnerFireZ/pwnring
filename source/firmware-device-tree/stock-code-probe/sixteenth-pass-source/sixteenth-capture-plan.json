@@ -1,0 +1,50 @@
+{
+  "version_code": 16,
+  "expected_operations": 19,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x81f884",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x81f984",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x821518",
+      "bytes": 100,
+      "repeats": 2
+    },
+    {
+      "address": "0x82167c",
+      "bytes": 44,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x81f884": "Continuation of captured source dispatcher81f81c, missing literal81f8a8 and first actual target81f8ac.",
+    "0x81f984": "Contiguous continuation of actual source handler81f96c called at81f870; source command association pending dispatcher literal, no SDK offsets.",
+    "0x821518": "Actual3100 server_init target; exact100-byte gap before measured82157c needed for service capacity.",
+    "0x82167c": "Exact44-byte registration continuation/literals between end of measured82157c/256 and measured8216a8."
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false
+}

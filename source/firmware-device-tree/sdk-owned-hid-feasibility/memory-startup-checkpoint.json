@@ -1,0 +1,73 @@
+{
+  "scope": "Three additional supplied SDK source/configuration units; source-only current-ring comparison",
+  "sdk_root": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk",
+  "new_units": {
+    "board/evb/keyboard/gcc/Makefile": "394aeddb919778c1403eb0c7e1775c3f68b90e4e5947be5d2faa3558f1300de8",
+    "board/evb/keyboard/mem_config.h": "862723e026326340db7d364774f15bc267ca0a69b2379fd39ce7d3518f28b0e8",
+    "board/evb/keyboard/flash_map.h": "e7d1b901c45e9eb3adc3563915d4893c536dc6a3f823aa1164f9645c8ef2d71e"
+  },
+  "reused_units": {
+    "src/app/keyboard/app_task.c": "35fb23519b1065d50d2835e1816167c897d30a6619f45560fa2b499f5de8bcfc",
+    "src/mcu/rtl876x/arm/startup_rtl876x_gcc.s": "6c3cf7d13b8c10f6b2664c70b18006cfeb3c6a0c76eb70bdac1f0d9e574f8f65",
+    "board/evb/keyboard/gcc/app.ld": "27f95c890eae66e02c015990fdd3a7d2a6f3bf27ef3df1d964c46f812a0ada91"
+  },
+  "generated_mem_define_present": false,
+  "generator_executed": false,
+  "configured_sdk_values_not_verified_generator_output": {
+    "app_bank": 0,
+    "app_addr": "0x832000",
+    "app_size": "0x25000",
+    "app_end": "0x857000",
+    "global_addr": "0x207c00",
+    "global_bytes": 6144,
+    "global_end": "0x209400",
+    "mem_config_heap_bytes": 52224,
+    "mem_config_heap_end": "0x216000",
+    "linker_heap_bytes": 60416,
+    "linker_heap_end": "0x218000",
+    "heap_disagreement_bytes": 8192,
+    "cache_bytes": 0,
+    "mem_config_cache_addr": "0x216000",
+    "linker_cache_addr": "0x21c000",
+    "ram_vectors_addr": "0x200000",
+    "startup_initial_sp": "0x203800",
+    "configured_data_ram_bytes": 90112,
+    "configured_reserved_ram_bytes": 29696,
+    "configured_upperstack_globals_bytes": 2048,
+    "make_cpu_flags": ["-mcpu=cortex-m0plus", "-mthumb", "-mfloat-abi=soft"],
+    "startup_cpu_directive": "cortex-m4",
+    "physical_cpu_proven": false
+  },
+  "qualified_target_comparison": {
+    "stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+    "stock12_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+    "image_addr": "0x826000",
+    "executable_addr": "0x826400",
+    "maximum_staged_image_bytes": 147456,
+    "maximum_body_geometry_bytes": 146432,
+    "maximum_image_end": "0x84a000",
+    "recorded_staging_base_not_boot_copy_proof": "0x84e000",
+    "globals": ["0x207c00", "0x20ec00"],
+    "stock_bss": ["0x208754", "0x20df68"],
+    "preferred_custom_bytes": 13419,
+    "preferred_append_free_bytes": 292,
+    "preferred_private_free_bytes": 200,
+    "sdk_app_base_delta_bytes": 49152,
+    "sdk_app_size_excess_bytes": 4096,
+    "target_heap_budget_proven_by_this_review": false
+  },
+  "conclusion": {
+    "unchanged_evb_configuration_compatible": false,
+    "owned_hid_architecture_source_foundation_present": true,
+    "complete_ring_bsp_proven": false,
+    "whole_application_fit_measured": false,
+    "callback_lifetime_ordering_proven": false,
+    "target_startup_and_boot_transition_proven": false,
+    "system_init_and_forced_header_read_this_chunk": false
+  },
+  "canonical_files_changed": false,
+  "firmware_builds": 0,
+  "device_operations": 0,
+  "firmware_artifacts_created": 0,
+  "flash_ready": false
+}

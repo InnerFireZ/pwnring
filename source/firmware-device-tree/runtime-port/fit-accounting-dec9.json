@@ -1,0 +1,132 @@
+{
+  "checked_at_utc": "2026-11-25T21:29:09.216140+00:00",
+  "scope": "Pinned-object fit accounting and synthetic placement only; no implementation or image",
+  "script_sha256": "20554685b38a6cbb6135b2decf50b17a82f467c5b29dcc48eaa6edc21bf4825e",
+  "object_sha256": "dec9b89ba59d6283541c2167377a7af7b9de93c33d7cd76a40f22185672435a2",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "runtime_receipt_sha256": "4b967719cce6eec2996964d9b87d1a9982e1920400874d1c1dfc1610efdb74fd",
+  "runtime_receipt_checked_at_utc": "2026-11-25T21:28:36.281802+00:00",
+  "runtime_receipt_source_hash_mismatches": [],
+  "linker_sha256": "3feaa9200a30bf3e50dedac1971b85b336862800f79cda755c5fa14a26b88202",
+  "flash": {
+    "start": "0x8471cc",
+    "ceiling": "0x84a000",
+    "capacity_bytes": 11828,
+    "code_section_bytes": 11852,
+    "read_only_data_bytes": 267,
+    "raw_allocated_flash_sum": 12119,
+    "nominal_remaining_bytes": -291,
+    "flash_section_count": 154,
+    "unwind_allocated_bytes": 0,
+    "relocation_counts": {
+      "R_ARM_THM_CALL": 337,
+      "R_ARM_ABS32": 28
+    },
+    "relocation_and_elf_metadata_in_flash_sum": false
+  },
+  "layout_diagnostic": {
+    "output_sections": [
+      {
+        "name": ".text",
+        "address": "0x8471cc",
+        "bytes": 11868
+      },
+      {
+        "name": ".rodata",
+        "address": "0x84a028",
+        "bytes": 272
+      }
+    ],
+    "section_alignment_padding": [
+      {
+        "before_section": ".text.status_ack",
+        "bytes": 2
+      },
+      {
+        "before_section": ".rodata.cst16",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.orbit_keyboard_event",
+        "bytes": 1
+      },
+      {
+        "before_section": ".text.orbit_keyboard_register",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.orbit_device_name",
+        "bytes": 1
+      },
+      {
+        "before_section": ".text.orbit_device_execution_indicator",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.orbit_hid_poll",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.runtime_display",
+        "bytes": 1
+      },
+      {
+        "before_section": ".text.pwn_private_initialize",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.runtime_anchor_port",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.runtime_ticks",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.copy_name",
+        "bytes": 2
+      }
+    ],
+    "padding_bytes": 21,
+    "aligned_current_object_span_bytes": 12140,
+    "end_exclusive": "0x84a138",
+    "remaining_bytes": -312,
+    "added_thunks": [],
+    "provider_body_bytes_included": 0,
+    "all_undefined_ports_replaced_by_synthetic_address": "0x849ffd",
+    "ram_queue_placement_synthetic": "0x20e87c",
+    "temporary_elf_deleted": true,
+    "actual_production_link_or_target_addresses_proven": false
+  },
+  "unresolved_ports": {
+    "runtime_notify": 2,
+    "sec_port_apply_pairable": 1
+  },
+  "private_ram": {
+    "start": "0x20e030",
+    "end_exclusive": "0x20ec00",
+    "capacity_bytes": 3024,
+    "prefix_and_state_bytes": 2124,
+    "queue_bytes": 600,
+    "uart_reserved_bytes": 8,
+    "name_context_bytes": 74,
+    "remaining_bytes_before_new_storage": 218,
+    "compiled_boot_and_provider_bound": true,
+    "hardware_ownership_verified": false
+  },
+  "outstanding_budget": {
+    "two_port_implementations_bytes": null,
+    "physical_and_source_epoch_adapters_bytes": null,
+    "boot_activation_and_provider_bytes": 0,
+    "placement_protocol_lease_and_display_completion_bytes": null,
+    "actual_final_alignment_and_veneers_bytes": null,
+    "minimum_additional_flash_bytes_proven": null,
+    "final_stack_and_irq_headroom_bytes_proven": null,
+    "reason": "Bodies, exact placement and complete call/IRQ graph do not exist; no numeric minimum is justified"
+  },
+  "production_source_or_object_changed": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "complete_fit_proven": false,
+  "flash_ready": false
+}

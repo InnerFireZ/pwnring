@@ -1,0 +1,25 @@
+{
+  "status": "original_bulk_prologue_resume_proved_outer_wrapper_unbound",
+  "files": {
+    "check_resume.py": "23a3fba871f11d6d4d430c3afb2071d16a24afb6957c4f0ca077c01441c05e69",
+    "resume-checks.json": "208bee4db619ccbcd42415ee1ebf216d76ed291419be9f5f0d4e0ff9a033a8ce",
+    "bulk-function.txt": "0187ebd95cb847149582eb64ca13c864ba4084bedf877a18c54d30993741daec",
+    "RE-STATE.md": "47bac9ababa08c4df6468bfdae7c94bbff4f8d07a537769477395c29fe2681d9"
+  },
+  "provenance": {
+    "/home/bako/ring/analysis/r11c-1304-stock/legacy-hid-retirement/callback-reclaim-review/callback-contract.json": "646120049a50a3a71b128f11183e027c1e34c1b73bcbda434a8ff90e032fa894",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/all-ranges.ld": "1a5caa5df9bfb7cd9fddf7da1c193aa0b456eff00019495881843c80979b9392"
+  },
+  "entry_redirect": "83ae8e:d9e4 ->83a844",
+  "near_proxy": "83a84c:10b51fe3 ->83ae90",
+  "comparison_sets": 8,
+  "native_executions": 24,
+  "wrapper_bound": false,
+  "callback_f_vacancy_proved": false,
+  "source_hooks_installed": false,
+  "firmware_file_written": false,
+  "core_changes": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

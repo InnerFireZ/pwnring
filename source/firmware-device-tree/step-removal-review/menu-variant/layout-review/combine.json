@@ -1,0 +1,42 @@
+{
+  "numeric_sha256": "50acb1ae35a2ae0033e91b36f4381592a5c6fa15664bd2fd4604606b0541ad34",
+  "menu_sha256": "40fa82e52c8581e68e0122fcabb17d899461c557d20619a91b4544b5d94d962f",
+  "combined_sha256": "a38a9dedaa3bbe5cb97462bf00c67cb385ed35e47caf84d37abf84f4acfa9897",
+  "combined_raw_flash_bytes": 14795,
+  "removed_exact_sections": [
+    ".text.pwn_stock17_menu_next",
+    ".text.pwn_stock17_menu_restore"
+  ],
+  "old_associated_exidx_sections": [],
+  "new_discarded_cantunwind_bytes": 16,
+  "all_nonmenu_allocated_section_bodies_flags_sizes_alignments_unchanged": true,
+  "defined_functions_retained": 179,
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "combine_commands": [
+    [
+      "/usr/lib/llvm-21/bin/llvm-objcopy",
+      "--remove-section=.text.pwn_stock17_menu_next",
+      "--remove-section=.text.pwn_stock17_menu_restore",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/staged-build/placement-staged-candidate.o",
+      "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-without-old-menu.o"
+    ],
+    [
+      "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+      "-r",
+      "-T",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/component.ld",
+      "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-without-old-menu.o",
+      "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/build/stock17-step-menu.o",
+      "-o",
+      "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-step-menu-combined.o"
+    ]
+  ],
+  "new_script_sha256": "25fb742becde2e5a0328f2a290b07d4f872be25c49cfcea7efb74ddf2ea55bc0",
+  "original_script_sha256": "1a5caa5df9bfb7cd9fddf7da1c193aa0b456eff00019495881843c80979b9392",
+  "contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "root_review_sha256": "c75df07bb170dcaf2837cf81e2fabd5fd8368ec9eb93e567023e7923a62d0b00",
+  "gc_icf_lto_used": false
+}

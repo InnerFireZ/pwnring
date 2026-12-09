@@ -1,0 +1,40 @@
+{
+  "production_evidence": {
+    "receipt_sha256": "fc5735c26f3698ed1a1893e6231643f0cf6e5728b8b02252b4c48833738b1a3a",
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-production-prep-m0.o",
+    "object_sha256": "e72c424576a4b4de2f0199e140cfe3eb4757d2a7f2ff7d538bde2caaa7ea3293",
+    "object_matches_receipt": true,
+    "source_receipt_mismatches": [
+      "analysis/r11c-1304-stock/runtime-port/hid_runtime.c",
+      "analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c",
+      "firmware/mods/hid_libc.c",
+      "analysis/r11c-1304-stock/runtime-port/stock17_name.c"
+    ],
+    "undefined_symbols": [
+      "runtime_notify",
+      "runtime_ticks",
+      "sec_port_apply_pairable"
+    ],
+    "raw_flash_bytes": 12183,
+    "append_capacity": 11828,
+    "private_reserved_bytes": 2806,
+    "private_capacity": 3024,
+    "android_source_sha256": {
+      "FirmwareImage.java": "97415cdd6fa452a5ec12d75c13c436f9ba2f26620c656c07d6eb35afb50f3795",
+      "FirmwareCatalog.java": "56815810137d236c5c1afb477a8d0bc32e38a14bedbc336176ce56c1961cbdc9",
+      "FirmwareActivity.java": "013783cccfa0bc6466482536fe2561b11b1ee189485bb36b2a2d716594641e74",
+      "FirmwareTransfer.java": "5f43121e3192dc2815026f4db1211b179c7e5234e0772ed6124a9099e707cb84"
+    }
+  },
+  "blockers": [
+    "Runtime source receipts are stale",
+    "Unresolved production ports: runtime_notify, runtime_ticks, sec_port_apply_pairable",
+    "Raw production flash already exceeds append capacity before final link",
+    "No complete production ELF/package supplied for reproducible link, exact assembly and Android parser checks",
+    "Current eight-site plan does not install registration, UART producer, lifecycle or physical-start entry points; see INTEGRATION-GAPS.md",
+    "Current receipts do not qualify the stock12-to-stock17-based-custom transition; declared versions are not that proof"
+  ],
+  "evidence_complete": false,
+  "installation_approval_granted": false,
+  "flash_ready": false
+}

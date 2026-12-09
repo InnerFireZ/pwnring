@@ -1,0 +1,9 @@
+ld.lld: error: undefined symbol: runtime_notify
+>>> referenced by stock17_services.c
+>>>               <temporary>/whole-dec9.o:(qring_runtime_dispatch)
+>>> referenced by stock17_services.c
+>>>               <temporary>/whole-dec9.o:(publish)
+
+ld.lld: error: undefined symbol: sec_port_apply_pairable
+>>> referenced by stock17_services.c
+>>>               <temporary>/whole-dec9.o:(sec_pairing_ports.ports)

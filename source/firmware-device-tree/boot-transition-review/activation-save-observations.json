@@ -1,0 +1,72 @@
+{
+  "observations": [
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "activation_callsite": "0x82e3ac",
+      "save_helper": "0x8296c6",
+      "helper_bytes_hex": "10b5a549a64808600121a4224902a248def72cda10bd",
+      "helper_sha256": "dc3a10f50eb44a9c2d676c73d277eb551116336d975680e93cbf2604068780b9",
+      "buffer": "0x208988",
+      "magic": "0xa1b2c3e5",
+      "offset": "0x200",
+      "save_size": 164,
+      "low_call": "0x7b32",
+      "instructions": [
+        "008296c6: push {r4, lr}",
+        "008296c8: ldr r1, [pc, #0x294]",
+        "008296ca: ldr r0, [pc, #0x298]",
+        "008296cc: str r0, [r1]",
+        "008296ce: movs r1, #1",
+        "008296d0: movs r2, #0xa4",
+        "008296d2: lsls r1, r1, #9",
+        "008296d4: ldr r0, [pc, #0x288]",
+        "008296d6: bl #0x7b32",
+        "008296da: pop {r4, pc}"
+      ]
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "activation_callsite": "0x82e79c",
+      "save_helper": "0x82970e",
+      "helper_bytes_hex": "10b5a649a7480860012164224902a348def708da10bd",
+      "helper_sha256": "64772a29e23c64931fb0c88460b86b12ebc352b8529e570a9019f9134d1b1983",
+      "buffer": "0x2089a4",
+      "magic": "0xa1b2c3e5",
+      "offset": "0x200",
+      "save_size": 100,
+      "low_call": "0x7b32",
+      "instructions": [
+        "0082970e: push {r4, lr}",
+        "00829710: ldr r1, [pc, #0x298]",
+        "00829712: ldr r0, [pc, #0x29c]",
+        "00829714: str r0, [r1]",
+        "00829716: movs r1, #1",
+        "00829718: movs r2, #0x64",
+        "0082971a: lsls r1, r1, #9",
+        "0082971c: ldr r0, [pc, #0x28c]",
+        "0082971e: bl #0x7b32",
+        "00829722: pop {r4, pc}"
+      ]
+    }
+  ],
+  "supplied_sdk_map": {
+    "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/ble_peripheral/gcc/build/app.map",
+    "sha256": "43d945f520985e00750d4bbbeb645975658941fbc2b47c829b4bb71875e38982",
+    "symbol": "ftl_save = 0x7b33"
+  },
+  "supplied_sdk_header": {
+    "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/ftl.h",
+    "sha256": "effcb21fd7efe701163dc249a519b566d1da98d754020179298601d473cdc389"
+  },
+  "established": "Application activation writes same magic and requests same-offset save with different byte counts",
+  "not_established": [
+    "Actual low function or flash semantics on the unit",
+    "Persistence field/layout migration or compatibility",
+    "Whole-image validation/bootloader behavior"
+  ],
+  "native_execution": false,
+  "device_actions": 0,
+  "flash_ready": false
+}

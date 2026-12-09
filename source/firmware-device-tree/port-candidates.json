@@ -1,0 +1,552 @@
+{
+  "r12_sha256": "3f27c47d5ab829ad768e4f4dcfb2aa5153f36dcbb1e3defd721520920ce5a3fb",
+  "r11c_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "purpose": "Candidate localization only; branch targets, literal values, ABI and ownership still require review",
+  "entries": [
+    {
+      "name": "io_send",
+      "r12_address": "0x826898",
+      "signature": "7cb5022269460a714822134c114b00920146083c183b0022",
+      "mask": "ffffffffffffffffffff00ff00ffffffffffffffffffffff",
+      "instructions": [
+        "push {r2, r3, r4, r5, r6, lr}",
+        "movs r2, #2",
+        "mov r1, sp",
+        "strb r2, [r1, #4]",
+        "movs r2, #0x48",
+        "ldr r4, [pc, #0x4c]",
+        "ldr r3, [pc, #0x44]",
+        "str r2, [sp]",
+        "mov r1, r0",
+        "subs r4, #8",
+        "subs r3, #0x18",
+        "movs r2, #0"
+      ],
+      "r11c_candidates": [
+        "0x826898"
+      ],
+      "verified": false
+    },
+    {
+      "name": "text_stub",
+      "r12_address": "0x82a0f8",
+      "signature": "7047",
+      "mask": "ffff",
+      "instructions": [
+        "bx lr"
+      ],
+      "r11c_candidates": [
+        "0x8264f6",
+        "0x826510",
+        "0x8267f2",
+        "0x82769e",
+        "0x8276a4",
+        "0x8276b0",
+        "0x8276cc",
+        "0x8276fa",
+        "0x827706",
+        "0x827718",
+        "0x827722",
+        "0x82773e",
+        "0x827744",
+        "0x82774e",
+        "0x82776a",
+        "0x82778a",
+        "0x827794",
+        "0x8277b8",
+        "0x8277be",
+        "0x8277c4",
+        "0x827804"
+      ],
+      "verified": false
+    },
+    {
+      "name": "sum8",
+      "r12_address": "0x82a150",
+      "signature": "10b500231a4604e00478401ce3189bb2521c8a42f8d3d8b2",
+      "mask": "ffffffffffff0000ffffffffffffffffffffffffffffffff",
+      "instructions": [
+        "push {r4, lr}",
+        "movs r3, #0",
+        "mov r2, r3",
+        "b #0x82a162",
+        "ldrb r4, [r0]",
+        "adds r0, r0, #1",
+        "adds r3, r4, r3",
+        "uxth r3, r3",
+        "adds r2, r2, #1",
+        "cmp r2, r1",
+        "blo #0x82a158",
+        "uxtb r0, r3"
+      ],
+      "r11c_candidates": [
+        "0x82a16c"
+      ],
+      "verified": false
+    },
+    {
+      "name": "uart_notify",
+      "r12_address": "0x82df30",
+      "signature": "70b50546fff7d7f9002812d0734c1022a41c608829460001",
+      "mask": "ffffffff00000000ffff000000ffffffffffffffffffffff",
+      "instructions": [
+        "push {r4, r5, r6, lr}",
+        "mov r5, r0",
+        "bl #0x82d2e6",
+        "cmp r0, #0",
+        "beq #0x82df62",
+        "ldr r4, [pc, #0x1cc]",
+        "movs r2, #0x10",
+        "adds r4, r4, #2",
+        "ldrh r0, [r4, #2]",
+        "mov r1, r5",
+        "lsls r0, r0, #4"
+      ],
+      "r11c_candidates": [
+        "0x82df68"
+      ],
+      "verified": false
+    },
+    {
+      "name": "display",
+      "r12_address": "0x83b05e",
+      "signature": "10b5044600f044fa6178a01cfff73aff10bd",
+      "mask": "ffffffff00000000ffffffff00000000ffff",
+      "instructions": [
+        "push {r4, lr}",
+        "mov r4, r0",
+        "bl #0x83b4ee",
+        "ldrb r1, [r4, #1]",
+        "adds r0, r4, #2",
+        "bl #0x83aee2",
+        "pop {r4, pc}"
+      ],
+      "r11c_candidates": [
+        "0x83af72"
+      ],
+      "verified": false
+    },
+    {
+      "name": "button_single",
+      "r12_address": "0x83b29a",
+      "signature": "70b50446edf704fd002833d1074d0c3d28706870ecf79cfb",
+      "mask": "ffffffff00000000ffff000000ffffffffffffff00000000",
+      "instructions": [
+        "push {r4, r5, r6, lr}",
+        "mov r4, r0",
+        "bl #0x828caa",
+        "cmp r0, #0",
+        "bne #0x83b30e",
+        "ldr r5, [pc, #0x1c]",
+        "subs r5, #0xc",
+        "strb r0, [r5]",
+        "strb r0, [r5, #1]",
+        "bl #0x8279ea"
+      ],
+      "r11c_candidates": [
+        "0x83b1a8"
+      ],
+      "verified": false
+    },
+    {
+      "name": "button_hold",
+      "r12_address": "0x838bb0",
+      "signature": "f8b51e4d0446123528780f461646a0420fd0002804d00622",
+      "mask": "ffff00ffffffffffffffffffffffffff0000ffff0000ffff",
+      "instructions": [
+        "push {r3, r4, r5, r6, r7, lr}",
+        "ldr r5, [pc, #0x78]",
+        "mov r4, r0",
+        "adds r5, #0x12",
+        "ldrb r0, [r5]",
+        "mov r7, r1",
+        "mov r6, r2",
+        "cmp r0, r4",
+        "beq #0x838be2",
+        "cmp r0, #0",
+        "beq #0x838bd0",
+        "movs r2, #6"
+      ],
+      "r11c_candidates": [],
+      "verified": false
+    },
+    {
+      "name": "heap_alloc",
+      "r12_address": "0x838ce8",
+      "signature": "10b50146424b434a0020d9f79ddf10bd",
+      "mask": "ffffffff00ff00ffffff00000000ffff",
+      "instructions": [
+        "push {r4, lr}",
+        "mov r1, r0",
+        "ldr r3, [pc, #0x108]",
+        "ldr r2, [pc, #0x10c]",
+        "movs r0, #0",
+        "bl #0x12c30",
+        "pop {r4, pc}"
+      ],
+      "r11c_candidates": [
+        "0x838bfc"
+      ],
+      "verified": false
+    },
+    {
+      "name": "stock_io",
+      "r12_address": "0x82cf9a",
+      "signature": "13b568460088002808d00e280ad0112803d0192801d1",
+      "mask": "ffffffffffffffff0000ffff0000ffff0000ffff0000",
+      "instructions": [
+        "push {r0, r1, r4, lr}",
+        "mov r0, sp",
+        "ldrh r0, [r0]",
+        "cmp r0, #0",
+        "beq #0x82cfb6",
+        "cmp r0, #0xe",
+        "beq #0x82cfbe",
+        "cmp r0, #0x11",
+        "beq #0x82cfb4",
+        "cmp r0, #0x19",
+        "bne #0x82cfb4"
+      ],
+      "r11c_candidates": [
+        "0x82cfd6"
+      ],
+      "verified": false
+    },
+    {
+      "name": "stock_gap",
+      "r12_address": "0x82ce9c",
+      "signature": "7cb545680095044643880122a649a748d8f7fcdd6088a54e",
+      "mask": "ffffffffffffffffffffffff00ff00ff00000000ffff00ff",
+      "instructions": [
+        "push {r2, r3, r4, r5, r6, lr}",
+        "ldr r5, [r0, #4]",
+        "str r5, [sp]",
+        "mov r4, r0",
+        "ldrh r3, [r0, #2]",
+        "movs r2, #1",
+        "ldr r1, [pc, #0x298]",
+        "ldr r0, [pc, #0x29c]",
+        "bl #0x5aa8",
+        "ldrh r0, [r4, #2]",
+        "ldr r6, [pc, #0x294]"
+      ],
+      "r11c_candidates": [
+        "0x82ced8"
+      ],
+      "verified": false
+    },
+    {
+      "name": "server_register",
+      "r12_address": "0x83c994",
+      "signature": "70b586b014460d460b9a0a99019101467e4804ae00930292",
+      "mask": "ffffffffffffffffffffffffffffffff00ffffffffffffff",
+      "instructions": [
+        "push {r4, r5, r6, lr}",
+        "sub sp, #0x18",
+        "mov r4, r2",
+        "mov r5, r1",
+        "ldr r2, [sp, #0x2c]",
+        "ldr r1, [sp, #0x28]",
+        "str r1, [sp, #4]",
+        "mov r1, r0",
+        "ldr r0, [pc, #0x1f8]",
+        "add r6, sp, #0x10",
+        "str r3, [sp]",
+        "str r2, [sp, #8]"
+      ],
+      "r11c_candidates": [
+        "0x83c008",
+        "0x83c06e",
+        "0x83c0d2",
+        "0x83c276",
+        "0x83c2a0",
+        "0x83cde0"
+      ],
+      "verified": false
+    },
+    {
+      "name": "server_send",
+      "r12_address": "0x83ca5e",
+      "signature": "70b586b014460d460b9a0a99019101464c4804ae00930292",
+      "mask": "ffffffffffffffffffffffffffffffff00ffffffffffffff",
+      "instructions": [
+        "push {r4, r5, r6, lr}",
+        "sub sp, #0x18",
+        "mov r4, r2",
+        "mov r5, r1",
+        "ldr r2, [sp, #0x2c]",
+        "ldr r1, [sp, #0x28]",
+        "str r1, [sp, #4]",
+        "mov r1, r0",
+        "ldr r0, [pc, #0x130]",
+        "add r6, sp, #0x10",
+        "str r3, [sp]",
+        "str r2, [sp, #8]"
+      ],
+      "r11c_candidates": [
+        "0x83c008",
+        "0x83c06e",
+        "0x83c0d2",
+        "0x83c276",
+        "0x83c2a0",
+        "0x83cde0"
+      ],
+      "verified": false
+    },
+    {
+      "name": "gap_set",
+      "r12_address": "0x83c7c2",
+      "signature": "1cb50c4601a9009101461346ff2022460330c8f7a7d86846",
+      "mask": "ffffffffffffffffffffffffffffffffffff00000000ffff",
+      "instructions": [
+        "push {r2, r3, r4, lr}",
+        "mov r4, r1",
+        "add r1, sp, #4",
+        "str r1, [sp]",
+        "mov r1, r0",
+        "mov r3, r2",
+        "movs r0, #0xff",
+        "mov r2, r4",
+        "adds r0, #3",
+        "bl #0x4926",
+        "mov r0, sp"
+      ],
+      "r11c_candidates": [
+        "0x83be36"
+      ],
+      "verified": false
+    },
+    {
+      "name": "gap_name",
+      "r12_address": "0x83c8ae",
+      "signature": "1cb50c4601a900910146b84813462246001dc8f731d86846",
+      "mask": "ffffffffffffffffffff00ffffffffffffff00000000ffff",
+      "instructions": [
+        "push {r2, r3, r4, lr}",
+        "mov r4, r1",
+        "add r1, sp, #4",
+        "str r1, [sp]",
+        "mov r1, r0",
+        "ldr r0, [pc, #0x2e0]",
+        "mov r3, r2",
+        "mov r2, r4",
+        "adds r0, r0, #4",
+        "bl #0x4926",
+        "mov r0, sp"
+      ],
+      "r11c_candidates": [
+        "0x83bf22",
+        "0x83c18e"
+      ],
+      "verified": false
+    },
+    {
+      "name": "bond_set",
+      "r12_address": "0x83cfa8",
+      "signature": "1cb50c4601a90091014613461b2022464002c7f7b4dc6846",
+      "mask": "ffffffffffffffffffffffffffffffffffff00000000ffff",
+      "instructions": [
+        "push {r2, r3, r4, lr}",
+        "mov r4, r1",
+        "add r1, sp, #4",
+        "str r1, [sp]",
+        "mov r1, r0",
+        "mov r3, r2",
+        "movs r0, #0x1b",
+        "mov r2, r4",
+        "lsls r0, r0, #9",
+        "bl #0x4926",
+        "mov r0, sp"
+      ],
+      "r11c_candidates": [
+        "0x83c61c"
+      ],
+      "verified": false
+    },
+    {
+      "name": "security_level",
+      "r12_address": "0x83d0d8",
+      "signature": "0a46014608b5b3486b460f30c7f71fdc6846007808bd",
+      "mask": "ffffffffffff00ffffffffff00000000ffffffffffff",
+      "instructions": [
+        "mov r2, r1",
+        "mov r1, r0",
+        "push {r3, lr}",
+        "ldr r0, [pc, #0x2cc]",
+        "mov r3, sp",
+        "adds r0, #0xf",
+        "bl #0x4926",
+        "mov r0, sp",
+        "ldrb r0, [r0]",
+        "pop {r3, pc}"
+      ],
+      "r11c_candidates": [
+        "0x83c74c",
+        "0x83c8d8"
+      ],
+      "verified": false
+    },
+    {
+      "name": "passkey",
+      "r12_address": "0x83cfec",
+      "signature": "0a46014608b5ee486b46801cc7f795dc6846007808bd",
+      "mask": "ffffffffffff00ffffffffff00000000ffffffffffff",
+      "instructions": [
+        "mov r2, r1",
+        "mov r1, r0",
+        "push {r3, lr}",
+        "ldr r0, [pc, #0x3b8]",
+        "mov r3, sp",
+        "adds r0, r0, #2",
+        "bl #0x4926",
+        "mov r0, sp",
+        "ldrb r0, [r0]",
+        "pop {r3, pc}"
+      ],
+      "r11c_candidates": [
+        "0x83c15c",
+        "0x83c660"
+      ],
+      "verified": false
+    },
+    {
+      "name": "disconnect",
+      "r12_address": "0x83ce32",
+      "signature": "014608b55b486a46401dc7f773dd6846007808bd",
+      "mask": "ffffffff00ffffffffff00000000ffffffffffff",
+      "instructions": [
+        "mov r1, r0",
+        "push {r3, lr}",
+        "ldr r0, [pc, #0x16c]",
+        "mov r2, sp",
+        "adds r0, r0, #5",
+        "bl #0x4926",
+        "mov r0, sp",
+        "ldrb r0, [r0]",
+        "pop {r3, pc}"
+      ],
+      "r11c_candidates": [
+        "0x83c2ca",
+        "0x83c4a6"
+      ],
+      "verified": false
+    },
+    {
+      "name": "adv_set",
+      "r12_address": "0x83cca0",
+      "signature": "1cb50c4601a9009101461346332022460002c7f738de6846",
+      "mask": "ffffffffffffffffffffffffffffffffffff00000000ffff",
+      "instructions": [
+        "push {r2, r3, r4, lr}",
+        "mov r4, r1",
+        "add r1, sp, #4",
+        "str r1, [sp]",
+        "mov r1, r0",
+        "mov r3, r2",
+        "movs r0, #0x33",
+        "mov r2, r4",
+        "lsls r0, r0, #8",
+        "bl #0x4926",
+        "mov r0, sp"
+      ],
+      "r11c_candidates": [
+        "0x83c314"
+      ],
+      "verified": false
+    },
+    {
+      "name": "adv_update",
+      "r12_address": "0x83ccf6",
+      "signature": "08b5a8486946fb30c7f712de6846007808bd",
+      "mask": "ffff00ffffffffff00000000ffffffffffff",
+      "instructions": [
+        "push {r3, lr}",
+        "ldr r0, [pc, #0x2a0]",
+        "mov r1, sp",
+        "adds r0, #0xfb",
+        "bl #0x4926",
+        "mov r0, sp",
+        "ldrb r0, [r0]",
+        "pop {r3, pc}"
+      ],
+      "r11c_candidates": [
+        "0x83c36a"
+      ],
+      "verified": false
+    },
+    {
+      "name": "uart_write",
+      "r12_address": "0x82dbce",
+      "signature": "38b5059800242a4d049900280dd0022a14d0072a15d00091",
+      "mask": "ffffffffffff00ffffffffff0000ffff0000ffff0000ffff",
+      "instructions": [
+        "push {r3, r4, r5, lr}",
+        "ldr r0, [sp, #0x14]",
+        "movs r4, #0",
+        "ldr r5, [pc, #0xa8]",
+        "ldr r1, [sp, #0x10]",
+        "cmp r0, #0",
+        "beq #0x82dbf8",
+        "cmp r2, #2",
+        "beq #0x82dc0a",
+        "cmp r2, #7",
+        "beq #0x82dc10",
+        "str r1, [sp]"
+      ],
+      "r11c_candidates": [
+        "0x82daee",
+        "0x82dc06"
+      ],
+      "verified": false
+    },
+    {
+      "name": "ota_write",
+      "r12_address": "0x82dab6",
+      "signature": "38b505980024314d049900280dd0022a14d0072a16d00091",
+      "mask": "ffffffffffff00ffffffffff0000ffff0000ffff0000ffff",
+      "instructions": [
+        "push {r3, r4, r5, lr}",
+        "ldr r0, [sp, #0x14]",
+        "movs r4, #0",
+        "ldr r5, [pc, #0xc4]",
+        "ldr r1, [sp, #0x10]",
+        "cmp r0, #0",
+        "beq #0x82dae0",
+        "cmp r2, #2",
+        "beq #0x82daf2",
+        "cmp r2, #7",
+        "beq #0x82dafa",
+        "str r1, [sp]"
+      ],
+      "r11c_candidates": [
+        "0x82daee",
+        "0x82dc06"
+      ],
+      "verified": false
+    },
+    {
+      "name": "aux_write",
+      "r12_address": "0x82dda0",
+      "signature": "f0b585b000270a9e0b9d0b46072a0bd04148134602224149",
+      "mask": "ffffffffffffffffffffffffffff000000ffffffffff00ff",
+      "instructions": [
+        "push {r4, r5, r6, r7, lr}",
+        "sub sp, #0x14",
+        "movs r7, #0",
+        "ldr r6, [sp, #0x28]",
+        "ldr r5, [sp, #0x2c]",
+        "mov r3, r1",
+        "cmp r2, #7",
+        "beq #0x82ddc8",
+        "ldr r0, [pc, #0x104]",
+        "mov r3, r2",
+        "movs r2, #2",
+        "ldr r1, [pc, #0x104]"
+      ],
+      "r11c_candidates": [
+        "0x82ddd8"
+      ],
+      "verified": false
+    }
+  ]
+}

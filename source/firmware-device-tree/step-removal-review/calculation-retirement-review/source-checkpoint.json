@@ -1,0 +1,46 @@
+{
+  "files": {
+    "predicates.S": "d4b8dd5dae4c4bddab2c4683f752d4dd96773a5633f199945fb3031218bdc7f8",
+    "check_predicates.py": "56af2fafa29cd85cff2a1c54643ad87fddf181b130567b496382f8c3743275ea",
+    "predicate-checks.json": "3959a2034ffaa8f3eb82d7d9258153395619953baec1d6072195347c3c8afbe4",
+    "check_closure.py": "f19709754243feebf37ccf171475ecc0e003c3aa35a1bef8aedbf4c185b07437",
+    "closure-checks.json": "f18bd1db5e5c7abb319a5762882ace1293f2f4f7ebba6dc136f4ffde7cec2f6a",
+    "check_outputs.py": "038a7c18cdb32932fb9360ca2dbea95168391a84e6c9f5b326ac73c6a8b859f3",
+    "output-checks.json": "8f36bd5e1fc035924610da1320947dab1c976987d4240b38586392e95ba3b49a",
+    "data-closure-checkpoint.json": "2b73b4e8facdc5775eac38177be003b8e9bd7bf650d324f407944b440fd4eeb1",
+    "reclaim-contract.json": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+    "RE-STATE.md": "fffc24bad2180c4dc363357e5c0d887137c570a11ff3e0c5c931fbaee88cb9f1",
+    "OUTPUT-CLOSURE.md": "21a62e4b16ffc15f60566d4126dd1d97cb29af54e2e6d2fd54070af5f5fc4865"
+  },
+  "tests": {
+    "direct_original_vs_compiled": 560,
+    "actual_driver_frames": 9800,
+    "profile_modes": 7,
+    "native_independent_additions_equal": 140,
+    "original_emitter_entries": 420,
+    "original_pending_stores": 413,
+    "patched_emitter_entries": 0,
+    "patched_pending_stores": 0,
+    "equal_clear_requests": 14,
+    "original_normal_return_cfg_cases": 5,
+    "only_real_external_entries": 2,
+    "paired_drain_and_typed_total_cases": 4,
+    "full_return_caller_cases": 16,
+    "independent_cadence_cfg_instructions": 168,
+    "mixed_drains_dominate_independent_producer": true,
+    "additional_calibration_cfg_instructions": 70,
+    "actual_numeric_entries": [
+      "0x83df6e",
+      "0x83df84",
+      "0x83de78",
+      "0x83df7e",
+      "0x83dee4"
+    ]
+  },
+  "potential_four_aligned_bytes": 676,
+  "qualified_reclaim_bytes": 0,
+  "remaining_gate": "Independent root fixed-range approval and actual offline placement; local reader/return closure complete with explicit sqrt/clear/static limits.",
+  "canonical_changes": false,
+  "firmware_approval": false,
+  "flash_ready": false
+}

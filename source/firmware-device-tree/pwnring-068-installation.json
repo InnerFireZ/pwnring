@@ -1,0 +1,29 @@
+{
+  "verified_at_utc": "2026-11-25T14:57:51.937878+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.6.8",
+  "version_code": 25,
+  "apk_sha256": "79801aa9261e916322d8530283442ea77759878ea6e4ae4486d804f0e972b89c",
+  "installed_bytes_match_build": true,
+  "upgrade_install": true,
+  "caption_visible": true,
+  "preview": [
+    {
+      "content-desc": "Ring display. Disconnected.",
+      "bounds": "[65,1105][1051,1788]"
+    }
+  ],
+  "placement_visual_only": true,
+  "immediate_inside_contacts": 3,
+  "placement_evidence_ms": 120,
+  "lift_debounce_ms": 180,
+  "contact_radius_scale": 1.1,
+  "visual_radius_unchanged": true,
+  "lcd_text": "1337 only while placement recognized; normal/live preview otherwise",
+  "lit_digit_color": "#DEDBD9",
+  "firmware_written": false,
+  "physical_animation_test": "awaiting owner feedback",
+  "host_placement_checks": 152,
+  "host_view_checks": 54,
+  "physical_ring_sync_implemented": false
+}

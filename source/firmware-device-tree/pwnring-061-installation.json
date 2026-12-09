@@ -1,0 +1,18 @@
+{
+  "installed_at_utc": "2026-11-25T12:42:06.191469+00:00",
+  "phone_serial": "9c8ba04",
+  "package": "com.bako.ringlab",
+  "version": "0.6.1",
+  "version_code": 18,
+  "apk_sha256": "8799daa65581a5ff257056789c980680b7857321b312a56609787226f43b60cb",
+  "installed_apk_hash_matches": true,
+  "preferences_unchanged": true,
+  "auto_connect": false,
+  "default_tab": "HID Scripts",
+  "gestures_tab_removed": true,
+  "motion_controller_packaged": false,
+  "reviewed_firmware_releases": 0,
+  "install_result": "Performing Streamed Install\nSuccess",
+  "launch": "Starting: Intent { cmp=com.bako.ringlab/.MainActivity }\nStatus: ok\nLaunchState: WARM\nActivity: com.bako.ringlab/.MainActivity\nTotalTime: 472\nWaitTime: 478\nComplete",
+  "ring_firmware_written": false
+}

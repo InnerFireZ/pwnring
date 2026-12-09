@@ -1,0 +1,99 @@
+{
+  "clock_scope_only": true,
+  "trace_sha256": "f88fb00fb14e5aeced57a3e169afef8883a2736c9936d3dea1cd663420d57157",
+  "apk_sha256": "620debc6652b3f6f8798e0960706082f5829880bd3dc273bb7d4d7b04b16a5b4",
+  "operations": 33,
+  "all_operations_successful": true,
+  "uart_restore_acknowledged": true,
+  "original_uart_cccd": "0100",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+      "repeats_match": true
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x13160",
+      "bytes": 64,
+      "sha256": "3b09380624502bec76caf70649c5b2f0d03e8df16548484c483eb31b8d88756e",
+      "repeats_match": true
+    },
+    {
+      "address": "0x132a8",
+      "bytes": 16,
+      "sha256": "131a3c41da9e96a33793f93e8d3dc638c750dd3cc5a1e072b73b7b3f6620ee4f",
+      "repeats_match": true
+    },
+    {
+      "address": "0x13850",
+      "bytes": 96,
+      "sha256": "8f23170663e60cc0f03b699ac3185b867643918069c23e84e7ec771770499c86",
+      "repeats_match": true
+    },
+    {
+      "address": "0x13c10",
+      "bytes": 8,
+      "sha256": "f5193f5f653579f3356729889a845bd5d9c5c628918de9a92e90d4cc282e880b",
+      "repeats_match": true
+    },
+    {
+      "address": "0xfcf6",
+      "bytes": 64,
+      "sha256": "ee503e517d9221099b359f926aa65b2673bd9018ffd0da86c072676be4ee3b6b",
+      "repeats_match": true
+    },
+    {
+      "address": "0x201580",
+      "bytes": 8,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "repeats_match": true
+    },
+    {
+      "address": "0x20037d",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "repeats_match": true
+    },
+    {
+      "address": "0x200484",
+      "bytes": 4,
+      "sha256": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37",
+      "repeats_match": true
+    },
+    {
+      "address": "0x10014",
+      "bytes": 4,
+      "sha256": "f5db5a06a4220d98876c3872e6a629bed5a72d06f084f0d55236f660094d3aab",
+      "repeats_match": true
+    },
+    {
+      "address": "0x3f97a",
+      "bytes": 64,
+      "sha256": "f06f7ac99c1128431e4db37e937829c84ad9d087403d3e8dceaa9ea81932a83b",
+      "repeats_match": true
+    },
+    {
+      "address": "0x3f9d0",
+      "bytes": 64,
+      "sha256": "c3f31fd94c07dcb041d2147bb9c13fadab05e34082ed50dde4c279fd904f3844",
+      "repeats_match": true
+    }
+  ],
+  "firmware_written": false
+}

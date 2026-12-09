@@ -1,0 +1,30 @@
+{
+  "packing_source_and_evidence_sha256": {
+    "current-ring.ld": "e8d0054ccbb971003f18633db7c92a584d983f010ce5db7f025440a20324a519",
+    "validate_elf.py": "25ea745571fb1e972fb2c98eae01f89baf16e931261e82afc5ed3221d6acbbae",
+    "reviewed_patches.py": "7872e39a73ff7542a8514fb947ecfc7e80c3f46e49d9ec4d303170751c564105",
+    "assemble_current.py": "d666928f056c3c2acaab49cc9e5ef3815521797aae83c5b941cc7dd8b1454fd5",
+    "check_validate_elf.py": "40415b8496cd68292e6c9f4343910f4eae468d4101c98ab20044c70cdbe0a2cc",
+    "check_link_current.py": "d0bc2e936b5e5c01bd446a4c98164bc4c48f5af121ac7e0ca24e799da2132769",
+    "check_reviewed_patches.py": "a9381a43f3067be2b578354d8c53ccfefa8c682c9048856a786fb8af4dcd0e98",
+    "check_assembly.py": "2aa0a4c6a474a842d6edc05e4244e881c9d796ab2c35a377e6f5e455950e0ada",
+    "check_trajectory_packing.py": "94a782fe00a1eeded0ac61cebf0c486546c278ce223e0bf30f5edfd7c2754fc2",
+    "check_legacy_hid_packing.py": "aefb95f6a5349f1c946a467cfa84ef51657c16fbea1e1cf80d94f2f1f40f5e22",
+    "trajectory-820-only.ld": "6f27a65b482fc3c8bce66bbc99ac99198e113f71082b0b930c945fd19944cf41",
+    "legacy-hid-packing-checks.json": "6ade5b96135b316a886ff0bff34254bf5e348d1eaa6c3b8e9194a254ee506c3e",
+    "legacy-hid-candidate-placement.json": "8e83fc62892a4095e1a0d7d50c0e66441670298b5a03d92a0e78ca0b585b7577",
+    "legacy-hid-candidate-placement.map": "6169ce94e7abdc77b3d3bce1b74e81c71f4e50522f9d186d5eef2ebc7724dc55",
+    "trajectory-packing-checks.json": "1ea397c929e3cc73412451fbc92fb5610dff3715fd9069e5341c393865766e59",
+    "reviewed-patch-checks.json": "8e073847208c370bb26189f1f038ff6f88edc92beeabb3e448fcb77c644db912",
+    "assembly-checks.json": "8b042b7bbecf1e1c482d05cd9ee43b772e9348bc0218d788864ee9af22e260c2",
+    "link-checks.json": "947195e41395bcf2127b8ff1052aad32cbda07483817d16ad7ae39c9e726e91d"
+  },
+  "independent_exact_elf_boot_receipt_sha256": "61a1c9b82915046dca8d264cef6de083731d2797d888264d6d280e38c35678f9",
+  "candidate_object_sha256": "8d7c3ea8fa6226bea1ad1262493e3f7292c5f82619708637a5ab532903927920",
+  "executable_sha256": "5c7dc7ff819098e4233781e1402c2c7791ae49cf15d3e398efd9228736145bc5",
+  "six_affected_suites_passed": true,
+  "activation_complete": false,
+  "production_selection_changed": false,
+  "firmware_package_written": false,
+  "flash_ready": false
+}

@@ -1,0 +1,119 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "56af2fafa29cd85cff2a1c54643ad87fddf181b130567b496382f8c3743275ea",
+  "predicate_source_sha256": "d4b8dd5dae4c4bddab2c4683f752d4dd96773a5633f199945fb3031218bdc7f8",
+  "temporary_object_sha256": "d2022e434808ac902e18b45535b519de80f38014f95e804618e48b65057611a7",
+  "replacement_bytes": {
+    "0x83f240": "dc229200904203db052901db0120704700207047",
+    "0x83f0e8": "f8b50a4c0546206c0f46c100081a6900691840180a21fef748fa41002064052f01db0120f8bd0020f8bdc046e8db2000"
+  },
+  "predicate_comparisons": 560,
+  "driver_frames": 9800,
+  "scenarios": [
+    {
+      "profile_mode": 0,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 0,
+      "retained_state_equal": true
+    },
+    {
+      "profile_mode": 1,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 0,
+      "retained_state_equal": true
+    },
+    {
+      "profile_mode": 2,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 0,
+      "retained_state_equal": true
+    },
+    {
+      "profile_mode": 3,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 0,
+      "retained_state_equal": true
+    },
+    {
+      "profile_mode": 4,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 0,
+      "retained_state_equal": true
+    },
+    {
+      "profile_mode": 5,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 70,
+      "retained_state_equal": true
+    },
+    {
+      "profile_mode": 6,
+      "frames": 1400,
+      "original_emitter_calls": 60,
+      "replacement_emitter_calls": 0,
+      "original_pending_stores": 59,
+      "replacement_pending_stores": 0,
+      "clear_calls": 2,
+      "equal_native_independent_additions": 70,
+      "retained_state_equal": true
+    }
+  ],
+  "native_independent_additions": 140,
+  "math_cfg_receipt_sha256": "aa933509d8ff773544626e78221034b04c4c7a87a736684a5bf3bbaaa43f8dbb",
+  "calibration_math_receipt_sha256": "94e299814c8980c024ccd383f499ddb8f6176581ec54e18111fe705e2d70ef45",
+  "original_emission_calls": 420,
+  "replacement_emission_calls": 0,
+  "original_pending_stores": 413,
+  "replacement_pending_stores": 0,
+  "retained_private_reads": [],
+  "preserved_mixed_accumulator_read": {
+    "pc": "0x83f8cc",
+    "address": "0x20dbe4",
+    "bytes": 2,
+    "reason": "Independent accumulation and typed output drains remain; only step-derived contribution is omitted"
+  },
+  "old_clear_calls": 14,
+  "new_clear_calls": 14,
+  "retained_state_equal": true,
+  "qualified_reclaim_bytes": 0,
+  "qualification_pending": "Independent root fixed-range review; remaining sqrt/clear model limits explicit; no approval from local fixtures",
+  "substitutions": [
+    "all RAM and profile/input vectors synthetic",
+    "integer magnitude square root modeled; native division,multiply,and all calibration/independent numeric helpers execute",
+    "ROM clear boundary models only existing348-byte zero semantics; no ROM bytes executed"
+  ],
+  "canonical_changes": false,
+  "firmware_image_created": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

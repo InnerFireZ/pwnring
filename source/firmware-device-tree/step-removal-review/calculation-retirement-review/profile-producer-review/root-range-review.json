@@ -1,0 +1,73 @@
+{
+  "proposal_sha256": "681b6ecb31192280eaf04576e97bda8fd562f287a0bf9eb63c6940837580d1a4",
+  "native_review_sha256": "32a9fc57b34bf25ff00d7eba49413a20f98c1e1607cc282918b11678ce09b4c9",
+  "root_reviewed_aligned_bytes": 220,
+  "ranges": [
+    {
+      "start": "0x83eb24",
+      "end_exclusive": "0x83ebd0",
+      "bytes": 172,
+      "sha256": "3f81abced087c6062793bd48471ab3e9222c223f82ee167cc7df19e7e6f9f4f4"
+    },
+    {
+      "start": "0x83e91c",
+      "end_exclusive": "0x83e94c",
+      "bytes": 48,
+      "sha256": "7cae1b0f6a33489115de3333aa9f16cb70ae551f34ef71872178954eca97f1cb"
+    }
+  ],
+  "mandatory_patches": [
+    {
+      "address": "0x83f832",
+      "expected": "fff775f9",
+      "replacement": "c046c046"
+    },
+    {
+      "address": "0x83eb20",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "alignment_gap_unchanged": "264c"
+    },
+    {
+      "address": "0x83e918",
+      "expected": "10b5",
+      "replacement": "7047",
+      "alignment_gap_unchanged": "00f0"
+    }
+  ],
+  "neighbor_guards": [
+    {
+      "address": "0x83eb1c",
+      "expected": "44dd2000"
+    },
+    {
+      "address": "0x83ebd0",
+      "expected": "014610b500200029"
+    },
+    {
+      "address": "0x83e914",
+      "expected": "18470000"
+    },
+    {
+      "address": "0x83e94c",
+      "expected": "10b50124fef70afe"
+    }
+  ],
+  "preconditions": [
+    "Exact676guards+conditional140retirement accepted and enforced",
+    "Root independently reviews producer call omission and chosen helperentry treatment",
+    "Final linked reference/prefix/ordinary ABI checks, no new ingress",
+    "Existing retained numeric primitive contracts unchanged"
+  ],
+  "prior676_contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "prior140_review_sha256": "fc1fffe7597fc969cc99f40dd0ea45c34bb156f4410b19ad29cf01e165e2df76",
+  "allowed_use": "isolated offline packing only",
+  "profile_fields_independent_calories_dc28_ewma_retained": true,
+  "removed_scratch_returns_not_equivalent": true,
+  "publisher_os_abi_source_backed": true,
+  "whole_entry_reuse_approved": false,
+  "static_limit": "Observed branch/PC-load/ADR/all-byte-word refs; arbitrary computed ingress not globally disproved",
+  "production_selected": false,
+  "canonical_changes": false,
+  "flash_ready": false
+}

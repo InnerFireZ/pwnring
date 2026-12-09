@@ -1,0 +1,20 @@
+{
+  "resources_compile": "PASS",
+  "java_compile": "PASS",
+  "package_and_version_preserved": true,
+  "black_surfaces": "PASS",
+  "contrast_on_black": {
+    "FF1744": 5.46,
+    "DEDBD9": 15.24,
+    "A59DA0": 7.93
+  },
+  "build_directory": "/tmp/pwnring-ui-compile-ux5wr2ue",
+  "cairosvg_available": false,
+  "device_install": false,
+  "physical_ui_checked": false,
+  "final_signed_build_passed": true,
+  "apk_sha256": "5e3f48a35269bef00429ce650fc1271e45fb5b391b197bef349444925464483b",
+  "icon_resource_linked": true,
+  "icon_preview_inspected": true,
+  "icon_preview": "analysis/r11c-1304-stock/pwnring-icon.png"
+}

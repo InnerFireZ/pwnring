@@ -1,0 +1,28 @@
+{
+  "verified_at_utc": "2026-11-25T14:49:20.306326+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.6.7",
+  "version_code": 24,
+  "apk_sha256": "a6d57526b485f11a943bcbfea62bcce002419c4f4e862fe7703cc8589c3c4e20",
+  "installed_bytes_match_build": true,
+  "upgrade_install": true,
+  "caption_visible": true,
+  "preview": [
+    {
+      "content-desc": "Decorative preview: 1337. Ring disconnected.",
+      "bounds": "[65,1105][1051,1788]"
+    }
+  ],
+  "placement_visual_only": true,
+  "immediate_inside_contacts": 3,
+  "placement_evidence_ms": 120,
+  "lift_debounce_ms": 180,
+  "idle_preview_text": "1337",
+  "lit_digit_color": "#DEDBD9",
+  "firmware_written": false,
+  "physical_animation_test": "awaiting owner feedback on larger entrance/lift HUD",
+  "host_placement_checks": 146,
+  "host_touch_checks": 40,
+  "previous_animation_owner_feedback": "0.6.6 small red animation seen; requested much larger cyber entrance and exit",
+  "future_sync": "1337 on phone and physical ring only after confirmed payload upload; no BLE action wired to animation timer"
+}

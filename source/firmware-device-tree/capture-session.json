@@ -1,0 +1,13 @@
+{
+  "device_name": "R11C_1304",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "displayed_stock_version": "1.00.12",
+  "phone_serial": "9c8ba04",
+  "original_log_switch": false,
+  "original_developer_switch": false,
+  "logging_restore_pending": false,
+  "ring_firmware_written": false,
+  "logging_restored": true,
+  "developer_switch_unchanged": true,
+  "restored_at_utc": "2026-11-25T11:15:45.924688+00:00"
+}

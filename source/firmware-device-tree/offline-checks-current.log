@@ -1,0 +1,26 @@
+Protocol checks passed: captured packet, checksums, marquee, glyphs and bounds.
+TapController checks passed: idle32/62 persistence, active74 cold restart guards, exact Off and recovery, reversed ACK/reply, atomic verification, timeouts, stale callbacks and durable reconnect recovery.
+Notification window checks passed: five-minute cutoff, new keys only, removal, restart, monotonic time and persisted expiry.
+HID compiler: golden key reports, all printable US ASCII, profiles, limits, malformed input and URL template PASS
+HidTransfer PASS: 16-bit tokens, exact chunks, owner gates, app+ATT ACK order, no auto-enter/resume, timeout/stale/error/revocation handling and token exhaustion
+FirmwareImage PASS: wrapper/hardware/version/bounds/CRC checks, immutable bytes, retired-image rejection and empty release allowlist
+FirmwareTransfer PASS: empty release gate, preflight/no writes, exact framing/blocks, serialized local+device acknowledgments, stale/error/timeout/disconnect handling and post-reboot identity verification
+FirmwareCatalog PASS: automatic exact-HW mapping, immutable two-target metadata, pinned bundled references, corrupt/mixed-base/unknown rejection and old-hardware offline-only gate
+HID core PASS: Java profiles through512characters, validation, key releases, cancellation, reconnect, timing, LEDs; state=1600 bytes
+HID upload PASS: max profile, ownership, CRC framing, order, duplicate chunks, commit and no automatic execution
+HID runtime PASS: 2064-byte state; serialized events, claims, exact upload, neutral/physical one-shot, single handoff, disconnect/auth/transport failures, legacy text, fail-closed OOM, authenticated degraded recovery and unconditional hold escape
+Security policy PASS; state=40 bytes; hardware ports remain unimplemented
+Security ports PASS with mocked verified APIs; no device access
+Device ports PASS: names, six-digit passkey pages, blank-digit LEDs, owner/mode guards and malformed frames
+RTC clock PASS: both frequencies, fractional carry, raw/time wrap and long gaps
+Runtime memory helpers PASS; division thunk checked against stock ARM ABI separately
+PASS: delayed/synchronous activation, close-before-open, cancellation, expiry, stale callbacks, failures, timeout and wrap; state=20 bytes
+PASS: policy waits for completed activation; startup gate, explicit auth, owner claim/reconnect, timeout, failed auth and status-preserving expiry; state=68 bytes
+PASS: actual port configuration disables automatic security on boot/open/close; no boot apply; errors propagate; activation remains pending
+PASS: delayed/synchronous activation, close-before-open, cancellation, expiry, stale callbacks, failures, timeout and wrap; state=20 bytes
+No-display policy PASS: encrypted4/5/7/8, physical identity/generation claim, Android-initiated Just Works, known-peer-only explicit encryption, stale/failure/expiry checks, no display or forced disconnect; state=84 bytes
+No-display ports PASS: stock IO3/bonding1, no added MITM/SC/OOB/fixed passkey/automatic requests, Just Works-only acceptance, explicit unbound completion and no display API
+No-display keyboard attributes PASS: SDK encryption-only0x80/8/0x88, zero MITM, unchanged map/descriptors/properties, no new read-only writes
+HAL buffer staging PASS: 44 cases; 1/4-byte enum writes, alignment, canaries, failed queries, invalid values and immutable failed outputs
+prepare.py: PASS
+test_compiled_registration.py: PASS

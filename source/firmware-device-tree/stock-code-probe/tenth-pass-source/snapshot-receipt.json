@@ -1,0 +1,66 @@
+{
+  "ProbeActivity.java": {
+    "sha256": "51f9f243bb412dbb991803827bec142a9474867e3cf3a2cf839aeada30d8c614",
+    "bytes": 13933
+  },
+  "ProbePlan.java": {
+    "sha256": "2dcbb11d74d7e7851fc071ff44ae4e963675bc0c9e16e845385bfdb0b7a80c8d",
+    "bytes": 7700
+  },
+  "AndroidManifest.xml": {
+    "sha256": "484c5e386ebea69a2160df59da1768f6c48fc1c3f5d01270d234256d4d2b395a",
+    "bytes": 659
+  },
+  "build.py": {
+    "sha256": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c",
+    "bytes": 1977
+  },
+  "build-report.json": {
+    "sha256": "ebc8bf9aa8ddace1cf9d54cad368a1818576a21949e695c2133414eca3d325e4",
+    "bytes": 611
+  },
+  "tenth-build.log": {
+    "sha256": "514bc3222dfe464779b3564016d1fb010a3db60df0fe4d51bdfe96d7b669738e",
+    "bytes": 2157
+  },
+  "tenth-build-report.json": {
+    "sha256": "4fb34d74e8cc582f5d158f51c36a53b23b09c21f23dca250d248325954a30716",
+    "bytes": 1792
+  },
+  "tenth-live-trace.jsonl": {
+    "sha256": "e9ed0421fbc055281803c886494f0467b07e492e7f4e3e4b518ad69ac37bb953",
+    "bytes": 17391
+  },
+  "tenth-live-read-checks.json": {
+    "sha256": "b5195e796e36b3dfbfa0ddcacf792e7b017591fe81cb0660384eb43d4475a528",
+    "bytes": 1172
+  },
+  "pwnring-stock-code-probe.apk": {
+    "sha256": "698e4b6821d2a9147375f8304f2b3ad1c14a5688c8468ab5353d7ad68953f0ae",
+    "bytes": 24973
+  },
+  "pwnring-stock-code-probe.apk.idsig": {
+    "sha256": "c0da96bbceec8222b3662de571c8a616afde47c54298a2c607e263005cf49b55",
+    "bytes": 5520
+  },
+  "tenth-00004b00.sample": {
+    "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+    "bytes": 256
+  },
+  "tenth-002016ac.sample": {
+    "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+    "bytes": 4
+  },
+  "tenth-00815db0.sample": {
+    "sha256": "a8756aaded18fbd9c9588232f7d8350ed36e563e6366682c75dc70f9db5e98f5",
+    "bytes": 256
+  },
+  "tenth-00816404.sample": {
+    "sha256": "78aae0c46459fc57dd196db5cce96f7cd925beb88b25bd8ffdc20b796629a291",
+    "bytes": 128
+  },
+  "tenth-00826400.sample": {
+    "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+    "bytes": 256
+  }
+}

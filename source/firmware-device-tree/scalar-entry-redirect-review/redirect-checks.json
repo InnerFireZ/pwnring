@@ -1,0 +1,321 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "a5a8f0f01dc486c9b9735e366a5de61dc343bd7ec79c76a7059103f7ea6fda35",
+  "redirect_source_sha256": "1dbdf7f6106c195cae04a2f19f91601f5cbe879d47343182572f6f7ebdc92c02",
+  "prior_setter_receipt_sha256": "9ef0f74a0e724f12c1f664b718744052cc8c01437e216669c9108c0be2970792",
+  "callback_contract_sha256": "646120049a50a3a71b128f11183e027c1e34c1b73bcbda434a8ff90e032fa894",
+  "prototype_object_sha256": "a57cbf1eeba4318cde99f1f51c16028b826fcef4ca9ad30516f0eb7ce77af0fe",
+  "undefined_production_providers": [
+    "UNBOUND_scalar0_mutation",
+    "UNBOUND_scalar12_mutation"
+  ],
+  "relocations": [
+    {
+      "section": ".rel.redirect0",
+      "offset": 0,
+      "type": 102,
+      "symbol": "trampoline0"
+    },
+    {
+      "section": ".rel.redirect12",
+      "offset": 0,
+      "type": 102,
+      "symbol": "trampoline12"
+    },
+    {
+      "section": ".rel.trampoline0",
+      "offset": 8,
+      "type": 2,
+      "symbol": "UNBOUND_scalar0_mutation"
+    },
+    {
+      "section": ".rel.trampoline12",
+      "offset": 8,
+      "type": 2,
+      "symbol": "UNBOUND_scalar12_mutation"
+    }
+  ],
+  "planned_redirects": [
+    {
+      "entry": "0x83ae10",
+      "original": "f249",
+      "redirect": "18e5",
+      "target": "0x83a844",
+      "signed_pc_delta": -1488,
+      "trampoline": "03b40148019001bd01808400",
+      "fixture_only_thumb_literal": "0x848001"
+    },
+    {
+      "entry": "0x83ae1e",
+      "original": "ef49",
+      "redirect": "17e5",
+      "target": "0x83a850",
+      "signed_pc_delta": -1490,
+      "trampoline": "03b40148019001bd21808400",
+      "fixture_only_thumb_literal": "0x848021"
+    }
+  ],
+  "native_original_vs_redirect_pairs": 32,
+  "native_executions": 64,
+  "cases": [
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "initial_flags": "0x0",
+      "returned_flags": "0x20000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x20000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x20000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0x20000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "initial_flags": "0x0",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "initial_flags": "0x0",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xa0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "all_registers_lr_sp_memory_equal": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "all_registers_lr_sp_memory_equal": true
+    }
+  ],
+  "source_guards": [
+    {
+      "address": "0x83ae0a",
+      "expected": "f44840797047f249002808707047"
+    },
+    {
+      "address": "0x83ae18",
+      "expected": "f04800787047ef4908737047ed48007b7047"
+    },
+    {
+      "address": "0x83b1dc",
+      "expected": "c0db2000"
+    },
+    {
+      "address": "0x83a840",
+      "expected": "e5e7f0b5"
+    },
+    {
+      "address": "0x83a8ac",
+      "expected": "ffb5"
+    }
+  ],
+  "slot_original_sha256": "39318f536f4bf7082c04983e01656f6ea0cfe0638f02fab20335779d6c57b0d3",
+  "trampoline_bytes": 24,
+  "transient_stack_bytes": 8,
+  "provider_entry_registers_lr_sp_flags_equal": true,
+  "mutation_provider_bound": false,
+  "fixture_target_behavior": "Copies only existing scalar stores/CMP for ABI mechanics; no revision/provider behavior or fake success.",
+  "slot_currently_occupied": true,
+  "name_helper_relocated": false,
+  "allocation_performed": false,
+  "production_linker_or_packing_changed": false,
+  "firmware_output_created": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,455 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "three_selected_functions": [
+    {
+      "start": "0x83b514",
+      "end_exclusive": "0x83b53c",
+      "role": "event-timer admission gate",
+      "sha256": "91847e7675bb7ed8f19dadfdf7da1b685cf5c90ad7b5a97df4624985e0a9b498"
+    },
+    {
+      "start": "0x83ae62",
+      "end_exclusive": "0x83ae8e",
+      "role": "existing read-only time predicate",
+      "sha256": "63cad2f44eadbe70d4fadee9ded5dfd69411af937ccf830fc5088148c2e05a18"
+    },
+    {
+      "start": "0x83b49a",
+      "end_exclusive": "0x83b514",
+      "role": "immediate event-timer callback",
+      "sha256": "a8e2457a3b133e6ec1114f7aa4341a18582ee27c2a721494bda65a217384cf81"
+    }
+  ],
+  "admission_cases": [
+    {
+      "mode": 0,
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 600,
+      "allowed": false,
+      "events": [],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 0,
+      "start": 480,
+      "end": 1200,
+      "minute": 1201,
+      "allowed": true,
+      "events": [
+        {
+          "kind": "store",
+          "pc": "0x83b52a",
+          "address": "0x208595",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52c",
+          "address": "0x208594",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "timer_request",
+          "args": [
+            2153428,
+            8631451,
+            250,
+            0
+          ]
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 479,
+      "allowed": false,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 479
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 480,
+      "allowed": true,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 480
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52a",
+          "address": "0x208595",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52c",
+          "address": "0x208594",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "timer_request",
+          "args": [
+            2153428,
+            8631451,
+            250,
+            0
+          ]
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 600,
+      "allowed": true,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 600
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52a",
+          "address": "0x208595",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52c",
+          "address": "0x208594",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "timer_request",
+          "args": [
+            2153428,
+            8631451,
+            250,
+            0
+          ]
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 1200,
+      "allowed": true,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 1200
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52a",
+          "address": "0x208595",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52c",
+          "address": "0x208594",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "timer_request",
+          "args": [
+            2153428,
+            8631451,
+            250,
+            0
+          ]
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 1201,
+      "allowed": false,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 1201
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 1200,
+      "end": 480,
+      "minute": 60,
+      "allowed": true,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 60
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52a",
+          "address": "0x208595",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52c",
+          "address": "0x208594",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "timer_request",
+          "args": [
+            2153428,
+            8631451,
+            250,
+            0
+          ]
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 1200,
+      "end": 480,
+      "minute": 900,
+      "allowed": false,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 900
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "enabled": 1,
+      "start": 1200,
+      "end": 480,
+      "minute": 1320,
+      "allowed": true,
+      "events": [
+        {
+          "kind": "minute_query",
+          "minute": 1320
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52a",
+          "address": "0x208595",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "store",
+          "pc": "0x83b52c",
+          "address": "0x208594",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "timer_request",
+          "args": [
+            2153428,
+            8631451,
+            250,
+            0
+          ]
+        }
+      ],
+      "normal_owner_unchanged": true,
+      "passed": true
+    }
+  ],
+  "continuation_case": {
+    "before_minute": 1199,
+    "after_minute": 1201,
+    "config_unchanged": true,
+    "events": [
+      {
+        "kind": "minute_query",
+        "minute": 1199
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b52a",
+        "address": "0x208595",
+        "size": 1,
+        "value": 1
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b52c",
+        "address": "0x208594",
+        "size": 1,
+        "value": 1
+      },
+      {
+        "kind": "timer_request",
+        "args": [
+          2153428,
+          8631451,
+          250,
+          0
+        ]
+      },
+      {
+        "kind": "minute_query",
+        "minute": 1201
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b4be",
+        "address": "0x208596",
+        "size": 1,
+        "value": 1
+      },
+      {
+        "kind": "timer_request",
+        "args": [
+          2153428,
+          8631451,
+          250,
+          0
+        ]
+      }
+    ],
+    "callback_continues_without_policy_requery": true,
+    "passed": true
+  },
+  "release_case": {
+    "events": [
+      {
+        "kind": "existing_deadline_boundary",
+        "result": 0
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b1ba",
+        "address": "0x20dbb5",
+        "size": 1,
+        "value": 0
+      },
+      {
+        "kind": "existing_menu_boundary",
+        "pc": "0x8279f2"
+      },
+      {
+        "kind": "existing_menu_boundary",
+        "pc": "0x8358b4"
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b228",
+        "address": "0x20dbc1",
+        "size": 1,
+        "value": 2
+      },
+      {
+        "kind": "native_publisher_entry",
+        "args": [
+          15,
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "existing_wake_boundary"
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b50c",
+        "address": "0x208594",
+        "size": 1,
+        "value": 0
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b50e",
+        "address": "0x208596",
+        "size": 1,
+        "value": 0
+      },
+      {
+        "kind": "store",
+        "pc": "0x83b510",
+        "address": "0x208595",
+        "size": 1,
+        "value": 0
+      }
+    ],
+    "controlled_local_release": true,
+    "hits_existing_owner_sites": true,
+    "passed": true
+  },
+  "cases": 12,
+  "opaque_context": "Gate caller83b588 and timer829c90 implementation/context not followed",
+  "substitutions": [
+    "8285d6 controlled valid minutes",
+    "829c90 timer request recorded, no actual scheduling",
+    "Known deadline83b478 returns0 for ordinary short-release path",
+    "Known menu uptime/mode/wake/copy boundaries modeled; no ROM/peripheral body"
+  ],
+  "time_change_itself_writes_owner": false,
+  "gate_suppresses_new_timer_admission_only": true,
+  "already_admitted_callback_rechecks_policy": false,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/time-policy-review/check_policy.py": "c8e7ab75af25cb971983a5d2f4b56d2c6142c102af326eb87525c5fb1b122152",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/chunk3-checks.json": "9ef0f74a0e724f12c1f664b718744052cc8c01437e216669c9108c0be2970792",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/producer-checks.json": "7f3e2a868221ad5234d2a42fd960bbeef19f31118dc52b6a8317ac78817617b3"
+  },
+  "hooks_installed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

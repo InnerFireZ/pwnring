@@ -1,0 +1,18 @@
+{
+  "checks": 44,
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "all_passed": true,
+  "cortex_m0_compile": true,
+  "sources_sha256": {
+    "buffer_stage.c": "e8cedc0c0516ffa713d74b04137c609b30c362e6002d06f6c263f45197792de8",
+    "buffer_stage.h": "11b1284398c290b2e93ec404714e8875a470c94458d7ba987cb4a60a5e8891e8",
+    "buffer_stage_test.c": "3f4d4d778495ef327f941e20b57fc756bc84879c7f57a5e2a73bb0f2deb29aa0"
+  },
+  "object_sha256": "1c68c27b3466e76ec04233fcb32b7cf677388ba954141eca75886f8e62952e6a",
+  "hardware_functions_bound": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

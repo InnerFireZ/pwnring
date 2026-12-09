@@ -1,0 +1,151 @@
+PINNED SPAN 00827348..00827388 SHA256 7793e4ff04e31166b9682d28483b7409299e5a02dcc66d7f532a633a09261064
+00827348 1cb5     push    {r2, r3, r4, lr}
+0082734a 0f48     ldr     r0, [pc, #0x3c]
+0082734c 0c30     adds    r0, #0xc
+0082734e ecf72dd8 bl      #0x133ac
+00827352 0d48     ldr     r0, [pc, #0x34]
+00827354 1030     adds    r0, #0x10
+00827356 ecf729d8 bl      #0x133ac
+0082735a 0b48     ldr     r0, [pc, #0x2c]
+0082735c 1430     adds    r0, #0x14
+0082735e ecf725d8 bl      #0x133ac
+00827362 0948     ldr     r0, [pc, #0x24]
+00827364 0122     movs    r2, #1
+00827366 1146     mov     r1, r2
+00827368 0830     adds    r0, #8
+0082736a ebf7d1df bl      #0x13310
+0082736e 0720     movs    r0, #7
+00827370 4002     lsls    r0, r0, #9
+00827372 0090     str     r0, [sp]
+00827374 0121     movs    r1, #1
+00827376 0448     ldr     r0, [pc, #0x10]
+00827378 0191     str     r1, [sp, #4]
+0082737a 0023     movs    r3, #0
+0082737c 084a     ldr     r2, [pc, #0x20]
+0082737e 09a1     adr     r1, #0x24
+00827380 001d     adds    r0, r0, #4
+00827382 ecf771d8 bl      #0x13468
+00827386 1cbd     pop     {r2, r3, r4, pc}
+PINNED SPAN 008272c2..00827300 SHA256 ce1cc72d4320e38e2d95bb898dc34cb788a14c7009808891eef749dd141c582b
+008272c2 02f0a3f9 bl      #0x82960c
+008272c6 c4b2     uxtb    r4, r0
+008272c8 fff7d5ff bl      #0x827276
+008272cc 3048     ldr     r0, [pc, #0xc0]
+008272ce 0325     movs    r5, #3
+008272d0 0570     strb    r5, [r0]
+008272d2 8078     ldrb    r0, [r0, #2]
+008272d4 0128     cmp     r0, #1
+008272d6 2fd0     beq     #0x827338
+008272d8 0bf087fd bl      #0x832dea
+008272dc 012c     cmp     r4, #1
+008272de 30d0     beq     #0x827342
+008272e0 0223     movs    r3, #2
+008272e2 1a46     mov     r2, r3
+008272e4 0121     movs    r1, #1
+008272e6 1e20     movs    r0, #0x1e
+008272e8 02f012fc bl      #0x829b10
+008272ec 0026     movs    r6, #0
+008272ee 264c     ldr     r4, [pc, #0x98]
+008272f0 0227     movs    r7, #2
+008272f2 0021     movs    r1, #0
+008272f4 c943     mvns    r1, r1
+008272f6 a068     ldr     r0, [r4, #8]
+008272f8 ecf732d8 bl      #0x13360
+008272fc 0028     cmp     r0, #0
+008272fe f8d0     beq     #0x8272f2
+PINNED SPAN 00827314..00827338 SHA256 5f8ac7fe689cbc1eb18768c27f69c3529c8f66b6f973b047a916acb94f38f2a5
+00827314 2570     strb    r5, [r4]
+00827316 fff74cff bl      #0x8271b2
+0082731a 0420     movs    r0, #4
+0082731c 2070     strb    r0, [r4]
+0082731e 02f005f8 bl      #0x82932c
+00827322 0620     movs    r0, #6
+00827324 2070     strb    r0, [r4]
+00827326 11f097fb bl      #0x838a58
+0082732a 0720     movs    r0, #7
+0082732c 2070     strb    r0, [r4]
+0082732e 02f014ff bl      #0x82a15a
+00827332 0820     movs    r0, #8
+00827334 2070     strb    r0, [r4]
+00827336 dce7     b       #0x8272f2
+PINNED SPAN 00838a58..00838a90 SHA256 ecb7dbd0e9fd18b336de703c3be69cca6115ebe8f11fe72590ad41cdfc23c960
+00838a58 3eb5     push    {r1, r2, r3, r4, r5, lr}
+00838a5a 3848     ldr     r0, [pc, #0xe0]
+00838a5c 0078     ldrb    r0, [r0]
+00838a5e 0028     cmp     r0, #0
+00838a60 31d0     beq     #0x838ac6
+00838a62 0c22     movs    r2, #0xc
+00838a64 3549     ldr     r1, [pc, #0xd4]
+00838a66 6846     mov     r0, sp
+00838a68 06f4eef6 bl      #0x3f848
+00838a6c 0c21     movs    r1, #0xc
+00838a6e 3348     ldr     r0, [pc, #0xcc]
+00838a70 06f450f7 bl      #0x3f914
+00838a74 3248     ldr     r0, [pc, #0xc8]
+00838a76 0078     ldrb    r0, [r0]
+00838a78 0328     cmp     r0, #3
+00838a7a 24d1     bne     #0x838ac6
+00838a7c 0124     movs    r4, #1
+00838a7e 6d46     mov     r5, sp
+00838a80 2046     mov     r0, r4
+00838a82 0621     movs    r1, #6
+00838a84 4843     muls    r0, r1, r0
+00838a86 295c     ldrb    r1, [r5, r0]
+00838a88 0d39     subs    r1, #0xd
+00838a8a 0b00     movs    r3, r1
+00838a8c 05f036ff bl      #0x83e8fc
+PINNED SPAN 00838aa0..00838aae SHA256 01a71dba9ba6b1808e900dea194bb5979dbdee2aeb687635e5f505c5d11752ac
+00838aa0 4219     adds    r2, r0, r5
+00838aa2 0421     movs    r1, #4
+00838aa4 0220     movs    r0, #2
+00838aa6 515e     ldrsh   r1, [r2, r1]
+00838aa8 105e     ldrsh   r0, [r2, r0]
+00838aaa fff795fe bl      #0x8387d8
+PINNED SPAN 00838ac2..00838ac8 SHA256 c7b6342555716579ba12079e2216daa94136d53f127efd946857d923e1531e75
+00838ac2 641e     subs    r4, r4, #1
+00838ac4 dcd5     bpl     #0x838a80
+00838ac6 3ebd     pop     {r1, r2, r3, r4, r5, pc}
+PINNED SPAN 008387d8..00838800 SHA256 a092cf4352615a08a6467ba66ba7aa2deed23f1a18b3398efe77b397f231c54d
+008387d8 f0b5     push    {r4, r5, r6, r7, lr}
+008387da 87b0     sub     sp, #0x1c
+008387dc 0026     movs    r6, #0
+008387de 604d     ldr     r5, [pc, #0x180]
+008387e0 0096     str     r6, [sp]
+008387e2 0196     str     r6, [sp, #4]
+008387e4 0296     str     r6, [sp, #8]
+008387e6 0396     str     r6, [sp, #0xc]
+008387e8 e978     ldrb    r1, [r5, #3]
+008387ea 6a46     mov     r2, sp
+008387ec 1172     strb    r1, [r2, #8]
+008387ee 2979     ldrb    r1, [r5, #4]
+008387f0 5172     strb    r1, [r2, #9]
+008387f2 0321     movs    r1, #3
+008387f4 0122     movs    r2, #1
+008387f6 4027     movs    r7, #0x40
+008387f8 3224     movs    r4, #0x32
+008387fa 0300     movs    r3, r0
+008387fc 06f07ef8 bl      #0x83e8fc
+PINNED SPAN 00838a14..00838a26 SHA256 29b1e58df1b22f224863a8d2d6a3d417af14a82349fb2c911992257ed1e1ed2f
+00838a14 6846     mov     r0, sp
+00838a16 0170     strb    r1, [r0]
+00838a18 c671     strb    r6, [r0, #7]
+00838a1a 1021     movs    r1, #0x10
+00838a1c 6846     mov     r0, sp
+00838a1e 02f0a8fa bl      #0x83af72
+00838a22 07b0     add     sp, #0x1c
+00838a24 f0bd     pop     {r4, r5, r6, r7, pc}
+PINNED SPAN 0083b184..0083b1a2 SHA256 f070eef63fb540cd3eb2357b552a25d9c2128c0797870d5e846789e9ff1fca66
+0083b184 1548     ldr     r0, [pc, #0x54]
+0083b186 10b5     push    {r4, lr}
+0083b188 0c38     subs    r0, #0xc
+0083b18a 8068     ldr     r0, [r0, #8]
+0083b18c 0028     cmp     r0, #0
+0083b18e 07d1     bne     #0x83b1a0
+0083b190 1248     ldr     r0, [pc, #0x48]
+0083b192 ff22     movs    r2, #0xff
+0083b194 0123     movs    r3, #1
+0083b196 f532     adds    r2, #0xf5
+0083b198 1749     ldr     r1, [pc, #0x5c]
+0083b19a 001f     subs    r0, r0, #4
+0083b19c eef778fd bl      #0x829c90
+0083b1a0 10bd     pop     {r4, pc}

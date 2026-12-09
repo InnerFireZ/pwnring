@@ -1,0 +1,22 @@
+{
+  "frozen_checker_sha256": "cc0e929efe96fdca26fcce04ae57bb3e00a548762dd086135286483f645f732d",
+  "only_input_output_path_substitutions": [
+    [
+      "HERE/'placement_bridge.c'",
+      "VARIANT/'placement_bridge.c'"
+    ],
+    [
+      "build=HERE/'build'",
+      "build=VARIANT/'build'"
+    ],
+    [
+      "(HERE/'checks.json').write_text",
+      "(VARIANT/'checks.json').write_text"
+    ],
+    [
+      "(HERE/'commands.json').write_text",
+      "(VARIANT/'commands.json').write_text"
+    ]
+  ],
+  "changed_test_assertions": false
+}

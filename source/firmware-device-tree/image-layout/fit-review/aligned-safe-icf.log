@@ -1,0 +1,1 @@
+ld.lld: warning: /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/production-snapshot.o: --icf=safe conservatively ignores SHT_LLVM_ADDRSIG [index 50] with sh_link=0 (likely created using objcopy or ld -r)

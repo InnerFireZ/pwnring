@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "README.md": "d9bf25bf7096280d3c5c66f8a6053526baded55d1b88dc9bfe23ae181c28de8c",
+    "attributes-checks.json": "80e223a4aeb21cc6250b44247cf353152e06c97e113b97e22b9292d4ae01e25a",
+    "boot.o": "3bd8eb216b91c59af9d51b33ccbd2022e51541c3fba8ee1a98a3c9166c2731b9",
+    "check_integration.py": "840365c3f0dfaa0e3d507ce34f634ba2419b16dacd6c6e4b846757fc04e02982",
+    "check_map.py": "e068e18fcfe570415e49c3f4473ae7cb18c63330b7ffcc14bc4a4373e9692d06",
+    "check_preservation.py": "6fd72d9638b1bbe5ecb9352064bc453bc6732e11fb29b1ee18bf6cba6d8a1ef8",
+    "combine-checks.json": "6f979a3b3bbdefb7d276b856aaafbd73a9864c97fa901872afbcb8a9e7f27ba9",
+    "configuration-bound-candidate.o": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+    "map-checks.json": "987e457f98cb199435e0c85481e539f6ff94d8cce8fd44a1fcb97d35b79f552b",
+    "preservation-checks.json": "ae82de8971970a74b3051cd899a95f0b58f2daa5f894fee688e4aa665fc08fe9",
+    "revision_storage.c": "e8ba25c30451a39d527ddc4d0d4e8bfc133c9d3dcd993c1c64a4b728e08902b0",
+    "scalar-veneer.o": "e44bf19e2512259f73a282ae959b54ca69bb3aef54b2acbe9a4499ff1df85eca",
+    "scalar_veneer.S": "b375c09a8055b0da4d40069cfc063c95b5032a70a43d9c48f899f8d3d2a81412",
+    "state.o": "bcd5f87dee5934c17b4c3e64b951bca83d0e9700783588731ce79e0a87e10c57",
+    "stock17_boot_cfg_bound.c": "ed37eb0f9a7c49a7cef4952fadb617926e7044146cdaa77dad5e97ce66071e1f",
+    "strict-attempt.json": "5f9e7b7cc659433c20e7dedf54b43eb4e953cd7d1d6307b03916761a1e3d155d",
+    "strict-configuration.ld": "a7a9d3ec5c283479f96185788a04f8246307a27d80f5f8d4e9b09d9330bc40a8",
+    "strict-failure.map": "4f80a95e1b0e4d3eff928fbe2bd0ee61455e5676e6d5e499a3a33d14507a4ae4",
+    "symbolic-patches.json": "960b663fe82af60174216ac529ff9b8f9f577ad9bc8eeabebd6257d2c07c8386",
+    "without-old-boot.o": "bebbf78f6199f8b5c2bc56324b71d475c102f58ffb162a7dd2d67bad8ca9c6e6"
+  },
+  "candidate_sha256": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+  "one_strict_failure_map_attempt": true,
+  "missing_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "executable_created": false,
+  "canonical_selected": false,
+  "flash_ready": false
+}

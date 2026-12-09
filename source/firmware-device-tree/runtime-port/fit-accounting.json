@@ -1,0 +1,165 @@
+{
+  "checked_at_utc": "2026-11-25T21:29:08.771536+00:00",
+  "scope": "Pinned preferred offline object, append-only diagnostic and separately approved four-range final placement; no install approval",
+  "script_sha256": "bb4dd0fc465f9b27aae93f97e50f1f1a8be5e099534887366b3432c2b93f13e3",
+  "object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "runtime_receipt_sha256": "9da80e06efa32c5f12eea5bfbfcf7d5d87e8dd1a9eb274d7b86713b8908a6688",
+  "runtime_receipt_checked_at_utc": "2026-11-25T21:28:36.281802+00:00",
+  "runtime_receipt_source_hash_mismatches": [],
+  "linker_sha256": "3feaa9200a30bf3e50dedac1971b85b336862800f79cda755c5fa14a26b88202",
+  "flash": {
+    "start": "0x8471cc",
+    "ceiling": "0x84a000",
+    "capacity_bytes": 11828,
+    "code_section_bytes": 13152,
+    "read_only_data_bytes": 267,
+    "raw_allocated_flash_sum": 13419,
+    "nominal_remaining_bytes": -1591,
+    "flash_section_count": 173,
+    "unwind_allocated_bytes": 0,
+    "relocation_counts": {
+      "R_ARM_THM_CALL": 391,
+      "R_ARM_ABS32": 28
+    },
+    "relocation_and_elf_metadata_in_flash_sum": false
+  },
+  "layout_diagnostic": {
+    "output_sections": [
+      {
+        "name": ".text",
+        "address": "0x8471cc",
+        "bytes": 13176
+      },
+      {
+        "name": ".rodata.cst16",
+        "address": "0x84a544",
+        "bytes": 16
+      },
+      {
+        "name": ".rodata.str1.1",
+        "address": "0x84a554",
+        "bytes": 11
+      },
+      {
+        "name": ".rodata",
+        "address": "0x84a560",
+        "bytes": 244
+      }
+    ],
+    "section_alignment_padding": [
+      {
+        "before_section": ".text.status_ack",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.orbit_device_execution_indicator",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.runtime_current_epoch",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.orbit_hid_poll",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.pwn_private_initialize",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.runtime_anchor_port",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.runtime_ticks",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.copy_name",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.produce",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.pwn_stock17_uart_service",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.pwn_uart_notify_state_port",
+        "bytes": 2
+      },
+      {
+        "before_section": ".text.pwn_stock17_heart_request_gate",
+        "bytes": 2
+      },
+      {
+        "before_output_section": ".rodata",
+        "bytes": 1
+      },
+      {
+        "before_section": ".rodata.sec_pairing_ports.ports",
+        "bytes": 2
+      },
+      {
+        "before_section": ".rodata..L__const.raw_context.stage",
+        "bytes": 2
+      }
+    ],
+    "padding_bytes": 29,
+    "aligned_current_object_span_bytes": 13448,
+    "end_exclusive": "0x84a654",
+    "remaining_bytes": -1620,
+    "added_thunks": [],
+    "new_provider_body_bytes_included": 1300,
+    "undefined_implementation_placeholders": false,
+    "ram_queue_placement_synthetic": "0x20e87c",
+    "temporary_elf_deleted": true,
+    "actual_production_link_or_target_addresses_proven": false
+  },
+  "unresolved_ports": {},
+  "private_ram": {
+    "start": "0x20e030",
+    "end_exclusive": "0x20ec00",
+    "capacity_bytes": 3024,
+    "prefix_and_state_bytes": 2124,
+    "queue_bytes": 600,
+    "uart_reserved_bytes": 8,
+    "name_context_bytes": 74,
+    "button_bytes": 16,
+    "tail_alignment_bytes": 2,
+    "private_used_bytes": 2824,
+    "remaining_bytes": 200,
+    "compiled_boot_and_provider_bound": true,
+    "hardware_ownership_verified": false
+  },
+  "actual_preferred_placement": {
+    "elf_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+    "placement_receipt_sha256": "7f21c8749703a814083c104e414317f388a9d1b979191f1fd80ef8814fae29d5",
+    "reclaim_used_bytes": 1884,
+    "append_headroom_bytes": 292,
+    "strict_final_link_passed": true,
+    "all_input_flash_bytes_retained": true,
+    "undefined_substitutions": false
+  },
+  "outstanding_budget": {
+    "unresolved_port_implementation_bytes": 0,
+    "physical_adapter_bytes_already_included": 700,
+    "native_source_origin_and_activation_adapters_bytes": null,
+    "boot_activation_and_provider_bytes": 0,
+    "placement_protocol_lease_and_display_completion_bytes": null,
+    "actual_final_alignment_and_veneers_accounted_by_packed_layout": true,
+    "minimum_additional_flash_bytes_proven": null,
+    "final_stack_and_irq_headroom_bytes_proven": null,
+    "reason": "Source providers and exact offline placement now exist; missing native publisher/origin/serialization, lifecycle/stack-ready/pair-completion and loader-transition contracts remain activation gates, with no guessed additional-byte minimum"
+  },
+  "production_source_or_object_changed": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "offline_current_component_fit_proven": true,
+  "complete_activation_and_install_readiness_proven": false,
+  "flash_ready": false
+}

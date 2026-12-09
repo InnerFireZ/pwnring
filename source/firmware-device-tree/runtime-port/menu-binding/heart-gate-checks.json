@@ -1,0 +1,53 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "source_sha256": {
+    "stock17_heart_gate.c": "bfacd4839dfe4d37eb224c6ddb347d4e61de6d792dc0f729140b819d2d608be4",
+    "check_heart_gate.py": "72b033ec1944c6ab29ef1f82c1171ec548ece1833d7f44435449682d6f7ce151"
+  },
+  "compile_guards": [
+    "PWNRING_SELECT_STOCK17_HEART_REQUEST_ABI",
+    "PWNRING_NO_HEART_MEASUREMENT"
+  ],
+  "unselected_compile_rejections": 3,
+  "code_bytes": 32,
+  "cantunwind_bytes": 8,
+  "writable_allocated_bytes": 0,
+  "undefined_symbols": [],
+  "host_sanitizers": "Heart request gate host PASS:1025 modeled-charging checks",
+  "native": {
+    "actual_native_handler_cases": 517,
+    "nonheart_original_behavior_cases": 508,
+    "heart_honest_refusal_cases": 9,
+    "type1_refusal_ack": "6901010000000000000000000000006b",
+    "type6_refusal_ack": "69060200000000000000000000000071",
+    "source_pointer_at_gate_checked": true,
+    "input_saved_registers_sp_redzones_preserved": true,
+    "no_heart_timer_or_driver_submission": true,
+    "heart_identity_proof": {
+      "receipt_sha256": "fb33cef9fda4e29817d35f70d8ae2d2eb795579e35dfe82f7948b104813c552f",
+      "checker_sha256": "8f74d65568d9ef8423b36362672bf8d71f7e344e02a140ad1d3caec1c841c924",
+      "phone_source_sha256": "63445797f4b5ba437ec120ceaa1c0996fc02167cd203014eb56bebeec6b88002",
+      "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+      "native_cases": 8
+    },
+    "substitutions": [
+      "original charging query returns chosen0/1",
+      "timer stop/restart,marker,display/mode helpers record only",
+      "sensor request API records masks",
+      "checksum/UART receiver"
+    ],
+    "shared_mask_api_changed": false,
+    "hardware_tested": false,
+    "flash_ready": false
+  },
+  "required_patch": {
+    "address": "0x82b400",
+    "expected": "fdf765fc",
+    "original_target": "0x828cce",
+    "replacement": "pwn_stock17_heart_request_gate"
+  },
+  "production_adopted": false,
+  "firmware_image_created": false,
+  "reclaimed_pulse_bytes": 0,
+  "flash_ready": false
+}

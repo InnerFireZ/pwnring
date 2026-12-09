@@ -1,0 +1,184 @@
+{
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "cases": [
+    {
+      "case": "accepted_irq_down_duplicate_high_actual_low_completed_short",
+      "passed": true
+    },
+    {
+      "case": "pre_app_or_dirty_unaligned_refusal",
+      "operative": 0,
+      "ready": 1,
+      "forced_provider": null,
+      "passed": true
+    },
+    {
+      "case": "pre_app_or_dirty_unaligned_refusal",
+      "operative": 1,
+      "ready": 0,
+      "forced_provider": 2154544,
+      "passed": true
+    },
+    {
+      "case": "pre_app_or_dirty_unaligned_refusal",
+      "operative": 1,
+      "ready": 1,
+      "forced_provider": 2154545,
+      "passed": true
+    },
+    {
+      "case": "native_eligibility_refusal",
+      "gate": "eligible",
+      "passed": true
+    },
+    {
+      "case": "native_eligibility_refusal",
+      "gate": "blocked",
+      "passed": true
+    },
+    {
+      "case": "synthetic_dirty_idle_refuses_new_origin_without_poll_replay",
+      "passed": true
+    },
+    {
+      "case": "hold_context_and_real_elapsed_guard",
+      "ipsr": 16,
+      "primask": 0,
+      "ms": 2000,
+      "emitted": false,
+      "passed": true
+    },
+    {
+      "case": "hold_context_and_real_elapsed_guard",
+      "ipsr": 0,
+      "primask": 1,
+      "ms": 2000,
+      "emitted": false,
+      "passed": true
+    },
+    {
+      "case": "hold_context_and_real_elapsed_guard",
+      "ipsr": 0,
+      "primask": 0,
+      "ms": 1000,
+      "emitted": false,
+      "passed": true
+    },
+    {
+      "case": "hold_context_and_real_elapsed_guard",
+      "ipsr": 0,
+      "primask": 0,
+      "ms": 1900,
+      "emitted": true,
+      "passed": true
+    },
+    {
+      "case": "long_hold_real_elapsed",
+      "passed": true
+    },
+    {
+      "case": "epoch_snapshot_not_retagged",
+      "passed": true
+    },
+    {
+      "case": "producer_refusal_stock_once",
+      "passed": true
+    },
+    {
+      "case": "genuine_zero_timestamp_uses_explicit_validity",
+      "passed": true
+    },
+    {
+      "case": "actual_short_bl_and_modulo32_clock_wrap",
+      "passed": true
+    },
+    {
+      "case": "actual_hold_bl_arguments_and_abi",
+      "passed": true
+    },
+    {
+      "case": "masked_short_falls_back_and_consumes_origin",
+      "passed": true
+    },
+    {
+      "case": "short_elapsed_boundary_refuses",
+      "passed": true
+    },
+    {
+      "case": "unrecognized_stock_cause_preserved",
+      "hold": 0,
+      "cause": 153,
+      "passed": true
+    },
+    {
+      "case": "unrecognized_stock_cause_preserved",
+      "hold": 1,
+      "cause": 20,
+      "passed": true
+    },
+    {
+      "case": "actual_aligned_release_trampoline_and_cancel",
+      "passed": true
+    },
+    {
+      "case": "unknown_irq_clock_path_refused",
+      "address": "0x201580",
+      "passed": true
+    },
+    {
+      "case": "unknown_irq_clock_path_refused",
+      "address": "0x20037d",
+      "passed": true
+    },
+    {
+      "case": "unknown_irq_clock_path_refused",
+      "address": "0x200484",
+      "passed": true
+    }
+  ],
+  "storage_address": "20eb28",
+  "storage_bytes": 16,
+  "private_total_bytes": 2824,
+  "private_free_bytes": 200,
+  "known_release_entry_or_interior_references": [],
+  "required_hooks": {
+    "0x83b5e4": {
+      "original_bytes": "fff7aaff",
+      "replacement": "pwn_stock17_button_gpio"
+    },
+    "0x83b536": {
+      "original_bytes": "eef7abfb",
+      "replacement": "pwn_stock17_button_timer"
+    },
+    "0x83b4f8": {
+      "original_bytes": "fff756fe",
+      "replacement": "pwn_stock17_button_short"
+    },
+    "0x83b4dc": {
+      "original_bytes": "fdf7f5fa",
+      "replacement": "pwn_stock17_button_hold"
+    }
+  },
+  "release_trampoline": {
+    "address": "83b470",
+    "original_bytes": "9949002008727047",
+    "prefix": "08b5",
+    "call_site": "83b472",
+    "replacement": "pwn_stock17_button_release",
+    "suffix": "08bd"
+  },
+  "actual_native_gpio_press_and_release_trampoline_executed": true,
+  "captured_clock_kernel_math_executed_in_masked_system_context": true,
+  "callbacks_enqueue_only_in_normal_unmasked_thread": true,
+  "app_identity_not_claimed_for_producer": true,
+  "counter_retention_or_owner_auth_behavior_reproduced": false,
+  "substitutions": [
+    "GPIO peripheral helper results",
+    "original physical timer acceptance",
+    "queue-producer acceptance only; no policy/owner/claim execution",
+    "stock action call boundaries"
+  ],
+  "actual_irq_delivery_or_timer_liveness_proven": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

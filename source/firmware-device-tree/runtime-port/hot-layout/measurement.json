@@ -1,0 +1,91 @@
+{
+  "production_baseline_sha256": "0aef8ec11f82aa4ddb1d3b0ff60811c94c7424906ce157094934795ad8674f81",
+  "input_objects_sha256": {
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/hid_runtime.o": "c4f9e8454ec7827bef20ea466d981f038ec4ce3e73c89db480d4e18494cc10b2",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/keyboard_adapter.o": "8387b94084dfd45a17320e1d73de97fa57f5e168c614f06a052e9c0ee4b73d33",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/device.o": "8b1488240867b4ed48320243e8c16f856756cd7648f824d6fcebf2f4ed0d0b0f",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/hid_upload.o": "cf7e47f28c9879e7103dd94446a947829d7694cf9f6d8a9241b75197d2cc26e9",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/pairing_activation.o": "b7bcdc754a825629da9058f7e2f4a09bbfe5e242c4e45dc6f1fd0fb467152a16",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/security_policy.o": "59feb856bec74a3f522239972fa741bf3cf5f4a76fc88df2e4c0d4ca12243bf6",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/security_ports.o": "3966e4d8cf266f0bcf758408fe79d64c345126e7bad12756453ab81723c9dae0",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/keyboard_attributes.o": "998179208f0173ad9df09e61b1266759982361a5d18e0d8a75923d33e93f952b",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/hid_libc.o": "2cd094b77239f352037e6f9fbc6bc18067c695385c1d5755e0068e35df7313da",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/event-queue-m0.o": "b2839b2fc78d5265fbbc0204e87fcd5a92d5147573d0fe5a8c3daf25d026c6cc",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/runtime_bridge.o": "97936a3aea4f81ae9b8bb2c8e2b9b4b4dab20fc376276fa5d2b65a1d41183f48",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-division.o": "43a51a25ce45d9ba3b030b165abdc4b2c572012c8356066a062da7e57043a2dc",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-hid-core.o": "a2623af2e023f91e42c622d002aea886148d11b9491a5f09d393e033a21502ee",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-nonradio.o": "02075fcabc84e9f58a75c5299119613e6e372a9dd593697185588e43b2b49c57",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/irq_m0.o": "1af0a6ebaaa0396fb5158821e8ac62c9ffab480061ffb0273035c001cbd51367",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/private_store.o": "ecfcff51f5a24f54a3b203fa824902c339d3699c1613b190dd7290949bad3404",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-security.o": "a8cd455d1f986ecdcd9ff053237b6449f2a8dd5859492591320c4b63ed000054",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/buffer_stage.o": "1c68c27b3466e76ec04233fcb32b7cf677388ba954141eca75886f8e62952e6a",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-transport.o": "e38431468b7a128a0bb1f00460d548cdc84039265be7d1803e333530320dd2c5",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-brightness.o": "68b7f0b19b19f6665da172b89580a6e963040a7a93d255ded7201abfd8d2a33c",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-link.o": "07a12c15e32f31b88602a52085dbd4df3762a7762b475fdbc099b1956cd996ee",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-gatt.o": "12fb905be04d64a4bd99d7429737c965f12bee8303f58699f9930cc2c1bb0569",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-gatt-register.o": "4920c3bfe2873126f4f12675dc242b68800a1a0b345e0125986f806b7678d636",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-boot.o": "490567d7a7e57de5c67615af05fe38ac028e38626a050372f00254ca08d75057",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-timer.o": "47ebaf39f49dd88a6818e2f9a5ceef77ad08e7d0c39dfd26fa774300cf40461b",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-clock.o": "e11fd72a0c7f197f20742fccbc78f8f86c055e8defe9d9c4ce3e294eee3e4f46",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-app-io.o": "2b26b5c24a0c5a894145df966c787082637605112292ae60c5ede08a6fa5cfe8",
+    "analysis/r11c-1304-stock/runtime-port/hot-layout/inputs/stock17-name.o": "c92c4647cb299d79e292cdf9969faa521defc5ac5f0c06a222cb488bcb96fcbe"
+  },
+  "sources_sha256": {
+    "firmware/mods/hid_core.h": "a3c90ffb7671787d06500d69810d1b88e554b23307f2d3361bbaec5c8b73bd3e",
+    "analysis/r11c-1304-stock/runtime-port/hid_runtime.h": "c576896ad06c3f02bc89fbd3949a9ae04f7e4219ce63b61d2bd5a20f35a8e81b",
+    "analysis/r11c-1304-stock/runtime-port/keyboard_adapter.h": "5ca094f08df2ad05ab628f0f8ba33f0fc513d190041816f9cdb2d08c16b96637",
+    "analysis/r11c-1304-stock/runtime-port/hid_runtime.c": "74d8f07421bbee93876560f0609921e4f9174b6acc08d193ace0ec6d702dd24f",
+    "analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c": "a68d51d709e714e6a6f5d8ef21237ac7b83ef48c998e6cb84253bd76bc71e5b8",
+    "firmware/mods/hid_core.c": "81bee035832b4a70bc9982d272dd3375bc2367a2793aeee8021f13b55f8f6bd0",
+    "analysis/r11c-1304-stock/runtime-port/runtime_bridge.c": "b732867e4c9d2cf988ade570771e9b203c146453e8dab2a592bd0530afbc546b",
+    "firmware/mods/hid_upload.c": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+    "analysis/r11c-1304-stock/runtime-port/stock17_name.c": "1760507ca0740aabbe703b5c06896363932924eb0eb883c22234bd318e20a967",
+    "analysis/r11c-1304-stock/runtime-port/stock17_boot.c": "56ce2838bee61853f7270f54b780615015667b13a780023195c2bffe49cd7328",
+    "analysis/r11c-1304-stock/runtime-port/device.c": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+    "analysis/r11c-1304-stock/runtime-port/private_store.c": "1b6f0bbe135814fc70678afba685c2e3a4fc1ca346ef301d5b5381979bc9678f"
+  },
+  "measurements": {
+    "baseline": {
+      "object_sha256": "0aef8ec11f82aa4ddb1d3b0ff60811c94c7424906ce157094934795ad8674f81",
+      "raw_flash_bytes": 12567,
+      "code_bytes": 12300,
+      "audit": {
+        "allocated_bytes": 13167,
+        "code_bytes": 12300,
+        "unwind_bytes": 0,
+        "instructions_checked": 5513,
+        "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+        "unbound_symbols": [
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "writable_allocated_sections": true
+      },
+      "object_path": "analysis/r11c-1304-stock/runtime-port/hot-layout/baseline/component.o"
+    },
+    "target": {
+      "object_sha256": "e72c424576a4b4de2f0199e140cfe3eb4757d2a7f2ff7d538bde2caaa7ea3293",
+      "raw_flash_bytes": 12183,
+      "code_bytes": 11916,
+      "audit": {
+        "allocated_bytes": 12783,
+        "code_bytes": 11916,
+        "unwind_bytes": 0,
+        "instructions_checked": 5394,
+        "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+        "unbound_symbols": [
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "writable_allocated_sections": true
+      },
+      "object_path": "analysis/r11c-1304-stock/runtime-port/hot-layout/target/component.o"
+    }
+  },
+  "flash_saved_bytes": 384,
+  "production_selection_changed": false,
+  "regressions_run": false,
+  "flash_ready": false
+}

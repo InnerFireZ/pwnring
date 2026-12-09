@@ -1,0 +1,141 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "cases": [
+    {
+      "case": "apply",
+      "name_bytes": 1,
+      "passed": true
+    },
+    {
+      "case": "apply",
+      "name_bytes": 7,
+      "passed": true
+    },
+    {
+      "case": "apply",
+      "name_bytes": 23,
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": null,
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": "",
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": "206c656164696e67",
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": "747261696c696e6720",
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": "585858585858585858585858585858585858585858585858",
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": "6261641f",
+      "passed": true
+    },
+    {
+      "case": "invalid_name",
+      "value": "6261647f",
+      "passed": true
+    },
+    {
+      "case": "apply_native_failure",
+      "setter": 1,
+      "passed": true
+    },
+    {
+      "case": "apply_native_failure",
+      "setter": 2,
+      "passed": true
+    },
+    {
+      "case": "restore_native_current_model",
+      "failure_position": null,
+      "passed": true
+    },
+    {
+      "case": "restore_native_failure",
+      "failure_position": 1,
+      "passed": true
+    },
+    {
+      "case": "restore_native_failure",
+      "failure_position": 2,
+      "passed": true
+    },
+    {
+      "case": "restore_native_failure",
+      "failure_position": 3,
+      "passed": true
+    },
+    {
+      "case": "restore_native_failure",
+      "failure_position": 4,
+      "passed": true
+    },
+    {
+      "case": "missing_constructor_hooks_refuses_success",
+      "passed": true
+    },
+    {
+      "case": "provider_not_ready",
+      "port": "runtime_name_apply",
+      "passed": true
+    },
+    {
+      "case": "provider_not_ready",
+      "port": "runtime_name_restore",
+      "passed": true
+    }
+  ],
+  "source_ports": [
+    "runtime_name_apply",
+    "runtime_name_restore"
+  ],
+  "required_hooks": {
+    "0x82d40a": {
+      "original_bytes": "0ef022fd",
+      "replacement": "pwn_stock17_name_get"
+    },
+    "0x82d5c4": {
+      "original_bytes": "0ef0a6fe",
+      "replacement": "pwn_stock17_adv_set"
+    },
+    "0x82d5d0": {
+      "original_bytes": "0ef0a7fc",
+      "replacement": "pwn_stock17_name_set"
+    },
+    "0x82d626": {
+      "original_bytes": "0ef075fe",
+      "replacement": "pwn_stock17_adv_set"
+    }
+  },
+  "private_address": "20eadc",
+  "private_bytes": 74,
+  "uart_reservation_bytes": 8,
+  "completion_scope": "Actual stock setters return synchronous local parameter-store status; no on-air acknowledgment",
+  "actual_constructor_and_setter_wrappers_executed": true,
+  "actual_private_provider_executed": false,
+  "substitutions": [
+    "ROM4926 GAP parameter-store result and own MAC",
+    "ROM memset/memcpy/strlen",
+    "snprintf standard formatting with asserted actual format/arguments",
+    "log"
+  ],
+  "persistent_configuration_unchanged": true,
+  "hardware_tested": false,
+  "flash_ready": false
+}

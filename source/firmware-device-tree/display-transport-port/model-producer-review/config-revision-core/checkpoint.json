@@ -1,0 +1,23 @@
+{
+  "status": "isolated_revision_core_implemented_tested_not_integrated",
+  "files": {
+    "config_revision.c": "211c87822fce7d1a4d5076bea274e02602018552d9ba94af47ee75e1262c1354",
+    "config_revision.h": "e306d643a77de7c706a0447d0a2ec60dbdf3e2e49f62860e91130f725bbf721f",
+    "config_revision_test.c": "9a09f8b826bb4f53e03270db8c5c0faaa22b374ef6ca9b6b4877ead20624092b",
+    "check_revision.py": "68ecdb770939323980cd069b029d51aa92c6c28d79505c20b474760580e3feef",
+    "checks.json": "956756c813cdc7023dfba7b3d6f099b16dcdea8c30d9b9a423477a35e9e52eaf",
+    "commands.json": "877e263caa02f2de629e21d7fbdea5c693cff159a4f1bd4f227cc2b5b2f97342",
+    "RE-STATE.md": "385e97bf328fa8a7f5da2e0b8ac07bc19c7ad819ec2a8dbcdfeb6b0cfa827b39",
+    "build/config-revision-m0.o": "411e2576a319cfe58b6ab56101edefbc5bac0085dbaf4510efdff1aaf222c7b9"
+  },
+  "state_bytes": 8,
+  "linked_code_bytes": 252,
+  "host_assertions": 191,
+  "m0_calls": 205,
+  "masked_instructions_observed_max": 33,
+  "tickets_per_nonquiescent_batch": 16,
+  "source_hooks_installed": false,
+  "canonical_allocation": false,
+  "integrated_fit_proved": false,
+  "flash_ready": false
+}

@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "entry": "0x81eb88",
+      "value": 0,
+      "target": "0x207455",
+      "write_bytes": 1,
+      "passed": true
+    },
+    {
+      "entry": "0x81eb88",
+      "value": 1,
+      "target": "0x207455",
+      "write_bytes": 1,
+      "passed": true
+    },
+    {
+      "entry": "0x81eb88",
+      "value": 255,
+      "target": "0x207455",
+      "write_bytes": 1,
+      "passed": true
+    },
+    {
+      "entry": "0x820098",
+      "value": 0,
+      "target": "0x207768",
+      "write_bytes": 4,
+      "passed": true
+    },
+    {
+      "entry": "0x820098",
+      "value": 8572931,
+      "target": "0x207768",
+      "write_bytes": 4,
+      "passed": true
+    },
+    {
+      "entry": "0x820098",
+      "value": 2105601,
+      "target": "0x207768",
+      "write_bytes": 4,
+      "passed": true
+    },
+    {
+      "first_lookup_matches": false,
+      "type_byte": 0,
+      "output_type_write_bytes": 1,
+      "stop_before_unread_tail": "0x8200ea",
+      "passed": true
+    },
+    {
+      "first_lookup_matches": false,
+      "type_byte": 1,
+      "output_type_write_bytes": 1,
+      "stop_before_unread_tail": "0x8200ea",
+      "passed": true
+    },
+    {
+      "first_lookup_matches": true,
+      "type_byte": 0,
+      "output_type_write_bytes": 1,
+      "stop_before_unread_tail": "0x8200ea",
+      "passed": true
+    },
+    {
+      "first_lookup_matches": true,
+      "type_byte": 1,
+      "output_type_write_bytes": 1,
+      "stop_before_unread_tail": "0x8200ea",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "direct_mode": "Exactly three instructions store one byte at 0x207455; no queue drain, callback installation, lock, barrier, or completion event in this function.",
+  "callback_registration": "Exactly three instructions store the callback word at stock-owned 0x207768. The public flash wrapper separately writes stock-owned 0x20de14.",
+  "resolver": "Captured successful-prefix code copies six identity bytes and STRB writes one type byte. Lookups/memcpy are substituted. Return status, input/key object validity and unread tail are unverified.",
+  "producer_ordering_verified": false,
+  "actual_controller_operations": false,
+  "hardware_bindings_enabled": false,
+  "flash_ready": false
+}

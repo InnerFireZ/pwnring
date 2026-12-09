@@ -1,0 +1,154 @@
+{
+  "records": [
+    {
+      "evidence_id": "ev_8270f3199ebc51565b8c3961b97ead91b37b0f12f0b43c2d737efcc558417241",
+      "subject": {
+        "identity": {
+          "kind": "file",
+          "sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+          "selection": null,
+          "format": "apk",
+          "architecture": null
+        },
+        "name": "QRing_1.0.0.35_APKPure.apk",
+        "local_path": "/home/bako/ring/QRing_1.0.0.35_APKPure.apk"
+      },
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.communication.utils.BLEDataFormatUtils",
+        "method": {
+          "name": "bytes2Int",
+          "reported_signature": "bytes2Int(byte[]): int",
+          "overload_index": 0,
+          "is_constructor": false,
+          "dex_descriptor": "([B)I"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    public static int bytes2Int(byte[] bArr) {\n        int length = bArr.length;\n        int i = 0;\n        for (int i2 = 0; i2 < length; i2++) {\n            i |= (bArr[i2] & 255) << (((length - 1) - i2) * 8);\n        }\n        return i;\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_8ab772838821abc4627cc0debb155ab5d006ba7abf707d46f9094eefe05a1dfe",
+      "subject": {
+        "identity": {
+          "kind": "file",
+          "sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+          "selection": null,
+          "format": "apk",
+          "architecture": null
+        },
+        "name": "QRing_1.0.0.35_APKPure.apk",
+        "local_path": "/home/bako/ring/QRing_1.0.0.35_APKPure.apk"
+      },
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.bluetooth.QCDataParser",
+        "method": {
+          "name": "parserAndDispatchReqData",
+          "reported_signature": "parserAndDispatchReqData(byte[]): boolean",
+          "overload_index": 0,
+          "is_constructor": false,
+          "dex_descriptor": "([B)Z"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    public static boolean parserAndDispatchReqData(byte[] bArr) {\n        ICommandResponse iCommandResponse;\n        int i = bArr[0] & (~Constants.FLAG_MASK_ERROR);\n        byte b = bArr[0];\n        int i2 = Constants.FLAG_MASK_ERROR;\n        LocalWriteRequest localWriteRequest = BleOperateManager.getInstance().getLocalWriteRequestConcurrentHashMap().get(Integer.valueOf(i));\n        if (localWriteRequest != null && (iCommandResponse = localWriteRequest.getiOpResponse()) != null) {\n            BaseRspCmd baseRspCmdCreateBean = tempRspDataSparseArray.get(i);\n            if (baseRspCmdCreateBean == null) {\n                try {\n                    baseRspCmdCreateBean = BeanFactory.createBean(i, localWriteRequest.getType());\n                } catch (Exception e) {\n                    e.printStackTrace();\n                    BleOperateManager.getInstance().getLocalWriteRequestConcurrentHashMap().clear();\n                }\n            }\n            if (baseRspCmdCreateBean != null) {\n                if (baseRspCmdCreateBean.acceptData(Arrays.copyOfRange(bArr, 1, bArr.length - 1))) {\n                    tempRspDataSparseArray.put(i, baseRspCmdCreateBean);\n                    return true;\n                }\n                iCommandResponse.onDataResponse(baseRspCmdCreateBean);\n                tempRspDataSparseArray.delete(i);\n                return true;\n            }\n        }\n        return false;\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_dcd23e04526f05a282291d9a16691bdabbbd009212db152232f22c0287ebb508",
+      "subject": {
+        "identity": {
+          "kind": "file",
+          "sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+          "selection": null,
+          "format": "apk",
+          "architecture": null
+        },
+        "name": "QRing_1.0.0.35_APKPure.apk",
+        "local_path": "/home/bako/ring/QRing_1.0.0.35_APKPure.apk"
+      },
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.bluetooth.QCDataParser",
+        "method": {
+          "name": "parserAndDispatchNotifyData",
+          "reported_signature": "parserAndDispatchNotifyData(android.util.SparseArray<com.oudmon.ble.base.communication.ICommandResponse>, byte[]): boolean",
+          "overload_index": 0,
+          "is_constructor": false,
+          "dex_descriptor": "(Landroid/util/SparseArray;[B)Z"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    public static boolean parserAndDispatchNotifyData(SparseArray<ICommandResponse> sparseArray, byte[] bArr) {\n        int i = bArr[0] & (~Constants.FLAG_MASK_ERROR);\n        byte b = bArr[0];\n        int i2 = Constants.FLAG_MASK_ERROR;\n        ICommandResponse iCommandResponse = sparseArray.get(i);\n        AwLog.i(Author.HeZhiYuan, \"notifyKey: \" + DataTransferUtils.getHexString(DataTransferUtils.intToBytes(i)));\n        if (iCommandResponse != null) {\n            BaseRspCmd baseRspCmdCreateBean = tempRspDataSparseArray.get(i);\n            if (baseRspCmdCreateBean == null) {\n                baseRspCmdCreateBean = BeanFactory.createBean(i, 0);\n            }\n            if (baseRspCmdCreateBean != null) {\n                if (baseRspCmdCreateBean.acceptData(Arrays.copyOfRange(bArr, 1, bArr.length - 1))) {\n                    tempRspDataSparseArray.put(i, baseRspCmdCreateBean);\n                    return true;\n                }\n                iCommandResponse.onDataResponse(baseRspCmdCreateBean);\n                tempRspDataSparseArray.delete(i);\n                return true;\n            }\n        }\n        return false;\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_ae87451db3851a7d62f442fe9ca7f1b6242be671c08c698485819f0807184f01",
+      "subject": {
+        "identity": {
+          "kind": "file",
+          "sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+          "selection": null,
+          "format": "apk",
+          "architecture": null
+        },
+        "name": "QRing_1.0.0.35_APKPure.apk",
+        "local_path": "/home/bako/ring/QRing_1.0.0.35_APKPure.apk"
+      },
+      "class_name": "com.oudmon.ble.base.bluetooth.BeanFactory",
+      "method": {
+        "name": "createBean",
+        "reported_signature": "createBean(int, int): com.oudmon.ble.base.communication.rsp.BaseRspCmd",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "(II)Lcom/oudmon/ble/base/communication/rsp/BaseRspCmd;"
+      },
+      "relevant_source": "                case 72:\n                    return new TodaySportDataRsp();",
+      "retention_note": "Exact method retained by REA evidence ID; only command72 association exported here."
+    }
+  ]
+}

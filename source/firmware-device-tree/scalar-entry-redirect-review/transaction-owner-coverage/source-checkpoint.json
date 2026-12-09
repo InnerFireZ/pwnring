@@ -1,0 +1,19 @@
+{
+  "files": {
+    "check_coverage.py": "9b2fdbe04e21fa07a897ea4ea7ad2520978abd1316bd250fd200b20eda8aa319",
+    "coverage-checks.json": "e6f5764184fb785c7570242f2706bad2d9989bd46fffed0b683117c3c160a70e",
+    "RE-STATE.md": "0efef013c4b78ddedd967516bd18fb26a01297cdcf12b8e747db819eb5db54d6"
+  },
+  "finite_synchronous_family_covered": true,
+  "required_owners": [
+    "bulk",
+    "every defaults invocation",
+    "standalone scalar12"
+  ],
+  "new_function_bodies_inspected": 1,
+  "scalar_prototypes_frozen": true,
+  "hooks_added": false,
+  "allocation_performed": false,
+  "canonical_changes": false,
+  "flash_ready": false
+}

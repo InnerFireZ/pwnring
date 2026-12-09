@@ -1,0 +1,34 @@
+{
+  "native_api_calls": 90,
+  "missing_or_unpinned_rejected": 3,
+  "actual_kernel_getter_executed": true,
+  "actual_integer_division_executed": true,
+  "kernel_counter_address": "0x20134c",
+  "captured_config_hz": 100,
+  "captured_use_alios": 0,
+  "capture_trace_sha256": [
+    "65a4db222fd16220768c62abb2aaadab5c5e4dccda083b2cbe5998aeaf78d20a",
+    "f88fb00fb14e5aeced57a3e169afef8883a2736c9936d3dea1cd663420d57157"
+  ],
+  "native_execution_counts": {
+    "kernel": 90,
+    "division": 45,
+    "time_patch": 0,
+    "ticks_patch": 0,
+    "native_kernel_instructions": 270,
+    "native_math_instructions": 1170
+  },
+  "native_input_sha256": {
+    "0x10014": "f5db5a06a4220d98876c3872e6a629bed5a72d06f084f0d55236f660094d3aab",
+    "0x20037d": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+    "0x200484": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37",
+    "0x3f97a": "f06f7ac99c1128431e4db37e937829c84ad9d087403d3e8dceaa9ea81932a83b",
+    "0x3f9d0": "c3f31fd94c07dcb041d2147bb9c13fadab05e34082ed50dde4c279fd904f3844"
+  },
+  "clock_input_substitution": "Only raw_ticks at the captured kernel base+0xc; ordinary call stack/register setup is fixture state",
+  "captured_metadata_and_clock_slots_preserved": true,
+  "no_native_body_fallback": true,
+  "hardware_tested": false,
+  "sleep_reset_continuity_proven": false,
+  "flash_ready": false
+}

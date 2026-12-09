@@ -1,0 +1,33 @@
+{
+  "scope": "completed3body profile producer check +two immediate continuation fragments",
+  "bodies": [
+    {
+      "entry": "0x83f820",
+      "size": 24,
+      "sha256": "ac5260192148dfe7b169aa2ef95aecb45bb5a6046507de8f0cd244cd689f807a"
+    },
+    {
+      "entry": "0x83e8fc",
+      "size": 26,
+      "sha256": "52e0ea5004bcc3e4c72008eeb0c33f671d27bfcc5f848adb228107fb90119165"
+    },
+    {
+      "entry": "0x833dca",
+      "size": 26,
+      "sha256": "c905b48a8a70427e2749f81b9c85d1b75413e52f3ab8810be2620f6c4f9fb25c"
+    }
+  ],
+  "profile_writes": [
+    "20859e=low8(inputR0)",
+    "208599=inputR1 iff uint32(inputR1-40)<61,else65"
+  ],
+  "r0_results_overwritten_at": [
+    "8309ec",
+    "830af6"
+  ],
+  "unresolved": "827448 incoming scratch-register/flag contract; no signature assumed",
+  "conditional_whole_potential_bytes": 228,
+  "qualified_reclaim_bytes": 0,
+  "no_patch_or_packing": true,
+  "flash_ready": false
+}

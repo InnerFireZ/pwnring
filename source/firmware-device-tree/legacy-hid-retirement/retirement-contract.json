@@ -1,0 +1,238 @@
+{
+  "source": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "qualified_for_offline_packing_tests": true,
+  "requires_root_review": true,
+  "qualification_scope": "Retire only original mouse/digitizer/consumer HID service at cold firmware boot; keep custom keyboard HID",
+  "overwrite_ranges": [
+    {
+      "start": "0x845a00",
+      "end_exclusive": "0x845e2c",
+      "bytes": 1068,
+      "file_offset": "0x1fa50",
+      "sha256": "6be65d25a8adce00abaf39678d3b96f03030603e1c2ca211459db918f448fc5d",
+      "kind": "retired legacy HID ReportMaps/gap/attributes",
+      "packing_input_may_be_code": true
+    }
+  ],
+  "required_disable_patches": [
+    {
+      "address": "0x83a964",
+      "expected": "3eb51549",
+      "replacement": "ff207047",
+      "meaning": "MOVS R0,#255;BX LR, preserved invalid-service return"
+    }
+  ],
+  "unchanged_neighbor_guards": [
+    {
+      "address": "0x8459f4",
+      "expected": "5ba6830000000000b5a68300"
+    },
+    {
+      "address": "0x845e2c",
+      "expected": "a1a7830043a88300ada88300"
+    },
+    {
+      "address": "0x83a960",
+      "expected": "07b0f0bd"
+    },
+    {
+      "address": "0x83a968",
+      "expected": "0446086b496b0090"
+    },
+    {
+      "address": "0x83a9a8",
+      "expected": "98db20000a040000005a8400bc1e800802331023005e840086852000385b8400"
+    },
+    {
+      "address": "0x82d820",
+      "expected": "27480df09ff820714ce0"
+    }
+  ],
+  "raw_capacity_bytes": 1068,
+  "capacity_at_four_byte_alignment": 1068,
+  "all_other_stock_bytes_must_remain_unchanged": true,
+  "real_address_words": [
+    [
+      8628656,
+      8673792
+    ],
+    [
+      8628668,
+      8674816
+    ],
+    [
+      8628676,
+      8674104
+    ]
+  ],
+  "real_literal_consumers": [
+    [
+      8628222,
+      8628656
+    ],
+    [
+      8628230,
+      8628656
+    ],
+    [
+      8628582,
+      8628668
+    ],
+    [
+      8628592,
+      8628668
+    ],
+    [
+      8628600,
+      8628676
+    ]
+  ],
+  "callback_reference_closure": {
+    "0x83a7a0": {
+      "branches": [
+        [
+          8628340,
+          "b",
+          8628264
+        ],
+        [
+          8628394,
+          "b",
+          8628264
+        ]
+      ],
+      "words": [
+        [
+          8674860,
+          8628129
+        ]
+      ],
+      "adrs": []
+    },
+    "0x83a842": {
+      "branches": [
+        [
+          8628426,
+          "bhi",
+          8628394
+        ],
+        [
+          8628556,
+          "bhi",
+          8628394
+        ],
+        [
+          8628630,
+          "bhi",
+          8628394
+        ]
+      ],
+      "words": [
+        [
+          8674864,
+          8628291
+        ]
+      ],
+      "adrs": []
+    },
+    "0x83a8ac": {
+      "branches": [
+        [
+          8628648,
+          "blt",
+          8628444
+        ]
+      ],
+      "words": [
+        [
+          8674868,
+          8628397
+        ]
+      ],
+      "adrs": []
+    },
+    "0x83a964": {
+      "branches": [
+        [
+          8575010,
+          "bl",
+          8628580
+        ]
+      ],
+      "words": [],
+      "adrs": []
+    }
+  },
+  "false_adr_patterns_in_preserved_GATT_pointer_data_or_retired_maps": [
+    [
+      8673660,
+      8674084
+    ],
+    [
+      8673664,
+      8673856
+    ],
+    [
+      8673780,
+      8674148
+    ],
+    [
+      8673788,
+      8674516
+    ],
+    [
+      8673942,
+      8673960
+    ],
+    [
+      8673948,
+      8674088
+    ],
+    [
+      8674024,
+      8674032
+    ]
+  ],
+  "false_branch_patterns_in_preserved_lookup_data": [
+    [
+      8675156,
+      "b",
+      8674080
+    ],
+    [
+      8675158,
+      "b",
+      8674598
+    ],
+    [
+      8675528,
+      "b",
+      8673940
+    ],
+    [
+      8675530,
+      "b",
+      8674456
+    ]
+  ],
+  "preserved_callback_table": {
+    "start": "0x845e2c",
+    "end_exclusive": "0x845e38"
+  },
+  "legacy_id": "209beb=255",
+  "legacy_subscription_flags": "20db9a/20db9b stay cold-zero",
+  "custom_service_id": "dynamically returned4 instead of old appended5; never hardcode",
+  "cold_native_witness_sha256": "160c8f29989af83037b7371d98dca0d7d147f06bb9954f6b8f179a2d3da82dd8",
+  "cold_native_cases": 12,
+  "cold_sender_refusals": 60,
+  "original_corruption_rejections": 3,
+  "concrete_unresolved_ingress": [],
+  "static_limit": "No observed alternate registration/read-callback ingress; arbitrary computed interior references are not globally disproved.",
+  "live_hotpatch_qualified": false,
+  "custom_keyboard_full_boot_proven": false,
+  "hardware_tested": false,
+  "existing_820B_contract_unchanged": true,
+  "production_changes": false,
+  "flash_ready": false
+}

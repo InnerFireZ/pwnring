@@ -1,0 +1,87 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "analysis_elf_sha256": "a6b38199b95d6800f94335cf580e21a3b81970cb47dcf56fe62aef433211acea",
+  "ram_initialization": [
+    {
+      "kind": "copy",
+      "destination": 2128896,
+      "source": 8676784,
+      "bytes": 2224
+    },
+    {
+      "kind": "copy",
+      "destination": 2131120,
+      "source": 8679008,
+      "bytes": 676
+    },
+    {
+      "kind": "zero",
+      "destination": 2131796,
+      "bytes": 22548
+    },
+    {
+      "kind": "copy",
+      "destination": 2187264,
+      "source": 8679884,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2187264,
+      "source": 8679884,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2187264,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2154344,
+      "source": 8679684,
+      "bytes": 200
+    },
+    {
+      "kind": "copy",
+      "destination": 2154544,
+      "source": 8679884,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2154544,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2132527,
+      "source": 8676028,
+      "bytes": 8
+    },
+    {
+      "kind": "modeled_server_registration"
+    }
+  ],
+  "boot_once_address": "0x20df68",
+  "boot_once_bytes": 200,
+  "tests": "PASS: compiled stock RAM initialization, initialized copies, BSS, overlay loading/idempotence, invalid overlay, redzones and corrupt-base rejection",
+  "modeled_rom": [
+    "memcpy@0x3f848",
+    "zero@0x3f914",
+    "memcmp@0x3f7a8"
+  ],
+  "modeled_stack": [
+    "server_register@0x83c008 succeeds; radio not executed"
+  ],
+  "stock_uart_registration": {
+    "wrapper": "0x82dc78",
+    "callback_slot": "0x209c10",
+    "initialized_value": "0x82d065",
+    "neighbors_preserved": true
+  },
+  "full_boot_emulated": false,
+  "hardware_tested": false,
+  "firmware_images_created": false,
+  "flash_ready": false
+}

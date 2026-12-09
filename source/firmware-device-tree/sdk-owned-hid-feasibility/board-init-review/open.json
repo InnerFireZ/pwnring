@@ -1,0 +1,9 @@
+{
+  "result": {
+    "path": "/home/bako/ring/analysis/r11c-1304-stock/RT11C_1.00.17_analysis.elf",
+    "sha256": "3955ee80fa1b4c966bf6b53e60c5cd0e92aa605b0ef92e7f38bc5c97a8146144",
+    "kind": "executable",
+    "format": "elf",
+    "architecture": "arm"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+  "phone_source_sha256": "63445797f4b5ba437ec120ceaa1c0996fc02167cd203014eb56bebeec6b88002",
+  "checker_sha256": "8f74d65568d9ef8423b36362672bf8d71f7e344e02a140ad1d3caec1c841c924",
+  "tool": "Targeted JADX1.5.6 class export plus actual stock Thumb execution",
+  "cases": [
+    {
+      "named_type": 1,
+      "menu_page": 3,
+      "native_start_mask": 1,
+      "native_telemetry_getter": "0x83590c",
+      "request_ack_checked": true,
+      "passed": true
+    },
+    {
+      "named_type": 3,
+      "menu_page": 7,
+      "native_start_mask": 32,
+      "native_telemetry_getter": "0x834158",
+      "request_ack_checked": true,
+      "passed": true
+    }
+  ],
+  "native_cases": 8,
+  "heart_page_identity_qualified": true,
+  "heart_page": 3,
+  "control_page": 7,
+  "no_health_accuracy_claim": true,
+  "reclaimed_pulse_bytes": 0,
+  "substitutions": [
+    "local ordinary readiness/timer context and valid request frames",
+    "charging flag,timer stop/restart,marker setter,display cleanup",
+    "sensor request API records masks without hardware action",
+    "checksum and UART receiver"
+  ],
+  "not_proved": [
+    "dedicated reclaimable heart-only algorithm ranges",
+    "actual sensor operation",
+    "production menu integration"
+  ],
+  "firmware_modified": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

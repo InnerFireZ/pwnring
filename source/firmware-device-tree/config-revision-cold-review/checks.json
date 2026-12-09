@@ -1,0 +1,331 @@
+{
+  "cases": [
+    {
+      "case": "dirty-a5-expanded",
+      "expanded_bss": true,
+      "fill": "a5",
+      "prior_primask": 0,
+      "queue": "0x20e87c",
+      "private_ready": "0x50575231",
+      "configuration_initialized": true,
+      "configuration_state": "0100000000000000",
+      "second_core_init_refused": true,
+      "copy826470_preserves_private_tail": true,
+      "abi_stack_heap_guards": true,
+      "events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 25772
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        }
+      ],
+      "compiled_writes": [
+        [
+          "0x8800a0",
+          "0x20e03c",
+          4,
+          1347899953
+        ],
+        [
+          "0x8800fc",
+          "0x20eb64",
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "dirty-5a-expanded",
+      "expanded_bss": true,
+      "fill": "5a",
+      "prior_primask": 1,
+      "queue": "0x20e87c",
+      "private_ready": "0x50575231",
+      "configuration_initialized": true,
+      "configuration_state": "0100000000000000",
+      "second_core_init_refused": true,
+      "copy826470_preserves_private_tail": true,
+      "abi_stack_heap_guards": true,
+      "events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 25772
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        }
+      ],
+      "compiled_writes": [
+        [
+          "0x8800a0",
+          "0x20e03c",
+          4,
+          1347899953
+        ],
+        [
+          "0x8800fc",
+          "0x20eb64",
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "dirty-missing-bss",
+      "expanded_bss": false,
+      "fill": "a5",
+      "prior_primask": 0,
+      "queue": "0x20e87c",
+      "private_ready": "0xa5a5a5a5",
+      "configuration_initialized": false,
+      "configuration_state": "a5a5a5a5a5a5a5a5",
+      "second_core_init_refused": false,
+      "copy826470_preserves_private_tail": true,
+      "abi_stack_heap_guards": true,
+      "events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 22548
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        }
+      ],
+      "compiled_writes": []
+    },
+    {
+      "case": "zero-missing-bss",
+      "expanded_bss": false,
+      "fill": "00",
+      "prior_primask": 1,
+      "queue": "0x20e87c",
+      "private_ready": "0x50575231",
+      "configuration_initialized": false,
+      "configuration_state": "0000000000000000",
+      "second_core_init_refused": false,
+      "copy826470_preserves_private_tail": true,
+      "abi_stack_heap_guards": true,
+      "events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 22548
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        }
+      ],
+      "compiled_writes": [
+        [
+          "0x8800a0",
+          "0x20e03c",
+          4,
+          1347899953
+        ]
+      ]
+    },
+    {
+      "case": "wrong-queue",
+      "expanded_bss": true,
+      "fill": "a5",
+      "prior_primask": 0,
+      "queue": "0x20e880",
+      "private_ready": "0x50575231",
+      "configuration_initialized": false,
+      "configuration_state": "0000000000000000",
+      "second_core_init_refused": false,
+      "copy826470_preserves_private_tail": true,
+      "abi_stack_heap_guards": true,
+      "events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 25772
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        }
+      ],
+      "compiled_writes": [
+        [
+          "0x8800a0",
+          "0x20e03c",
+          4,
+          1347899953
+        ]
+      ]
+    }
+  ],
+  "case_count": 5,
+  "production_boot_object_undefined": [
+    "UNBOUND_pwn_cfg_revision_state",
+    "pwn_cfg_boot_init",
+    "pwn_private_initialize",
+    "runtime_event_queue_storage"
+  ],
+  "production_boot_has_writable_allocations": false,
+  "boot_function_bytes": 48,
+  "baseline_boot_bytes": 24,
+  "boot_function_delta": 24,
+  "getter_retained": true,
+  "configuration_fixture_address": "0x20eb64",
+  "configuration_state_bytes": 8,
+  "proposed_private_used_bytes": 2876,
+  "remaining_private_bytes": 148,
+  "source_inputs_unchanged": {
+    "/home/bako/ring/analysis/r11c-1304-stock/config-revision-cold-review/stock17_boot_cfg.c": "f99f21255aeb5d7794fc762cbed5ff7573b2ae56dd4cfcb1be9de590ac615b16",
+    "/home/bako/ring/analysis/r11c-1304-stock/config-revision-cold-review/fixture_storage.c": "f687cc28b9078213b72272a03c9c2ee1fd62f3327dcac2cd86a6f89eb06eb25f",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/private_store.c": "1b6f0bbe135814fc70678afba685c2e3a4fc1ca346ef301d5b5381979bc9678f",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/irq_m0.c": "f811c3b8a07a7c874f5e59e7fb9eb1bdd68324dcc065436133236a29df228e9c",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/build/config-revision-m0.o": "411e2576a319cfe58b6ab56101edefbc5bac0085dbaf4510efdff1aaf222c7b9",
+    "/home/bako/ring/analysis/r11c-1304-stock/ram-init-port/check_ram_init.py": "22051b1b4949812d03338f80abcfa68ac4f5d1f18e66fac392b91021c26c387f"
+  },
+  "source_checker_sha256": "f105858522de0d2263af82328dd9eb1473fa74842a5434332252ffd3ab91994f",
+  "canonical195_inputs_unchanged": true,
+  "execution_stock_allowlist": [
+    "826450..826490"
+  ],
+  "modeled_rom": [
+    "3f848copy",
+    "3f914zero"
+  ],
+  "privileged_fixture_only": true,
+  "actual_boot_loader_or_service_proved": false,
+  "no_combined_candidate_packing": true,
+  "flash_ready": false
+}

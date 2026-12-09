@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "check_relocations.py": "cd3aa7bc44873efafba3f5d0eeed0b3319e0dd019d20b3976be064b24735ac4a",
+    "checks.json": "5188ca7e3714196e9aa9cdcaabb623b5623d388ec51fc59077299d0be5b42f26",
+    "README.md": "15179a0b0bac7abe78ea1140bc7badc7e15866cb6c187a75acaadebfba0ed607"
+  },
+  "candidate_unchanged": true,
+  "new_link_attempts": 0,
+  "canonical_inputs_unchanged": 195,
+  "flash_ready": false
+}

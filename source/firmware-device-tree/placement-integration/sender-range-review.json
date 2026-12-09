@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-11-26T05:55:41.054745+00:00",
+  "contract_sha256": "87d716ab89ba31a74e21de6556c37fb8fd69030ee8ef148988959907bd971063",
+  "review": "Inspected exact source closure/caller flag continuations,100ABI executions,5negativecontrols,2poisonedcoldcases; independently verified all original/range/source/neighbor hashes",
+  "offline_packing_experiment_allowed": true,
+  "raw_additional_bytes": 260,
+  "conservative_aligned_bytes": 252,
+  "cold_id255_zero_subscription_prerequisite": true,
+  "preserve_generic_and_custom_sender": true,
+  "canonical_packing_modified": false,
+  "release_approved": false,
+  "flash_ready": false,
+  "limitations": [
+    "Cold-only prior original HID service retirement required",
+    "No global exclusion of arbitrary computed interior references",
+    "No actual complete firmware/activation/boot qualification"
+  ]
+}

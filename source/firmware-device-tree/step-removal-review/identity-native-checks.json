@@ -1,0 +1,70 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "185f68257d2928920f0fa6bd4bed5b2eec39d7c275437eb609a718ff39bac368",
+  "phone_framing_receipt_sha256": "33bd1577977f683cb86b2b9e9b376f3f1558607377a41cc6731c2c86d91077c0",
+  "cases": [
+    {
+      "value": "0x0",
+      "actual_menu_page": 2,
+      "queued_cause": "0x0f",
+      "renderer": "0x8387d8",
+      "actual_step_getter": "0x831a46",
+      "rendered_integer": 0,
+      "sp_saved_registers_redzones_preserved": true
+    },
+    {
+      "value": "0x1",
+      "actual_menu_page": 2,
+      "queued_cause": "0x0f",
+      "renderer": "0x8387d8",
+      "actual_step_getter": "0x831a46",
+      "rendered_integer": 1,
+      "sp_saved_registers_redzones_preserved": true
+    },
+    {
+      "value": "0x1234",
+      "actual_menu_page": 2,
+      "queued_cause": "0x0f",
+      "renderer": "0x8387d8",
+      "actual_step_getter": "0x831a46",
+      "rendered_integer": 4660,
+      "sp_saved_registers_redzones_preserved": true
+    },
+    {
+      "value": "0x123456",
+      "actual_menu_page": 2,
+      "queued_cause": "0x0f",
+      "renderer": "0x8387d8",
+      "actual_step_getter": "0x831a46",
+      "rendered_integer": 13398,
+      "sp_saved_registers_redzones_preserved": true
+    },
+    {
+      "value": "0xffffffff",
+      "actual_menu_page": 2,
+      "queued_cause": "0x0f",
+      "renderer": "0x8387d8",
+      "actual_step_getter": "0x831a46",
+      "rendered_integer": 65535,
+      "sp_saved_registers_redzones_preserved": true
+    }
+  ],
+  "negative_control_cause": "0x0e",
+  "native_executions": 16,
+  "step_page_identity_qualified": true,
+  "step_page": 2,
+  "step_counter_word": "0x20bb14",
+  "menu_page2_calls_same_getter_as_today_step_reply": true,
+  "old_cause0f_ignored_statement_corrected": true,
+  "substitutions": [
+    "all RAM/input synthetic",
+    "ROM byte copy/zero semantics; no ROM bytes loaded or executed",
+    "charging/mode return0,uptime123456",
+    "event publication records request only",
+    "LCD format/send boundaries record integer/frame without hardware"
+  ],
+  "qualified_reclaim_bytes": 0,
+  "hardware_tested": false,
+  "firmware_modified": false,
+  "flash_ready": false
+}

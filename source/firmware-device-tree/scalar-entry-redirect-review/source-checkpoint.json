@@ -1,0 +1,13 @@
+{
+  "files": {
+    "redirect.S": "1dbdf7f6106c195cae04a2f19f91601f5cbe879d47343182572f6f7ebdc92c02",
+    "check_redirect.py": "a5a8f0f01dc486c9b9735e366a5de61dc343bd7ec79c76a7059103f7ea6fda35",
+    "redirect-checks.json": "4139fa6e98a5a705d5785f1cc928ba7c1f3982f491a68e208b8b2e08e33bef29",
+    "RE-STATE.md": "2532378b44c3d5214fddac190c9ef62dab3a919d179f95b5debe0043c1c815a7"
+  },
+  "mutation_provider_bound": false,
+  "slot_occupied": true,
+  "name_helper_relocated": false,
+  "allocation_performed": false,
+  "flash_ready": false
+}

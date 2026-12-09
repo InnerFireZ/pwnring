@@ -1,0 +1,218 @@
+{
+  "object_sha256": "8d7c3ea8fa6226bea1ad1262493e3f7292c5f82619708637a5ab532903927920",
+  "elf_sha256": "5c7dc7ff819098e4233781e1402c2c7791ae49cf15d3e398efd9228736145bc5",
+  "offline_elf_path": "/tmp/pwnring-packed-8d7c-tou8w0p1/offline-runtime.elf",
+  "input_flash_sections_retained": 170,
+  "input_flash_bytes_retained": 13361,
+  "global_function_exports_retained": 130,
+  "production_roots_retained": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_release",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "runtime_notify",
+    "pwn_uart_notify_observe"
+  ],
+  "staging_exports_retained": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "actual_link_map_sections": {
+    ".reclaim_a": {
+      "start": 8619594,
+      "bytes": 114,
+      "end_exclusive": 8619708
+    },
+    ".reclaim_b": {
+      "start": 8619712,
+      "bytes": 148,
+      "end_exclusive": 8619860
+    },
+    ".reclaim_c": {
+      "start": 8672340,
+      "bytes": 556,
+      "end_exclusive": 8672896
+    },
+    ".reclaim_d": {
+      "start": 8673792,
+      "bytes": 1066,
+      "end_exclusive": 8674858
+    },
+    ".text": {
+      "start": 8679884,
+      "bytes": 11210,
+      "end_exclusive": 8691094
+    },
+    ".rodata.cst16": {
+      "start": 8691096,
+      "bytes": 16,
+      "end_exclusive": 8691112
+    },
+    ".rodata.str1.1": {
+      "start": 8691112,
+      "bytes": 11,
+      "end_exclusive": 8691123
+    },
+    ".rodata": {
+      "start": 8691124,
+      "bytes": 240,
+      "end_exclusive": 8691364
+    },
+    ".bss.pwn_event_queue": {
+      "start": 2156668,
+      "bytes": 600,
+      "end_exclusive": 2157268
+    }
+  },
+  "reclaim_bytes_actually_selected": 1884,
+  "append_span_bytes": 11480,
+  "append_span_rounded4": 11480,
+  "append_headroom_bytes": 348,
+  "strict_final_link_passed": true,
+  "undefined_symbols": [],
+  "undefined_substitutions": false,
+  "extra_gc_or_icf": false,
+  "elf_validation": {
+    "elf_sha256": "5c7dc7ff819098e4233781e1402c2c7791ae49cf15d3e398efd9228736145bc5",
+    "flash_start": "0x8471cc",
+    "flash_end_exclusive": "0x84a000",
+    "allocated_ranges": [
+      {
+        "name": ".bss.pwn_event_queue",
+        "start": "0x20e87c",
+        "end_exclusive": "0x20ead4"
+      },
+      {
+        "name": ".reclaim_a",
+        "start": "0x83864a",
+        "end_exclusive": "0x8386bc"
+      },
+      {
+        "name": ".reclaim_b",
+        "start": "0x8386c0",
+        "end_exclusive": "0x838754"
+      },
+      {
+        "name": ".reclaim_c",
+        "start": "0x845454",
+        "end_exclusive": "0x845680"
+      },
+      {
+        "name": ".reclaim_d",
+        "start": "0x845a00",
+        "end_exclusive": "0x845e2a"
+      },
+      {
+        "name": ".text",
+        "start": "0x8471cc",
+        "end_exclusive": "0x849d96"
+      },
+      {
+        "name": ".rodata.cst16",
+        "start": "0x849d98",
+        "end_exclusive": "0x849da8"
+      },
+      {
+        "name": ".rodata.str1.1",
+        "start": "0x849da8",
+        "end_exclusive": "0x849db3"
+      },
+      {
+        "name": ".rodata",
+        "start": "0x849db4",
+        "end_exclusive": "0x849ea4"
+      }
+    ],
+    "instructions_checked": 5884,
+    "undefined_symbols": 0,
+    "queue_address": "0x20e87c",
+    "reclaim_original_pins_verified": true,
+    "input_layout_valid": true,
+    "boot_loader_proven": false,
+    "hardware_proven": false,
+    "flash_ready": false
+  },
+  "pure_assembly": {
+    "sha256": "c41085e4660b870afb9e15cae2c8f104fdd350b80e3e663285f19cb36ce5cd19",
+    "bytes": 147188,
+    "elf_sha256": "5c7dc7ff819098e4233781e1402c2c7791ae49cf15d3e398efd9228736145bc5",
+    "base_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+    "hardware": "RT11C_V1.0",
+    "target_version": "RT11C_1.04.01_251215",
+    "native_patch_sites": 19,
+    "stock_diff_verified": true,
+    "appended_sections": [
+      {
+        "name": ".text",
+        "address": "0x8471cc",
+        "bytes": 11210
+      },
+      {
+        "name": ".rodata.cst16",
+        "address": "0x849d98",
+        "bytes": 16
+      },
+      {
+        "name": ".rodata.str1.1",
+        "address": "0x849da8",
+        "bytes": 11
+      },
+      {
+        "name": ".rodata",
+        "address": "0x849db4",
+        "bytes": 240
+      }
+    ],
+    "reclaimed_sections": [
+      {
+        "name": ".reclaim_a",
+        "address": "0x83864a",
+        "bytes": 114
+      },
+      {
+        "name": ".reclaim_b",
+        "address": "0x8386c0",
+        "bytes": 148
+      },
+      {
+        "name": ".reclaim_c",
+        "address": "0x845454",
+        "bytes": 556
+      },
+      {
+        "name": ".reclaim_d",
+        "address": "0x845a00",
+        "bytes": 1066
+      }
+    ],
+    "trajectory_entries_disabled": true,
+    "legacy_hid_service_retired": true,
+    "complete_activation_manifest": false,
+    "install_approved": false,
+    "artifact_written": false,
+    "flash_ready": false
+  },
+  "firmware_package_written": false,
+  "notification_publisher_installed": false,
+  "pairable_completion_installed": false,
+  "install_approved": false,
+  "flash_ready": false
+}

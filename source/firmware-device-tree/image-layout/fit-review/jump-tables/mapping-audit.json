@@ -1,0 +1,851 @@
+{
+  "modes": {
+    "baseline": {
+      "executable_code_bytes": 11400,
+      "executable_mapped_data_bytes": 452,
+      "data_ranges": [
+        {
+          "section": ".text.orbit_runtime_state",
+          "offset": 32,
+          "bytes": 4,
+          "hex": "314e5750"
+        },
+        {
+          "section": ".text.qring_hid_register",
+          "offset": 144,
+          "bytes": 8,
+          "hex": "3c080000314e5750"
+        },
+        {
+          "section": ".text.qring_runtime_dispatch",
+          "offset": 980,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.qring_runtime_dispatch",
+          "offset": 2248,
+          "bytes": 8,
+          "hex": "0000000000000000"
+        },
+        {
+          "section": ".text.pwn_uart_write",
+          "offset": 92,
+          "bytes": 4,
+          "hex": "0d040000"
+        },
+        {
+          "section": ".text.status_ack",
+          "offset": 204,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.orbit_keyboard_register",
+          "offset": 144,
+          "bytes": 20,
+          "hex": "0000000000000000000000000000000000000000"
+        },
+        {
+          "section": ".text.read_value",
+          "offset": 64,
+          "bytes": 12,
+          "hex": "000000000a04000000000000"
+        },
+        {
+          "section": ".text.write_value",
+          "offset": 108,
+          "bytes": 4,
+          "hex": "04040000"
+        },
+        {
+          "section": ".text.orbit_device_execution_indicator",
+          "offset": 96,
+          "bytes": 4,
+          "hex": "4f4f0000"
+        },
+        {
+          "section": ".text.submit",
+          "offset": 128,
+          "bytes": 4,
+          "hex": "88130000"
+        },
+        {
+          "section": ".text.pair_complete",
+          "offset": 120,
+          "bytes": 4,
+          "hex": "60ea0000"
+        },
+        {
+          "section": ".text.configure_pairable",
+          "offset": 172,
+          "bytes": 4,
+          "hex": "02020000"
+        },
+        {
+          "section": ".text.sec_pairing_ports",
+          "offset": 4,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_current_epoch",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_enqueue_event",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_mark_queue_fault",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_take_queue_fault",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.qring_runtime_lifecycle_produce",
+          "offset": 108,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.qring_runtime_dispatch_queued",
+          "offset": 76,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.__aeabi_uidivmod",
+          "offset": 28,
+          "bytes": 4,
+          "hex": "7fd58300"
+        },
+        {
+          "section": ".text.__aeabi_uidiv",
+          "offset": 20,
+          "bytes": 4,
+          "hex": "7fd58300"
+        },
+        {
+          "section": ".text.orbit_hid_valid",
+          "offset": 336,
+          "bytes": 16,
+          "hex": "ffff0000d3e4820060ea000010270000"
+        },
+        {
+          "section": ".text.orbit_hid_name",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.orbit_hid_poll",
+          "offset": 156,
+          "bytes": 4,
+          "hex": "e8fd0000"
+        },
+        {
+          "section": ".text.orbit_hid_led",
+          "offset": 132,
+          "bytes": 4,
+          "hex": "b80b0000"
+        },
+        {
+          "section": ".text.runtime_display",
+          "offset": 20,
+          "bytes": 4,
+          "hex": "73af8300"
+        },
+        {
+          "section": ".text.runtime_stock_single",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "a9b18300"
+        },
+        {
+          "section": ".text.runtime_stock_hold",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "cb8a8300"
+        },
+        {
+          "section": ".text.runtime_stock_gap",
+          "offset": 60,
+          "bytes": 4,
+          "hex": "d9ce8200"
+        },
+        {
+          "section": ".text.pwn_private_initialize",
+          "offset": 68,
+          "bytes": 12,
+          "hex": "4c0800000000000031525750"
+        },
+        {
+          "section": ".text.runtime_anchor_port",
+          "offset": 36,
+          "bytes": 4,
+          "hex": "31525750"
+        },
+        {
+          "section": ".text.runtime_malloc",
+          "offset": 80,
+          "bytes": 8,
+          "hex": "3c08000031525750"
+        },
+        {
+          "section": ".text.runtime_free",
+          "offset": 64,
+          "bytes": 4,
+          "hex": "31525750"
+        },
+        {
+          "section": ".text.sec_hal_get_level",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.query_level",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "4dc78300"
+        },
+        {
+          "section": ".text.raw_context",
+          "offset": 116,
+          "bytes": 20,
+          "hex": "000000004bc48300cd17a359658f20cac0ffff3f"
+        },
+        {
+          "section": ".text.sec_hal_resolved_identity",
+          "offset": 176,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.query_resolve",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "67c88300"
+        },
+        {
+          "section": ".text.sec_hal_gap_set",
+          "offset": 100,
+          "bytes": 12,
+          "hex": "020200000502000037be8300"
+        },
+        {
+          "section": ".text.sec_hal_bond_set",
+          "offset": 68,
+          "bytes": 8,
+          "hex": "120200001dc68300"
+        },
+        {
+          "section": ".text.sec_hal_pair_reply",
+          "offset": 88,
+          "bytes": 4,
+          "hex": "77c68300"
+        },
+        {
+          "section": ".text.sec_port_authenticate",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "4dc68300"
+        },
+        {
+          "section": ".text.pwnring_stage_level",
+          "offset": 108,
+          "bytes": 12,
+          "hex": "00000000cd17a359658f20ca"
+        },
+        {
+          "section": ".text.pwnring_stage_resolve",
+          "offset": 196,
+          "bytes": 12,
+          "hex": "00000000cd17a359658f20ca"
+        },
+        {
+          "section": ".text.runtime_stock_uart",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "07dc8200"
+        },
+        {
+          "section": ".text.runtime_stock_ota",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "efda8200"
+        },
+        {
+          "section": ".text.runtime_brightness_on",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "c3db2000"
+        },
+        {
+          "section": ".text.runtime_brightness_off",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "c4db2000"
+        },
+        {
+          "section": ".text.runtime_connection",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "de9b2000"
+        },
+        {
+          "section": ".text.runtime_link",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "dd9b2000"
+        },
+        {
+          "section": ".text.runtime_disconnect",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "a7c48300"
+        },
+        {
+          "section": ".text.runtime_server_send",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "d3c08300"
+        },
+        {
+          "section": ".text.runtime_server_register",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "09c08300"
+        },
+        {
+          "section": ".text.runtime_private_store_port",
+          "offset": 36,
+          "bytes": 24,
+          "hex": "306782007ce8200000000000ac64000030e0200031525750"
+        },
+        {
+          "section": ".text.pwn_stock17_ram_initialize",
+          "offset": 16,
+          "bytes": 8,
+          "hex": "5164820030e02000"
+        },
+        {
+          "section": ".text.runtime_timer_start",
+          "offset": 76,
+          "bytes": 8,
+          "hex": "d49c820035360100"
+        },
+        {
+          "section": ".text.runtime_ticks",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "63310100"
+        },
+        {
+          "section": ".text.runtime_queue_wakeup_request",
+          "offset": 40,
+          "bytes": 12,
+          "hex": "4557414b504e574199688200"
+        },
+        {
+          "section": ".text.pwn_stock17_app_io",
+          "offset": 56,
+          "bytes": 16,
+          "hex": "504e57414557414b0000faffd7cf8200"
+        },
+        {
+          "section": ".text.pwn_stock17_name_get",
+          "offset": 44,
+          "bytes": 8,
+          "hex": "53be8300dcea2000"
+        },
+        {
+          "section": ".text.pwn_stock17_adv_set",
+          "offset": 76,
+          "bytes": 12,
+          "hex": "dcea200015c3830061020000"
+        },
+        {
+          "section": ".text.pwn_stock17_name_set",
+          "offset": 92,
+          "bytes": 12,
+          "hex": "dcea20002202000023bf8300"
+        },
+        {
+          "section": ".text.copy_name",
+          "offset": 28,
+          "bytes": 4,
+          "hex": "dfea2000"
+        },
+        {
+          "section": ".text.runtime_name_apply",
+          "offset": 116,
+          "bytes": 16,
+          "hex": "07eb20000106000022020000dfea2000"
+        },
+        {
+          "section": ".text.runtime_name_restore",
+          "offset": 52,
+          "bytes": 8,
+          "hex": "dcea200001d48200"
+        },
+        {
+          "section": ".text.pwn_stock17_services_initialize",
+          "offset": 20,
+          "bytes": 4,
+          "hex": "f5d78200"
+        }
+      ],
+      "queue_address": "0x20e87c",
+      "queue_bytes": 600
+    },
+    "allow-jump-tables": {
+      "executable_code_bytes": 11398,
+      "executable_mapped_data_bytes": 462,
+      "data_ranges": [
+        {
+          "section": ".text.orbit_runtime_state",
+          "offset": 32,
+          "bytes": 4,
+          "hex": "314e5750"
+        },
+        {
+          "section": ".text.qring_hid_register",
+          "offset": 144,
+          "bytes": 8,
+          "hex": "3c080000314e5750"
+        },
+        {
+          "section": ".text.qring_runtime_dispatch",
+          "offset": 980,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.qring_runtime_dispatch",
+          "offset": 2248,
+          "bytes": 8,
+          "hex": "0000000000000000"
+        },
+        {
+          "section": ".text.pwn_uart_write",
+          "offset": 92,
+          "bytes": 4,
+          "hex": "0d040000"
+        },
+        {
+          "section": ".text.status_ack",
+          "offset": 204,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.orbit_keyboard_register",
+          "offset": 144,
+          "bytes": 20,
+          "hex": "0000000000000000000000000000000000000000"
+        },
+        {
+          "section": ".text.read_value",
+          "offset": 64,
+          "bytes": 12,
+          "hex": "000000000a04000000000000"
+        },
+        {
+          "section": ".text.write_value",
+          "offset": 108,
+          "bytes": 4,
+          "hex": "04040000"
+        },
+        {
+          "section": ".text.orbit_device_execution_indicator",
+          "offset": 96,
+          "bytes": 4,
+          "hex": "4f4f0000"
+        },
+        {
+          "section": ".text.submit",
+          "offset": 128,
+          "bytes": 4,
+          "hex": "88130000"
+        },
+        {
+          "section": ".text.pair_complete",
+          "offset": 120,
+          "bytes": 4,
+          "hex": "60ea0000"
+        },
+        {
+          "section": ".text.configure_pairable",
+          "offset": 172,
+          "bytes": 4,
+          "hex": "02020000"
+        },
+        {
+          "section": ".text.sec_pairing_ports",
+          "offset": 4,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_current_epoch",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_enqueue_event",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_mark_queue_fault",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.runtime_take_queue_fault",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.qring_runtime_lifecycle_produce",
+          "offset": 108,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.qring_runtime_dispatch_queued",
+          "offset": 76,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.__aeabi_uidivmod",
+          "offset": 28,
+          "bytes": 4,
+          "hex": "7fd58300"
+        },
+        {
+          "section": ".text.__aeabi_uidiv",
+          "offset": 20,
+          "bytes": 4,
+          "hex": "7fd58300"
+        },
+        {
+          "section": ".text.orbit_hid_valid",
+          "offset": 336,
+          "bytes": 16,
+          "hex": "ffff0000d3e4820060ea000010270000"
+        },
+        {
+          "section": ".text.orbit_hid_name",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.orbit_hid_poll",
+          "offset": 156,
+          "bytes": 4,
+          "hex": "e8fd0000"
+        },
+        {
+          "section": ".text.orbit_hid_led",
+          "offset": 20,
+          "bytes": 6,
+          "hex": "18280c020200"
+        },
+        {
+          "section": ".text.orbit_hid_led",
+          "offset": 136,
+          "bytes": 4,
+          "hex": "b80b0000"
+        },
+        {
+          "section": ".text.runtime_display",
+          "offset": 20,
+          "bytes": 4,
+          "hex": "73af8300"
+        },
+        {
+          "section": ".text.runtime_stock_single",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "a9b18300"
+        },
+        {
+          "section": ".text.runtime_stock_hold",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "cb8a8300"
+        },
+        {
+          "section": ".text.runtime_stock_gap",
+          "offset": 60,
+          "bytes": 4,
+          "hex": "d9ce8200"
+        },
+        {
+          "section": ".text.pwn_private_initialize",
+          "offset": 68,
+          "bytes": 12,
+          "hex": "4c0800000000000031525750"
+        },
+        {
+          "section": ".text.runtime_anchor_port",
+          "offset": 36,
+          "bytes": 4,
+          "hex": "31525750"
+        },
+        {
+          "section": ".text.runtime_malloc",
+          "offset": 80,
+          "bytes": 8,
+          "hex": "3c08000031525750"
+        },
+        {
+          "section": ".text.runtime_free",
+          "offset": 64,
+          "bytes": 4,
+          "hex": "31525750"
+        },
+        {
+          "section": ".text.sec_hal_get_level",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.query_level",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "4dc78300"
+        },
+        {
+          "section": ".text.raw_context",
+          "offset": 116,
+          "bytes": 20,
+          "hex": "000000004bc48300cd17a359658f20cac0ffff3f"
+        },
+        {
+          "section": ".text.sec_hal_resolved_identity",
+          "offset": 176,
+          "bytes": 4,
+          "hex": "00000000"
+        },
+        {
+          "section": ".text.query_resolve",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "67c88300"
+        },
+        {
+          "section": ".text.sec_hal_gap_set",
+          "offset": 100,
+          "bytes": 12,
+          "hex": "020200000502000037be8300"
+        },
+        {
+          "section": ".text.sec_hal_bond_set",
+          "offset": 68,
+          "bytes": 8,
+          "hex": "120200001dc68300"
+        },
+        {
+          "section": ".text.sec_hal_pair_reply",
+          "offset": 40,
+          "bytes": 4,
+          "hex": "010c0407"
+        },
+        {
+          "section": ".text.sec_hal_pair_reply",
+          "offset": 92,
+          "bytes": 4,
+          "hex": "77c68300"
+        },
+        {
+          "section": ".text.sec_port_authenticate",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "4dc68300"
+        },
+        {
+          "section": ".text.pwnring_stage_level",
+          "offset": 108,
+          "bytes": 12,
+          "hex": "00000000cd17a359658f20ca"
+        },
+        {
+          "section": ".text.pwnring_stage_resolve",
+          "offset": 196,
+          "bytes": 12,
+          "hex": "00000000cd17a359658f20ca"
+        },
+        {
+          "section": ".text.runtime_stock_uart",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "07dc8200"
+        },
+        {
+          "section": ".text.runtime_stock_ota",
+          "offset": 24,
+          "bytes": 4,
+          "hex": "efda8200"
+        },
+        {
+          "section": ".text.runtime_brightness_on",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "c3db2000"
+        },
+        {
+          "section": ".text.runtime_brightness_off",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "c4db2000"
+        },
+        {
+          "section": ".text.runtime_connection",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "de9b2000"
+        },
+        {
+          "section": ".text.runtime_link",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "dd9b2000"
+        },
+        {
+          "section": ".text.runtime_disconnect",
+          "offset": 12,
+          "bytes": 4,
+          "hex": "a7c48300"
+        },
+        {
+          "section": ".text.runtime_server_send",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "d3c08300"
+        },
+        {
+          "section": ".text.runtime_server_register",
+          "offset": 16,
+          "bytes": 4,
+          "hex": "09c08300"
+        },
+        {
+          "section": ".text.runtime_private_store_port",
+          "offset": 36,
+          "bytes": 24,
+          "hex": "306782007ce8200000000000ac64000030e0200031525750"
+        },
+        {
+          "section": ".text.pwn_stock17_ram_initialize",
+          "offset": 16,
+          "bytes": 8,
+          "hex": "5164820030e02000"
+        },
+        {
+          "section": ".text.runtime_timer_start",
+          "offset": 76,
+          "bytes": 8,
+          "hex": "d49c820035360100"
+        },
+        {
+          "section": ".text.runtime_ticks",
+          "offset": 8,
+          "bytes": 4,
+          "hex": "63310100"
+        },
+        {
+          "section": ".text.runtime_queue_wakeup_request",
+          "offset": 40,
+          "bytes": 12,
+          "hex": "4557414b504e574199688200"
+        },
+        {
+          "section": ".text.pwn_stock17_app_io",
+          "offset": 56,
+          "bytes": 16,
+          "hex": "504e57414557414b0000faffd7cf8200"
+        },
+        {
+          "section": ".text.pwn_stock17_name_get",
+          "offset": 44,
+          "bytes": 8,
+          "hex": "53be8300dcea2000"
+        },
+        {
+          "section": ".text.pwn_stock17_adv_set",
+          "offset": 76,
+          "bytes": 12,
+          "hex": "dcea200015c3830061020000"
+        },
+        {
+          "section": ".text.pwn_stock17_name_set",
+          "offset": 92,
+          "bytes": 12,
+          "hex": "dcea20002202000023bf8300"
+        },
+        {
+          "section": ".text.copy_name",
+          "offset": 28,
+          "bytes": 4,
+          "hex": "dfea2000"
+        },
+        {
+          "section": ".text.runtime_name_apply",
+          "offset": 116,
+          "bytes": 16,
+          "hex": "07eb20000106000022020000dfea2000"
+        },
+        {
+          "section": ".text.runtime_name_restore",
+          "offset": 52,
+          "bytes": 8,
+          "hex": "dcea200001d48200"
+        },
+        {
+          "section": ".text.pwn_stock17_services_initialize",
+          "offset": 20,
+          "bytes": 4,
+          "hex": "f5d78200"
+        }
+      ],
+      "queue_address": "0x20e87c",
+      "queue_bytes": 600
+    }
+  },
+  "changed_function_sizes": {
+    "orbit_hid_led": {
+      "baseline_bytes": 136,
+      "variant_bytes": 140
+    },
+    "sec_hal_pair_reply": {
+      "baseline_bytes": 92,
+      "variant_bytes": 96
+    }
+  },
+  "defined_function_set_unchanged": true,
+  "extra_flash_bytes": 8,
+  "extra_helpers": [],
+  "audit_note": "Every $t span passed ARMv6S-M/Thumb-1 opcode audit in check_jump_tables.py; every $d span is excluded from instruction decoding and recorded here.",
+  "flash_ready": false
+}

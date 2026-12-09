@@ -1,0 +1,26 @@
+{
+  "object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "elf_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+  "package_sha256": "f96608b343e59f60f09f9bcfecbd687fdb29fbff1ac6c279af5a558107bc42dc",
+  "package_bytes": 147244,
+  "reclaimed_capacity_bytes": 1888,
+  "reclaimed_bytes_used": 1884,
+  "append_headroom_bytes": 292,
+  "patch_sites": 23,
+  "actual_candidate_checks": {
+    "artifact_serialization_consistent": true,
+    "elf_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+    "package_sha256": "f96608b343e59f60f09f9bcfecbd687fdb29fbff1ac6c279af5a558107bc42dc",
+    "package_parser": {
+      "identity_bounds_crc_checked": true,
+      "android_hash_allowlisted": false,
+      "parser_source_sha256": "2eedf022a7b4f5bc3fc77e884ebd912c2ed1fd6d1ce90858887e642c8cdba80e"
+    },
+    "complete_activation_manifest": false,
+    "installation_approval_granted": false,
+    "flash_ready": false
+  },
+  "package_written": false,
+  "install_approved": false,
+  "flash_ready": false
+}

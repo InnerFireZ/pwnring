@@ -1,0 +1,43 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "ad286dcb18c901f4ec0b82621a72e766c4bd0654e080f691403861bfa16ed6e9",
+  "native_installer": "0x847104",
+  "source_vector": "0x8464c8",
+  "runtime_vector": "0x200000",
+  "vector_index": 16,
+  "gpio_context": "System IRQ",
+  "gpio_route": [
+    "0x830868",
+    "table+0x10 at0x845e90",
+    "0x83b5ec",
+    "0x83b5ce",
+    "0x83b53c"
+  ],
+  "cases": [
+    {
+      "initial_vector_word": "0x47e7",
+      "all_58_vector_slots_checked": true,
+      "system_vector": "0x830869",
+      "passed": true
+    },
+    {
+      "initial_vector_word": "0x12345679",
+      "all_58_vector_slots_checked": true,
+      "system_vector": "0x830869",
+      "passed": true
+    }
+  ],
+  "substitutions": [
+    "RAM vectors and VTOR initialized locally",
+    "memcpy and logging only"
+  ],
+  "not_proved": [
+    "actual hardware interrupt delivery",
+    "timer callback context",
+    "clock API legality before scheduler start",
+    "complete input adapter"
+  ],
+  "hardware_tested": false,
+  "firmware_modified": false,
+  "flash_ready": false
+}

@@ -1,0 +1,21 @@
+{
+  "candidate_sha256": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+  "worker_map_receipt_sha256": "987e457f98cb199435e0c85481e539f6ff94d8cce8fd44a1fcb97d35b79f552b",
+  "map_sha256": "4f80a95e1b0e4d3eff928fbe2bd0ee61455e5676e6d5e499a3a33d14507a4ae4",
+  "root_independent_allocations_checked": 26,
+  "guarded_nonoverlapping_original_patches": 33,
+  "functions": 190,
+  "real_queue_bytes": 600,
+  "real_revision_bytes": 8,
+  "private_remaining": 148,
+  "append_remaining_before_missing_code": 24,
+  "no_new_link": true,
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "canonical195_pins_match": true,
+  "executable_created": false,
+  "full_fit_proved": false,
+  "flash_ready": false
+}

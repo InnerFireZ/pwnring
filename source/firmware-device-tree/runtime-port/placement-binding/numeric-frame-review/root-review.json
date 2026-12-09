@@ -1,0 +1,15 @@
+{
+  "root_reviewed": true,
+  "focused_native_and_host_checks": 14425,
+  "canonical195_inputs_match": true,
+  "source_change_only_show_template": true,
+  "candidate_sha256": "50acb1ae35a2ae0033e91b36f4381592a5c6fa15664bd2fd4604606b0541ad34",
+  "staged_flash_bytes": 14787,
+  "allowed_use": "isolated offline packing",
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "production_selected": false,
+  "flash_ready": false
+}

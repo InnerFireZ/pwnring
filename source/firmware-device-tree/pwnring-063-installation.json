@@ -1,0 +1,17 @@
+{
+  "installed_at_utc": "2026-11-25T13:05:57.272232+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.6.3",
+  "version_code": 20,
+  "apk_sha256": "7826387721e641ac90ef2cef9535e0cbb3c04379b69cb025151d730bfb4e30e4",
+  "preferences_unchanged": true,
+  "auto_connect": false,
+  "bundled_reference_assets_verified": {
+    "assets/firmware/reference/REFERENCE_ONLY_RT11CR_1.00.09_260424.bin": "3f27c47d5ab829ad768e4f4dcfb2aa5153f36dcbb1e3defd721520920ce5a3fb",
+    "assets/firmware/reference/REFERENCE_ONLY_RT11C_1.00.17_251215.bin": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2"
+  },
+  "old_target_offline_only": true,
+  "reviewed_firmware_releases": 0,
+  "firmware_written": false,
+  "launched": true
+}

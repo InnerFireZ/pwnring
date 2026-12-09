@@ -1,0 +1,35 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+  "cases": [
+    {
+      "command": "0x7",
+      "target": "0x82acd8",
+      "actual_dispatch_and_switch": true,
+      "target_body_executed": false
+    },
+    {
+      "command": "0x43",
+      "target": "0x82aeb6",
+      "actual_dispatch_and_switch": true,
+      "target_body_executed": false
+    },
+    {
+      "command": "0x48",
+      "target": "0x82af8c",
+      "actual_dispatch_and_switch": true,
+      "target_body_executed": false
+    }
+  ],
+  "checker_sha256": "c67b720f653ba11f6b53a0971912b1961a36cef01f2b10c95655279f69753242",
+  "phone_evidence_sha256": "6f236cd87b48ff2f06db1cff67141a037389a34874fbfc365a135131933b3281",
+  "substitutions": [
+    "ordinary pre-dispatch helper82e24a returns0; called bodies stopped before execution; RAM/input synthetic"
+  ],
+  "step_menu_page_qualified": false,
+  "step_getter_831a46_identity_qualified": false,
+  "qualified_reclaim_bytes": 0,
+  "firmware_modified": false,
+  "device_calls": false,
+  "flash_ready": false
+}

@@ -1,0 +1,115 @@
+{
+  "snapshot_sha256": "3ee3eac0227f2b80092a03fe22efd8b15b0e7ca7746504fe2ecdd2a3b6d515b3",
+  "snapshot_flash_input_bytes": 12025,
+  "roots_preserved": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io"
+  ],
+  "unresolved_layout_only_unique_placeholders": [
+    "runtime_name_apply",
+    "runtime_name_restore",
+    "runtime_notify",
+    "runtime_ticks",
+    "sec_port_apply_pairable"
+  ],
+  "exact_duplicate_allocated_section_groups_with_identical_relocations": [],
+  "runs": {
+    "baseline": {
+      "flash_span_bytes": 12040,
+      "retained_input_bytes": 12025,
+      "link_padding_bytes": 15,
+      "input_flash_sections": 145,
+      "bss_bytes": 600,
+      "symbol_count": 134,
+      "all_input_bytes_unchanged_except_link_relocations": true,
+      "getter_cases_passed": 6,
+      "options": [],
+      "link_log": "",
+      "saving_vs_baseline_bytes": 0,
+      "saving_after_4_byte_rounding": 0
+    },
+    "aligned": {
+      "flash_span_bytes": 12027,
+      "retained_input_bytes": 12025,
+      "link_padding_bytes": 2,
+      "input_flash_sections": 145,
+      "bss_bytes": 600,
+      "symbol_count": 134,
+      "all_input_bytes_unchanged_except_link_relocations": true,
+      "getter_cases_passed": 6,
+      "options": [
+        "--sort-section=alignment"
+      ],
+      "link_log": "",
+      "saving_vs_baseline_bytes": 13,
+      "saving_after_4_byte_rounding": 12
+    },
+    "safe-icf": {
+      "flash_span_bytes": 12040,
+      "retained_input_bytes": 12025,
+      "link_padding_bytes": 15,
+      "input_flash_sections": 145,
+      "bss_bytes": 600,
+      "symbol_count": 134,
+      "all_input_bytes_unchanged_except_link_relocations": true,
+      "getter_cases_passed": 6,
+      "options": [
+        "--icf=safe",
+        "--print-icf-sections"
+      ],
+      "link_log": "ld.lld: warning: /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/production-snapshot.o: --icf=safe conservatively ignores SHT_LLVM_ADDRSIG [index 50] with sh_link=0 (likely created using objcopy or ld -r)\n",
+      "saving_vs_baseline_bytes": 0,
+      "saving_after_4_byte_rounding": 0
+    },
+    "aligned-safe-icf": {
+      "flash_span_bytes": 12027,
+      "retained_input_bytes": 12025,
+      "link_padding_bytes": 2,
+      "input_flash_sections": 145,
+      "bss_bytes": 600,
+      "symbol_count": 134,
+      "all_input_bytes_unchanged_except_link_relocations": true,
+      "getter_cases_passed": 6,
+      "options": [
+        "--sort-section=alignment",
+        "--icf=safe",
+        "--print-icf-sections"
+      ],
+      "link_log": "ld.lld: warning: /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/production-snapshot.o: --icf=safe conservatively ignores SHT_LLVM_ADDRSIG [index 50] with sh_link=0 (likely created using objcopy or ld -r)\n",
+      "saving_vs_baseline_bytes": 13,
+      "saving_after_4_byte_rounding": 12
+    }
+  },
+  "runtime_files_changed": false,
+  "firmware_image_created": false,
+  "limits": [
+    "Diagnostic linked ELFs only; five unresolved functions use distinct placeholders, not real bindings",
+    "Getter smoke checks and complete symbol/root/size/alignment invariants, not all runtime behavior",
+    "Final image placement/remaining ports/physical behavior require their own gates"
+  ],
+  "flash_ready": false,
+  "linker_version": "Debian LLD 21.1.8 (compatible with GNU linkers)",
+  "review_source_sha256": {
+    "check_link_fit.py": "8e727af594248f804b20ebe910f695512db844416f932426c8fe247664fa730d",
+    "review.ld": "f826e837dc7a5f468cf9ae2274beefdab0567357e79793d18541bed4ea4e8ea4"
+  },
+  "recommendation": {
+    "final_link_add_option": "--sort-section=alignment",
+    "saving_unpadded_bytes": 13,
+    "saving_four_byte_rounded_bytes": 12,
+    "extra_final_gc_saving_bytes": 0,
+    "safe_icf_saving_bytes": 0,
+    "aligned_span_still_over_nominal_window_bytes": 199
+  }
+}

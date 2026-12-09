@@ -1,0 +1,12 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "analysis_elf_sha256": "3955ee80fa1b4c966bf6b53e60c5cd0e92aa605b0ef92e7f38bc5c97a8146144",
+  "original_offset": 1104,
+  "virtual_address": 8545280,
+  "file_to_virtual_bias": 8544176,
+  "code_bytes": 134604,
+  "profile": "Cortex-M0+ Thumb-1; analysis attributes copied from separately compiled object, not vendor metadata",
+  "attribute_source": "analysis/hid-project/next-ring-1.02.03/build/pairing_activation_m0.o",
+  "not_firmware": true,
+  "original_unchanged": true
+}

@@ -1,0 +1,112 @@
+{
+  "checked_at_utc": "2026-11-25T11:43:13.558469+00:00",
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "java_generated_profiles_used": true,
+  "checks": [
+    {
+      "name": "script_executor",
+      "passed": true,
+      "output": "HID core PASS: Java profiles through512characters, validation, key releases, cancellation, reconnect, timing, LEDs; state=1600 bytes",
+      "sources_sha256": {
+        "firmware/mods/hid_core.c": "bbbde9eb02f950f7603319d4e4a81ed80921dded06a4efa2961cb48f66410272",
+        "firmware/mods/hid_core_test.c": "a142bf33fde0045b4eb52fc1c8128274656d74d59fc937d42781154e78d9f4e3"
+      }
+    },
+    {
+      "name": "script_upload",
+      "passed": true,
+      "output": "HID upload PASS: max profile, ownership, CRC framing, order, duplicate chunks, commit and no automatic execution",
+      "sources_sha256": {
+        "firmware/mods/hid_core.c": "bbbde9eb02f950f7603319d4e4a81ed80921dded06a4efa2961cb48f66410272",
+        "firmware/mods/hid_upload.c": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+        "firmware/mods/hid_upload_test.c": "a2fa06f4a34fcd0b226c7ecb6c22f4afff72b4177985468fb4325db33b394f77"
+      }
+    },
+    {
+      "name": "runtime_model",
+      "passed": true,
+      "output": "HID runtime PASS: 2064-byte state; serialized events, claims, exact upload, neutral/physical one-shot, single handoff, disconnect/auth/transport failures, legacy text, fail-closed OOM, authenticated degraded recovery and unconditional hold escape",
+      "sources_sha256": {
+        "firmware/mods/hid_runtime_test.c": "ecdec0f8ca2121f31a1cf136fe7376ef369d7abcba0d8ad7b33b8e552bca7150",
+        "firmware/mods/hid_core.c": "bbbde9eb02f950f7603319d4e4a81ed80921dded06a4efa2961cb48f66410272",
+        "firmware/mods/hid_upload.c": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+        "firmware/mods/security_policy.c": "14446ba54886ed72ac9c79294f037c3307215f0b02b0d98feb3d2f6116c08f57"
+      }
+    },
+    {
+      "name": "legacy_security_model",
+      "passed": true,
+      "output": "Security policy PASS; state=40 bytes; hardware ports remain unimplemented",
+      "sources_sha256": {
+        "firmware/mods/security_policy.c": "14446ba54886ed72ac9c79294f037c3307215f0b02b0d98feb3d2f6116c08f57",
+        "firmware/mods/security_policy_test.c": "f7e8aa78eaae109e0b6b3214e8f9b1a466894f757b23907a25f63bc4f978c6e8"
+      }
+    },
+    {
+      "name": "legacy_security_ports_model",
+      "passed": true,
+      "output": "Security ports PASS with mocked verified APIs; no device access",
+      "sources_sha256": {
+        "firmware/mods/security_ports_test.c": "6a4c8042ee5e823a42468cbe7de617e5972d73b7d0df5b55bc1f16845ff1f2ba"
+      }
+    },
+    {
+      "name": "legacy_device_ports_model",
+      "passed": true,
+      "output": "Device ports PASS: names, six-digit passkey pages, blank-digit LEDs, owner/mode guards and malformed frames",
+      "sources_sha256": {
+        "firmware/mods/hid_device_test.c": "3e7e75c0671847cd369cd51b1ebc503b267195a62fec9c50534f03e9a84b9535"
+      }
+    },
+    {
+      "name": "rtc_clock",
+      "passed": true,
+      "output": "RTC clock PASS: both frequencies, fractional carry, raw/time wrap and long gaps",
+      "sources_sha256": {
+        "firmware/mods/hid_clock_test.c": "e5ce0524d9a96bdc2613bb47216f7fe4cb65c17c254ff74650d6af9bb0fced5a"
+      }
+    },
+    {
+      "name": "memory_helpers",
+      "passed": true,
+      "output": "Runtime memory helpers PASS; division thunk checked against stock ARM ABI separately",
+      "sources_sha256": {
+        "firmware/mods/hid_libc_test.c": "85c72b5cb12a54485b7b5e01dd4c43f7cad579135fc977db97000cdc00a7ae3f"
+      }
+    },
+    {
+      "name": "corrected_pairing_activation",
+      "passed": true,
+      "output": "PASS: delayed/synchronous activation, close-before-open, cancellation, expiry, stale callbacks, failures, timeout and wrap; state=20 bytes",
+      "sources_sha256": {
+        "analysis/hid-project/next-ring-1.02.03/pairing_activation.c": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+        "analysis/hid-project/next-ring-1.02.03/pairing_activation_test.c": "b6c553b15077d5e486ac88be790b1d5489e7de156db49c498b8424430e1c8bdb"
+      }
+    },
+    {
+      "name": "corrected_pairing_policy",
+      "passed": true,
+      "output": "PASS: policy waits for completed activation; startup gate, explicit auth, owner claim/reconnect, timeout, failed auth and status-preserving expiry; state=68 bytes",
+      "sources_sha256": {
+        "analysis/hid-project/next-ring-1.02.03/pairing_activation.c": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+        "analysis/hid-project/next-ring-1.02.03/security_policy.c": "84f85144dc2e73b252306af9c5631537ca128c98a634023d10878f513cf5a252",
+        "analysis/hid-project/next-ring-1.02.03/security_policy_test.c": "e8d3ab93c520f5c90b17ba6086344e9bd3abd63909a8f7358953e1e5635f5ced"
+      }
+    },
+    {
+      "name": "corrected_pairing_ports_model",
+      "passed": true,
+      "output": "PASS: actual port configuration disables automatic security on boot/open/close; no boot apply; errors propagate; activation remains pending",
+      "sources_sha256": {
+        "analysis/hid-project/next-ring-1.02.03/security_ports_test.c": "d58c6c8115e0de02a51fffba21e6141cfb99e48f9a79c0c9a2994b289e442edf"
+      }
+    }
+  ],
+  "all_passed": true,
+  "hardware_tested": false,
+  "scope": "Portable components and mocked hardware ports, including legacy R12 models; none establish correct R11C ROM bindings or recovery",
+  "flash_ready": false
+}

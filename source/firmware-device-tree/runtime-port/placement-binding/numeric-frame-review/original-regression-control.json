@@ -1,0 +1,33 @@
+{
+  "baseline_source_sha256": "9284ffc86c1ad0e94b44093d0546a6feb99ec2ae4468f7f5e607bd6f700c3d5b",
+  "fixture_sha256": "51e04d6bd55a2ac9ca113fb87c55a4d95cd196b4724b54efed1f5b14c5fd4abf",
+  "actual_device_sha256": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+  "compile_command": [
+    "/usr/bin/clang",
+    "-std=c11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-I",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port",
+    "-I",
+    "/home/bako/ring/firmware/mods",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/placement.c",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/numeric_frame_test.c",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/device.c",
+    "-Wl,--gc-sections",
+    "-o",
+    "/tmp/pwn-old-show-control-532lq433/control"
+  ],
+  "expected_failure": "first native-clock normal frame differs from actual numeric renderer at whole16B comparison",
+  "returncode": -6,
+  "assertion": "control: /home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/numeric_frame_test.c:37: void one(const uint8_t *, unsigned int, unsigned int, unsigned int, int): Assertion `display_calls==1&&captured_size==16&&!memcmp(captured,guarded.work.frame,16)' failed.",
+  "variant_passes_same_fixture": true,
+  "device_actions": 0
+}

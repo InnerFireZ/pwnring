@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-11-25T14:09:34.705646+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.6.4",
+  "version_code": 21,
+  "apk_sha256": "eed77cdfd6ad20ce48056248df0bf9909a60b3734c2ca0be0d2163de4eabb4e4",
+  "installed_bytes_match_build": true,
+  "upgrade_install": true,
+  "preferences_before_after_compared": false,
+  "firmware_written": false,
+  "change": "RingPreview holds scroll interception during contact and releases on up/cancel/focus loss/detach",
+  "actual_contact_test": "recording in progress"
+}

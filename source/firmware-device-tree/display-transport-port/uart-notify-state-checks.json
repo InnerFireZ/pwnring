@@ -1,0 +1,17 @@
+{
+  "host_sanitizers_passed": true,
+  "arm_compiled": true,
+  "reserved_bytes": 8,
+  "address": "20ead4..20eadc",
+  "source_sha256": {
+    "uart_notify_state.c": "56091f2b0cc307a690bc311d6aed1c20c7d096c50ac1e0495ae11ca2da0e573a",
+    "uart_notify_state.h": "616eb50c702984d90e7e6d70711a242065bfa9a510c6c5fbba3735e26573f9e0",
+    "uart_notify_state_test.c": "0894235c24aa78a4616ebc5be99ea9565e87f8bc328b967c017517a61e9bcb1c",
+    "check_uart_notify_state.py": "e67821bd8958dfca85086ab86e4fd470d985804e007772d9d4f4427f2a44e111"
+  },
+  "arm_object_sha256": "e109e2253afdeb520334d3593be48f64566e13f5f9b9dfa10d1befb5df151e43",
+  "native_callback_hook_qualified": false,
+  "native_source_token_provenance_inferred": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

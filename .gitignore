@@ -1,0 +1,6 @@
+# build / analysis artifacts
+__pycache__/
+*.pyc
+*.o
+*.d
+*.map

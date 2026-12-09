@@ -1,0 +1,81 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "configuration_routes": [
+    {
+      "address": "0x83ae1e",
+      "expected": "ef49",
+      "kind": "B16",
+      "target_symbol": "pwn_cfg_scalar12_veneer",
+      "target": "0x83a84c",
+      "replacement": "15e5"
+    },
+    {
+      "address": "0x83ae8e",
+      "expected": "10b5",
+      "kind": "B16",
+      "target_symbol": "pwn_cfg_bulk_veneer",
+      "target": "0x83a854",
+      "replacement": "e1e4"
+    },
+    {
+      "address": "0x8272b0",
+      "expected": "13f0f5ff",
+      "kind": "symbolic_BL",
+      "target_symbol": "pwn_cfg_defaults_write",
+      "target": "0x83eb2f"
+    },
+    {
+      "address": "0x826708",
+      "expected": "fff7a2fe",
+      "kind": "symbolic_BL",
+      "target_symbol": "pwn_stock17_ram_initialize",
+      "target": "0x83e91d"
+    }
+  ],
+  "retirement": [
+    {
+      "address": "0x83f0e8",
+      "expected": "f8b54f4c0546206c0f46c100081a6900691840180a21fef748fa410020644018c117890f08188010a842204601dc5830",
+      "replacement": "f8b50a4c0546206c0f46c100081a6900691840180a21fef748fa41002064052f01db0120f8bd0020f8bdc046e8db2000",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json"
+    },
+    {
+      "address": "0x83f240",
+      "expected": "f0b50c46064637215e48090185b08e4202da0020",
+      "replacement": "dc229200904203db052901db0120704700207047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json"
+    },
+    {
+      "address": "0x83f068",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json"
+    },
+    {
+      "address": "0x83f8e8",
+      "expected": "0549",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json"
+    },
+    {
+      "address": "0x83f832",
+      "expected": "fff775f9",
+      "replacement": "c046c046",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    },
+    {
+      "address": "0x83eb20",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    },
+    {
+      "address": "0x83e918",
+      "expected": "10b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    }
+  ],
+  "applied": false,
+  "flash_ready": false
+}

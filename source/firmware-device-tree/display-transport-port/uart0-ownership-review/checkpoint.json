@@ -1,0 +1,36 @@
+{
+  "status": "bounded-application-uart-map-complete-no-qualified-tail-owner",
+  "chunks": [
+    {
+      "functions": 5,
+      "new_native_cases": 2
+    },
+    {
+      "functions": 4,
+      "new_native_cases": 5,
+      "real_vendor_layout_compile": true
+    }
+  ],
+  "configured_display_initializer_ier": 0,
+  "dma_global_mode": 8,
+  "tx_dma_requested": 0,
+  "rx_dma_requested": 0,
+  "prior_miscr_preserved": true,
+  "inherited_uart_irq_owner_qualified": false,
+  "whole_frame_queue_identified": false,
+  "controller_gap_or_abort_contract_qualified": false,
+  "driver_implemented": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false,
+  "files": {
+    "check_map.py": "dd63d81803c6a0fb024816f264278950f238fb0e5c59edf3c2bb1b0ad7b920f5",
+    "map.json": "5d261b9029be5586550644b109aa47df08fede456327a3fdf6787f736ca116f3",
+    "five-functions.txt": "82c69c0747146efbb82a25a4f528d1e50e8c998f6da0fa16f2a2960c4b5aa6f4",
+    "check_init.py": "3057421608d9bbb72d88a9d661adfe8bb1ae267a552cbe196b114fd051bede44",
+    "init_layout.c": "ae2ecdd9d7ef481cfa88a1dc36de6f7bed49df50c950afff34b7869a36625a2a",
+    "init-checks.json": "9924553fbd6230d5d8e67ad23ee453a0d8e9bd81b271043089917f03585093a3",
+    "four-init-functions.txt": "0a96aa6e6abc25de63d0350ea4d7ef09d9e60b0e9d5b34e444443e0d00f03f02",
+    "RE-STATE.md": "c59e81e146d2219cb91ed6f2628f46f38e73b4788cf69455b4cf06b3f6c9ed7d"
+  }
+}

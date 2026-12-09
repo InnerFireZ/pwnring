@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "results": {
+    "checks": 43775,
+    "wire_packets": 1740,
+    "reports": 3693,
+    "press_reports": 1833,
+    "crc_rejections": 9,
+    "profiles": 9
+  },
+  "source_sha256": {
+    "android/src/com/bako/ringlab/HidScript.java": "17194d5654f2bf19760fc9b25e22ade17853d60c3bad949aba7ea6a57ff266e7",
+    "firmware/mods/hid_core.c": "81bee035832b4a70bc9982d272dd3375bc2367a2793aeee8021f13b55f8f6bd0",
+    "firmware/mods/hid_core.h": "a3c90ffb7671787d06500d69810d1b88e554b23307f2d3361bbaec5c8b73bd3e",
+    "firmware/mods/hid_upload.c": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+    "firmware/mods/hid_upload.h": "ed453af2798145bb27528ba8f88c2f37db196e157c41a5ef21c7904a81fa850e"
+  },
+  "checker_sha256": "c4c4d1d73b3e727d12f51135ce417c09741e97b7bb98aed61877057c5fc1b21f",
+  "java_harness_sha256": "dc84becc04c4c80b1de90874d8e348444f057ffbfeadb433046f1122e8acf57e",
+  "c_harness_sha256": "f628bda491d0d24093a9defa1dbc29406ecaa87c10911b91a586efb494f9bacb",
+  "profiles": {
+    "t1-k0.ohid": {
+      "bytes": 325,
+      "sha256": "4d9ce3fe23d6c24de8e5e4f2a3ab9568a54bf6eafdbd5cb07b76fa66435e6e92"
+    },
+    "t1-k1.ohid": {
+      "bytes": 55,
+      "sha256": "74dd76aea58787c695bf7e9e4056772ab82f90d6f4998940fee419234e6a26f0"
+    },
+    "t1-k2.ohid": {
+      "bytes": 1576,
+      "sha256": "43227aa445069959d93c875116f4fa2ade7f770d9c54da3dfc60746a2b65185f"
+    },
+    "t2-k0.ohid": {
+      "bytes": 325,
+      "sha256": "5d9b3140a166df3f0f1f16427f41ff093fc33bbabe88a85d9d4229cce1b4ec81"
+    },
+    "t2-k1.ohid": {
+      "bytes": 55,
+      "sha256": "2f26114c73fdbed3c772c8535f198730c1a5ce31f3ced87c37a5356c526e876c"
+    },
+    "t2-k2.ohid": {
+      "bytes": 1576,
+      "sha256": "c573ffd96aca85a73c0f5046d8a2f69af585c0b68feafbef77c064b3bb177653"
+    },
+    "t3-k0.ohid": {
+      "bytes": 325,
+      "sha256": "40a64372ff35a2104d582500f306e5e9faaedcb087e2929277a8d616b80f6cc4"
+    },
+    "t3-k1.ohid": {
+      "bytes": 55,
+      "sha256": "23d136a30d774416d4af32058f09c66721c3ece751610cacbc1d097b1b0ebe4e"
+    },
+    "t3-k2.ohid": {
+      "bytes": 1576,
+      "sha256": "6b0e10a35baac85b3060e04eb62a1fe2db2379840aa85c06603ca1f3386cc2e9"
+    }
+  },
+  "pipeline": "actual HidScript.compile bytes ->7-byte DATA through actual orbit_upload_command ->COMMIT ->explicit modeled physical arm/start ->actual orbit_hid_poll/sent reports",
+  "scenarios": [
+    "all95 printable US ASCII",
+    "CTRL/SHIFT/ALT/GUI modifier combinations;125ms DELAY;ENTER",
+    "512 three-byte key instructions:1536 program+40 header=1576 bytes"
+  ],
+  "targets": [
+    1,
+    2,
+    3
+  ],
+  "no_execution_during_upload_or_commit": true,
+  "arm_and_start_required": true,
+  "malformed_profile_crc_rejected": true,
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "owner_authorized_is_explicit_model": true,
+  "physical_button_is_explicit_direct_core_call": true,
+  "report_acceptance_is_explicit_core_sent_call": true,
+  "actual_firmware_upload_and_core_sources_unchanged": true,
+  "profile_encoder_is_actual_android_compiler": true,
+  "wire_frame_constructor_is_host_harness": true,
+  "crc_branch": "actual portable core CRC; selected target native CRC remains separately qualified by existing stock17_crc_check",
+  "prior_partial_checks": "check_components.py/check_hid.py feed Java outputs to upload and executor separately; neither exercises uploaded same-instance profile into expected execution for all3 targets",
+  "commands": [
+    [
+      "javac",
+      "--release",
+      "8",
+      "-d",
+      "/tmp/pwn-android-profile-fuukap8b",
+      "/home/bako/ring/android/src/com/bako/ringlab/HidScript.java",
+      "/tmp/pwn-android-profile-fuukap8b/CompileProfiles.java"
+    ],
+    [
+      "java",
+      "-cp",
+      "/tmp/pwn-android-profile-fuukap8b",
+      "CompileProfiles",
+      "/tmp/pwn-android-profile-fuukap8b"
+    ],
+    [
+      "/usr/bin/clang",
+      "-std=c11",
+      "-O1",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-DPWNRING_R11C_HOT_LAYOUT",
+      "-I",
+      "/home/bako/ring/firmware/mods",
+      "/tmp/pwn-android-profile-fuukap8b/receiver.c",
+      "/home/bako/ring/firmware/mods/hid_upload.c",
+      "/home/bako/ring/firmware/mods/hid_core.c",
+      "-o",
+      "/tmp/pwn-android-profile-fuukap8b/receiver"
+    ],
+    [
+      "/tmp/pwn-android-profile-fuukap8b/receiver",
+      "/tmp/pwn-android-profile-fuukap8b"
+    ]
+  ],
+  "temporary_artifacts_removed": true,
+  "canonical195_inputs_unchanged": true,
+  "firmware_link_invoked": false,
+  "native_radio_auth_lifecycle_rom_executed": false,
+  "hardware_proven": false,
+  "flash_ready": false
+}

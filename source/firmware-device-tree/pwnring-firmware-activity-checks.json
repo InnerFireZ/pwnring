@@ -1,0 +1,13 @@
+{
+  "all_source_java_compile": "PASS",
+  "resource_compile_and_link": "PASS",
+  "method_tests": "FirmwareActivity checks PASS: 18 checks; discovery hints, strict identity decoding, and actual approval gate prevents GATT preparation.",
+  "discovery_method_has_no_write_subscribe_or_mtu_calls": true,
+  "approved_release_mtu_checks_present": true,
+  "transport_errors_separate_from_disconnect": true,
+  "firmware_activity_sha256": "14ff78de9745e4c19baa735171e0f1e800ef0882170f16e8af622687b66b48e6",
+  "build_directory": "/tmp/pwnring-firmware-activity-j7s3dtny",
+  "actual_gatt_or_hardware_test": false,
+  "device_access": false,
+  "install_or_firmware_transfer": false
+}

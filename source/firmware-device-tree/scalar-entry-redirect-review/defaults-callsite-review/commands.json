@@ -1,0 +1,34 @@
+[
+  [
+    "clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-c",
+    "${FIXTURE_TMP}/caller.S",
+    "-o",
+    "${FIXTURE_TMP}/caller.o"
+  ],
+  [
+    "clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-c",
+    "/home/bako/ring/analysis/r11c-1304-stock/scalar-entry-redirect-review/r1-scratch/redirect.S",
+    "-o",
+    "${FIXTURE_TMP}/veneer.o"
+  ],
+  [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "-T",
+    "${FIXTURE_TMP}/fixture.ld",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/bulk-wrapper-prototype/two-owner/build/owner-wrappers.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/build/config-revision-m0.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/scalar-entry-redirect-review/wrappers/build/scalar-wrappers.o",
+    "${FIXTURE_TMP}/veneer.o",
+    "${FIXTURE_TMP}/caller.o",
+    "-o",
+    "${FIXTURE_TMP}/fixture.elf"
+  ]
+]

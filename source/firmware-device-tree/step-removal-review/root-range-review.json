@@ -1,0 +1,31 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "subject_receipt_sha256": "a31661d0d4b44dde2baafa75f9fcd28602e68549cfd03611ccef7ab0954e7daa",
+  "independent_reexecution": "PASS:40 original/stub pairs,80 actual instruction executions,poisoned interiors",
+  "reviewed": [
+    "Entry LDR is before PUSH; BX LR returns without unbalancing stack",
+    "Caller overwrites R0 and condition flags before its branch",
+    "First non-mode2 continuation accessor83f574 overwrites R1/R2 before use; mode2 formatter82c7c2 clears saved volatile argument slots before constructing response",
+    "Only two intentional step accumulators excluded from retained-global comparisons",
+    "Observed ingress scans and literal/neighbor/caller/epilogue guards retained; arbitrary computed ingress not globally disproved"
+  ],
+  "allowed_scope": "Isolated offline packing experiments only, with mandatory retained entry831a84=7047 and all original/neighbor pins",
+  "range": {
+    "start": "0x831a86",
+    "end_exclusive": "0x831aa2",
+    "bytes": 28,
+    "sha256": "d73d82029e80b27a3b8ae17e6536584ba2ddacee57df4a93ccc458ef55404e9b"
+  },
+  "raw_bytes": 28,
+  "start4_capacity": 26,
+  "conservative4_capacity": 24,
+  "production_preconditions": [
+    "Complete intended feature/menu2 retirement must be separately integrated; no step-only storage/algorithm deletion is inferred",
+    "All ordinary native/release gates remain",
+    "Actual final link and total footprint must include every backend and menu helper"
+  ],
+  "canonical_changed": false,
+  "executable_fit_claimed": false,
+  "firmware_created": false,
+  "flash_ready": false
+}

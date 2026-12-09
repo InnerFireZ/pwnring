@@ -1,0 +1,271 @@
+{
+  "host_sanitizers": "Notify provider PASS: real send routing,allocation-independent metadata,origin/subscription guards,stale preservation,rejection/no retry,context/IRQ refusal,rechecks",
+  "compiled_sources": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/notify_binding.c": "de33729602eb3fe513e57240c0f013113b77823f16f25f432baf1221e3f9d71d",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/stock17_notify_backend.c": "fd4a0ef6402718f76c9bddeb30fbf831883072739dd74c25a5bb405ad2d109d7",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart_notify_state.c": "56091f2b0cc307a690bc311d6aed1c20c7d096c50ac1e0495ae11ca2da0e573a",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_gatt.c": "de273d4cc088d9e4aad766142508755a59e28b5e72cbb2468c8c0bcfb3347c9a",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_boot.c": "56ce2838bee61853f7270f54b780615015667b13a780023195c2bffe49cd7328",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_link.c": "a54e746d39127c1e1446fa2710d45c295b6639ddbd55d339da7fee996a3fdd9d",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/irq_m0.c": "f811c3b8a07a7c874f5e59e7fb9eb1bdd68324dcc065436133236a29df228e9c",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/event_queue.c": "6d501e2978011a5fa2e6907d52e1f973fd3ef8e07f06cba54eaf8d3f0768f42a",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/runtime_bridge.c": "b732867e4c9d2cf988ade570771e9b203c146453e8dab2a592bd0530afbc546b"
+  },
+  "evidence_inputs": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/notify_binding.c": "de33729602eb3fe513e57240c0f013113b77823f16f25f432baf1221e3f9d71d",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/notify_binding.h": "10bfcfa75eff4c98b949e2b290b84f45babba7740a7b138a7e947181b50764df",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/stock17_notify_backend.c": "fd4a0ef6402718f76c9bddeb30fbf831883072739dd74c25a5bb405ad2d109d7",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/notify_binding_test.c": "123105be7517889e834d8cad3d7ce7be21ecf444cd8266550c1b4b0d29d228fb",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/check_notify_binding.py": "1c11d0c012655bfffe1cfdfa15ccdf823b34df80c0b067888125b3922d246026",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart_notify_state.c": "56091f2b0cc307a690bc311d6aed1c20c7d096c50ac1e0495ae11ca2da0e573a",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart_notify_state.h": "616eb50c702984d90e7e6d70711a242065bfa9a510c6c5fbba3735e26573f9e0",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/GATT-SEND.md": "7e5e27d6923f4c4b00bcd05ca640be24f592ce74b26e4d1c29c247cc3eb1137b",
+    "/home/bako/ring/analysis/r11c-1304-stock/notify-query-review/REVIEW.md": "23fc912a5e2870705cdb2bf6267b5e8cb62bfc63760ed490d0d513ace631fc90"
+  },
+  "compile_flags": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-mfloat-abi=soft",
+    "-mfpu=none",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-fno-jump-tables",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-DPWNRING_R11C_HOT_LAYOUT",
+    "-DPWNRING_R11C_OS_MILLISECONDS",
+    "-I",
+    "/home/bako/ring/firmware/mods",
+    "-I",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile"
+  ],
+  "source_object_audits": {
+    "00-notify_binding.o": {
+      "flash_bytes": 348,
+      "instructions": 138,
+      "undefined": [
+        "pwn_stock17_uart_service",
+        "pwn_uart_notify_ready",
+        "pwn_uart_notify_state_port",
+        "pwn_uart_notify_thread_context",
+        "pwn_uart_notify_update",
+        "runtime_connection",
+        "runtime_current_epoch",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_link",
+        "runtime_server_send"
+      ],
+      "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754"
+    },
+    "01-stock17_notify_backend.o": {
+      "flash_bytes": 38,
+      "instructions": 8,
+      "undefined": [],
+      "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754"
+    },
+    "02-uart_notify_state.o": {
+      "flash_bytes": 192,
+      "instructions": 79,
+      "undefined": [
+        "runtime_private_store_port"
+      ],
+      "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754"
+    }
+  },
+  "source_component": {
+    "flash_bytes": 514,
+    "instructions": 225,
+    "undefined": [
+      "runtime_connection",
+      "runtime_current_epoch",
+      "runtime_irq_lock",
+      "runtime_irq_unlock",
+      "runtime_link",
+      "runtime_private_store_port",
+      "runtime_server_send"
+    ],
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754"
+  },
+  "source_component_sha256": "385b7f47c71b152ac6050ee4b189939424eb67d4d219fcf512eaff179facae3f",
+  "m0": {
+    "actual_compiled_m0_cases": [
+      {
+        "case": "ready without keyboard allocation",
+        "return_value_checked": 1,
+        "recorded_native_send_calls": 1,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "real void ABI submits once",
+        "return_value_checked": null,
+        "recorded_native_send_calls": 1,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "void ABI refuses disabled subscription",
+        "return_value_checked": null,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "native submission rejected",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 1,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "unexpected non1 result refused",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 1,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "ready cookie missing",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "boot span not expanded",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "cold metadata disabled",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "subscription disabled",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "subscription corrupted",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "reserved byte dirty",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "metadata old epoch",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "current epoch invalid",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "live connection changed",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "live connection invalid",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "UART service changed",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "UART service invalid",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "link not ready",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "entry IRQ masked",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "epoch changes after snapshot",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "connection changes after snapshot",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "qualified supplied observation",
+        "return_value_checked": 1,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "qualified disable observation",
+        "return_value_checked": 1,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "late supplied observation preserves newer",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "wrong connection observation preserves state",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      },
+      {
+        "case": "wrong characteristic observation preserves state",
+        "return_value_checked": 0,
+        "recorded_native_send_calls": 0,
+        "saved_registers_stack_source_and_irq_mask_preserved": true
+      }
+    ],
+    "send_boundary": "native83c0d2 substituted: six arguments/copy/acceptance recorded",
+    "native_subscription_producer_installed": false,
+    "remote_delivery_proven": false,
+    "hardware_tested": false,
+    "flash_ready": false
+  },
+  "selected_in_production": false,
+  "new_private_ram_bytes": 0,
+  "reserved_uart_bytes": 8,
+  "activation_complete": false,
+  "flash_ready": false
+}

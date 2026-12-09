@@ -1,0 +1,54 @@
+{
+  "temporary_fixture_serialization_checks_passed": true,
+  "actual_android_parser_used": true,
+  "fixture_manifest_never_approved": true,
+  "rejected_cases": [
+    "wrong_hardware",
+    "wrong_source_version",
+    "wrong_target_version",
+    "extra_approval_flag",
+    "missing_artifacts",
+    "artifact_hash",
+    "artifact_path",
+    "malformed_digest",
+    "unresolved_input",
+    "object_elf_binding",
+    "elf_package_binding",
+    "package_bounds",
+    "package_identity",
+    "application_crc_with_valid_outer_sum",
+    "wrong_target_version"
+  ],
+  "production_evidence": {
+    "receipt_sha256": "9da80e06efa32c5f12eea5bfbfcf7d5d87e8dd1a9eb274d7b86713b8908a6688",
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-production-prep-m0.o",
+    "object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+    "object_matches_receipt": true,
+    "source_receipt_mismatches": [],
+    "undefined_symbols": [],
+    "service_installation_hook": {
+      "call_site": "0x8269ac",
+      "original_bytes": "06f022ff",
+      "original_target": "0x82d7f4",
+      "replacement": "pwn_stock17_services_initialize"
+    },
+    "service_installation_standalone_passed": 6,
+    "service_installation_final_passed": 6,
+    "raw_flash_bytes": 13419,
+    "append_capacity": 11828,
+    "reclaimed_capacity": 1888,
+    "capacity_sum_is_placement_proof": false,
+    "private_reserved_bytes": 2824,
+    "private_capacity": 3024,
+    "android_source_sha256": {
+      "FirmwareImage.java": "2eedf022a7b4f5bc3fc77e884ebd912c2ed1fd6d1ce90858887e642c8cdba80e",
+      "FirmwareCatalog.java": "56815810137d236c5c1afb477a8d0bc32e38a14bedbc336176ce56c1961cbdc9",
+      "FirmwareActivity.java": "0bf0a9d85009f4b07eb00d2426c34fd2c971cfdba02ad036539d73f8d90c44f7",
+      "FirmwareTransfer.java": "ea9389e5c83c593a9be50c3dbb52a4daa1a22ae38664226c2b46bf29d6884ee5"
+    }
+  },
+  "production_blockers": [],
+  "temporary_fixtures_removed": true,
+  "installation_approval_granted": false,
+  "flash_ready": false
+}

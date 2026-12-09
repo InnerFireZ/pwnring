@@ -1,0 +1,20 @@
+{
+  "files": {
+    "scalar_wrappers.S": "e971bd191a9f171ff9cf822466d90718ee20a4c7f81cf79711ea0e9681d11663",
+    "check_wrappers.py": "fb7daf02ef9025a9399d8c80096048ce5c46bf9c2ff377c1b64d9c59b4740bd0",
+    "checks.json": "5a4e0e3475614e96e63d7a706cbb4d3c82a6d6f508200c9e1441db3abf4198b7",
+    "commands.json": "ad2b7301597d8b8cd85b819d510a6ac338973f594c92349c3643c653bdc2cdee",
+    "build/scalar-wrappers.o": "c1827b823970a0eceba668788b3522ac80289a5ee5eb49b30d2dff50f3888074",
+    "build/wrappers-and-core.o": "174f4b60ce0ea6b39fa39aed2b5884f041e9bdb5e79a3739307dcf3ee2a94877",
+    "RE-STATE.md": "1f6bc55811ccd9fdb099fb9082e3c77dfb1ea1bd545ea844176a9aa3e24dd031"
+  },
+  "wrapper_bytes": 104,
+  "frozen_core_linked_bytes": 252,
+  "entry_plus_veneer_bytes": 20,
+  "diagnostic_total_bytes": 376,
+  "maximum_stack_bytes": 76,
+  "production_state_unbound": true,
+  "state_allocation_performed": false,
+  "canonical_changes": false,
+  "flash_ready": false
+}

@@ -1,0 +1,191 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "three_selected_native_units": [
+    {
+      "start": "0x838aca",
+      "end_exclusive": "0x838b24",
+      "role": "publisher",
+      "sha256": "676c3b42d08f2c780d3b8600e2088d73996b529581e40fddfc7f1d01ba8c0794"
+    },
+    {
+      "start": "0x838a58",
+      "end_exclusive": "0x838ac8",
+      "role": "consumer",
+      "sha256": "28d699f2ee7ad0b9a485ea8c70bbdb2a512ebc82048d75c81a288c54c321339a"
+    },
+    {
+      "start": "0x827128",
+      "end_exclusive": "0x827138",
+      "role": "qc_app semaphore wake helper",
+      "sha256": "9e5ef5bd6e9ed9f2dcfbebdad4166009e726b3e6443b9829115fa70fcc03a917"
+    }
+  ],
+  "before_copy_counterexample": {
+    "events": [
+      [
+        "qc_sem_give",
+        1
+      ],
+      [
+        "qc_take",
+        0
+      ],
+      [
+        "stop_before_opaque_APP_services"
+      ],
+      [
+        "hypothetical_busy_entry_defer"
+      ],
+      [
+        "qc_wait_would_block",
+        0
+      ]
+    ],
+    "pending": "0f0005000000000000000000",
+    "intent": 2,
+    "credits": 0,
+    "commit_did_not_wake": true,
+    "same_cause_did_not_wake": true,
+    "passed": true
+  },
+  "explicit_wake_positive_control": {
+    "explicit_qc_wake_reaches_consumer_if_APP_services_return": true,
+    "formatter_args": [
+      [
+        5,
+        0
+      ]
+    ],
+    "events": [
+      [
+        "qc_sem_give",
+        1
+      ],
+      [
+        "qc_take",
+        0
+      ],
+      [
+        "stop_before_opaque_APP_services"
+      ],
+      [
+        "modeled_copy",
+        "0x202fe8",
+        "0x20d82e",
+        12
+      ],
+      [
+        "modeled_clear_native_records"
+      ],
+      [
+        "formatter_boundary",
+        5,
+        0
+      ]
+    ],
+    "passed": true
+  },
+  "after_copy_counterexample": {
+    "events": [
+      [
+        "qc_sem_give",
+        1
+      ],
+      [
+        "qc_take",
+        0
+      ],
+      [
+        "stop_before_opaque_APP_services"
+      ],
+      [
+        "modeled_copy",
+        "0x202fe8",
+        "0x20d82e",
+        12
+      ],
+      [
+        "modeled_clear_native_records"
+      ],
+      [
+        "formatter_skipped_for_defer",
+        2,
+        0
+      ],
+      [
+        "qc_sem_give",
+        1
+      ],
+      [
+        "qc_take",
+        0
+      ],
+      [
+        "stop_before_opaque_APP_services"
+      ]
+    ],
+    "pending": "000000000000000000000000",
+    "record_only_in_expired_local_stack": true,
+    "explicit_wake_cannot_recover_cleared_record": true,
+    "passed": true
+  },
+  "stale_counterexample": {
+    "old_intent": 2,
+    "current": 3,
+    "old_read_rejected": true,
+    "pending": "0f0002000000000000000000",
+    "events": [
+      [
+        "qc_sem_give",
+        1
+      ],
+      [
+        "qc_take",
+        0
+      ],
+      [
+        "stop_before_opaque_APP_services"
+      ],
+      [
+        "hypothetical_busy_entry_defer"
+      ],
+      [
+        "qc_wait_would_block",
+        0
+      ]
+    ],
+    "waiting_for_old_equality_cannot_resolve": true,
+    "passed": true
+  },
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/ui-queue-cfg-coupling/check_wake.py": "5c5f01d80b48bb6c4b6efc2e24a0ac265245d4b4562c1fa4baa38765365a5f3d",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/build/config-revision-m0.o": "411e2576a319cfe58b6ab56101edefbc5bac0085dbaf4510efdff1aaf222c7b9",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/os/os_sync.h": "b3e267cd49cbea1b1a018ab12991be296ea0cd60c155f22025be0715f7d414c0",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/ble_peripheral/gcc/build/app.map": "43d945f520985e00750d4bbbeb645975658941fbc2b47c829b4bb71875e38982",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/caller-context-review/caller-checks.json": "e13016a14d8f31d492a12c9332bc9708b08cdee19560a3f2feada07b4e263073",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision.c": "211c87822fce7d1a4d5076bea274e02602018552d9ba94af47ee75e1262c1354",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/APP-WAKE.md": "b427a9bfe478535f6e80cc2485a55e823f4fae3cd5d059fc95a9e021b09c2ae3",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_app_io.c": "d49935197d0f47117fb4bc63d1ba3ecf204e956d65dc47032e60c1a5ab0e762a"
+  },
+  "ordinary_APP_route_reused": [
+    "8272f2..827302",
+    "827326 calls838a58"
+  ],
+  "opaque_components_not_entered": true,
+  "substitutions": [
+    "SDK os_sem_give/take modeled; native helper and wait-prefix instructions execute",
+    "Proposed busy/mismatch entry defer is a declared hypothetical hook decision, not implemented coupling",
+    "ROM copy/clear modeled as already qualified",
+    "Formatter boundary records args and returns; no frame/peripheral code",
+    "Remaining qc_app component services are not followed; positive service control invokes consumer explicitly"
+  ],
+  "truthful_automatic_replay_established": false,
+  "coupling_implemented": false,
+  "new_cfg_stamp_allocation": 0,
+  "new_production_code_bytes": 0,
+  "hooks_installed": false,
+  "core_modified": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

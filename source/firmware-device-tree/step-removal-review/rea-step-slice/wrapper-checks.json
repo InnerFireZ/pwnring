@@ -1,0 +1,25 @@
+{
+  "original": "/home/bako/ring/firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "command": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-mfloat-abi=soft",
+    "-nostdlib",
+    "-fuse-ld=/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "-Wl,--build-id=none",
+    "-Wl,-T,/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/rea-step-slice/original-analysis.ld",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/rea-step-slice/original-analysis.S",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/rea-step-slice/original-analysis.elf"
+  ],
+  "elf_sha256": "a24c6f153067ff006af4781bd37ae2a283d60cbe186d39de39547b0dd8ebdaef",
+  "entry": "0x826401",
+  "source_bytes_unchanged": true,
+  "ram_mapped": false,
+  "rom_mapped": false,
+  "kind": "Original-byte analysis ELF with Thumb symbols; never a custom firmware/OTA",
+  "flash_ready": false
+}

@@ -1,0 +1,69 @@
+{
+  "apk": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/pwnring-stock-code-probe.apk",
+  "sha256": "8c02bc1fca3f3741268b797171ef22e0baa04644ac37cf78ce8be0fc0455d2eb",
+  "bytes": 24973,
+  "package": "com.bako.pwnringstockprobe",
+  "trace": "/data/user/0/com.bako.pwnringstockprobe/files/trace.jsonl",
+  "plan_check": "PASS: six exact C0 ranges read twice, 192 packet mutations rejected; repeated stock/literal/current-pointer gates; no write commands",
+  "purpose": "Fixed allowlisted read twice with identity pin stock R11C1.00.12; exact address/length in ProbePlan.java",
+  "installed": false,
+  "version_code": 17,
+  "expected_operations": 17,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x81f620",
+      "bytes": 512,
+      "repeats": 2
+    },
+    {
+      "address": "0x81fa78",
+      "bytes": 512,
+      "repeats": 2
+    },
+    {
+      "address": "0x8113dc",
+      "bytes": 512,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x81f620": "Actual source12a handler81f96c calls allocator81f620 at81f9e0.512B code-only closes allocator/literals without incremental chopping; overlaps already measured validator.",
+    "0x81fa78": "Actual source127 target81fa78 fromBL81f888;512B also includes source73 target81fb74 fromBL81f840 and actual cleanup81fbcc fromBL81f948.",
+    "0x8113dc": "Actual lower submit target called by measured8216a8 send body; transport needs CCCD/submission acceptance contract."
+  },
+  "512_byte_budget": {
+    "prior_actual_256_byte_max_ms": 847,
+    "per_operation_timeout_ms": 5000,
+    "overall_timeout_ms": 120000,
+    "response_fragments_for512": 37,
+    "expected_response_bytes_per_request": 512,
+    "length_decoder": "Existing32-bit length request and bounded remaining/14-byte receive assembly; exact whitelist only"
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false,
+  "launched": false,
+  "sixteenth_snapshot_unchanged": true,
+  "cccd_transport_unchanged": true,
+  "source_sha256": {
+    "ProbePlan.java": "3ad45440576843d4904652f16724aa3111124392bb70c560637b78b3b07e367d",
+    "ProbeActivity.java": "281dd35afaea088657b5a67c3918f729278895be8bd890f5ab365ba4a962c5e2",
+    "AndroidManifest.xml": "0d4c925004be265e0a299066e33f258765ae8408fad8068db4ca24fc18653980",
+    "build.py": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c"
+  }
+}

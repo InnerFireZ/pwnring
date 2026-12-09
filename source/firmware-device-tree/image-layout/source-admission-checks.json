@@ -1,0 +1,119 @@
+{
+  "checker_sha256": "f57fbab05ea3545a20f48bf5631edc1cdeec53844af52d6986fbc1741170e48c",
+  "identical_admission_body_bytes": 118,
+  "body_sha256": "67a2db799e50b689b2c7c698d8cf344fb692267d3c307cf65de7c6052401f592",
+  "cases": [
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "source_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "entry": "0x82e162",
+      "kind": 1,
+      "package_bytes": 10240,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "source_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "entry": "0x82e162",
+      "kind": 1,
+      "package_bytes": 135708,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "source_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "entry": "0x82e162",
+      "kind": 1,
+      "package_bytes": 147536,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "source_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "entry": "0x82e162",
+      "kind": 4,
+      "package_bytes": 10240,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "source_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "entry": "0x82e162",
+      "kind": 4,
+      "package_bytes": 135708,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "source_sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "entry": "0x82e162",
+      "kind": 4,
+      "package_bytes": 147536,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "entry": "0x82e552",
+      "kind": 1,
+      "package_bytes": 10240,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "entry": "0x82e552",
+      "kind": 1,
+      "package_bytes": 135708,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "entry": "0x82e552",
+      "kind": 1,
+      "package_bytes": 147536,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "entry": "0x82e552",
+      "kind": 4,
+      "package_bytes": 10240,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "entry": "0x82e552",
+      "kind": 4,
+      "package_bytes": 135708,
+      "accepted": true
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "entry": "0x82e552",
+      "kind": 4,
+      "package_bytes": 147536,
+      "accepted": true
+    }
+  ],
+  "minimum_package_bytes": 10240,
+  "maximum_package_bytes": 147536,
+  "substitutions": [
+    "RAM context and input initialized in isolated emulator",
+    "ACK callback captures arguments; arbitrary return"
+  ],
+  "established": "Preserved stock12 and stock17 admit these valid image sizes using identical routine bytes",
+  "not_established": [
+    "flash writing",
+    "whole-image validation",
+    "loader/boot compatibility",
+    "physical recovery"
+  ],
+  "firmware_modified": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

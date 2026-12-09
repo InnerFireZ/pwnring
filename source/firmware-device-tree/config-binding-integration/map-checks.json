@@ -1,0 +1,1617 @@
+{
+  "combine": {
+    "base_sha256": "a38a9dedaa3bbe5cb97462bf00c67cb385ed35e47caf84d37abf84f4acfa9897",
+    "combined_sha256": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+    "raw_flash_bytes": 15307,
+    "flash_delta": 512,
+    "functions": 190,
+    "undefined_ports": [
+      "runtime_placement_model",
+      "runtime_placement_submit"
+    ],
+    "state_actual_nobits_bytes": 8,
+    "state_target_address": "0x20eb64",
+    "private_used_bytes": 2876,
+    "private_remaining_bytes": 148,
+    "queue_bytes": 600,
+    "boot_bytes": 48,
+    "old_boot_bytes": 24,
+    "boot_body_and_relocations_match_cold_prototype": true,
+    "unchanged_existing_getter": true,
+    "every_nonboot_original_allocated_section_unchanged": true,
+    "only_removed_original_section": ".text.pwn_stock17_ram_initialize",
+    "input_pins": {
+      "analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-step-menu-combined.o": "a38a9dedaa3bbe5cb97462bf00c67cb385ed35e47caf84d37abf84f4acfa9897",
+      "analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/build/config-revision-m0.o": "411e2576a319cfe58b6ab56101edefbc5bac0085dbaf4510efdff1aaf222c7b9",
+      "analysis/r11c-1304-stock/display-transport-port/model-producer-review/bulk-wrapper-prototype/two-owner/build/owner-wrappers.o": "c436c79955a269b9af1aa9bd10e3109c5c335473ae51b77d1932676e9f98ce71",
+      "analysis/r11c-1304-stock/scalar-entry-redirect-review/scalar12-only/build/scalar12.o": "b6331a31f5c281676ef12f29ce53aa8f0419a92d7f7ef5e138c864f44b2dcb20",
+      "analysis/r11c-1304-stock/config-revision-cold-review/build/stock17_boot_cfg.o": "fc26f9a861667324a0e29ee4cf8efaa1d93203564931f53e9dbf9e05c160dcaa",
+      "analysis/r11c-1304-stock/scalar-entry-redirect-review/scalar12-only/checks.json": "3b0a2f9b6aa7aecd29105c1f016897c6016594bddb7a67a7858f63c2f965fa75",
+      "analysis/r11c-1304-stock/display-transport-port/model-producer-review/bulk-wrapper-prototype/two-owner/checks.json": "52116924db5cdb341d313e0e70c28f822e0a420e7ec20ebe80174aa27bd730ae"
+    },
+    "new_sources_sha256": {
+      "stock17_boot_cfg_bound.c": "ed37eb0f9a7c49a7cef4952fadb617926e7044146cdaa77dad5e97ce66071e1f",
+      "revision_storage.c": "e8ba25c30451a39d527ddc4d0d4e8bfc133c9d3dcd993c1c64a4b728e08902b0",
+      "scalar_veneer.S": "b375c09a8055b0da4d40069cfc063c95b5032a70a43d9c48f899f8d3d2a81412"
+    },
+    "commands": [
+      [
+        "/usr/bin/clang",
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m0plus",
+        "-mthumb",
+        "-mfloat-abi=soft",
+        "-mfpu=none",
+        "-std=c11",
+        "-Oz",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-fno-jump-tables",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DPWNRING_R11C_HOT_LAYOUT",
+        "-DPWNRING_R11C_OS_MILLISECONDS",
+        "-DPWNRING_SELECT_STOCK17_BOOT_ABI",
+        "-DPWNRING_SELECT_CFG_COLD_REVISION",
+        "-I",
+        "/home/bako/ring/analysis/r11c-1304-stock/runtime-port",
+        "-I",
+        "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core",
+        "-I",
+        "/home/bako/ring/firmware/mods",
+        "-I",
+        "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile",
+        "-c",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/stock17_boot_cfg_bound.c",
+        "-o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/boot.o"
+      ],
+      [
+        "/usr/bin/clang",
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m0plus",
+        "-mthumb",
+        "-mfloat-abi=soft",
+        "-mfpu=none",
+        "-std=c11",
+        "-Oz",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-fno-jump-tables",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DPWNRING_R11C_HOT_LAYOUT",
+        "-DPWNRING_R11C_OS_MILLISECONDS",
+        "-DPWNRING_SELECT_STOCK17_BOOT_ABI",
+        "-DPWNRING_SELECT_CFG_COLD_REVISION",
+        "-I",
+        "/home/bako/ring/analysis/r11c-1304-stock/runtime-port",
+        "-I",
+        "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core",
+        "-I",
+        "/home/bako/ring/firmware/mods",
+        "-I",
+        "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile",
+        "-c",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/revision_storage.c",
+        "-o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/state.o"
+      ],
+      [
+        "/usr/bin/clang",
+        "--target=arm-none-eabi",
+        "-mcpu=cortex-m0plus",
+        "-mthumb",
+        "-DPWNRING_SELECT_STOCK17_SCALAR_CONFIG_ABI",
+        "-c",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/scalar_veneer.S",
+        "-o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/scalar-veneer.o"
+      ],
+      [
+        "/usr/lib/llvm-21/bin/llvm-objcopy",
+        "--remove-section=.text.pwn_stock17_ram_initialize",
+        "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-step-menu-combined.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/without-old-boot.o"
+      ],
+      [
+        "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+        "-r",
+        "-T",
+        "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/component.ld",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/without-old-boot.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/build/config-revision-m0.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/scalar-entry-redirect-review/scalar12-only/build/scalar12.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/bulk-wrapper-prototype/two-owner/build/owner-wrappers.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/scalar-veneer.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/boot.o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/state.o",
+        "-o",
+        "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o"
+      ]
+    ],
+    "canonical195_inputs_unchanged": true,
+    "gc_icf_lto": false,
+    "production_selected": false,
+    "flash_ready": false
+  },
+  "attempt": {
+    "group": "new configuration binding integration",
+    "attempt": 1,
+    "command": [
+      "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+      "--no-undefined",
+      "--fatal-warnings",
+      "--orphan-handling=error",
+      "--sort-section=alignment",
+      "-T",
+      "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/strict-configuration.ld",
+      "-Map=/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/strict-failure.map",
+      "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o",
+      "-o",
+      "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/must-not-exist.elf"
+    ],
+    "script_sha256": "a7a9d3ec5c283479f96185788a04f8246307a27d80f5f8d4e9b09d9330bc40a8",
+    "object_sha256": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+    "started": true,
+    "no_fake_definitions": true,
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "ld.lld: error: undefined symbol: runtime_placement_submit\n>>> referenced by revision_storage.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o:(submit)\n\nld.lld: error: undefined symbol: runtime_placement_model\n>>> referenced by revision_storage.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o:(model)\n"
+  },
+  "placements": {
+    ".reclaim_a": {
+      "start": "0x83864a",
+      "bytes": 102,
+      "end_exclusive": "0x8386b0",
+      "region": "RECLAIM_A"
+    },
+    ".reclaim_b": {
+      "start": "0x8386c0",
+      "bytes": 148,
+      "end_exclusive": "0x838754",
+      "region": "RECLAIM_B"
+    },
+    ".reclaim_c": {
+      "start": "0x845454",
+      "bytes": 556,
+      "end_exclusive": "0x845680",
+      "region": "RECLAIM_C"
+    },
+    ".reclaim_d": {
+      "start": "0x845a00",
+      "bytes": 1066,
+      "end_exclusive": "0x845e2a",
+      "region": "RECLAIM_D"
+    },
+    ".callback_e": {
+      "start": "0x83a7a8",
+      "bytes": 152,
+      "end_exclusive": "0x83a840",
+      "region": "CALLBACK_E"
+    },
+    ".callback_g": {
+      "start": "0x83a8b0",
+      "bytes": 132,
+      "end_exclusive": "0x83a934",
+      "region": "CALLBACK_G"
+    },
+    ".sender_h": {
+      "start": "0x829cee",
+      "bytes": 52,
+      "end_exclusive": "0x829d22",
+      "region": "SENDER_H"
+    },
+    ".sender_i": {
+      "start": "0x829d24",
+      "bytes": 40,
+      "end_exclusive": "0x829d4c",
+      "region": "SENDER_I"
+    },
+    ".sender_j": {
+      "start": "0x829d50",
+      "bytes": 72,
+      "end_exclusive": "0x829d98",
+      "region": "SENDER_J"
+    },
+    ".sender_k": {
+      "start": "0x829d9c",
+      "bytes": 40,
+      "end_exclusive": "0x829dc4",
+      "region": "SENDER_K"
+    },
+    ".sender_l": {
+      "start": "0x829dc8",
+      "bytes": 52,
+      "end_exclusive": "0x829dfc",
+      "region": "SENDER_L"
+    },
+    ".step_x": {
+      "start": "0x83f118",
+      "bytes": 292,
+      "end_exclusive": "0x83f23c",
+      "region": "STEP_X"
+    },
+    ".step_y": {
+      "start": "0x83f254",
+      "bytes": 380,
+      "end_exclusive": "0x83f3d0",
+      "region": "STEP_Y"
+    },
+    ".cfg_owner": {
+      "start": "0x83eb24",
+      "bytes": 168,
+      "end_exclusive": "0x83ebcc",
+      "region": "CFG_OWNER"
+    },
+    ".cfg_begin": {
+      "start": "0x83f06c",
+      "bytes": 110,
+      "end_exclusive": "0x83f0da",
+      "region": "CFG_BEGIN"
+    },
+    ".cfg_boot": {
+      "start": "0x83e91c",
+      "bytes": 48,
+      "end_exclusive": "0x83e94c",
+      "region": "CFG_BOOT"
+    },
+    ".cfg_scalar_veneer": {
+      "start": "0x83a84c",
+      "bytes": 8,
+      "end_exclusive": "0x83a854",
+      "region": "CALLBACK_F"
+    },
+    ".cfg_bulk_veneer": {
+      "start": "0x83a854",
+      "bytes": 8,
+      "end_exclusive": "0x83a85c",
+      "region": "CALLBACK_F"
+    },
+    ".cfg_bulk_proxy": {
+      "start": "0x83a85c",
+      "bytes": 4,
+      "end_exclusive": "0x83a860",
+      "region": "CALLBACK_F"
+    },
+    ".cfg_commit": {
+      "start": "0x83a860",
+      "bytes": 76,
+      "end_exclusive": "0x83a8ac",
+      "region": "CALLBACK_F"
+    },
+    ".text": {
+      "start": "0x8471cc",
+      "bytes": 11536,
+      "end_exclusive": "0x849edc",
+      "region": "APPEND"
+    },
+    ".rodata.cst16": {
+      "start": "0x849edc",
+      "bytes": 16,
+      "end_exclusive": "0x849eec",
+      "region": "APPEND"
+    },
+    ".rodata.str1.1": {
+      "start": "0x849eec",
+      "bytes": 11,
+      "end_exclusive": "0x849ef7",
+      "region": "APPEND"
+    },
+    ".rodata": {
+      "start": "0x849ef8",
+      "bytes": 240,
+      "end_exclusive": "0x849fe8",
+      "region": "APPEND"
+    },
+    ".bss.pwn_event_queue": {
+      "start": "0x20e87c",
+      "bytes": 600,
+      "end_exclusive": "0x20ead4",
+      "region": "PRIVATE"
+    },
+    ".bss.cfg_revision": {
+      "start": "0x20eb64",
+      "bytes": 8,
+      "end_exclusive": "0x20eb6c",
+      "region": "PRIVATE"
+    }
+  },
+  "function_map": [
+    {
+      "name": "sum",
+      "address": "0x848d13",
+      "size": 20,
+      "section": ".text.sum"
+    },
+    {
+      "name": "enqueue",
+      "address": "0x848d27",
+      "size": 22,
+      "section": ".text.enqueue"
+    },
+    {
+      "name": "invalidate_epoch",
+      "address": "0x848e99",
+      "size": 172,
+      "section": ".text.invalidate_epoch"
+    },
+    {
+      "name": "exit_mode",
+      "address": "0x83f119",
+      "size": 118,
+      "section": ".text.exit_mode"
+    },
+    {
+      "name": "now_ms",
+      "address": "0x848f45",
+      "size": 18,
+      "section": ".text.now_ms"
+    },
+    {
+      "name": "peer_matches",
+      "address": "0x848f57",
+      "size": 100,
+      "section": ".text.peer_matches"
+    },
+    {
+      "name": "timer_tick",
+      "address": "0x848fbb",
+      "size": 20,
+      "section": ".text.timer_tick"
+    },
+    {
+      "name": "status_ack",
+      "address": "0x847b8d",
+      "size": 208,
+      "section": ".text.status_ack"
+    },
+    {
+      "name": "publish",
+      "address": "0x848fcf",
+      "size": 18,
+      "section": ".text.publish"
+    },
+    {
+      "name": "cccd",
+      "address": "0x84903f",
+      "size": 56,
+      "section": ".text.cccd"
+    },
+    {
+      "name": "write_value",
+      "address": "0x847ca9",
+      "size": 112,
+      "section": ".text.write_value"
+    },
+    {
+      "name": "read_value",
+      "address": "0x847c5d",
+      "size": 76,
+      "section": ".text.read_value"
+    },
+    {
+      "name": "submit",
+      "address": "0x847d19",
+      "size": 132,
+      "section": ".text.submit"
+    },
+    {
+      "name": "sync_window",
+      "address": "0x849229",
+      "size": 104,
+      "section": ".text.sync_window"
+    },
+    {
+      "name": "context_matches",
+      "address": "0x849291",
+      "size": 46,
+      "section": ".text.context_matches"
+    },
+    {
+      "name": "known_peer",
+      "address": "0x8492bf",
+      "size": 88,
+      "section": ".text.known_peer"
+    },
+    {
+      "name": "close_window",
+      "address": "0x849335",
+      "size": 46,
+      "section": ".text.close_window"
+    },
+    {
+      "name": "equal7",
+      "address": "0x84940f",
+      "size": 32,
+      "section": ".text.equal7"
+    },
+    {
+      "name": "peer",
+      "address": "0x8493d7",
+      "size": 56,
+      "section": ".text.peer"
+    },
+    {
+      "name": "copy7",
+      "address": "0x849545",
+      "size": 16,
+      "section": ".text.copy7"
+    },
+    {
+      "name": "configure_pairable",
+      "address": "0x847ea9",
+      "size": 176,
+      "section": ".text.configure_pairable"
+    },
+    {
+      "name": "wake",
+      "address": "0x8498e5",
+      "size": 46,
+      "section": ".text.wake"
+    },
+    {
+      "name": "zero_bytes",
+      "address": "0x849b4f",
+      "size": 30,
+      "section": ".text.zero_bytes"
+    },
+    {
+      "name": "query_level",
+      "address": "0x848211",
+      "size": 12,
+      "section": ".text.query_level"
+    },
+    {
+      "name": "raw_context",
+      "address": "0x84821d",
+      "size": 136,
+      "section": ".text.raw_context"
+    },
+    {
+      "name": "query_resolve",
+      "address": "0x848359",
+      "size": 12,
+      "section": ".text.query_resolve"
+    },
+    {
+      "name": "name_length",
+      "address": "0x849b7b",
+      "size": 66,
+      "section": ".text.name_length"
+    },
+    {
+      "name": "copy_name",
+      "address": "0x8487f9",
+      "size": 32,
+      "section": ".text.copy_name"
+    },
+    {
+      "name": "storage",
+      "address": "0x8488f1",
+      "size": 36,
+      "section": ".text.storage"
+    },
+    {
+      "name": "invalidate",
+      "address": "0x849bbd",
+      "size": 18,
+      "section": ".text.invalidate"
+    },
+    {
+      "name": "model",
+      "address": "0x849bcf",
+      "size": 94,
+      "section": ".text.model"
+    },
+    {
+      "name": "busy",
+      "address": "0x849c2d",
+      "size": 56,
+      "section": ".text.busy"
+    },
+    {
+      "name": "submit",
+      "address": "0x847d9d",
+      "size": 142,
+      "section": ".text.submit"
+    },
+    {
+      "name": "source_epoch",
+      "address": "0x849c65",
+      "size": 40,
+      "section": ".text.source_epoch"
+    },
+    {
+      "name": "synchronize",
+      "address": "0x849c8d",
+      "size": 68,
+      "section": ".text.synchronize"
+    },
+    {
+      "name": "close_lease",
+      "address": "0x849cd1",
+      "size": 28,
+      "section": ".text.close_lease"
+    },
+    {
+      "name": "clock_ready",
+      "address": "0x848915",
+      "size": 76,
+      "section": ".text.clock_ready"
+    },
+    {
+      "name": "produce",
+      "address": "0x8489e5",
+      "size": 252,
+      "section": ".text.produce"
+    },
+    {
+      "name": "qring_hid_register",
+      "address": "0x845bf1",
+      "size": 152,
+      "section": ".text.qring_hid_register"
+    },
+    {
+      "name": "pwn_uart_write",
+      "address": "0x847b2d",
+      "size": 96,
+      "section": ".text.pwn_uart_write"
+    },
+    {
+      "name": "pwn_ota_write",
+      "address": "0x829d0d",
+      "size": 22,
+      "section": ".text.pwn_ota_write"
+    },
+    {
+      "name": "qring_command_produce",
+      "address": "0x848c99",
+      "size": 122,
+      "section": ".text.qring_command_produce"
+    },
+    {
+      "name": "qring_gap_produce",
+      "address": "0x848d3d",
+      "size": 100,
+      "section": ".text.qring_gap_produce"
+    },
+    {
+      "name": "qring_button_produce",
+      "address": "0x848da1",
+      "size": 70,
+      "section": ".text.qring_button_produce"
+    },
+    {
+      "name": "qring_signal_produce",
+      "address": "0x848de7",
+      "size": 64,
+      "section": ".text.qring_signal_produce"
+    },
+    {
+      "name": "qring_keyboard_produce",
+      "address": "0x848e27",
+      "size": 114,
+      "section": ".text.qring_keyboard_produce"
+    },
+    {
+      "name": "qring_runtime_lifecycle_produce",
+      "address": "0x847fa5",
+      "size": 112,
+      "section": ".text.qring_runtime_lifecycle_produce"
+    },
+    {
+      "name": "qring_runtime_dispatch_queued",
+      "address": "0x848015",
+      "size": 80,
+      "section": ".text.qring_runtime_dispatch_queued"
+    },
+    {
+      "name": "pwn_private_initialize",
+      "address": "0x848109",
+      "size": 80,
+      "section": ".text.pwn_private_initialize"
+    },
+    {
+      "name": "pwn_stock17_app_io",
+      "address": "0x829d51",
+      "size": 72,
+      "section": ".text.pwn_stock17_app_io"
+    },
+    {
+      "name": "pwn_stock17_name_get",
+      "address": "0x848705",
+      "size": 52,
+      "section": ".text.pwn_stock17_name_get"
+    },
+    {
+      "name": "pwn_stock17_adv_set",
+      "address": "0x848739",
+      "size": 88,
+      "section": ".text.pwn_stock17_adv_set"
+    },
+    {
+      "name": "pwn_stock17_name_set",
+      "address": "0x848791",
+      "size": 104,
+      "section": ".text.pwn_stock17_name_set"
+    },
+    {
+      "name": "pwn_stock17_services_initialize",
+      "address": "0x8488d9",
+      "size": 24,
+      "section": ".text.pwn_stock17_services_initialize"
+    },
+    {
+      "name": "pwn_stock17_button_gpio",
+      "address": "0x83a8b1",
+      "size": 132,
+      "section": ".text.pwn_stock17_button_gpio"
+    },
+    {
+      "name": "pwn_stock17_button_timer",
+      "address": "0x848961",
+      "size": 132,
+      "section": ".text.pwn_stock17_button_timer"
+    },
+    {
+      "name": "pwn_stock17_button_release",
+      "address": "0x829d25",
+      "size": 40,
+      "section": ".text.pwn_stock17_button_release"
+    },
+    {
+      "name": "pwn_stock17_button_short",
+      "address": "0x829cef",
+      "size": 30,
+      "section": ".text.pwn_stock17_button_short"
+    },
+    {
+      "name": "pwn_stock17_button_hold",
+      "address": "0x849ced",
+      "size": 38,
+      "section": ".text.pwn_stock17_button_hold"
+    },
+    {
+      "name": "runtime_notify",
+      "address": "0x849e4f",
+      "size": 8,
+      "section": ".text.runtime_notify"
+    },
+    {
+      "name": "pwn_uart_notify_observe",
+      "address": "0x849d13",
+      "size": 134,
+      "section": ".text.pwn_uart_notify_observe"
+    },
+    {
+      "name": "pwn_stock17_heart_request_gate",
+      "address": "0x848b35",
+      "size": 32,
+      "section": ".text.pwn_stock17_heart_request_gate"
+    },
+    {
+      "name": "pwnring_stage_level",
+      "address": "0x848499",
+      "size": 120,
+      "section": ".text.pwnring_stage_level"
+    },
+    {
+      "name": "pwnring_stage_resolve",
+      "address": "0x848511",
+      "size": 208,
+      "section": ".text.pwnring_stage_resolve"
+    },
+    {
+      "name": "orbit_runtime_state",
+      "address": "0x845a01",
+      "size": 36,
+      "section": ".text.orbit_runtime_state"
+    },
+    {
+      "name": "runtime_anchor_port",
+      "address": "0x829d9d",
+      "size": 40,
+      "section": ".text.runtime_anchor_port"
+    },
+    {
+      "name": "orbit_keyboard_state",
+      "address": "0x848ba5",
+      "size": 32,
+      "section": ".text.orbit_keyboard_state"
+    },
+    {
+      "name": "orbit_runtime_owner",
+      "address": "0x848bc5",
+      "size": 68,
+      "section": ".text.orbit_runtime_owner"
+    },
+    {
+      "name": "runtime_current_epoch",
+      "address": "0x847f61",
+      "size": 16,
+      "section": ".text.runtime_current_epoch"
+    },
+    {
+      "name": "runtime_link",
+      "address": "0x848625",
+      "size": 12,
+      "section": ".text.runtime_link"
+    },
+    {
+      "name": "runtime_connection",
+      "address": "0x848619",
+      "size": 12,
+      "section": ".text.runtime_connection"
+    },
+    {
+      "name": "sec_role",
+      "address": "0x849391",
+      "size": 70,
+      "section": ".text.sec_role"
+    },
+    {
+      "name": "orbit_runtime_active",
+      "address": "0x848c09",
+      "size": 44,
+      "section": ".text.orbit_runtime_active"
+    },
+    {
+      "name": "orbit_keyboard_authorized",
+      "address": "0x848c35",
+      "size": 100,
+      "section": ".text.orbit_keyboard_authorized"
+    },
+    {
+      "name": "orbit_keyboard_register",
+      "address": "0x845ac5",
+      "size": 164,
+      "section": ".text.orbit_keyboard_register"
+    },
+    {
+      "name": "runtime_frequency",
+      "address": "0x849b75",
+      "size": 6,
+      "section": ".text.runtime_frequency"
+    },
+    {
+      "name": "runtime_malloc",
+      "address": "0x848159",
+      "size": 88,
+      "section": ".text.runtime_malloc"
+    },
+    {
+      "name": "__aeabi_memclr",
+      "address": "0x849819",
+      "size": 16,
+      "section": ".text.__aeabi_memclr4"
+    },
+    {
+      "name": "runtime_irq_lock",
+      "address": "0x83a89f",
+      "size": 8,
+      "section": ".text.runtime_irq_lock"
+    },
+    {
+      "name": "runtime_irq_unlock",
+      "address": "0x83a8a7",
+      "size": 6,
+      "section": ".text.runtime_irq_unlock"
+    },
+    {
+      "name": "runtime_free",
+      "address": "0x8481b1",
+      "size": 68,
+      "section": ".text.runtime_free"
+    },
+    {
+      "name": "sec_init",
+      "address": "0x84917f",
+      "size": 42,
+      "section": ".text.sec_init"
+    },
+    {
+      "name": "__aeabi_memclr4",
+      "address": "0x849819",
+      "size": 16,
+      "section": ".text.__aeabi_memclr4"
+    },
+    {
+      "name": "runtime_enqueue_event",
+      "address": "0x847f71",
+      "size": 20,
+      "section": ".text.runtime_enqueue_event"
+    },
+    {
+      "name": "runtime_mark_queue_fault",
+      "address": "0x847f85",
+      "size": 16,
+      "section": ".text.runtime_mark_queue_fault"
+    },
+    {
+      "name": "qring_runtime_dispatch",
+      "address": "0x8471cd",
+      "size": 2400,
+      "section": ".text.qring_runtime_dispatch"
+    },
+    {
+      "name": "runtime_ticks",
+      "address": "0x8486f9",
+      "size": 12,
+      "section": ".text.runtime_ticks"
+    },
+    {
+      "name": "runtime_timer_start",
+      "address": "0x8486a5",
+      "size": 84,
+      "section": ".text.runtime_timer_start"
+    },
+    {
+      "name": "runtime_take_queue_fault",
+      "address": "0x847f95",
+      "size": 16,
+      "section": ".text.runtime_take_queue_fault"
+    },
+    {
+      "name": "sec_pairing_applied",
+      "address": "0x84947b",
+      "size": 42,
+      "section": ".text.sec_pairing_applied"
+    },
+    {
+      "name": "sec_stack_ready",
+      "address": "0x8491a9",
+      "size": 10,
+      "section": ".text.sec_stack_ready"
+    },
+    {
+      "name": "runtime_stock_gap",
+      "address": "0x8480c9",
+      "size": 64,
+      "section": ".text.runtime_stock_gap"
+    },
+    {
+      "name": "sec_connect",
+      "address": "0x8491b3",
+      "size": 118,
+      "section": ".text.sec_connect"
+    },
+    {
+      "name": "orbit_keyboard_event",
+      "address": "0x848fe1",
+      "size": 94,
+      "section": ".text.orbit_keyboard_event"
+    },
+    {
+      "name": "sec_tick",
+      "address": "0x8494a5",
+      "size": 62,
+      "section": ".text.sec_tick"
+    },
+    {
+      "name": "orbit_hid_connected",
+      "address": "0x849b3d",
+      "size": 18,
+      "section": ".text.orbit_hid_connected"
+    },
+    {
+      "name": "runtime_disconnect",
+      "address": "0x848631",
+      "size": 16,
+      "section": ".text.runtime_disconnect"
+    },
+    {
+      "name": "orbit_hid_poll",
+      "address": "0x845a25",
+      "size": 160,
+      "section": ".text.orbit_hid_poll"
+    },
+    {
+      "name": "orbit_keyboard_send",
+      "address": "0x845db5",
+      "size": 118,
+      "section": ".text.orbit_keyboard_send"
+    },
+    {
+      "name": "orbit_hid_sent",
+      "address": "0x8455b5",
+      "size": 56,
+      "section": ".text.orbit_hid_sent"
+    },
+    {
+      "name": "orbit_hid_arm",
+      "address": "0x845651",
+      "size": 38,
+      "section": ".text.orbit_hid_arm"
+    },
+    {
+      "name": "orbit_hid_led",
+      "address": "0x845b69",
+      "size": 136,
+      "section": ".text.orbit_hid_led"
+    },
+    {
+      "name": "sec_gap",
+      "address": "0x8495d1",
+      "size": 450,
+      "section": ".text.sec_gap"
+    },
+    {
+      "name": "sec_port_pair_reply",
+      "address": "0x8497f9",
+      "size": 32,
+      "section": ".text.sec_port_pair_reply"
+    },
+    {
+      "name": "runtime_stock_single",
+      "address": "0x8480b1",
+      "size": 12,
+      "section": ".text.runtime_stock_single"
+    },
+    {
+      "name": "__aeabi_uidiv",
+      "address": "0x848085",
+      "size": 24,
+      "section": ".text.__aeabi_uidiv"
+    },
+    {
+      "name": "orbit_device_execution_indicator",
+      "address": "0x8386c1",
+      "size": 100,
+      "section": ".text.orbit_device_execution_indicator"
+    },
+    {
+      "name": "pwn_placement_preempt",
+      "address": "0x83f213",
+      "size": 16,
+      "section": ".text.pwn_placement_preempt"
+    },
+    {
+      "name": "runtime_stock_hold",
+      "address": "0x8480bd",
+      "size": 12,
+      "section": ".text.runtime_stock_hold"
+    },
+    {
+      "name": "sec_confirm_owner_physical",
+      "address": "0x849555",
+      "size": 124,
+      "section": ".text.sec_confirm_owner_physical"
+    },
+    {
+      "name": "sec_disconnect",
+      "address": "0x849317",
+      "size": 30,
+      "section": ".text.sec_disconnect"
+    },
+    {
+      "name": "sec_request_owner_claim",
+      "address": "0x8494e3",
+      "size": 98,
+      "section": ".text.sec_request_owner_claim"
+    },
+    {
+      "name": "orbit_hid_start",
+      "address": "0x8455ed",
+      "size": 54,
+      "section": ".text.orbit_hid_start"
+    },
+    {
+      "name": "pwn_placement_invalidate",
+      "address": "0x83a831",
+      "size": 16,
+      "section": ".text.pwn_placement_invalidate"
+    },
+    {
+      "name": "sec_open_physical_window",
+      "address": "0x84942f",
+      "size": 76,
+      "section": ".text.sec_open_physical_window"
+    },
+    {
+      "name": "pwn_placement_request",
+      "address": "0x83f1b1",
+      "size": 98,
+      "section": ".text.pwn_placement_request"
+    },
+    {
+      "name": "runtime_brightness_on",
+      "address": "0x83873d",
+      "size": 12,
+      "section": ".text.runtime_brightness_on"
+    },
+    {
+      "name": "runtime_brightness_off",
+      "address": "0x838749",
+      "size": 12,
+      "section": ".text.runtime_brightness_off"
+    },
+    {
+      "name": "runtime_display",
+      "address": "0x838725",
+      "size": 24,
+      "section": ".text.runtime_display"
+    },
+    {
+      "name": "orbit_upload_command",
+      "address": "0x845c89",
+      "size": 300,
+      "section": ".text.orbit_upload_command"
+    },
+    {
+      "name": "orbit_hid_enter",
+      "address": "0x845623",
+      "size": 46,
+      "section": ".text.orbit_hid_enter"
+    },
+    {
+      "name": "orbit_hid_name",
+      "address": "0x84809d",
+      "size": 20,
+      "section": ".text.orbit_hid_name"
+    },
+    {
+      "name": "orbit_device_name",
+      "address": "0x849099",
+      "size": 66,
+      "section": ".text.orbit_device_name"
+    },
+    {
+      "name": "orbit_hid_cancel",
+      "address": "0x849b19",
+      "size": 22,
+      "section": ".text.orbit_hid_cancel"
+    },
+    {
+      "name": "orbit_device_indicator",
+      "address": "0x845677",
+      "size": 10,
+      "section": ".text.orbit_device_indicator"
+    },
+    {
+      "name": "pwn_placement_poll",
+      "address": "0x83f32d",
+      "size": 86,
+      "section": ".text.pwn_placement_poll"
+    },
+    {
+      "name": "runtime_stock_uart",
+      "address": "0x8485e1",
+      "size": 28,
+      "section": ".text.runtime_stock_uart"
+    },
+    {
+      "name": "runtime_stock_ota",
+      "address": "0x8485fd",
+      "size": 28,
+      "section": ".text.runtime_stock_ota"
+    },
+    {
+      "name": "orbit_keyboard_disconnected",
+      "address": "0x849077",
+      "size": 34,
+      "section": ".text.orbit_keyboard_disconnected"
+    },
+    {
+      "name": "sec_pairing_ports",
+      "address": "0x847f59",
+      "size": 8,
+      "section": ".text.sec_pairing_ports"
+    },
+    {
+      "name": "pair_request",
+      "address": "0x849113",
+      "size": 46,
+      "section": ".text.pair_request"
+    },
+    {
+      "name": "orbit_hid_exit",
+      "address": "0x849b2f",
+      "size": 14,
+      "section": ".text.orbit_hid_exit"
+    },
+    {
+      "name": "orbit_device_restore_name",
+      "address": "0x8490db",
+      "size": 8,
+      "section": ".text.orbit_device_restore_name"
+    },
+    {
+      "name": "sec_port_link_context",
+      "address": "0x8497d5",
+      "size": 26,
+      "section": ".text.sec_port_link_context"
+    },
+    {
+      "name": "sec_level",
+      "address": "0x849363",
+      "size": 46,
+      "section": ".text.sec_level"
+    },
+    {
+      "name": "runtime_server_register",
+      "address": "0x848655",
+      "size": 20,
+      "section": ".text.runtime_server_register"
+    },
+    {
+      "name": "runtime_server_send",
+      "address": "0x848641",
+      "size": 20,
+      "section": ".text.runtime_server_send"
+    },
+    {
+      "name": "runtime_name_apply",
+      "address": "0x848819",
+      "size": 132,
+      "section": ".text.runtime_name_apply"
+    },
+    {
+      "name": "runtime_name_restore",
+      "address": "0x84889d",
+      "size": 60,
+      "section": ".text.runtime_name_restore"
+    },
+    {
+      "name": "orbit_hid_load",
+      "address": "0x849ad3",
+      "size": 70,
+      "section": ".text.orbit_hid_load"
+    },
+    {
+      "name": "pair_init",
+      "address": "0x8490e3",
+      "size": 16,
+      "section": ".text.pair_init"
+    },
+    {
+      "name": "pair_is_open",
+      "address": "0x8490f3",
+      "size": 32,
+      "section": ".text.pair_is_open"
+    },
+    {
+      "name": "pair_complete",
+      "address": "0x847e2d",
+      "size": 124,
+      "section": ".text.pair_complete"
+    },
+    {
+      "name": "pair_tick",
+      "address": "0x849141",
+      "size": 62,
+      "section": ".text.pair_tick"
+    },
+    {
+      "name": "sec_port_boot_config",
+      "address": "0x8497ef",
+      "size": 10,
+      "section": ".text.sec_port_boot_config"
+    },
+    {
+      "name": "sec_port_authenticate",
+      "address": "0x84847d",
+      "size": 28,
+      "section": ".text.sec_port_authenticate"
+    },
+    {
+      "name": "sec_port_identity",
+      "address": "0x8497ab",
+      "size": 42,
+      "section": ".text.sec_port_identity"
+    },
+    {
+      "name": "sec_port_level",
+      "address": "0x849793",
+      "size": 24,
+      "section": ".text.sec_port_level"
+    },
+    {
+      "name": "sec_hal_get_level",
+      "address": "0x8481f5",
+      "size": 28,
+      "section": ".text.sec_hal_get_level"
+    },
+    {
+      "name": "sec_hal_resolved_identity",
+      "address": "0x8482a5",
+      "size": 180,
+      "section": ".text.sec_hal_resolved_identity"
+    },
+    {
+      "name": "sec_hal_link_context",
+      "address": "0x849b6d",
+      "size": 8,
+      "section": ".text.sec_hal_link_context"
+    },
+    {
+      "name": "sec_hal_gap_set",
+      "address": "0x848365",
+      "size": 112,
+      "section": ".text.sec_hal_gap_set"
+    },
+    {
+      "name": "sec_hal_bond_set",
+      "address": "0x8483d5",
+      "size": 76,
+      "section": ".text.sec_hal_bond_set"
+    },
+    {
+      "name": "sec_hal_pair_reply",
+      "address": "0x848421",
+      "size": 92,
+      "section": ".text.sec_hal_pair_reply"
+    },
+    {
+      "name": "sec_port_apply_pairable",
+      "address": "0x848b19",
+      "size": 28,
+      "section": ".text.sec_port_apply_pairable"
+    },
+    {
+      "name": "__aeabi_memcpy",
+      "address": "0x849829",
+      "size": 18,
+      "section": ".text.__aeabi_memcpy"
+    },
+    {
+      "name": "event_queue_push",
+      "address": "0x84983b",
+      "size": 170,
+      "section": ".text.event_queue_push"
+    },
+    {
+      "name": "runtime_queue_wakeup_request",
+      "address": "0x829dc9",
+      "size": 52,
+      "section": ".text.runtime_queue_wakeup_request"
+    },
+    {
+      "name": "event_queue_lifecycle",
+      "address": "0x849913",
+      "size": 230,
+      "section": ".text.event_queue_lifecycle"
+    },
+    {
+      "name": "event_queue_pop",
+      "address": "0x8499f9",
+      "size": 122,
+      "section": ".text.event_queue_pop"
+    },
+    {
+      "name": "event_queue_epoch",
+      "address": "0x849a73",
+      "size": 22,
+      "section": ".text.event_queue_epoch"
+    },
+    {
+      "name": "event_queue_mark_fault",
+      "address": "0x849a89",
+      "size": 40,
+      "section": ".text.event_queue_mark_fault"
+    },
+    {
+      "name": "event_queue_take_fault",
+      "address": "0x849ab1",
+      "size": 34,
+      "section": ".text.event_queue_take_fault"
+    },
+    {
+      "name": "__aeabi_uidivmod",
+      "address": "0x848065",
+      "size": 32,
+      "section": ".text.__aeabi_uidivmod"
+    },
+    {
+      "name": "orbit_hid_valid",
+      "address": "0x845455",
+      "size": 352,
+      "section": ".text.orbit_hid_valid"
+    },
+    {
+      "name": "runtime_private_store_port",
+      "address": "0x848669",
+      "size": 60,
+      "section": ".text.runtime_private_store_port"
+    },
+    {
+      "name": "pwn_placement_normal",
+      "address": "0x83f383",
+      "size": 56,
+      "section": ".text.pwn_placement_normal"
+    },
+    {
+      "name": "pwn_placement_command",
+      "address": "0x83f255",
+      "size": 216,
+      "section": ".text.pwn_placement_command"
+    },
+    {
+      "name": "pwn_placement_prepare",
+      "address": "0x83a7a9",
+      "size": 136,
+      "section": ".text.pwn_placement_prepare"
+    },
+    {
+      "name": "pwn_placement_submitted",
+      "address": "0x83864b",
+      "size": 102,
+      "section": ".text.pwn_placement_submitted"
+    },
+    {
+      "name": "pwn_uart_notify_thread_context",
+      "address": "0x849e57",
+      "size": 10,
+      "section": ".text.pwn_uart_notify_thread_context"
+    },
+    {
+      "name": "pwn_uart_notify_state_port",
+      "address": "0x848aed",
+      "size": 44,
+      "section": ".text.pwn_uart_notify_state_port"
+    },
+    {
+      "name": "pwn_stock17_uart_service",
+      "address": "0x848ae1",
+      "size": 12,
+      "section": ".text.pwn_stock17_uart_service"
+    },
+    {
+      "name": "pwn_uart_notify_update",
+      "address": "0x849e61",
+      "size": 70,
+      "section": ".text.pwn_uart_notify_update"
+    },
+    {
+      "name": "pwn_uart_notify_try",
+      "address": "0x849d99",
+      "size": 182,
+      "section": ".text.pwn_uart_notify_try"
+    },
+    {
+      "name": "pwn_uart_notify_ready",
+      "address": "0x849ea7",
+      "size": 54,
+      "section": ".text.pwn_uart_notify_ready"
+    },
+    {
+      "name": "pwn_stock17_menu_next",
+      "address": "0x83f18f",
+      "size": 16,
+      "section": ".text.pwn_stock17_menu_next"
+    },
+    {
+      "name": "pwn_stock17_menu_restore",
+      "address": "0x83f19f",
+      "size": 18,
+      "section": ".text.pwn_stock17_menu_restore"
+    },
+    {
+      "name": "pwn_cfg_boot_init",
+      "address": "0x83ebad",
+      "size": 32,
+      "section": ".text.pwn_cfg_boot_init"
+    },
+    {
+      "name": "pwn_cfg_write_begin",
+      "address": "0x83f06d",
+      "size": 110,
+      "section": ".text.pwn_cfg_write_begin"
+    },
+    {
+      "name": "pwn_cfg_write_commit",
+      "address": "0x83a861",
+      "size": 62,
+      "section": ".text.pwn_cfg_write_commit"
+    },
+    {
+      "name": "pwn_cfg_read_begin",
+      "address": "0x83f223",
+      "size": 26,
+      "section": ".text.pwn_cfg_read_begin"
+    },
+    {
+      "name": "pwn_cfg_read_valid",
+      "address": "0x83f3bb",
+      "size": 22,
+      "section": ".text.pwn_cfg_read_valid"
+    },
+    {
+      "name": "pwn_cfg_scalar12_write",
+      "address": "0x848b55",
+      "size": 72,
+      "section": ".text.pwn_cfg_scalar12_write"
+    },
+    {
+      "name": "pwn_cfg_bulk_write",
+      "address": "0x83eb25",
+      "size": 10,
+      "section": ".text.pwn_cfg_owner_wrappers"
+    },
+    {
+      "name": "pwn_cfg_defaults_write",
+      "address": "0x83eb2f",
+      "size": 114,
+      "section": ".text.pwn_cfg_owner_wrappers"
+    },
+    {
+      "name": "pwn_cfg_bulk_original_proxy",
+      "address": "0x83a85d",
+      "size": 4,
+      "section": ".text.pwn_cfg_bulk_original_proxy"
+    },
+    {
+      "name": "pwn_cfg_bulk_veneer",
+      "address": "0x83a855",
+      "size": 8,
+      "section": ".text.pwn_cfg_bulk_veneer"
+    },
+    {
+      "name": "pwn_cfg_scalar12_veneer",
+      "address": "0x83a84d",
+      "size": 8,
+      "section": ".text.pwn_cfg_scalar12_veneer"
+    },
+    {
+      "name": "pwn_stock17_ram_initialize",
+      "address": "0x83e91d",
+      "size": 48,
+      "section": ".text.pwn_stock17_ram_initialize"
+    }
+  ],
+  "retained_functions": 190,
+  "roots": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_release",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "runtime_notify",
+    "pwn_uart_notify_observe",
+    "pwn_stock17_menu_next",
+    "pwn_stock17_menu_restore",
+    "pwn_stock17_heart_request_gate"
+  ],
+  "staging_exports": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "append_end_exclusive": "0x849fe8",
+  "append_rounded_headroom_bytes": 24,
+  "undefined_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "review_pins": {
+    "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+    "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/root-range-review.json": "c75df07bb170dcaf2837cf81e2fabd5fd8368ec9eb93e567023e7923a62d0b00",
+    "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json": "fc1fffe7597fc969cc99f40dd0ea45c34bb156f4410b19ad29cf01e165e2df76",
+    "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json": "35cc5e272abda3cb460a0775fc009794f71935f36a1808fe4393a4a2dfb45ce1",
+    "analysis/r11c-1304-stock/legacy-hid-retirement/callback-reclaim-review/callback-contract.json": "646120049a50a3a71b128f11183e027c1e34c1b73bcbda434a8ff90e032fa894",
+    "analysis/r11c-1304-stock/legacy-hid-retirement/sender-reclaim-review/sender-contract.json": "87d716ab89ba31a74e21de6556c37fb8fd69030ee8ef148988959907bd971063"
+  },
+  "retirement_patch_metadata": [
+    {
+      "address": "0x83f0e8",
+      "expected": "f8b54f4c0546206c0f46c100081a6900691840180a21fef748fa410020644018c117890f08188010a842204601dc5830",
+      "replacement": "f8b50a4c0546206c0f46c100081a6900691840180a21fef748fa41002064052f01db0120f8bd0020f8bdc046e8db2000",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json"
+    },
+    {
+      "address": "0x83f240",
+      "expected": "f0b50c46064637215e48090185b08e4202da0020",
+      "replacement": "dc229200904203db052901db0120704700207047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json"
+    },
+    {
+      "address": "0x83f068",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json"
+    },
+    {
+      "address": "0x83f8e8",
+      "expected": "0549",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json"
+    },
+    {
+      "address": "0x83f832",
+      "expected": "fff775f9",
+      "replacement": "c046c046",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    },
+    {
+      "address": "0x83eb20",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    },
+    {
+      "address": "0x83e918",
+      "expected": "10b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    }
+  ],
+  "configuration_route_metadata": [
+    {
+      "address": "0x83ae1e",
+      "expected": "ef49",
+      "kind": "B16",
+      "target_symbol": "pwn_cfg_scalar12_veneer",
+      "target": "0x83a84c",
+      "replacement": "15e5"
+    },
+    {
+      "address": "0x83ae8e",
+      "expected": "10b5",
+      "kind": "B16",
+      "target_symbol": "pwn_cfg_bulk_veneer",
+      "target": "0x83a854",
+      "replacement": "e1e4"
+    },
+    {
+      "address": "0x8272b0",
+      "expected": "13f0f5ff",
+      "kind": "symbolic_BL",
+      "target_symbol": "pwn_cfg_defaults_write",
+      "target": "0x83eb2f"
+    },
+    {
+      "address": "0x826708",
+      "expected": "fff7a2fe",
+      "kind": "symbolic_BL",
+      "target_symbol": "pwn_stock17_ram_initialize",
+      "target": "0x83e91d"
+    }
+  ],
+  "patches_applied": false,
+  "private_used_bytes": 2876,
+  "private_remaining_bytes": 148,
+  "queue_address": "0x20e87c",
+  "queue_bytes": 600,
+  "real_revision_storage_address": "0x20eb64",
+  "real_revision_storage_bytes": 8,
+  "all_present_allocations_bound_nonoverlapping": true,
+  "original_nonboot_sections_unchanged": true,
+  "canonical195_inputs_unchanged": true,
+  "relocations_finally_validated": false,
+  "absent_backend_cost_included": false,
+  "executable_created": false,
+  "firmware_fit_proved": false,
+  "production_selected": false,
+  "serializer_invoked": false,
+  "flash_ready": false,
+  "map_sha256": "4f80a95e1b0e4d3eff928fbe2bd0ee61455e5676e6d5e499a3a33d14507a4ae4",
+  "checker_sha256": "e068e18fcfe570415e49c3f4473ae7cb18c63330b7ffcc14bc4a4373e9692d06"
+}

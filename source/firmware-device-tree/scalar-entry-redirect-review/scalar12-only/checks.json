@@ -1,0 +1,694 @@
+{
+  "checker_sha256": "4c37e160aa65d41a141b03726b5d57ae14fbecb599cdcde735c86dd1853a2a92",
+  "wrapper_source_sha256": "afd8e02643a39ad907e6835495bee754520ba1bdf63c8b120a28750f7b367352",
+  "frozen_two_scalar_checkpoint_sha256": "389e2bec04ceb7e4eaf3c41835d82228f2af1d4840e8628cf78859d358bc8419",
+  "reused_machine_checker_sha256": "fb7daf02ef9025a9399d8c80096048ce5c46bf9c2ff377c1b64d9c59b4740bd0",
+  "historical_files_unchanged": true,
+  "core_checkpoint_sha256": "0613764d3ae30bc31b20e95fb059dd8421997edef91940dd2faebb7ea76deef3",
+  "historical_core_log_mismatch": {
+    "commands.json": {
+      "expected": "877e263caa02f2de629e21d7fbdea5c693cff159a4f1bd4f227cc2b5b2f97342",
+      "actual": "176a0410a10f542a8ac2f9aaeb300b96c7719a35815c09c1d0c76a146b2d7083"
+    }
+  },
+  "object_audit": {
+    "flash_bytes": 80,
+    "instructions": 32,
+    "undefined": [
+      "UNBOUND_pwn_cfg_revision_state",
+      "pwn_cfg_write_begin",
+      "pwn_cfg_write_commit"
+    ],
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_CPU_unaligned_access: None"
+  },
+  "combined_audit": {
+    "flash_bytes": 372,
+    "instructions": 149,
+    "undefined": [
+      "UNBOUND_pwn_cfg_revision_state"
+    ],
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_CPU_unaligned_access: None"
+  },
+  "exports": [
+    "pwn_cfg_scalar12_write"
+  ],
+  "unselected_build_rejected": true,
+  "wrapper_object_sha256": "b6331a31f5c281676ef12f29ce53aa8f0419a92d7f7ef5e138c864f44b2dcb20",
+  "combined_object_sha256": "0c7ad35ff0a83e179edf9d032700c67027081e7786964e93092519279ed80f53",
+  "linked_sections": {
+    ".redirect12": 2,
+    ".trampoline12": 8,
+    ".wrapper": 80,
+    ".core": 252
+  },
+  "wrapper_no_r6_read_or_write": true,
+  "core_r6_save_restore_reused": {
+    "pwn_cfg_write_begin": true,
+    "pwn_cfg_write_commit": true
+  },
+  "core_stack_frames": {
+    "pwn_cfg_write_begin": 28,
+    "pwn_cfg_write_commit": 16
+  },
+  "wrapper_owned_frame_max": 44,
+  "max_stack_bound": 72,
+  "observed_max_stack": 72,
+  "private_writer_bytes": 8,
+  "veneer_bytes": 8,
+  "entry_bytes": 2,
+  "cases": [
+    {
+      "r0": "0x0",
+      "primask": 0,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x0",
+      "primask": 0,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x0",
+      "primask": 0,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x0",
+      "primask": 0,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x0",
+      "primask": 1,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x0",
+      "primask": 1,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x0",
+      "primask": 1,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x0",
+      "primask": 1,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x100",
+      "primask": 0,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x100",
+      "primask": 0,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x100",
+      "primask": 0,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x100",
+      "primask": 0,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x100",
+      "primask": 1,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x100",
+      "primask": 1,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x100",
+      "primask": 1,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x100",
+      "primask": 1,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 0,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 0,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 0,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 0,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 1,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 1,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 1,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0x80000000",
+      "primask": 1,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 0,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 0,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 0,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 0,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 1,
+      "incoming_flags": "0x0",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0xffffffff",
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        0,
+        1
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 1,
+      "incoming_flags": "0x60000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x0",
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after": [
+        2,
+        1,
+        3
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 1,
+      "incoming_flags": "0x90000000",
+      "incoming_sp_mod8": 4,
+      "incoming_r6": "0x12345678",
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        0,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 72
+    },
+    {
+      "r0": "0xffffffff",
+      "primask": 1,
+      "incoming_flags": "0xf0000000",
+      "incoming_sp_mod8": 0,
+      "incoming_r6": "0x80000000",
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after": [
+        4294967295,
+        0,
+        0
+      ],
+      "native_return_registers_flags_and_store_equal": true,
+      "stack_depth": 68
+    }
+  ],
+  "actual_m0_cases": 32,
+  "native_original_comparison_executions": 64,
+  "production_state_unbound": true,
+  "state_allocation_performed": false,
+  "synthetic_ram_and_boot_explicit": true,
+  "genuine_native_boot_or_hooks_proved": false,
+  "packing_or_production_changed": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

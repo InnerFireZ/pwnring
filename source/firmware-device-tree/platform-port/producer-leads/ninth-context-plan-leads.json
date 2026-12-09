@@ -1,0 +1,158 @@
+{
+  "sdk_image": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_a_0/upperstack_MP_a00_1.0.62.1_95cd8f89-98d07078f56b502fe719c8a1e158ffc4.bin",
+  "sha256": "593c1672c3094c018bc353f6a2cb2f8a7ca9cfa8d71b622043513751bbdbed41",
+  "sdk_va_bias_hypothesis": "0x80de00",
+  "constructor_callers": [
+    {
+      "sdk_only_caller": "0x81cf40",
+      "sdk_only_target": "0x814a14",
+      "target_role": "SDK auth-state5 constructor",
+      "file_offset": "0xf140",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081cf2c: ldrb r1, [r5, #3]",
+        "0081cf2e: bl #0x81fcc8",
+        "0081cf32: mov r1, r4",
+        "0081cf34: movs r0, #1",
+        "0081cf36: bl #0x81d704",
+        "0081cf3a: ldrb r0, [r5, #3]",
+        "0081cf3c: movs r2, #0",
+        "0081cf3e: movs r1, #1",
+        "0081cf40: bl #0x814a14",
+        "0081cf44: add sp, #0x14",
+        "0081cf46: pop {r4, r5, r6, r7, pc}"
+      ]
+    },
+    {
+      "sdk_only_caller": "0x81d352",
+      "sdk_only_target": "0x814a14",
+      "target_role": "SDK auth-state5 constructor",
+      "file_offset": "0xf552",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081d33e: cmp r1, r0",
+        "0081d340: bne #0x81d356",
+        "0081d342: ldrh r0, [r4]",
+        "0081d344: bl #0x81f284",
+        "0081d348: cmp r0, #0",
+        "0081d34a: beq #0x81d356",
+        "0081d34c: ldrh r2, [r4, #4]",
+        "0081d34e: ldrb r0, [r0, #3]",
+        "0081d350: movs r1, #1",
+        "0081d352: bl #0x814a14",
+        "0081d356: pop {r4, pc}",
+        "0081d358: lsls r6, r4, #0x17"
+      ]
+    },
+    {
+      "sdk_only_caller": "0x81dfea",
+      "sdk_only_target": "0x814a94",
+      "target_role": "SDK connection-state2 constructor",
+      "file_offset": "0x101ea",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081dfd6: vsub.i64 d2, d11, d0",
+        "0081dfda: beq #0x81dff2",
+        "0081dfdc: ldr r1, [r4, #4]",
+        "0081dfde: movs r0, #3",
+        "0081dfe0: adds r1, r5, r1",
+        "0081dfe2: strb r0, [r1, #1]",
+        "0081dfe4: mov r1, r0",
+        "0081dfe6: movs r2, #0",
+        "0081dfe8: mov r0, r6",
+        "0081dfea: bl #0x814a94",
+        "0081dfee: movs r0, #0",
+        "0081dff0: pop {r3, r4, r5, r6, r7, pc}"
+      ]
+    },
+    {
+      "sdk_only_caller": "0x81f1d2",
+      "sdk_only_target": "0x814a94",
+      "target_role": "SDK connection-state2 constructor",
+      "file_offset": "0x113d2",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081f1be: bne #0x81f1cc",
+        "0081f1c0: ldrh r2, [r4, #0x16]",
+        "0081f1c2: cmp r2, #0",
+        "0081f1c4: bne #0x81f1cc",
+        "0081f1c6: lsls r0, r0, #0x1a",
+        "0081f1c8: lsrs r0, r0, #0x1a",
+        "0081f1ca: strb r0, [r1]",
+        "0081f1cc: ldrb r0, [r4, #3]",
+        "0081f1ce: mov r2, r5",
+        "0081f1d0: movs r1, #0",
+        "0081f1d2: bl #0x814a94",
+        "0081f1d6: movs r0, #0"
+      ]
+    },
+    {
+      "sdk_only_caller": "0x81f464",
+      "sdk_only_target": "0x814a94",
+      "target_role": "SDK connection-state2 constructor",
+      "file_offset": "0x11664",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081f450: movs r2, #6",
+        "0081f452: ldr r0, [pc, #0x54]",
+        "0081f454: ldr r1, [sp]",
+        "0081f456: bl #0x3f848",
+        "0081f45a: ldr r0, [pc, #0x50]",
+        "0081f45c: movs r2, #0",
+        "0081f45e: strb r6, [r0]",
+        "0081f460: ldrb r0, [r4, #3]",
+        "0081f462: movs r1, #2",
+        "0081f464: bl #0x814a94",
+        "0081f468: ldrb r0, [r4, #2]",
+        "0081f46a: cmp r0, #1"
+      ]
+    },
+    {
+      "sdk_only_caller": "0x81f480",
+      "sdk_only_target": "0x814a94",
+      "target_role": "SDK connection-state2 constructor",
+      "file_offset": "0x11680",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081f46c: bne #0x81f49c",
+        "0081f46e: ldrb r0, [r7]",
+        "0081f470: lsls r0, r0, #0x1a",
+        "0081f472: lsrs r0, r0, #0x1a",
+        "0081f474: strb r0, [r7]",
+        "0081f476: movs r0, #0",
+        "0081f478: b #0x81f498",
+        "0081f47a: movs r6, #1",
+        "0081f47c: ldrb r0, [r4, #3]",
+        "0081f47e: movs r1, #0",
+        "0081f480: bl #0x814a94",
+        "0081f484: mov r0, r4"
+      ]
+    },
+    {
+      "sdk_only_caller": "0x81f4e2",
+      "sdk_only_target": "0x814a94",
+      "target_role": "SDK connection-state2 constructor",
+      "file_offset": "0x116e2",
+      "current_mapping_verified": false,
+      "instructions": [
+        "0081f4ce: bge #0x81f4aa",
+        "0081f4d0: ldr r1, [pc, #0x7c]",
+        "0081f4d2: movs r2, #0xf3",
+        "0081f4d4: ldrb r0, [r1]",
+        "0081f4d6: ands r0, r2",
+        "0081f4d8: orrs r0, r7",
+        "0081f4da: strb r0, [r1]",
+        "0081f4dc: ldrb r0, [r4, #3]",
+        "0081f4de: movs r2, #0",
+        "0081f4e0: movs r1, #1",
+        "0081f4e2: bl #0x814a94",
+        "0081f4e6: movs r0, #0",
+        "0081f4e8: b #0x81f53a"
+      ]
+    }
+  ],
+  "scope": "Offline planning leads only. No current caller address translation accepted; no helper change or live call.",
+  "producer_serialization_proven": false,
+  "source_event_generation_proven": false,
+  "flash_ready": false
+}

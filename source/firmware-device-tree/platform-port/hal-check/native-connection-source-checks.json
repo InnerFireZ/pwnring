@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "source_command": "0x12c",
+      "cause": "0x0",
+      "record_flag": 1,
+      "record_handle": "0x1234",
+      "events": [
+        "0000020000020000"
+      ],
+      "actions": [
+        "CONNECT2"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x12c",
+      "cause": "0x123",
+      "record_flag": 1,
+      "record_handle": "0x1234",
+      "events": [
+        "0000020000002301"
+      ],
+      "actions": [
+        "CONNECT0",
+        "cleanup_after_callback"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x12c",
+      "cause": "0x0",
+      "record_flag": 0,
+      "record_handle": "0x1234",
+      "events": [],
+      "actions": [],
+      "passed": true
+    },
+    {
+      "source_command": "0x12c",
+      "cause": "0x0",
+      "record_flag": 1,
+      "record_handle": "0x5678",
+      "events": [],
+      "actions": [],
+      "passed": true
+    },
+    {
+      "source_command": "0x12a",
+      "cause": "0x0",
+      "record_flag": 1,
+      "record_handle": "0x1234",
+      "events": [
+        "0000020000010000"
+      ],
+      "actions": [
+        "CONNECT1",
+        "accept_after_CONNECTING"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "actual_native": "source81f81c dispatcher, source12c81f8ac, source12a81f96c(existing-record path), actual81f784 handle lookup, CONNECT constructor816114 and directB0 emitter",
+  "connected_order": "Source12c success writes handle/state2/peer/type/parameters to record before CONNECT2 callback.",
+  "failed_connect_order": "Source12c failure emits CONNECT0 while the matching record is still populated, then calls cleanup81fbcc.",
+  "connecting_order": "Source12a existing-record path emits CONNECT1 before acceptance81326e.",
+  "substitutions": [
+    "synthetic RAM",
+    "callback202100/logger/memcpy",
+    "cleanup81fbcc",
+    "connection acceptance81326e"
+  ],
+  "missing": "Allocator81f620, cleanup81fbcc and genuine source73 disconnect body remain uncaptured; producer epoch origin still unqualified.",
+  "source_instance_freshness_proven": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

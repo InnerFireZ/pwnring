@@ -1,0 +1,117 @@
+{
+  "attempt": 2,
+  "purpose": "retain previously orphan nonallocated llvm_addrsig metadata explicitly; no code/data placement changes",
+  "command": [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "-r",
+    "--fatal-warnings",
+    "--orphan-handling=error",
+    "--sort-section=alignment",
+    "-T",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/relocatable-probe.ld",
+    "-Map=/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/method-probe-2.map",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/candidate.o",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/method-probe-2.o"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "original_script_sha256": "1a5caa5df9bfb7cd9fddf7da1c193aa0b456eff00019495881843c80979b9392",
+  "copied_script_sha256": "35a282247c3ec88e6b843b3a22486798661c95ad099947253f86dbd125570c70",
+  "fake_definitions_used": false,
+  "unresolved_ignore_option_used": false,
+  "type": "ET_REL",
+  "allocated": [
+    {
+      "name": ".reclaim_a",
+      "address": "0x0",
+      "size": 114
+    },
+    {
+      "name": ".reclaim_b",
+      "address": "0x0",
+      "size": 148
+    },
+    {
+      "name": ".reclaim_c",
+      "address": "0x0",
+      "size": 556
+    },
+    {
+      "name": ".reclaim_d",
+      "address": "0x0",
+      "size": 1066
+    },
+    {
+      "name": ".callback_e",
+      "address": "0x0",
+      "size": 150
+    },
+    {
+      "name": ".callback_f",
+      "address": "0x0",
+      "size": 104
+    },
+    {
+      "name": ".callback_g",
+      "address": "0x0",
+      "size": 132
+    },
+    {
+      "name": ".sender_h",
+      "address": "0x0",
+      "size": 52
+    },
+    {
+      "name": ".sender_i",
+      "address": "0x0",
+      "size": 40
+    },
+    {
+      "name": ".sender_j",
+      "address": "0x0",
+      "size": 72
+    },
+    {
+      "name": ".sender_k",
+      "address": "0x0",
+      "size": 40
+    },
+    {
+      "name": ".sender_l",
+      "address": "0x0",
+      "size": 52
+    },
+    {
+      "name": ".text",
+      "address": "0x0",
+      "size": 11260
+    },
+    {
+      "name": ".rodata.cst16",
+      "address": "0x0",
+      "size": 16
+    },
+    {
+      "name": ".rodata.str1.1",
+      "address": "0x0",
+      "size": 11
+    },
+    {
+      "name": ".rodata",
+      "address": "0x0",
+      "size": 240
+    },
+    {
+      "name": ".bss.pwn_event_queue",
+      "address": "0x0",
+      "size": 600
+    }
+  ],
+  "symbol_queue": [
+    {
+      "value": "0x0",
+      "section": 17
+    }
+  ]
+}

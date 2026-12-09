@@ -1,0 +1,501 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "9b2fdbe04e21fa07a897ea4ea7ad2520978abd1316bd250fd200b20eda8aa319",
+  "reused_receipts": {
+    "analysis/r11c-1304-stock/display-transport-port/writer-closure-review/writer-checks.json": "9907594d6028efade19d3431872f79bb74be5fa9b76307dd44db981ed37d4786",
+    "analysis/r11c-1304-stock/display-transport-port/resource-gate-review/resource-checks.json": "fe3d8b0d492df2798bc629971b76e81a03fcd97aa903aacbbca7b5223a871596",
+    "analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/chunk3-checks.json": "9ef0f74a0e724f12c1f664b718744052cc8c01437e216669c9108c0be2970792"
+  },
+  "new_function": {
+    "start": "0x83b29e",
+    "end_exclusive": "0x83b2c8",
+    "bytes": 42,
+    "sha256": "ba42c6799670448bbf72a06c80c852f9212814087b8876edb4371fefeeb2bae7",
+    "instructions": [
+      "0083b29e: 10b5 push {r4, lr}",
+      "0083b2a0: 0948 ldr r0, [pc, #0x24]",
+      "0083b2a2: 0121 movs r1, #1",
+      "0083b2a4: 0170 strb r1, [r0]",
+      "0083b2a6: 0321 movs r1, #3",
+      "0083b2a8: 4170 strb r1, [r0, #1]",
+      "0083b2aa: 0021 movs r1, #0",
+      "0083b2ac: 0173 strb r1, [r0, #0xc]",
+      "0083b2ae: 0220 movs r0, #2",
+      "0083b2b0: fff7bbfd bl #0x83ae2a",
+      "0083b2b4: 0020 movs r0, #0",
+      "0083b2b6: fff79ffd bl #0x83adf8",
+      "0083b2ba: 00f00bfa bl #0x83b6d4",
+      "0083b2be: 00f034f8 bl #0x83b32a",
+      "0083b2c2: fff797fd bl #0x83adf4",
+      "0083b2c6: 10bd pop {r4, pc}"
+    ],
+    "calls": [
+      [
+        "0x83b2b0",
+        "0x83ae2a"
+      ],
+      [
+        "0x83b2b6",
+        "0x83adf8"
+      ],
+      [
+        "0x83b2ba",
+        "0x83b6d4"
+      ],
+      [
+        "0x83b2be",
+        "0x83b32a"
+      ],
+      [
+        "0x83b2c2",
+        "0x83adf4"
+      ]
+    ]
+  },
+  "observed_references": {
+    "branches": [
+      [
+        "0x8272b0",
+        "bl",
+        "0x83b29e"
+      ],
+      [
+        "0x82acac",
+        "bl",
+        "0x83ae8e"
+      ],
+      [
+        "0x82c074",
+        "bl",
+        "0x83ae1e"
+      ],
+      [
+        "0x83ae3e",
+        "blo",
+        "0x83ae44"
+      ],
+      [
+        "0x83ae42",
+        "b",
+        "0x83ae4a"
+      ],
+      [
+        "0x83ae46",
+        "bne",
+        "0x83ae4a"
+      ],
+      [
+        "0x83ae96",
+        "beq",
+        "0x83ae9a"
+      ],
+      [
+        "0x83ae9a",
+        "bl",
+        "0x83ae10"
+      ],
+      [
+        "0x83aea0",
+        "bl",
+        "0x83ae2a"
+      ],
+      [
+        "0x83aea8",
+        "beq",
+        "0x83aeae"
+      ],
+      [
+        "0x83aeac",
+        "b",
+        "0x83aeb0"
+      ],
+      [
+        "0x83aeb0",
+        "bl",
+        "0x83adf8"
+      ],
+      [
+        "0x83aeb8",
+        "beq",
+        "0x83aebc"
+      ],
+      [
+        "0x83b2b0",
+        "bl",
+        "0x83ae2a"
+      ],
+      [
+        "0x83b2b6",
+        "bl",
+        "0x83adf8"
+      ]
+    ],
+    "words": [],
+    "adr": [],
+    "pc_loads": []
+  },
+  "cross_function_incoming": {
+    "scalar0": [
+      "0x83ae9a"
+    ],
+    "scalar12": [
+      "0x82c074"
+    ],
+    "orientation": [
+      "0x83aeb0",
+      "0x83b2b6"
+    ],
+    "brightness": [
+      "0x83aea0",
+      "0x83b2b0"
+    ],
+    "bulk": [
+      "0x82acac"
+    ],
+    "defaults": [
+      "0x8272b0"
+    ]
+  },
+  "external_interior_ingress": [],
+  "three_transaction_owners": [
+    "0x83ae8e bulk,entire invocation",
+    "0x83b29e defaults,every invocation",
+    "0x83ae1e standalone scalar12"
+  ],
+  "separate_scalar0_orientation_brightness_hooks_required_for_observed_family": false,
+  "finite_synchronous_family_covered": true,
+  "default_cases": [
+    {
+      "pattern": 0,
+      "default_page": 3,
+      "native_config_stores": [
+        {
+          "pc": "0x83b2a4",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83b2a8",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 3
+        },
+        {
+          "pc": "0x83b2ac",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae4e",
+          "address": "0x20dbc2",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83ae52",
+          "address": "0x20dbc3",
+          "size": 1,
+          "value": 3
+        },
+        {
+          "pc": "0x83ae58",
+          "address": "0x20dbc4",
+          "size": 1,
+          "value": 21
+        },
+        {
+          "pc": "0x83adfc",
+          "address": "0x20dbc5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae00",
+          "address": "0x20dbc8",
+          "size": 4,
+          "value": 8674913
+        }
+      ],
+      "opaque_calls": [
+        {
+          "target": "0x82c7c2",
+          "r0": "0x11",
+          "config": "0103020315000000615e8400000000000000"
+        },
+        {
+          "target": "0x83b6d4",
+          "r0": "0x0",
+          "config": "0103020315000000615e8400000000000000"
+        },
+        {
+          "target": "0x83b32a",
+          "r0": "0x0",
+          "config": "0103020315000000615e8400000000000000"
+        },
+        {
+          "target": "0x83adf4",
+          "r0": "0x0",
+          "config": "0103020315000000615e8400000000000000"
+        }
+      ],
+      "saved_registers_sp_canaries_preserved": true
+    },
+    {
+      "pattern": 0,
+      "default_page": 1,
+      "native_config_stores": [
+        {
+          "pc": "0x83b2a4",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83b2a8",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83b2ac",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae4e",
+          "address": "0x20dbc2",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83ae52",
+          "address": "0x20dbc3",
+          "size": 1,
+          "value": 3
+        },
+        {
+          "pc": "0x83ae58",
+          "address": "0x20dbc4",
+          "size": 1,
+          "value": 21
+        },
+        {
+          "pc": "0x83adfc",
+          "address": "0x20dbc5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae00",
+          "address": "0x20dbc8",
+          "size": 4,
+          "value": 8674913
+        }
+      ],
+      "opaque_calls": [
+        {
+          "target": "0x82c7c2",
+          "r0": "0x11",
+          "config": "0101020315000000615e8400000000000000"
+        },
+        {
+          "target": "0x83b6d4",
+          "r0": "0x0",
+          "config": "0101020315000000615e8400000000000000"
+        },
+        {
+          "target": "0x83b32a",
+          "r0": "0x0",
+          "config": "0101020315000000615e8400000000000000"
+        },
+        {
+          "target": "0x83adf4",
+          "r0": "0x0",
+          "config": "0101020315000000615e8400000000000000"
+        }
+      ],
+      "saved_registers_sp_canaries_preserved": true
+    },
+    {
+      "pattern": 165,
+      "default_page": 3,
+      "native_config_stores": [
+        {
+          "pc": "0x83b2a4",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83b2a8",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 3
+        },
+        {
+          "pc": "0x83b2ac",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae4e",
+          "address": "0x20dbc2",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83ae52",
+          "address": "0x20dbc3",
+          "size": 1,
+          "value": 3
+        },
+        {
+          "pc": "0x83ae58",
+          "address": "0x20dbc4",
+          "size": 1,
+          "value": 21
+        },
+        {
+          "pc": "0x83adfc",
+          "address": "0x20dbc5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae00",
+          "address": "0x20dbc8",
+          "size": 4,
+          "value": 8674913
+        }
+      ],
+      "opaque_calls": [
+        {
+          "target": "0x82c7c2",
+          "r0": "0x11",
+          "config": "010302031500a5a5615e840000a5a5a5a5a5"
+        },
+        {
+          "target": "0x83b6d4",
+          "r0": "0xa5",
+          "config": "010302031500a5a5615e840000a5a5a5a5a5"
+        },
+        {
+          "target": "0x83b32a",
+          "r0": "0xa5",
+          "config": "010302031500a5a5615e840000a5a5a5a5a5"
+        },
+        {
+          "target": "0x83adf4",
+          "r0": "0xa5",
+          "config": "010302031500a5a5615e840000a5a5a5a5a5"
+        }
+      ],
+      "saved_registers_sp_canaries_preserved": true
+    },
+    {
+      "pattern": 165,
+      "default_page": 1,
+      "native_config_stores": [
+        {
+          "pc": "0x83b2a4",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83b2a8",
+          "address": "0x20dbc1",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83b2ac",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae4e",
+          "address": "0x20dbc2",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83ae52",
+          "address": "0x20dbc3",
+          "size": 1,
+          "value": 3
+        },
+        {
+          "pc": "0x83ae58",
+          "address": "0x20dbc4",
+          "size": 1,
+          "value": 21
+        },
+        {
+          "pc": "0x83adfc",
+          "address": "0x20dbc5",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83ae00",
+          "address": "0x20dbc8",
+          "size": 4,
+          "value": 8674913
+        }
+      ],
+      "opaque_calls": [
+        {
+          "target": "0x82c7c2",
+          "r0": "0x11",
+          "config": "010102031500a5a5615e840000a5a5a5a5a5"
+        },
+        {
+          "target": "0x83b6d4",
+          "r0": "0xa5",
+          "config": "010102031500a5a5615e840000a5a5a5a5a5"
+        },
+        {
+          "target": "0x83b32a",
+          "r0": "0xa5",
+          "config": "010102031500a5a5615e840000a5a5a5a5a5"
+        },
+        {
+          "target": "0x83adf4",
+          "r0": "0xa5",
+          "config": "010102031500a5a5615e840000a5a5a5a5a5"
+        }
+      ],
+      "saved_registers_sp_canaries_preserved": true
+    }
+  ],
+  "defaults_cold_only_assumed": false,
+  "opaque_default_helpers_not_expanded": [
+    "83b6d4",
+    "83b32a",
+    "83adf4"
+  ],
+  "required_consumer_rule": "Keep owner active across entire bulk/defaults body and opaque calls; orientation notification is not commit. Defer/re-read coherently after commit.",
+  "implementation_preconditions": [
+    "Preserve existing approved83b2a6 default-page1 patch.",
+    "Do not reset revision state on ordinary defaults calls; genuine boot ownership remains separate.",
+    "Qualify actual bulk/default entry+return adapters and final code references; none implemented here."
+  ],
+  "limits": [
+    "Finite observed direct/ADR/PC-load/all-byte-pointer family only;computed ingress/arbitrary aliases/DMA/NMI are not globally disproved.",
+    "Opaque helpers remain unchanged;no claim about their internal/asynchronous effects or caller context.",
+    "No protected caller body followed;caller-provided serializer/formatter buffers retain their existing disjointness requirement."
+  ],
+  "scalar_prototypes_unchanged": true,
+  "scalar_checkpoint_sha256": "389e2bec04ceb7e4eaf3c41835d82228f2af1d4840e8628cf78859d358bc8419",
+  "hooks_added": false,
+  "allocation_performed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,62 @@
+{
+  "ProbeActivity.java": {
+    "sha256": "ea7a2f6cc7458d35b2d724ec28d9021e33f0cdf70f2c04424f942cbe5658b711",
+    "bytes": 13932
+  },
+  "ProbePlan.java": {
+    "sha256": "1ba85731db10f4b881b52c92f09fda201fc2e4a40bf8ec4b3a8842657d9e3c50",
+    "bytes": 7667
+  },
+  "AndroidManifest.xml": {
+    "sha256": "4e9cf771d06a8a310c2b0fa701c34265b2a7e35be6d3545ee52cd58c9bfd404f",
+    "bytes": 657
+  },
+  "build.py": {
+    "sha256": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c",
+    "bytes": 1977
+  },
+  "build-report.json": {
+    "sha256": "e51427e4c6f2ede333193e3b35f842e0c112b8e8706158f2e7f0b027e6206e9d",
+    "bytes": 611
+  },
+  "ninth-build.log": {
+    "sha256": "99f2eda9248332802627f94277cd3385213ae2264820d47ca3d20c5c78bea003",
+    "bytes": 2157
+  },
+  "ninth-build-report.json": {
+    "sha256": "8c0ca0461760782353674f76fd3885bcbdf1b6d469f450f8029c28db3a7e9211",
+    "bytes": 1710
+  },
+  "ninth-live-trace.jsonl": {
+    "sha256": "f810e58208a1d9e6bd2ca4670ea7ebf4bf20d344a1ec8f70b687f8562f25a6c6",
+    "bytes": 14587
+  },
+  "ninth-live-read-checks.json": {
+    "sha256": "949cc78753edc9beaf91140bfe0f8875fa4721e0145912bc90174cfba3b636fc",
+    "bytes": 927
+  },
+  "pwnring-stock-code-probe.apk": {
+    "sha256": "8d796ef28626e97d9c5e5b01bdf0c8c35e6c25e0e19e28187c6c20b96c9c78b3",
+    "bytes": 24973
+  },
+  "pwnring-stock-code-probe.apk.idsig": {
+    "sha256": "b3b1dc206f659a5bcde5ca61cba07a0d0b02dd8f9f8e03b7ef5c59a61822d1fe",
+    "bytes": 5520
+  },
+  "ninth-00004b00.sample": {
+    "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+    "bytes": 256
+  },
+  "ninth-002016ac.sample": {
+    "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+    "bytes": 4
+  },
+  "ninth-00816094.sample": {
+    "sha256": "4625d05ceb614be64d9832441dd99dcfb13f1eb2dcf8d8d96dde858e7fd5137c",
+    "bytes": 192
+  },
+  "ninth-00826400.sample": {
+    "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+    "bytes": 256
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "chunk1_complete_remaining_aliases_explicit",
+  "case_count": 10,
+  "files": {
+    "check_chunk1.py": "b02f60f55530429897a1c72afe57141f85f84801b69635a6f4620fd621f5f337",
+    "chunk1-checks.json": "5622467801cc1f946be47298388897bea8a9335cff20e31935ea3c575a2c0bac",
+    "chunk1-functions.txt": "fb39aa35f9710e4f2afaf84f3cdcd5994f5422b81bd4c048fd896ae5cbce6ab7",
+    "RE-STATE.md": "d94149c6d2ba100c2853d5ace64ef6e953b7a759ca16faae8a7d3d4ec99b3023"
+  },
+  "new_silent_charging_clear": "828bf6 memclr209aa4/16",
+  "opaque_structure_base_escape": "828b46 to83091e R1=209a9c",
+  "all_producer_writers_closed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

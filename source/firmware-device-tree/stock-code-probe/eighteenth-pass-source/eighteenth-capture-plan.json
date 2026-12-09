@@ -1,0 +1,51 @@
+{
+  "version_code": 18,
+  "expected_operations": 15,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x813afc",
+      "bytes": 512,
+      "repeats": 2
+    },
+    {
+      "address": "0x29c",
+      "bytes": 64,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x813afc": "Actual callback registration target of native816434 BL in captured tenth816404 page.512B covers that function and transport actual813b50 submission target from measured811416 plus neighbor813c00, combining two exact current call edges in one code-only region.",
+    "0x29c": "Root exact stock17 activation callback82e50a BL29c at82e518 (arguments1,d3). Read64-byte reset veneer only; NEVER invoke reset."
+  },
+  "512_byte_budget": {
+    "prior_actual_512_read_durations_ms": [
+      550,
+      552,
+      584,
+      565,
+      531,
+      548
+    ],
+    "per_operation_timeout_ms": 5000,
+    "overall_timeout_ms": 120000
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false,
+  "supersedes_unlaunched_apk_sha256": "1d43df798c525b2dfb7728b7cb2df86ddc766017e8d111c55d90c56755cde516"
+}

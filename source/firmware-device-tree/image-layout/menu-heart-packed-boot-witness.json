@@ -1,0 +1,23 @@
+{
+  "independent_runtime_receipt": "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/menu-provider-integration/packed-keyboard-boot-checks.json",
+  "receipt_sha256": "677e5625cf24445503b3d0fb676bb2e31ca7e4273f782d9bc38a913b204816d9",
+  "candidate_object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "executable_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+  "exact_packed_boot_cases_passed": 10,
+  "custom_keyboard_cold_registration_proven_in_fixture": true,
+  "scope": "Observed cold BSS/data/overlay, private provider, original service initialization and actual custom runtime/keyboard registration under explicit helper models; no whole-chip boot or radio claim",
+  "substitutions": [
+    "Existing ROM copy/clear/compare/log boundaries",
+    "Native table allocator returns synthetic storage",
+    "Server-init platform readiness boundary returns1; hardware readiness not proved",
+    "Optional builtin initializer body; no claim its services are installed",
+    "Stock feature/auxiliary profile/final-initializer subhelper bodies",
+    "Seven cached configuration setter status0 results, no native submission/completion",
+    "Existing attribute-count arithmetic quotient",
+    "Four explicit ordinary registration failure boundaries"
+  ],
+  "packing_source_freeze_changed": false,
+  "actual_async_activation_executed": false,
+  "hardware_stack_ready_proven": false,
+  "flash_ready": false
+}

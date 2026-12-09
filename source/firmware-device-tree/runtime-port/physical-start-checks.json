@@ -1,0 +1,442 @@
+{
+  "checked_at_utc": "2026-11-25T16:14:20.421196+00:00",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "script_sha256": "8f8217561d6c2a27df0784f2502ab653a33deb975c14183b071f66b9c324a26b",
+  "cases": 9,
+  "results": [
+    {
+      "case": "accepted_press",
+      "steps": [
+        {
+          "action": "press",
+          "state": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "calls": [],
+      "timer_requests": 1,
+      "passed": true
+    },
+    {
+      "case": "first_gate_refusal",
+      "steps": [
+        {
+          "action": "press",
+          "state": [
+            0,
+            0,
+            6
+          ]
+        }
+      ],
+      "calls": [],
+      "timer_requests": 0,
+      "passed": true
+    },
+    {
+      "case": "second_gate_refusal",
+      "steps": [
+        {
+          "action": "press",
+          "state": [
+            0,
+            0,
+            6
+          ]
+        }
+      ],
+      "calls": [],
+      "timer_requests": 0,
+      "passed": true
+    },
+    {
+      "case": "first_hold",
+      "steps": [
+        {
+          "action": "press",
+          "state": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            5
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            6
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            7
+          ]
+        }
+      ],
+      "calls": [
+        [
+          8631516,
+          18
+        ]
+      ],
+      "timer_requests": 8,
+      "passed": true
+    },
+    {
+      "case": "second_hold",
+      "steps": [
+        {
+          "action": "press",
+          "state": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            5
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            6
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            7
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            8
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            9
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            10
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            11
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            12
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            13
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            14
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            15
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            16
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            17
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            18
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            19
+          ]
+        }
+      ],
+      "calls": [
+        [
+          8631516,
+          18
+        ],
+        [
+          8631516,
+          19
+        ]
+      ],
+      "timer_requests": 20,
+      "passed": true
+    },
+    {
+      "case": "release_without_poll_preserves_count",
+      "steps": [
+        {
+          "action": "release",
+          "state": [
+            0,
+            1,
+            6
+          ]
+        }
+      ],
+      "calls": [],
+      "timer_requests": 0,
+      "passed": true
+    },
+    {
+      "case": "release_repress_before_poll",
+      "steps": [
+        {
+          "action": "release",
+          "state": [
+            0,
+            1,
+            6
+          ]
+        },
+        {
+          "action": "press",
+          "state": [
+            1,
+            1,
+            6
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            7
+          ]
+        }
+      ],
+      "calls": [
+        [
+          8631516,
+          18
+        ]
+      ],
+      "timer_requests": 2,
+      "passed": true
+    },
+    {
+      "case": "release_poll_repress",
+      "steps": [
+        {
+          "action": "release",
+          "state": [
+            0,
+            1,
+            6
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "action": "press",
+          "state": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "calls": [],
+      "timer_requests": 2,
+      "passed": true
+    },
+    {
+      "case": "counter_wrap",
+      "steps": [
+        {
+          "action": "poll",
+          "state": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "calls": [],
+      "timer_requests": 1,
+      "passed": true
+    }
+  ],
+  "native_entries": {
+    "press": "0x83b514",
+    "release": "0x83b470",
+    "poll": "0x83b49a"
+  },
+  "substitutions": [
+    "press eligibility queries83ae18/83ae62",
+    "screen query83b478",
+    "timer helper829c90 request accepted",
+    "stock single/hold downstream action"
+  ],
+  "actual_native_executed": [
+    "press eligibility branches and down/type stores",
+    "release down-byte clear",
+    "poll counter/threshold/clear sequence"
+  ],
+  "physical_start_timestamp_proven": false,
+  "elapsed_hold_duration_proven": false,
+  "actual_irq_delivery_or_timer_context_proven": false,
+  "hardware_tested": false,
+  "production_object_changed": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

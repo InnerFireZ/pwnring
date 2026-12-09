@@ -1,0 +1,279 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "five_read_units": [
+    {
+      "start": "0x828b3a",
+      "end_exclusive": "0x828b56",
+      "role": "update separate byte; structure-base escape",
+      "sha256": "355c11176b61ed9077c9fbb3f0d86936ef2e64d490cc404ac5382bc261bdf221"
+    },
+    {
+      "start": "0x828b56",
+      "end_exclusive": "0x828b64",
+      "role": "clamped separate-byte getter",
+      "sha256": "ad5f060a221efa656b7b449e6d301407f8887d86e622ca970bb07dbbaa083919"
+    },
+    {
+      "start": "0x828b64",
+      "end_exclusive": "0x828b74",
+      "role": "separate-byte setter",
+      "sha256": "f47c07a832be78befe976bd162a85b42929b2e5a62309621fe678a7cec02ed76"
+    },
+    {
+      "start": "0x828b74",
+      "end_exclusive": "0x828b7e",
+      "role": "signed separate-halfword getter",
+      "sha256": "d4f0028c16a2860618c055741bccb0619c2f7134585fcb8507f5132cf37c759d"
+    },
+    {
+      "start": "0x828bec",
+      "end_exclusive": "0x828bfe",
+      "role": "initialization tail including16-byte clear",
+      "sha256": "59c8546c8c2f35ece18e6c6ef8c6df64d144b60d413ae892d9d991fc16b2029a"
+    }
+  ],
+  "cases": [
+    {
+      "unit": "828b3a tail",
+      "old": 3,
+      "new": 4,
+      "events": [
+        {
+          "kind": "native_store",
+          "pc": "0x828b44",
+          "address": "0x209a9d",
+          "size": 1,
+          "value": 4
+        },
+        {
+          "kind": "opaque_call",
+          "pc": "0x83091e",
+          "args": [
+            4,
+            2136732,
+            3,
+            0
+          ]
+        },
+        {
+          "kind": "opaque_call",
+          "pc": "0x827128",
+          "args": [
+            2,
+            461,
+            3,
+            0
+          ]
+        }
+      ],
+      "helper_side_effects_not_proved": true,
+      "passed": true
+    },
+    {
+      "unit": "828b3a tail",
+      "old": 4,
+      "new": 4,
+      "events": [
+        {
+          "kind": "opaque_call",
+          "pc": "0x827128",
+          "args": [
+            2,
+            461,
+            4,
+            0
+          ]
+        }
+      ],
+      "helper_side_effects_not_proved": true,
+      "passed": true
+    },
+    {
+      "unit": "828b56 getter",
+      "stored": 42,
+      "result": 42,
+      "events": [],
+      "passed": true
+    },
+    {
+      "unit": "828b56 getter",
+      "stored": 255,
+      "result": 100,
+      "events": [],
+      "passed": true
+    },
+    {
+      "unit": "828b64 setter",
+      "value": 0,
+      "events": [
+        {
+          "kind": "native_store",
+          "pc": "0x828b6a",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "opaque_call",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740,
+            0,
+            0
+          ]
+        }
+      ],
+      "notification_side_effects_not_proved": true,
+      "passed": true
+    },
+    {
+      "unit": "828b64 setter",
+      "value": 42,
+      "events": [
+        {
+          "kind": "native_store",
+          "pc": "0x828b6a",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 42
+        },
+        {
+          "kind": "opaque_call",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740,
+            0,
+            0
+          ]
+        }
+      ],
+      "notification_side_effects_not_proved": true,
+      "passed": true
+    },
+    {
+      "unit": "828b64 setter",
+      "value": 100,
+      "events": [
+        {
+          "kind": "native_store",
+          "pc": "0x828b6a",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 100
+        },
+        {
+          "kind": "opaque_call",
+          "pc": "0x82c7c2",
+          "args": [
+            12,
+            2136740,
+            0,
+            0
+          ]
+        }
+      ],
+      "notification_side_effects_not_proved": true,
+      "passed": true
+    },
+    {
+      "unit": "828b74 getter",
+      "stored": 123,
+      "result": 123,
+      "events": [],
+      "passed": true
+    },
+    {
+      "unit": "828b74 getter",
+      "stored": -3,
+      "result": 4294967293,
+      "events": [],
+      "passed": true
+    },
+    {
+      "unit": "828bec initialization tail",
+      "events": [
+        {
+          "kind": "native_store",
+          "pc": "0x828bee",
+          "address": "0x209a9c",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "kind": "documented_memclr_model",
+          "dest": "0x209aa4",
+          "bytes": 16
+        }
+      ],
+      "charging_bit_cleared_without_setter_or_notification": true,
+      "whole_initializer_not_executed": true,
+      "passed": true
+    }
+  ],
+  "case_count": 10,
+  "references": {
+    "0x828b56": {
+      "branches": [
+        "0x827d6e",
+        "0x8294b8",
+        "0x82ac6a",
+        "0x82c82e",
+        "0x8388fc"
+      ],
+      "words": []
+    },
+    "0x828b64": {
+      "branches": [],
+      "words": []
+    },
+    "0x828b74": {
+      "branches": [
+        "0x827d36"
+      ],
+      "words": []
+    },
+    "0x828b7e": {
+      "branches": [
+        "0x828cb6"
+      ],
+      "words": []
+    }
+  },
+  "classified_charging_base_loads": [
+    "0x828b3a",
+    "0x828b56",
+    "0x828b64",
+    "0x828b74",
+    "0x828bec",
+    "0x828bf0"
+  ],
+  "remaining_charging_alias_loads": [
+    "0x8288a8",
+    "0x8289bc",
+    "0x828a00",
+    "0x828a1c",
+    "0x828a30",
+    "0x828a64",
+    "0x828bfe"
+  ],
+  "new_charging_clear_call": "828bf6 ->3f914:memclr(209aa4,16)",
+  "opaque_structure_base_escape": "828b46 ->83091e with R1=209a9c on change",
+  "config_aliases_deferred_to_next_chunk": true,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/check_chunk1.py": "b02f60f55530429897a1c72afe57141f85f84801b69635a6f4620fd621f5f337",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/producer-checks.json": "7f3e2a868221ad5234d2a42fd960bbeef19f31118dc52b6a8317ac78817617b3",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/ble_peripheral/gcc/build/app.map": "43d945f520985e00750d4bbbeb645975658941fbc2b47c829b4bb71875e38982"
+  },
+  "substitutions": [
+    "Opaque83091e,827128,82c7c2 record arguments and return; their mutation/ordering contracts remain unknown",
+    "SDK-mapped __aeabi_memclr at3f915 is modeled, not its ROM implementation",
+    "Valid saved-register/local frames explicitly constructed for two interior-tail cases; hardware initializer head is not executed"
+  ],
+  "all_producer_writers_closed": false,
+  "hooks_installed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

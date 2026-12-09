@@ -1,0 +1,43 @@
+{
+  "stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "compile_selection_guard": "PWNRING_SELECT_STOCK17_PAIRABLE_SUBMISSION_ABI",
+  "unguarded_compile_rejected": true,
+  "recorded_sdk_entry": "0x83be69",
+  "recorded_submission_route": "runtime-port/BINDINGS.md:117",
+  "host_checks": {
+    "host_source_core_checks": 25,
+    "sanitizers": [
+      "address",
+      "undefined"
+    ],
+    "result": "Pairable submission host PASS:25 checks; modeled SDK invocation, pending-only acceptance, failure/token/configure/timeout guards.",
+    "sdk_submission_boundary_modeled": true,
+    "native_body_executed": false,
+    "fake_applied_event_generated": false
+  },
+  "arm_compile": {
+    "elf32_le_arm_et_rel": true,
+    "cpu": "v6S-M/Thumb-1",
+    "code_bytes": 28,
+    "cantunwind_bytes": 8,
+    "writable_allocated_bytes": 0,
+    "undefined_symbols": []
+  },
+  "accepted_submission_result": "PAIR_PENDING",
+  "failed_submission_or_zero_token_result": "PAIR_FAILED",
+  "completion_event_implemented": false,
+  "production_adopted": false,
+  "native_or_device_execution": false,
+  "source_sha256": {
+    "analysis/r11c-1304-stock/runtime-port/pairable-binding/stock17_pairable.c": "c129ac8f2856f7cec873ad7206adf994e7b608a7ccc985e9d11ac952a1f6367b",
+    "analysis/r11c-1304-stock/runtime-port/pairable-binding/submission_test.c": "b8d4eaaca29e3c0af3a8d2d3630cd6b5a153e64ada576ad2e4b9fd1b147e6d50",
+    "analysis/r11c-1304-stock/runtime-port/pairable-binding/check_submission.py": "61fd62f741114c0bd9d5a1e93cb678faa042a745f8ff83eb6e931500efd3e387",
+    "analysis/r11c-1304-stock/no-display-security/security_ports.c": "bda1f834caf3840a625cbaadc83edb3091ee532dc500f840f9f62d458b970cf7",
+    "analysis/r11c-1304-stock/no-display-security/security_ports.h": "088e1ee27f1ae88d004251829acf1f0fe25ea01a483724ae5cb0e242cecc2658",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation.c": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation.h": "8942222db985f0f99ae65830ce642232ad56d6f1e4a13a714fc235a0923fe639",
+    "analysis/r11c-1304-stock/runtime-port/BINDINGS.md": "08a8aac79f4938d6143ad477c55c91f0fbe7ee80e69412e25d7cc4fceddaf6e6"
+  },
+  "temporary_artifacts_removed": true,
+  "flash_ready": false
+}

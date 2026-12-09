@@ -1,0 +1,47 @@
+{
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "scope": "Vendor dispatcher and switch executed; mode gate fixture3; called targets recorded/skipped, not physical recovery",
+  "mode_gate": "0x208a08",
+  "results": [
+    {
+      "event": "0x11",
+      "called_targets": [
+        {
+          "address": "0x82c7c2",
+          "args": [
+            45,
+            4,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "event": "0x12",
+      "called_targets": [
+        {
+          "address": "0x838a3a",
+          "args": [
+            0,
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "event": "0x13",
+      "called_targets": [
+        {
+          "address": "0x83b1a2",
+          "args": [
+            0,
+            6,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "recovery_verified": false
+}

@@ -1,0 +1,91 @@
+{
+  "checked_at_utc": "2026-11-25T13:42:19.431352+00:00",
+  "checks": [
+    {
+      "name": "activation",
+      "passed": true,
+      "output": "PASS: delayed/synchronous activation, close-before-open, cancellation, expiry, stale callbacks, failures, timeout and wrap; state=20 bytes"
+    },
+    {
+      "name": "policy",
+      "passed": true,
+      "output": "No-display policy PASS: encrypted4/5/7/8, physical identity/generation claim, Android-initiated Just Works, known-peer-only explicit encryption, stale/failure/expiry checks, no display or forced disconnect; state=84 bytes"
+    },
+    {
+      "name": "ports",
+      "passed": true,
+      "output": "No-display ports PASS: stock IO3/bonding1, no added MITM/SC/OOB/fixed passkey/automatic requests, Just Works-only acceptance, explicit unbound completion and no display API"
+    },
+    {
+      "name": "keyboard_attributes",
+      "passed": true,
+      "output": "No-display keyboard attributes PASS: SDK encryption-only0x80/8/0x88, zero MITM, unchanged map/descriptors/properties, no new read-only writes"
+    }
+  ],
+  "source_sha256": {
+    "analysis/r11c-1304-stock/no-display-security/README.md": "8fdfa2e145212eb040279c29253e75bf97dd96509f9ac427bccf80127dbe0f55",
+    "analysis/r11c-1304-stock/no-display-security/keyboard_attributes.c": "538a887bfd11c3e55e4a66b98941514b23d22088fe61a1a22f54df4ea104d68e",
+    "analysis/r11c-1304-stock/no-display-security/keyboard_attributes.h": "a5f9d70d0ea49b51f0f862acaa7b5429e990f0b3cb3f82e59a05df7e3b780c2d",
+    "analysis/r11c-1304-stock/no-display-security/keyboard_attributes_test.c": "5dd61a3f554fcf8a325a789e09e24fea1dc28ab9403f9859b1b07c67a32d9c86",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation.c": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation.h": "8942222db985f0f99ae65830ce642232ad56d6f1e4a13a714fc235a0923fe639",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation_test.c": "b6c553b15077d5e486ac88be790b1d5489e7de156db49c498b8424430e1c8bdb",
+    "analysis/r11c-1304-stock/no-display-security/prepare.py": "165f775d127462869d5d1b83439dac698cda4987c9eb081e67050e4ee0cf6bfc",
+    "analysis/r11c-1304-stock/no-display-security/security_policy.c": "405857d8b2a48b32dfd0a58e23b843ae9082bd62f3e02a8237f2943b4c84092e",
+    "analysis/r11c-1304-stock/no-display-security/security_policy.h": "72612e2224a08f47766cdb5636f90f0d25999e788bee94d93c35bfb5a52d01b5",
+    "analysis/r11c-1304-stock/no-display-security/security_policy_test.c": "d6de01a3705e9232ff8b425c409732cce2e031d713faf9791acaefd613c0beb2",
+    "analysis/r11c-1304-stock/no-display-security/security_ports.c": "bda1f834caf3840a625cbaadc83edb3091ee532dc500f840f9f62d458b970cf7",
+    "analysis/r11c-1304-stock/no-display-security/security_ports.h": "088e1ee27f1ae88d004251829acf1f0fe25ea01a483724ae5cb0e242cecc2658",
+    "analysis/r11c-1304-stock/no-display-security/security_ports_test.c": "53d54e24383d289c37347f56cfe5f8011a5c1d5408c285082a9af4e6648c81d7"
+  },
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "arm_partial_link": {
+    "format": "ARM relocatable object; not a firmware image",
+    "allocated_bytes": 2550,
+    "instructions_checked": 1054,
+    "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+    "unbound_symbols": [
+      "sec_hal_bond_set",
+      "sec_hal_gap_set",
+      "sec_hal_get_level",
+      "sec_hal_link_context",
+      "sec_hal_pair_reply",
+      "sec_hal_resolved_identity",
+      "sec_port_apply_pairable",
+      "sec_port_authenticate"
+    ],
+    "writable_allocated_sections": false,
+    "state_bytes_arm": 84,
+    "activation_state_bytes_arm": 20
+  },
+  "keyboard_attributes": {
+    "object": "analysis/r11c-1304-stock/no-display-security/build/keyboard-attributes-m0.o",
+    "sha256": "998179208f0173ad9df09e61b1266759982361a5d18e0d8a75923d33e93f952b",
+    "read_only_bytes": 122,
+    "executable_bytes": 0,
+    "unbound_symbols": [],
+    "report_map_bytes": 45,
+    "report_input_bits": {
+      "5": 64
+    },
+    "permissions": {
+      "control_write": "0x80",
+      "input_read": "0x08",
+      "cccd": "0x88"
+    },
+    "sdk_gatt_header_sha256": "16844743ec682d2595104a7c0a429c73f04a29388445873098a72e741e3a1cf1",
+    "legacy_assets_sha256": "a76dc64218430b54986c15efe8b9411514c62524393a389f9d217bde1bb6471a",
+    "actual_server_permission_behavior_verified": false
+  },
+  "object_path": "analysis/r11c-1304-stock/no-display-security/build/no-display-security-m0.o",
+  "object_sha256": "e5f7033228fe22047ed9fc0f31bf8ed52dc1dcbdd66cbc2ce45da6e4452b82f6",
+  "original_activation_files_unchanged": true,
+  "numeric_display_used": false,
+  "production_integrated": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

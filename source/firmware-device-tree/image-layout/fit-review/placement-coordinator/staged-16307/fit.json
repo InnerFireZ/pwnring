@@ -1,0 +1,133 @@
+{
+  "candidate_sha256": "16307e88e2d6d716d4612d4c3df38e202f1b87d6d2e91d5b34d4254a3b85a4fd",
+  "source_receipt_sha256": "96f229fd0ac3ae5d55c725b51a14aa9485958e3784180b5592821f2e4a20440e",
+  "flash_bytes": 14787,
+  "pure_bb6a_flash_bytes": 14053,
+  "staged_bridge_and_core_delta_bytes": 734,
+  "new_flash_vs_canonical": 1368,
+  "prior_actual_bb6a_headroom": 300,
+  "raw_shortfall_before_unbound_port_bodies": 434,
+  "nominal_total_raw_allowance": 14368,
+  "absolute_raw_capacity_shortfall_before_backend_bytes": 419,
+  "explicit_unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "production_roots_retained": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_release",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "runtime_notify",
+    "pwn_uart_notify_observe",
+    "pwn_stock17_menu_next",
+    "pwn_stock17_menu_restore",
+    "pwn_stock17_heart_request_gate"
+  ],
+  "staging_exports_retained": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "new_placement_exports_retained": [
+    "pwn_placement_normal",
+    "pwn_placement_command",
+    "pwn_placement_prepare",
+    "pwn_placement_submitted",
+    "pwn_placement_request",
+    "pwn_placement_poll",
+    "pwn_placement_preempt",
+    "pwn_placement_invalidate"
+  ],
+  "writable_sections": [
+    {
+      "name": ".bss.pwn_event_queue",
+      "bytes": 600
+    }
+  ],
+  "staged_storage": {
+    "start": "20eb38",
+    "end_exclusive": "20eb64",
+    "new_tail_bytes": 44,
+    "coordinator_bytes": 36,
+    "generation_bytes": 4,
+    "restore_attempt_latch_bytes": 4,
+    "total_private_bytes": 2868,
+    "remaining_private_bytes": 156,
+    "runtime_state_bytes": 2108,
+    "prefix_bytes": 2124,
+    "queue_bytes": 600,
+    "queue_address": "20e87c",
+    "new_writable_elf_allocation_bytes": 0
+  },
+  "notable_function_section_bytes": {
+    ".text.qring_runtime_dispatch": 2400,
+    ".text.exit_mode": 118,
+    ".text.pwn_placement_invalidate": 16,
+    ".text.pwn_placement_request": 98,
+    ".text.pwn_placement_poll": 86,
+    ".text.pwn_placement_preempt": 16
+  },
+  "command": [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "--no-undefined",
+    "--fatal-warnings",
+    "--orphan-handling=error",
+    "--sort-section=alignment",
+    "-T",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-16307/all-ranges.ld",
+    "-Map=/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-16307/failed-link.map",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-16307/candidate.o",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-16307/must-not-exist.elf"
+  ],
+  "strict_executable_link_rejected": true,
+  "link_stderr": "ld.lld: error: undefined symbol: runtime_placement_submit\n>>> referenced by stock17_heart_gate.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-16307/candidate.o:(submit)\n\nld.lld: error: undefined symbol: runtime_placement_model\n>>> referenced by stock17_heart_gate.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-16307/candidate.o:(model)\n",
+  "no_executable_created": true,
+  "undefined_substitutions": false,
+  "canonical_sources_unchanged": {
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/current-ring.ld": "e8d0054ccbb971003f18633db7c92a584d983f010ce5db7f025440a20324a519",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/validate_elf.py": "25ea745571fb1e972fb2c98eae01f89baf16e931261e82afc5ed3221d6acbbae",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/reviewed_patches.py": "e9f0401eaa8cd522f7ae3f3f1995c3d2a7f414a545d2688daa33dd86edbf9378",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/assemble_current.py": "5b94df0158d154143141e14b26aa476fd27f7bd48cff73bc7d3557f0d7fbdaae"
+  },
+  "input_et_rel": true,
+  "whole_firmware_or_native_backend_proven": false,
+  "no_driver_implementation": true,
+  "canonical_changes": false,
+  "serializer_invoked": false,
+  "firmware_package_written": false,
+  "release_approved": false,
+  "flash_ready": false,
+  "review_script_sha256": "a4de7ae2e60b93a89b61b559933c4aa5de46b6381fa794704e9e1d10f465b77c",
+  "frozen_sources": {
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/hid_runtime_staged.c": "a63c1f0a563690b5f1842e16bdc727cd03459f1c6238b22ba362acf8d5ffbfdb",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/placement_bridge.c": "80e14fdf3e39ba676fa09f2465a2debcab53c1a5de39f9330e77fa7d4e930d78",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/placement_bridge.h": "9e48e8ef10a2945c3b74fdd835a984b1d0fef734addd2d36fcaab73af778d242",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/staged_test.c": "388b0750e06dd1d1246eba8461e8da921420adf7c7683f26cdec9a2fe82394cb",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/check_staged.py": "cc0e929efe96fdca26fcce04ae57bb3e00a548762dd086135286483f645f732d",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/m0_staged_check.py": "b25946f56b818346212a64ddaa426ad7d23dc68d671e00bde72097bf4a0f87d5",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/source-transform.json": "4d84da2e4e0f51ce222cb519ad40234f337637e385f78441c531951e85617e26",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/placement.c": "9284ffc86c1ad0e94b44093d0546a6feb99ec2ae4468f7f5e607bd6f700c3d5b",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/placement.h": "4f3b6d29fc51874f84a459f32a4af3f0942b96b70677a97b1addc062ddd83f4d",
+    "analysis/r11c-1304-stock/runtime-port/hid_runtime.c": "a70e1121f280c8566373743472fd67370fb40c40b2ef329b3ad30c6239d93192",
+    "analysis/r11c-1304-stock/runtime-port/runtime_test.c": "9a551a8adf6587a08174fe5d338b70a5d11ee29665bfcc9c6daaadc7b13cda4d"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "scope": "Static equality of existing nonsecret code samples against supplied SDK reference images only; no disassembly/execution, new capture, authentication/lifecycle workflow or device operation",
+  "references": [
+    {
+      "reference_path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_0_0/upperstack_MP_000_1.0.62.1_40f69977-8b5292b80c7be2c6bf7216a3a1e54091.bin",
+      "reference_bytes": 134940,
+      "reference_sha256": "9302151c9c90eb6865fe91ba91f0b318ed6128e20f1b6f26c62e62e41b660f48",
+      "exact_public_code_matches": [
+        {
+          "sample": "fifth-0080e768.sample",
+          "sample_bytes": 48,
+          "sample_sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+          "exact_offset": null
+        },
+        {
+          "sample": "eighth-00816154.sample",
+          "sample_bytes": 256,
+          "sample_sha256": "118426c031ae00d4f5c49e3b7d5d0ae5f9c5789ae4e9ce24848057ac4966f955",
+          "exact_offset": null
+        },
+        {
+          "sample": "eighth-00816254.sample",
+          "sample_bytes": 256,
+          "sample_sha256": "2d16585ecde7a48fa71fc4c713eb9cf5168d05b2423a6cac27ef5b586a0178ab",
+          "exact_offset": null
+        }
+      ]
+    },
+    {
+      "reference_path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_1_0/upperstack_MP_100_1.0.62.0_6d5c8250-332fbb9f407fe3bd68c2c6fa7c424e22.bin",
+      "reference_bytes": 150460,
+      "reference_sha256": "21ee6537f695de4f1a0f76fe2716c73faaffabfa7edcec6b6b58368554cb2f1e",
+      "exact_public_code_matches": [
+        {
+          "sample": "fifth-0080e768.sample",
+          "sample_bytes": 48,
+          "sample_sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+          "exact_offset": null
+        },
+        {
+          "sample": "eighth-00816154.sample",
+          "sample_bytes": 256,
+          "sample_sha256": "118426c031ae00d4f5c49e3b7d5d0ae5f9c5789ae4e9ce24848057ac4966f955",
+          "exact_offset": null
+        },
+        {
+          "sample": "eighth-00816254.sample",
+          "sample_bytes": 256,
+          "sample_sha256": "2d16585ecde7a48fa71fc4c713eb9cf5168d05b2423a6cac27ef5b586a0178ab",
+          "exact_offset": null
+        }
+      ]
+    },
+    {
+      "reference_path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_a_0/upperstack_MP_a00_1.0.62.1_95cd8f89-98d07078f56b502fe719c8a1e158ffc4.bin",
+      "reference_bytes": 93884,
+      "reference_sha256": "593c1672c3094c018bc353f6a2cb2f8a7ca9cfa8d71b622043513751bbdbed41",
+      "exact_public_code_matches": [
+        {
+          "sample": "fifth-0080e768.sample",
+          "sample_bytes": 48,
+          "sample_sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+          "exact_offset": null
+        },
+        {
+          "sample": "eighth-00816154.sample",
+          "sample_bytes": 256,
+          "sample_sha256": "118426c031ae00d4f5c49e3b7d5d0ae5f9c5789ae4e9ce24848057ac4966f955",
+          "exact_offset": null
+        },
+        {
+          "sample": "eighth-00816254.sample",
+          "sample_bytes": 256,
+          "sample_sha256": "2d16585ecde7a48fa71fc4c713eb9cf5168d05b2423a6cac27ef5b586a0178ab",
+          "exact_offset": null
+        }
+      ]
+    }
+  ],
+  "whole_current_image_identity_proved": false,
+  "release_approved": false,
+  "flash_ready": false
+}

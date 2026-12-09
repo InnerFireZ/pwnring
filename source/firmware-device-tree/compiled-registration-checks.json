@@ -1,0 +1,66 @@
+{
+  "source_sha256": "86a2951aadc1a7b4f8d4ab5eea81503e00753788e27ae327d5a2f9bce7006f6d",
+  "compiled_elf_sha256": "597606c2f06d869272c0e718b3aac81ba71e9a4702fb096e4debc428425a2e37",
+  "cpu_compile_target": "cortex-m0plus",
+  "instruction_audit": {
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n",
+    "instructions_checked": 74,
+    "ranges": [
+      {
+        "start": "0x848d48",
+        "end_exclusive": "0x848d68"
+      },
+      {
+        "start": "0x848d6c",
+        "end_exclusive": "0x848de0"
+      },
+      {
+        "start": "0x848e04",
+        "end_exclusive": "0x848e06"
+      },
+      {
+        "start": "0x848e06",
+        "end_exclusive": "0x848e0a"
+      }
+    ],
+    "external_direct_calls": []
+  },
+  "cases": [
+    {
+      "case": "stock_uart_callback",
+      "initial_slot": "0x82d029",
+      "slot_and_neighbors_preserved": true,
+      "keyboard_disabled": true,
+      "unexpected_calls": [],
+      "passed": true
+    },
+    {
+      "case": "r11c_callback_value_fixture",
+      "initial_slot": "0x82d065",
+      "slot_and_neighbors_preserved": true,
+      "keyboard_disabled": true,
+      "unexpected_calls": [],
+      "passed": true
+    },
+    {
+      "case": "unknown_stock_value",
+      "initial_slot": "0x1234",
+      "slot_and_neighbors_preserved": true,
+      "keyboard_disabled": true,
+      "unexpected_calls": [],
+      "passed": true
+    },
+    {
+      "case": "invalid_tag",
+      "initial_slot": "0xffffffff",
+      "slot_and_neighbors_preserved": true,
+      "keyboard_disabled": true,
+      "unexpected_calls": [],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Actual ARM registration code; allocator/security/service stubs are forbidden to execute. This is not full boot or radio testing.",
+  "r11c_memory_binding_verified": false,
+  "firmware_images_created": false
+}

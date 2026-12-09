@@ -1,0 +1,267 @@
+{
+  "contract_sha256": "f1da2f8127b665902f46bb454106317a9abf2ae3d9c8fbf83a8e217d0a9c2f27",
+  "total_fixed_reclaim_capacity": 1888,
+  "four_range_temporary_fixture": true,
+  "retirement_stub_and_callback_neighbors_checked": true,
+  "rejected_cases": [
+    "legacy_range_literal_hook",
+    "legacy_range_middle_instruction_hook",
+    "legacy_underflow",
+    "legacy_callback_overlap",
+    "legacy_writable",
+    "legacy_bad_alignment",
+    "legacy_thumb2",
+    "missing_legacy_stub",
+    "changed_battery_callback",
+    "changed_old_read_callback",
+    "unused_legacy_byte",
+    "missing_menu_next",
+    "missing_menu_restore",
+    "wrong_cold_menu_default",
+    "missing_manual_heart_gate",
+    "omitted_legacy_disable",
+    "legacy_wrong_return",
+    "omitted_cold_menu_default",
+    "omitted_menu_next",
+    "omitted_heart_request_gate",
+    "legacy_original_subrange_pin",
+    "constant_merge_writable",
+    "constant_merge_executable",
+    "constant_merge_zero_entry",
+    "constant_merge_wrong_entry",
+    "constant_merge_partial_entry",
+    "string_merge_zero_entry",
+    "string_merge_wrong_flags",
+    "mixed_plain_rodata_merge_flags",
+    "merge_tls_flag",
+    "string_merge_not_terminated"
+  ],
+  "actual_candidate": {
+    "object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+    "elf_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+    "offline_elf_path": "/home/bako/ring/analysis/r11c-1304-stock/image-layout/offline-candidates/menu-heart-64e090b5.elf",
+    "temporary_elf_path": "/tmp/pwnring-packed-64e0-_l_4f_ms/offline-runtime.elf",
+    "input_flash_sections_retained": 173,
+    "input_flash_bytes_retained": 13419,
+    "global_function_exports_retained": 133,
+    "production_roots_retained": [
+      "qring_hid_register",
+      "pwn_uart_write",
+      "pwn_ota_write",
+      "qring_command_produce",
+      "qring_gap_produce",
+      "qring_button_produce",
+      "qring_signal_produce",
+      "qring_keyboard_produce",
+      "qring_runtime_lifecycle_produce",
+      "qring_runtime_dispatch_queued",
+      "pwn_private_initialize",
+      "pwn_stock17_ram_initialize",
+      "pwn_stock17_app_io",
+      "pwn_stock17_name_get",
+      "pwn_stock17_adv_set",
+      "pwn_stock17_name_set",
+      "pwn_stock17_services_initialize",
+      "pwn_stock17_button_gpio",
+      "pwn_stock17_button_timer",
+      "pwn_stock17_button_release",
+      "pwn_stock17_button_short",
+      "pwn_stock17_button_hold",
+      "runtime_notify",
+      "pwn_uart_notify_observe",
+      "pwn_stock17_menu_next",
+      "pwn_stock17_menu_restore",
+      "pwn_stock17_heart_request_gate"
+    ],
+    "staging_exports_retained": [
+      "pwnring_stage_level",
+      "pwnring_stage_resolve"
+    ],
+    "actual_link_map_sections": {
+      ".reclaim_a": {
+        "start": 8619594,
+        "bytes": 114,
+        "end_exclusive": 8619708
+      },
+      ".reclaim_b": {
+        "start": 8619712,
+        "bytes": 148,
+        "end_exclusive": 8619860
+      },
+      ".reclaim_c": {
+        "start": 8672340,
+        "bytes": 556,
+        "end_exclusive": 8672896
+      },
+      ".reclaim_d": {
+        "start": 8673792,
+        "bytes": 1066,
+        "end_exclusive": 8674858
+      },
+      ".text": {
+        "start": 8679884,
+        "bytes": 11268,
+        "end_exclusive": 8691152
+      },
+      ".rodata.cst16": {
+        "start": 8691152,
+        "bytes": 16,
+        "end_exclusive": 8691168
+      },
+      ".rodata.str1.1": {
+        "start": 8691168,
+        "bytes": 11,
+        "end_exclusive": 8691179
+      },
+      ".rodata": {
+        "start": 8691180,
+        "bytes": 240,
+        "end_exclusive": 8691420
+      },
+      ".bss.pwn_event_queue": {
+        "start": 2156668,
+        "bytes": 600,
+        "end_exclusive": 2157268
+      }
+    },
+    "reclaim_bytes_actually_selected": 1884,
+    "append_span_bytes": 11536,
+    "append_span_rounded4": 11536,
+    "append_headroom_bytes": 292,
+    "strict_final_link_passed": true,
+    "undefined_symbols": [],
+    "undefined_substitutions": false,
+    "extra_gc_or_icf": false,
+    "elf_validation": {
+      "elf_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+      "flash_start": "0x8471cc",
+      "flash_end_exclusive": "0x84a000",
+      "allocated_ranges": [
+        {
+          "name": ".bss.pwn_event_queue",
+          "start": "0x20e87c",
+          "end_exclusive": "0x20ead4"
+        },
+        {
+          "name": ".reclaim_a",
+          "start": "0x83864a",
+          "end_exclusive": "0x8386bc"
+        },
+        {
+          "name": ".reclaim_b",
+          "start": "0x8386c0",
+          "end_exclusive": "0x838754"
+        },
+        {
+          "name": ".reclaim_c",
+          "start": "0x845454",
+          "end_exclusive": "0x845680"
+        },
+        {
+          "name": ".reclaim_d",
+          "start": "0x845a00",
+          "end_exclusive": "0x845e2a"
+        },
+        {
+          "name": ".text",
+          "start": "0x8471cc",
+          "end_exclusive": "0x849dd0"
+        },
+        {
+          "name": ".rodata.cst16",
+          "start": "0x849dd0",
+          "end_exclusive": "0x849de0"
+        },
+        {
+          "name": ".rodata.str1.1",
+          "start": "0x849de0",
+          "end_exclusive": "0x849deb"
+        },
+        {
+          "name": ".rodata",
+          "start": "0x849dec",
+          "end_exclusive": "0x849edc"
+        }
+      ],
+      "instructions_checked": 5911,
+      "undefined_symbols": 0,
+      "queue_address": "0x20e87c",
+      "reclaim_original_pins_verified": true,
+      "input_layout_valid": true,
+      "boot_loader_proven": false,
+      "hardware_proven": false,
+      "flash_ready": false
+    },
+    "pure_assembly": {
+      "sha256": "f96608b343e59f60f09f9bcfecbd687fdb29fbff1ac6c279af5a558107bc42dc",
+      "bytes": 147244,
+      "elf_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+      "base_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "hardware": "RT11C_V1.0",
+      "target_version": "RT11C_1.04.01_251215",
+      "native_patch_sites": 23,
+      "stock_diff_verified": true,
+      "appended_sections": [
+        {
+          "name": ".text",
+          "address": "0x8471cc",
+          "bytes": 11268
+        },
+        {
+          "name": ".rodata.cst16",
+          "address": "0x849dd0",
+          "bytes": 16
+        },
+        {
+          "name": ".rodata.str1.1",
+          "address": "0x849de0",
+          "bytes": 11
+        },
+        {
+          "name": ".rodata",
+          "address": "0x849dec",
+          "bytes": 240
+        }
+      ],
+      "reclaimed_sections": [
+        {
+          "name": ".reclaim_a",
+          "address": "0x83864a",
+          "bytes": 114
+        },
+        {
+          "name": ".reclaim_b",
+          "address": "0x8386c0",
+          "bytes": 148
+        },
+        {
+          "name": ".reclaim_c",
+          "address": "0x845454",
+          "bytes": 556
+        },
+        {
+          "name": ".reclaim_d",
+          "address": "0x845a00",
+          "bytes": 1066
+        }
+      ],
+      "trajectory_entries_disabled": true,
+      "legacy_hid_service_retired": true,
+      "heart_menu_hooks_patched": true,
+      "manual_heart_request_hook_patched": true,
+      "complete_activation_manifest": false,
+      "install_approved": false,
+      "artifact_written": false,
+      "flash_ready": false
+    },
+    "firmware_package_written": false,
+    "notification_publisher_installed": false,
+    "pairable_completion_installed": false,
+    "install_approved": false,
+    "flash_ready": false
+  },
+  "production_selection_changed": false,
+  "firmware_package_written": false,
+  "install_approved": false,
+  "flash_ready": false
+}

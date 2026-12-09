@@ -1,0 +1,336 @@
+{
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "check_source_sha256": "5564ed8ee8d7f878b8a64ede7c45b99da39cae2f1fe5d53b6adc487d0bfc66de",
+  "display": {
+    "entry": "0x83af72",
+    "thumb_pointer": "0x83af73",
+    "arguments": [
+      "const uint8_t *frame",
+      "unsigned length=16"
+    ],
+    "callee": "0x83b3f6",
+    "stock_caller_site": "0x83b17e",
+    "output": "55aa +16payloadbytes, peripheral40012000/18bytes",
+    "orientation_slot": "0x20dbc5",
+    "orientation": "Reverse five glyph positions; swap lower/upper three segment bits; preservebit6"
+  },
+  "io_dispatch": {
+    "entry": "0x82cfd6",
+    "arguments": [
+      "uint32_t word0",
+      "uint32_t word1"
+    ],
+    "message": "type:u16, subtype:u16, data:u32, little-endian",
+    "app_task_site": "0x826878",
+    "routes": [
+      {
+        "type": 0,
+        "route": "0x82ced8",
+        "message_preserved": true,
+        "passed": true
+      },
+      {
+        "type": 14,
+        "route": "0x82d1f6",
+        "message_preserved": true,
+        "passed": true
+      },
+      {
+        "type": 17,
+        "route": null,
+        "message_preserved": false,
+        "passed": true
+      },
+      {
+        "type": 25,
+        "route": "0x129ee",
+        "message_preserved": false,
+        "passed": true
+      },
+      {
+        "type": 32766,
+        "route": null,
+        "message_preserved": false,
+        "passed": true
+      }
+    ],
+    "preservation": "Forward noncustom messages unchanged; type14 is app protocol/wristband handler, not SDK UARTenum3"
+  },
+  "gap_dispatch": {
+    "entry": "0x82ced8",
+    "arguments": [
+      "const uint8_t message[8]"
+    ],
+    "io_type": 0,
+    "routes": [
+      {
+        "subtype": 0,
+        "calls": [],
+        "passed": true
+      },
+      {
+        "subtype": 1,
+        "calls": [
+          {
+            "target": "0x82cdc0",
+            "arguments": [
+              100992003,
+              1541,
+              1
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 2,
+        "calls": [
+          {
+            "target": "0x82cc4e",
+            "arguments": [
+              3,
+              4,
+              1541
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 3,
+        "calls": [
+          {
+            "target": "0x82cb66",
+            "arguments": [
+              3,
+              4,
+              1541
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 4,
+        "calls": [
+          {
+            "target": "0x82cbea",
+            "arguments": [
+              3,
+              1541,
+              3
+            ]
+          },
+          {
+            "target": "0x83c414",
+            "arguments": [
+              629,
+              2109420,
+              3
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 5,
+        "calls": [
+          {
+            "target": "0x82cab2",
+            "arguments": [
+              3,
+              4,
+              1541
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 6,
+        "calls": [
+          {
+            "target": "0x83c660",
+            "arguments": [
+              3,
+              2109420,
+              1
+            ]
+          },
+          {
+            "target": "0x83c6be",
+            "arguments": [
+              3,
+              1,
+              1
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 7,
+        "calls": [
+          {
+            "target": "0x83c676",
+            "arguments": [
+              3,
+              888888,
+              1
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 8,
+        "calls": [],
+        "passed": true
+      },
+      {
+        "subtype": 9,
+        "calls": [],
+        "passed": true
+      },
+      {
+        "subtype": 10,
+        "calls": [
+          {
+            "target": "0x83c6a8",
+            "arguments": [
+              3,
+              1,
+              1
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "subtype": 11,
+        "calls": [],
+        "passed": true
+      },
+      {
+        "subtype": 12,
+        "calls": [],
+        "passed": true
+      }
+    ],
+    "warning": "StockJustWorks10 accepts; display6 confirms; input7 confirms fixed888888. NoDisplay policy must consume/reject appropriately, never unknown fallthrough."
+  },
+  "physical_button_hooks": {
+    "poll": "0x83b49a",
+    "single_site": "0x83b4f8",
+    "single_target": "0x83b1a8",
+    "single_causes": [
+      "0xf",
+      "0x11"
+    ],
+    "hold_site": "0x83b4dc",
+    "hold_target": "0x838aca",
+    "hold_causes": {
+      "count7": "0x12",
+      "count19": "0x13"
+    },
+    "poll_ms": 250,
+    "other_release_site": "0x83b506",
+    "other_release_cause": "0x11",
+    "warning": "Shared target APIs also serve stock pages. Patch physical call sites only."
+  },
+  "confirmations": {
+    "just_works": {
+      "entry": "0x83c6a8",
+      "selector": "0x3606"
+    },
+    "display": {
+      "entry": "0x83c6be",
+      "selector": "0x3607"
+    },
+    "input": {
+      "entry": "0x83c676",
+      "selector": "0x3604"
+    },
+    "get_display_key": {
+      "entry": "0x83c660",
+      "selector": "0x3603"
+    },
+    "accept": 1,
+    "reject": 2,
+    "dispatcher": "0x4926",
+    "completion_verified": false,
+    "selector_base": "0x3601",
+    "selector_base_literal": "0x83ca20"
+  },
+  "stock_owned_globals": {
+    "0x208758": "App eventqueuehandle",
+    "0x20875c": "8byteIOqueuehandle",
+    "0x208594..0x208596": "Physicalbuttonstate/subtype/holdcounter",
+    "0x209bdd": "Stocklinkstate readytest==2",
+    "0x209c10": "StockUARTcallback82d065",
+    "0x20dbc5": "Displayorientation",
+    "0x20df68..0x20e030": "BootOncevectors"
+  },
+  "unbound": [
+    "Private runtimeRAM/init/full dynamic ownership",
+    "Actual pairingapply/authenticate/completion",
+    "HID GATTschema/permissions/controllerregistration",
+    "Timer/RTC/IRQ/charging paths",
+    "R11Cbrightnessglobals/physicalcolorandglyphbehavior",
+    "Independentrecovery/fullflashlinkOTA bounds"
+  ],
+  "raw_spans": [
+    {
+      "label": "displaywrapper",
+      "address": "0x83af72",
+      "file_offset": "0x14fc2",
+      "bytes": "10b5044600f03efa6178a01cfff73aff10bd"
+    },
+    {
+      "label": "physicalsingle",
+      "address": "0x83b4f8",
+      "file_offset": "0x15548",
+      "bytes": "fff756fe"
+    },
+    {
+      "label": "physicalhold",
+      "address": "0x83b4dc",
+      "file_offset": "0x1552c",
+      "bytes": "fdf7f5fa"
+    },
+    {
+      "label": "otherrelease",
+      "address": "0x83b506",
+      "file_offset": "0x15556",
+      "bytes": "fdf7e0fa"
+    },
+    {
+      "label": "appIOhandoff",
+      "address": "0x826878",
+      "file_offset": "0x8c8",
+      "bytes": "06f0adfb"
+    },
+    {
+      "label": "stockIO",
+      "address": "0x82cfd6",
+      "file_offset": "0x7026",
+      "bytes": "13b568460088002808d00e280ad0112803d0192801d1e5f7ffdc1cbd6846fff770ff1cbd684600f0fbf81cbd"
+    },
+    {
+      "label": "JustWorkswrapper",
+      "address": "0x83c6a8",
+      "file_offset": "0x166f8",
+      "bytes": "0a46014608b5dc486b46401dc8f737d96846007808bd"
+    },
+    {
+      "label": "confirmation selector base literal",
+      "address": "0x83ca20",
+      "file_offset": "0x16a70",
+      "bytes": "01360000"
+    }
+  ],
+  "executed_cases": 41,
+  "firmware_image_created": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

@@ -1,0 +1,174 @@
+{
+  "observations": [
+    {
+      "source": "RT11C_1.00.12_250610.bin",
+      "sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "requested_size": 164,
+      "buffer": "0x208988",
+      "logical_offset": "0x200",
+      "loader": {
+        "entry": "0x8296a6",
+        "size": 32,
+        "bytes_hex": "10b50121a4224902ac48def735daaa48ab490068884201d0002010bd012010bd",
+        "sha256": "41a2100f71a5f2ed40c399563ffefc490323092c99dcc60ee30aab956a9f80f2",
+        "instructions": [
+          "008296a6: push {r4, lr}",
+          "008296a8: movs r1, #1",
+          "008296aa: movs r2, #0xa4",
+          "008296ac: lsls r1, r1, #9",
+          "008296ae: ldr r0, [pc, #0x2b0]",
+          "008296b0: bl #0x7b1e",
+          "008296b4: ldr r0, [pc, #0x2a8]",
+          "008296b6: ldr r1, [pc, #0x2ac]",
+          "008296b8: ldr r0, [r0]",
+          "008296ba: cmp r0, r1",
+          "008296bc: beq #0x8296c2",
+          "008296be: movs r0, #0",
+          "008296c0: pop {r4, pc}",
+          "008296c2: movs r0, #1",
+          "008296c4: pop {r4, pc}"
+        ]
+      },
+      "startup_default": {
+        "entry": "0x826904",
+        "size": 48,
+        "bytes_hex": "10b502f0cefe2c4c002807d1a421204619f400f02948206002f0d3fe2649607ba4318870002000f0dfff09f0b2fd10bd",
+        "sha256": "e11dd6860de7c8e048d851bbb1173b3210ea5ac3b16bdcacd0da70e55e3074b9",
+        "instructions": [
+          "00826904: push {r4, lr}",
+          "00826906: bl #0x8296a6",
+          "0082690a: ldr r4, [pc, #0xb0]",
+          "0082690c: cmp r0, #0",
+          "0082690e: bne #0x826920",
+          "00826910: movs r1, #0xa4",
+          "00826912: mov r0, r4",
+          "00826914: bl #0x3f918",
+          "00826918: ldr r0, [pc, #0xa4]",
+          "0082691a: str r0, [r4]",
+          "0082691c: bl #0x8296c6",
+          "00826920: ldr r1, [pc, #0x98]",
+          "00826922: ldrb r0, [r4, #0xd]",
+          "00826924: adds r1, #0xa4",
+          "00826926: strb r0, [r1, #2]",
+          "00826928: movs r0, #0",
+          "0082692a: bl #0x8278ec",
+          "0082692e: bl #0x830496",
+          "00826932: pop {r4, pc}"
+        ]
+      },
+      "loader_literals": [
+        {
+          "address": "0x829960",
+          "value": "0x208988"
+        },
+        {
+          "address": "0x829960",
+          "value": "0x208988"
+        },
+        {
+          "address": "0x829964",
+          "value": "0xa1b2c3e5"
+        }
+      ]
+    },
+    {
+      "source": "RT11C_1.00.17_251215.bin",
+      "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "requested_size": 100,
+      "buffer": "0x2089a4",
+      "logical_offset": "0x200",
+      "loader": {
+        "entry": "0x8296ee",
+        "size": 32,
+        "bytes_hex": "10b5012164224902ad48def711daab48ac490068884201d0002010bd012010bd",
+        "sha256": "0b3b9f1ce6e74269cce78bc0c84b2dc41fef66ca154eed15b643c3cdc436ee47",
+        "instructions": [
+          "008296ee: push {r4, lr}",
+          "008296f0: movs r1, #1",
+          "008296f2: movs r2, #0x64",
+          "008296f4: lsls r1, r1, #9",
+          "008296f6: ldr r0, [pc, #0x2b4]",
+          "008296f8: bl #0x7b1e",
+          "008296fc: ldr r0, [pc, #0x2ac]",
+          "008296fe: ldr r1, [pc, #0x2b0]",
+          "00829700: ldr r0, [r0]",
+          "00829702: cmp r0, r1",
+          "00829704: beq #0x82970a",
+          "00829706: movs r0, #0",
+          "00829708: pop {r4, pc}",
+          "0082970a: movs r0, #1",
+          "0082970c: pop {r4, pc}"
+        ]
+      },
+      "startup_default": {
+        "entry": "0x826904",
+        "size": 52,
+        "bytes_hex": "10b502f0f2fe2d4c002807d16421204619f400f02a48206002f0f7fe607b012802d1264964318870002000f0e5ff09f0b2ff10bd",
+        "sha256": "f277fd019dca08f0e34926b6c1eb47e973843138644656c5e89808be6148d7e0",
+        "instructions": [
+          "00826904: push {r4, lr}",
+          "00826906: bl #0x8296ee",
+          "0082690a: ldr r4, [pc, #0xb4]",
+          "0082690c: cmp r0, #0",
+          "0082690e: bne #0x826920",
+          "00826910: movs r1, #0x64",
+          "00826912: mov r0, r4",
+          "00826914: bl #0x3f918",
+          "00826918: ldr r0, [pc, #0xa8]",
+          "0082691a: str r0, [r4]",
+          "0082691c: bl #0x82970e",
+          "00826920: ldrb r0, [r4, #0xd]",
+          "00826922: cmp r0, #1",
+          "00826924: bne #0x82692c",
+          "00826926: ldr r1, [pc, #0x98]",
+          "00826928: adds r1, #0x64",
+          "0082692a: strb r0, [r1, #2]",
+          "0082692c: movs r0, #0",
+          "0082692e: bl #0x8278fc",
+          "00826932: bl #0x83089a",
+          "00826936: pop {r4, pc}"
+        ]
+      },
+      "loader_literals": [
+        {
+          "address": "0x8299ac",
+          "value": "0x2089a4"
+        },
+        {
+          "address": "0x8299ac",
+          "value": "0x2089a4"
+        },
+        {
+          "address": "0x8299b0",
+          "value": "0xa1b2c3e5"
+        }
+      ]
+    }
+  ],
+  "sdk_mapping_only": [
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/ftl.h",
+      "sha256": "effcb21fd7efe701163dc249a519b566d1da98d754020179298601d473cdc389",
+      "fragments": [
+        "uint32_t ftl_save(void *pdata, uint16_t offset, uint16_t size);",
+        "uint32_t ftl_load(void *pdata, uint16_t offset, uint16_t size);"
+      ]
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/ble_peripheral/gcc/build/app.map",
+      "sha256": "43d945f520985e00750d4bbbeb645975658941fbc2b47c829b4bb71875e38982",
+      "fragments": [
+        "ftl_load = 0x7b1f",
+        "ftl_save = 0x7b33",
+        "__aeabi_memclr4 = 0x3f919"
+      ]
+    }
+  ],
+  "application_functions_examined": 4,
+  "changed_source_rejections": 2,
+  "rom_bodies_read_or_executed": false,
+  "device_actions": 0,
+  "compatibility_proved": false,
+  "flash_ready": false,
+  "checker_sha256": "0ae9592045a03242e04421f743a696013f7ef5c5ec2c227cfd73c2016efdeca8"
+}

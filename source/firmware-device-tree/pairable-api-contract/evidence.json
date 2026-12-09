@@ -1,0 +1,35 @@
+{
+  "sdk_only": true,
+  "available_api": {
+    "signature": "T_GAP_CAUSE gap_set_pairable_mode(void);",
+    "source": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap.h",
+    "line": 431,
+    "success_value": 0,
+    "documented_return": "operation success/failure"
+  },
+  "requested_le_bond_set_pairable_mode_name_in_inspected_headers": false,
+  "common_pairing_mode_parameter": {
+    "id": "0x202",
+    "width": "uint8_t",
+    "read_write": true,
+    "applied_policy_getter_documented": false
+  },
+  "synchronous_applied_policy_completion_guaranteed_by_inspected_docs": false,
+  "queued_implementation_proven": false,
+  "named_pairable_completion_event_found": false,
+  "token_epoch_completion_guards_preserved": true,
+  "source_sha256": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap.h": "856080e9ec5cf29e530f555a957cf0fc217840021db188e23a974833a0830260",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap_le.h": "4ae1691735bc0eb7f3e5a364c147454555d0ace9373f3de919003446b8707a1f",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap_bond_le.h": "266010834f011a580848a139be267ce6b2a00671ccc2eed478388c971ca04c79",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap_callback_le.h": "03ce0498571ddc773ab0cf3e32eb073e35f2d7aae5b0250c7e58a27ee815c0d5",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap_msg.h": "7b06900f5adc2eac55807b9176a388bb2d4ea7855f17f9b986c85e4aaad5ec6f",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/ble_central/user_cmd.c": "a83d52d47c3ec567f09616228a4009b2db3bf7164e096a4445115068324fcab3",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/ble_scatternet/user_cmd.c": "1b8e3bdc8da8d7121b90f292f7f46acd2aa08c1bcfa73c1e1d5b627d4d5cafc0",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/app/keyboard/main.c": "0fb8afbdce746c3f5b9ef27ca33a2da1613b314074c6b4895804a0378eb3a36a"
+  },
+  "native_rom_inspected": false,
+  "device_calls": false,
+  "production_modified": false,
+  "flash_ready": false
+}

@@ -1,0 +1,657 @@
+{
+  "review_checks": 3,
+  "host_sanitizers": "PASS 1551 independent assertions;48completion permutations;fresh-read and validation-point witnesses",
+  "compile_command": [
+    "/usr/bin/clang",
+    "-std=c11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fsanitize=address,undefined",
+    "-DPWNRING_CONFIG_REV_HOST",
+    "-I",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision.c",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/config-revision-review/review_cases.c",
+    "-o",
+    "/tmp/pwn-independent-cfg-6nfqxjou/review"
+  ],
+  "completion_permutations": 48,
+  "early_intent_vs_fresh_read_witness": true,
+  "read_valid_point_in_time_not_return_time_witness": true,
+  "source_compiler_memory_clobbers_present": true,
+  "compiled_primask_sequences": {
+    "pwn_cfg_boot_init": [
+      {
+        "offset": "0x0",
+        "mnemonic": "mrs",
+        "operands": "r1, primask"
+      },
+      {
+        "offset": "0x4",
+        "mnemonic": "cpsid",
+        "operands": "i"
+      },
+      {
+        "offset": "0x6",
+        "mnemonic": "ldrh",
+        "operands": "r2, [r0, #4]"
+      },
+      {
+        "offset": "0x8",
+        "mnemonic": "ldr",
+        "operands": "r3, [r0]"
+      },
+      {
+        "offset": "0xa",
+        "mnemonic": "orrs",
+        "operands": "r3, r2"
+      },
+      {
+        "offset": "0xc",
+        "mnemonic": "ldrh",
+        "operands": "r2, [r0, #6]"
+      },
+      {
+        "offset": "0xe",
+        "mnemonic": "orrs",
+        "operands": "r2, r3"
+      },
+      {
+        "offset": "0x10",
+        "mnemonic": "bne",
+        "operands": "#0x16"
+      },
+      {
+        "offset": "0x12",
+        "mnemonic": "movs",
+        "operands": "r3, #1"
+      },
+      {
+        "offset": "0x14",
+        "mnemonic": "str",
+        "operands": "r3, [r0]"
+      },
+      {
+        "offset": "0x16",
+        "mnemonic": "msr",
+        "operands": "primask, r1"
+      },
+      {
+        "offset": "0x1a",
+        "mnemonic": "rsbs",
+        "operands": "r0, r2, #0"
+      },
+      {
+        "offset": "0x1c",
+        "mnemonic": "adcs",
+        "operands": "r0, r2"
+      },
+      {
+        "offset": "0x1e",
+        "mnemonic": "bx",
+        "operands": "lr"
+      }
+    ],
+    "pwn_cfg_write_begin": [
+      {
+        "offset": "0x0",
+        "mnemonic": "push",
+        "operands": "{r2, r3, r4, r5, r6, r7, lr}"
+      },
+      {
+        "offset": "0x2",
+        "mnemonic": "mrs",
+        "operands": "r7, primask"
+      },
+      {
+        "offset": "0x6",
+        "mnemonic": "cpsid",
+        "operands": "i"
+      },
+      {
+        "offset": "0x8",
+        "mnemonic": "ldr",
+        "operands": "r3, [r0]"
+      },
+      {
+        "offset": "0xa",
+        "mnemonic": "adds",
+        "operands": "r5, r3, #1"
+      },
+      {
+        "offset": "0xc",
+        "mnemonic": "movs",
+        "operands": "r4, #0"
+      },
+      {
+        "offset": "0xe",
+        "mnemonic": "cmp",
+        "operands": "r5, #2"
+      },
+      {
+        "offset": "0x10",
+        "mnemonic": "mov",
+        "operands": "r6, r4"
+      },
+      {
+        "offset": "0x12",
+        "mnemonic": "mov",
+        "operands": "r2, r4"
+      },
+      {
+        "offset": "0x14",
+        "mnemonic": "blo",
+        "operands": "#0x56"
+      },
+      {
+        "offset": "0x16",
+        "mnemonic": "ldrh",
+        "operands": "r2, [r0, #4]"
+      },
+      {
+        "offset": "0x18",
+        "mnemonic": "cmp",
+        "operands": "r2, #0"
+      },
+      {
+        "offset": "0x1a",
+        "mnemonic": "beq",
+        "operands": "#0x24"
+      },
+      {
+        "offset": "0x1c",
+        "mnemonic": "str",
+        "operands": "r2, [sp]"
+      },
+      {
+        "offset": "0x1e",
+        "mnemonic": "str",
+        "operands": "r7, [sp, #4]"
+      },
+      {
+        "offset": "0x20",
+        "mnemonic": "ldrh",
+        "operands": "r7, [r0, #6]"
+      },
+      {
+        "offset": "0x22",
+        "mnemonic": "b",
+        "operands": "#0x34"
+      },
+      {
+        "offset": "0x24",
+        "mnemonic": "str",
+        "operands": "r5, [r0]"
+      },
+      {
+        "offset": "0x26",
+        "mnemonic": "adds",
+        "operands": "r3, r5, #1"
+      },
+      {
+        "offset": "0x28",
+        "mnemonic": "beq",
+        "operands": "#0x68"
+      },
+      {
+        "offset": "0x2a",
+        "mnemonic": "str",
+        "operands": "r2, [sp]"
+      },
+      {
+        "offset": "0x2c",
+        "mnemonic": "str",
+        "operands": "r7, [sp, #4]"
+      },
+      {
+        "offset": "0x2e",
+        "mnemonic": "movs",
+        "operands": "r7, #0"
+      },
+      {
+        "offset": "0x30",
+        "mnemonic": "strh",
+        "operands": "r7, [r0, #6]"
+      },
+      {
+        "offset": "0x32",
+        "mnemonic": "mov",
+        "operands": "r3, r5"
+      },
+      {
+        "offset": "0x34",
+        "mnemonic": "adds",
+        "operands": "r5, r7, #1"
+      },
+      {
+        "offset": "0x36",
+        "mnemonic": "mov",
+        "operands": "r6, r5"
+      },
+      {
+        "offset": "0x38",
+        "mnemonic": "bics",
+        "operands": "r6, r7"
+      },
+      {
+        "offset": "0x3a",
+        "mnemonic": "lsls",
+        "operands": "r2, r6, #0x10"
+      },
+      {
+        "offset": "0x3c",
+        "mnemonic": "beq",
+        "operands": "#0x4c"
+      },
+      {
+        "offset": "0x3e",
+        "mnemonic": "ldr",
+        "operands": "r2, [sp]"
+      },
+      {
+        "offset": "0x40",
+        "mnemonic": "orrs",
+        "operands": "r2, r6"
+      },
+      {
+        "offset": "0x42",
+        "mnemonic": "strh",
+        "operands": "r2, [r0, #4]"
+      },
+      {
+        "offset": "0x44",
+        "mnemonic": "orrs",
+        "operands": "r5, r7"
+      },
+      {
+        "offset": "0x46",
+        "mnemonic": "strh",
+        "operands": "r5, [r0, #6]"
+      },
+      {
+        "offset": "0x48",
+        "mnemonic": "mov",
+        "operands": "r2, r3"
+      },
+      {
+        "offset": "0x4a",
+        "mnemonic": "b",
+        "operands": "#0x54"
+      },
+      {
+        "offset": "0x4c",
+        "mnemonic": "movs",
+        "operands": "r6, #0"
+      },
+      {
+        "offset": "0x4e",
+        "mnemonic": "mvns",
+        "operands": "r2, r6"
+      },
+      {
+        "offset": "0x50",
+        "mnemonic": "str",
+        "operands": "r2, [r0]"
+      },
+      {
+        "offset": "0x52",
+        "mnemonic": "mov",
+        "operands": "r2, r6"
+      },
+      {
+        "offset": "0x54",
+        "mnemonic": "ldr",
+        "operands": "r7, [sp, #4]"
+      },
+      {
+        "offset": "0x56",
+        "mnemonic": "msr",
+        "operands": "primask, r7"
+      },
+      {
+        "offset": "0x5a",
+        "mnemonic": "strh",
+        "operands": "r4, [r1, #6]"
+      },
+      {
+        "offset": "0x5c",
+        "mnemonic": "strh",
+        "operands": "r6, [r1, #4]"
+      },
+      {
+        "offset": "0x5e",
+        "mnemonic": "str",
+        "operands": "r2, [r1]"
+      },
+      {
+        "offset": "0x60",
+        "mnemonic": "subs",
+        "operands": "r0, r2, #1"
+      },
+      {
+        "offset": "0x62",
+        "mnemonic": "sbcs",
+        "operands": "r2, r0"
+      },
+      {
+        "offset": "0x64",
+        "mnemonic": "mov",
+        "operands": "r0, r2"
+      },
+      {
+        "offset": "0x66",
+        "mnemonic": "pop",
+        "operands": "{r2, r3, r4, r5, r6, r7, pc}"
+      },
+      {
+        "offset": "0x68",
+        "mnemonic": "movs",
+        "operands": "r6, #0"
+      },
+      {
+        "offset": "0x6a",
+        "mnemonic": "mov",
+        "operands": "r2, r6"
+      },
+      {
+        "offset": "0x6c",
+        "mnemonic": "b",
+        "operands": "#0x56"
+      }
+    ],
+    "pwn_cfg_write_commit": [
+      {
+        "offset": "0x0",
+        "mnemonic": "push",
+        "operands": "{r4, r5, r6, lr}"
+      },
+      {
+        "offset": "0x2",
+        "mnemonic": "mov",
+        "operands": "r3, r0"
+      },
+      {
+        "offset": "0x4",
+        "mnemonic": "movs",
+        "operands": "r0, #2"
+      },
+      {
+        "offset": "0x6",
+        "mnemonic": "mvns",
+        "operands": "r5, r0"
+      },
+      {
+        "offset": "0x8",
+        "mnemonic": "subs",
+        "operands": "r6, r1, #1"
+      },
+      {
+        "offset": "0xa",
+        "mnemonic": "movs",
+        "operands": "r0, #0"
+      },
+      {
+        "offset": "0xc",
+        "mnemonic": "mrs",
+        "operands": "r4, primask"
+      },
+      {
+        "offset": "0x10",
+        "mnemonic": "cpsid",
+        "operands": "i"
+      },
+      {
+        "offset": "0x12",
+        "mnemonic": "cmp",
+        "operands": "r6, r5"
+      },
+      {
+        "offset": "0x14",
+        "mnemonic": "bhi",
+        "operands": "#0x38"
+      },
+      {
+        "offset": "0x16",
+        "mnemonic": "ldr",
+        "operands": "r5, [r3]"
+      },
+      {
+        "offset": "0x18",
+        "mnemonic": "cmp",
+        "operands": "r1, r5"
+      },
+      {
+        "offset": "0x1a",
+        "mnemonic": "bne",
+        "operands": "#0x38"
+      },
+      {
+        "offset": "0x1c",
+        "mnemonic": "lsrs",
+        "operands": "r1, r2, #0x10"
+      },
+      {
+        "offset": "0x1e",
+        "mnemonic": "bne",
+        "operands": "#0x38"
+      },
+      {
+        "offset": "0x20",
+        "mnemonic": "uxth",
+        "operands": "r1, r2"
+      },
+      {
+        "offset": "0x22",
+        "mnemonic": "cmp",
+        "operands": "r1, #0"
+      },
+      {
+        "offset": "0x24",
+        "mnemonic": "beq",
+        "operands": "#0x38"
+      },
+      {
+        "offset": "0x26",
+        "mnemonic": "subs",
+        "operands": "r1, r2, #1"
+      },
+      {
+        "offset": "0x28",
+        "mnemonic": "ands",
+        "operands": "r1, r2"
+      },
+      {
+        "offset": "0x2a",
+        "mnemonic": "bne",
+        "operands": "#0x38"
+      },
+      {
+        "offset": "0x2c",
+        "mnemonic": "ldrh",
+        "operands": "r1, [r3, #4]"
+      },
+      {
+        "offset": "0x2e",
+        "mnemonic": "tst",
+        "operands": "r2, r1"
+      },
+      {
+        "offset": "0x30",
+        "mnemonic": "beq",
+        "operands": "#0x38"
+      },
+      {
+        "offset": "0x32",
+        "mnemonic": "bics",
+        "operands": "r1, r2"
+      },
+      {
+        "offset": "0x34",
+        "mnemonic": "strh",
+        "operands": "r1, [r3, #4]"
+      },
+      {
+        "offset": "0x36",
+        "mnemonic": "movs",
+        "operands": "r0, #1"
+      },
+      {
+        "offset": "0x38",
+        "mnemonic": "msr",
+        "operands": "primask, r4"
+      },
+      {
+        "offset": "0x3c",
+        "mnemonic": "pop",
+        "operands": "{r4, r5, r6, pc}"
+      }
+    ],
+    "pwn_cfg_read_begin": [
+      {
+        "offset": "0x0",
+        "mnemonic": "mrs",
+        "operands": "r1, primask"
+      },
+      {
+        "offset": "0x4",
+        "mnemonic": "cpsid",
+        "operands": "i"
+      },
+      {
+        "offset": "0x6",
+        "mnemonic": "ldrh",
+        "operands": "r2, [r0, #4]"
+      },
+      {
+        "offset": "0x8",
+        "mnemonic": "cmp",
+        "operands": "r2, #0"
+      },
+      {
+        "offset": "0xa",
+        "mnemonic": "bne",
+        "operands": "#0x12"
+      },
+      {
+        "offset": "0xc",
+        "mnemonic": "ldr",
+        "operands": "r0, [r0]"
+      },
+      {
+        "offset": "0xe",
+        "mnemonic": "adds",
+        "operands": "r2, r0, #1"
+      },
+      {
+        "offset": "0x10",
+        "mnemonic": "bne",
+        "operands": "#0x14"
+      },
+      {
+        "offset": "0x12",
+        "mnemonic": "movs",
+        "operands": "r0, #0"
+      },
+      {
+        "offset": "0x14",
+        "mnemonic": "msr",
+        "operands": "primask, r1"
+      },
+      {
+        "offset": "0x18",
+        "mnemonic": "bx",
+        "operands": "lr"
+      }
+    ],
+    "pwn_cfg_read_valid": [
+      {
+        "offset": "0x0",
+        "mnemonic": "push",
+        "operands": "{r4, lr}"
+      },
+      {
+        "offset": "0x2",
+        "mnemonic": "mov",
+        "operands": "r4, r1"
+      },
+      {
+        "offset": "0x4",
+        "mnemonic": "bl",
+        "operands": "#4"
+      },
+      {
+        "offset": "0x8",
+        "mnemonic": "subs",
+        "operands": "r1, r0, r4"
+      },
+      {
+        "offset": "0xa",
+        "mnemonic": "rsbs",
+        "operands": "r2, r1, #0"
+      },
+      {
+        "offset": "0xc",
+        "mnemonic": "adcs",
+        "operands": "r2, r1"
+      },
+      {
+        "offset": "0xe",
+        "mnemonic": "subs",
+        "operands": "r1, r0, #1"
+      },
+      {
+        "offset": "0x10",
+        "mnemonic": "sbcs",
+        "operands": "r0, r1"
+      },
+      {
+        "offset": "0x12",
+        "mnemonic": "ands",
+        "operands": "r0, r2"
+      },
+      {
+        "offset": "0x14",
+        "mnemonic": "pop",
+        "operands": "{r4, pc}"
+      }
+    ]
+  },
+  "private_handle_stores_after_restore": true,
+  "author_sources_objects_receipts_unchanged": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision.c": "211c87822fce7d1a4d5076bea274e02602018552d9ba94af47ee75e1262c1354",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision.h": "e306d643a77de7c706a0447d0a2ec60dbdf3e2e49f62860e91130f725bbf721f",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision_test.c": "9a09f8b826bb4f53e03270db8c5c0faaa22b374ef6ca9b6b4877ead20624092b",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/check_revision.py": "68ecdb770939323980cd069b029d51aa92c6c28d79505c20b474760580e3feef",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/checks.json": "956756c813cdc7023dfba7b3d6f099b16dcdea8c30d9b9a423477a35e9e52eaf",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/commands.json": "176a0410a10f542a8ac2f9aaeb300b96c7719a35815c09c1d0c76a146b2d7083",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/RE-STATE.md": "385e97bf328fa8a7f5da2e0b8ac07bc19c7ad819ec2a8dbcdfeb6b0cfa827b39",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/build/config-revision-m0.o": "411e2576a319cfe58b6ab56101edefbc5bac0085dbaf4510efdff1aaf222c7b9"
+  },
+  "preexisting_command_log_checkpoint_drift": {
+    "commands.json": {
+      "checkpoint": "877e263caa02f2de629e21d7fbdea5c693cff159a4f1bd4f227cc2b5b2f97342",
+      "current": "176a0410a10f542a8ac2f9aaeb300b96c7719a35815c09c1d0c76a146b2d7083"
+    }
+  },
+  "canonical195_inputs_unchanged": true,
+  "must_fix_findings": [],
+  "caller_contracts": [
+    "privileged single-core maskable contexts; no nPRIV/NMI/DMA/external-mutation exclusion",
+    "aligned disjoint state/private writer handles; genuine cold initialization",
+    "bracket entire actual writer, including nested work;16issued per nonquiescent batch",
+    "early event is intent; fresh committed read then copy/revalidate",
+    "validation linearizes at protected sample, not return/publication; retain handoff ownership"
+  ],
+  "no_new_target_link_or_packing": true,
+  "no_allocation_or_provider": true,
+  "native_hooks_qualified": false,
+  "checker_sha256": "14a3d0b521bd2e22c53a10e45072c3be8a481210707455dc9c6d8cdf32e066e7",
+  "fixture_sha256": "4a83680b39ace1a4b30d2fb78f4d878ae2144049c943e908157089688b8a8108",
+  "flash_ready": false,
+  "command_log_drift_origin_root_confirmed": "Root reran author check_revision.py; regenerated temporary build paths only",
+  "author_frozen_checkpoint_rehashed": false,
+  "all_author_artifacts_match_frozen_checkpoint": false
+}

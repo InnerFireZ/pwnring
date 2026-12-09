@@ -1,0 +1,388 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "reused_checker_sha256": "25fe2de1c4faccfee3caa85da0d1f61798c44c1eae1d08800680ca3803456734",
+  "adapter_sha256": "f342f53a2037fefffa30d79ab23d87edc4546d70cc04b306a6ea857aafbb52f2",
+  "single_source_adaptation": {
+    "before": "assert sum(i.size for i in seen.values()) == high-low",
+    "after": "assert set(seen) == expected_entry_addresses[entry]"
+  },
+  "exact_code_regions": {
+    "0x83df7e": [
+      [
+        "0x83df2c",
+        "0x83df6e"
+      ],
+      [
+        "0x83df7e",
+        "0x83df84"
+      ]
+    ],
+    "0x83dee4": [
+      [
+        "0x83dee4",
+        "0x83df28"
+      ]
+    ]
+  },
+  "routines": [
+    {
+      "entry": "0x83df7e",
+      "code_range": [
+        "0x83df2c",
+        "0x83df84"
+      ],
+      "code_sha256": "7e8d0e3ee84b403156508361228a0b0a8c6d2be00092ac671a7d7984db8ed4c8",
+      "instruction_count": 36,
+      "code_bytes": 88,
+      "maximum_stack_bytes": 0,
+      "incoming_argument_registers": [
+        "r0"
+      ],
+      "observed_result_registers": [
+        "r0",
+        "r1"
+      ],
+      "literal_reads": [],
+      "stack_accesses": [],
+      "global_reads": [],
+      "global_writes": [],
+      "calls": [],
+      "local_cfg_edges": {
+        "0x83df2c": [
+          "0x83df2e"
+        ],
+        "0x83df2e": [
+          "0x83df30"
+        ],
+        "0x83df30": [
+          "0x83df38",
+          "0x83df32"
+        ],
+        "0x83df32": [
+          "0x83df34"
+        ],
+        "0x83df34": [
+          "0x83df36"
+        ],
+        "0x83df36": [
+          "0x83df3e",
+          "0x83df38"
+        ],
+        "0x83df38": [
+          "0x83df3a"
+        ],
+        "0x83df3a": [
+          "0x83df44",
+          "0x83df3c"
+        ],
+        "0x83df3c": [
+          "0x83df48"
+        ],
+        "0x83df3e": [
+          "0x83df40"
+        ],
+        "0x83df40": [
+          "0x83df42"
+        ],
+        "0x83df42": [],
+        "0x83df44": [
+          "0x83df46"
+        ],
+        "0x83df46": [
+          "0x83df48"
+        ],
+        "0x83df48": [
+          "0x83df4a"
+        ],
+        "0x83df4a": [
+          "0x83df50",
+          "0x83df4c"
+        ],
+        "0x83df4c": [
+          "0x83df4e"
+        ],
+        "0x83df4e": [
+          "0x83df50"
+        ],
+        "0x83df50": [
+          "0x83df52"
+        ],
+        "0x83df52": [
+          "0x83df58",
+          "0x83df54"
+        ],
+        "0x83df54": [
+          "0x83df56"
+        ],
+        "0x83df56": [
+          "0x83df58"
+        ],
+        "0x83df58": [
+          "0x83df5a"
+        ],
+        "0x83df5a": [
+          "0x83df60",
+          "0x83df5c"
+        ],
+        "0x83df5c": [
+          "0x83df5e"
+        ],
+        "0x83df5e": [
+          "0x83df60"
+        ],
+        "0x83df60": [
+          "0x83df62"
+        ],
+        "0x83df62": [
+          "0x83df64"
+        ],
+        "0x83df64": [
+          "0x83df66"
+        ],
+        "0x83df66": [
+          "0x83df68"
+        ],
+        "0x83df68": [
+          "0x83df6a"
+        ],
+        "0x83df6a": [
+          "0x83df6c"
+        ],
+        "0x83df6c": [],
+        "0x83df7e": [
+          "0x83df80"
+        ],
+        "0x83df80": [
+          "0x83df82"
+        ],
+        "0x83df82": [
+          "0x83df2c"
+        ]
+      },
+      "returns": [
+        "0x83df42",
+        "0x83df6c"
+      ],
+      "instructions": [
+        "0083df2c: 1f22 movs r2, #0x1f",
+        "0083df2e: 030c lsrs r3, r0, #0x10",
+        "0083df30: 02d1 bne #0x83df38",
+        "0083df32: 0f22 movs r2, #0xf",
+        "0083df34: 0004 lsls r0, r0, #0x10",
+        "0083df36: 02d0 beq #0x83df3e",
+        "0083df38: 030e lsrs r3, r0, #0x18",
+        "0083df3a: 03d0 beq #0x83df44",
+        "0083df3c: 04e0 b #0x83df48",
+        "0083df3e: 0020 movs r0, #0",
+        "0083df40: 0146 mov r1, r0",
+        "0083df42: 7047 bx lr",
+        "0083df44: 0002 lsls r0, r0, #8",
+        "0083df46: 083a subs r2, #8",
+        "0083df48: 030f lsrs r3, r0, #0x1c",
+        "0083df4a: 01d1 bne #0x83df50",
+        "0083df4c: 0001 lsls r0, r0, #4",
+        "0083df4e: 121f subs r2, r2, #4",
+        "0083df50: 830f lsrs r3, r0, #0x1e",
+        "0083df52: 01d1 bne #0x83df58",
+        "0083df54: 8000 lsls r0, r0, #2",
+        "0083df56: 921e subs r2, r2, #2",
+        "0083df58: 0028 cmp r0, #0",
+        "0083df5a: 01db blt #0x83df60",
+        "0083df5c: 4000 lsls r0, r0, #1",
+        "0083df5e: 521e subs r2, r2, #1",
+        "0083df60: 1205 lsls r2, r2, #0x14",
+        "0083df62: 5118 adds r1, r2, r1",
+        "0083df64: 4205 lsls r2, r0, #0x15",
+        "0083df66: c012 asrs r0, r0, #0xb",
+        "0083df68: 4118 adds r1, r0, r1",
+        "0083df6a: 1046 mov r0, r2",
+        "0083df6c: 7047 bx lr",
+        "0083df7e: 0121 movs r1, #1",
+        "0083df80: 8907 lsls r1, r1, #0x1e",
+        "0083df82: d3e7 b #0x83df2c"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "code_range": [
+        "0x83dee4",
+        "0x83df28"
+      ],
+      "code_sha256": "55c537c11385348a18139707345072fe1e35525f6453a6bacd6f8627de97cd32",
+      "instruction_count": 34,
+      "code_bytes": 68,
+      "maximum_stack_bytes": 8,
+      "incoming_argument_registers": [
+        "r0",
+        "r1"
+      ],
+      "observed_result_registers": [
+        "r0"
+      ],
+      "literal_reads": [
+        {
+          "site": "0x83defc",
+          "address": "0x83df28",
+          "value": "0x41e"
+        }
+      ],
+      "stack_accesses": [],
+      "global_reads": [],
+      "global_writes": [],
+      "calls": [],
+      "local_cfg_edges": {
+        "0x83dee4": [
+          "0x83dee6"
+        ],
+        "0x83dee6": [
+          "0x83dee8"
+        ],
+        "0x83dee8": [
+          "0x83deea"
+        ],
+        "0x83deea": [
+          "0x83deec"
+        ],
+        "0x83deec": [
+          "0x83deee"
+        ],
+        "0x83deee": [
+          "0x83def0"
+        ],
+        "0x83def0": [
+          "0x83defc",
+          "0x83def2"
+        ],
+        "0x83def2": [
+          "0x83def4"
+        ],
+        "0x83def4": [
+          "0x83def6"
+        ],
+        "0x83def6": [
+          "0x83def8"
+        ],
+        "0x83def8": [
+          "0x83defa"
+        ],
+        "0x83defa": [
+          "0x83df08",
+          "0x83defc"
+        ],
+        "0x83defc": [
+          "0x83defe"
+        ],
+        "0x83defe": [
+          "0x83df00"
+        ],
+        "0x83df00": [
+          "0x83df0c",
+          "0x83df02"
+        ],
+        "0x83df02": [
+          "0x83df04"
+        ],
+        "0x83df04": [
+          "0x83df06"
+        ],
+        "0x83df06": [
+          "0x83df0a",
+          "0x83df08"
+        ],
+        "0x83df08": [
+          "0x83df0a"
+        ],
+        "0x83df0a": [],
+        "0x83df0c": [
+          "0x83df0e"
+        ],
+        "0x83df0e": [
+          "0x83df10"
+        ],
+        "0x83df10": [
+          "0x83df16",
+          "0x83df12"
+        ],
+        "0x83df12": [
+          "0x83df14"
+        ],
+        "0x83df14": [
+          "0x83df18"
+        ],
+        "0x83df16": [
+          "0x83df18"
+        ],
+        "0x83df18": [
+          "0x83df1a"
+        ],
+        "0x83df1a": [
+          "0x83df1c"
+        ],
+        "0x83df1c": [
+          "0x83df1e"
+        ],
+        "0x83df1e": [
+          "0x83df20"
+        ],
+        "0x83df20": [
+          "0x83df08",
+          "0x83df22"
+        ],
+        "0x83df22": [
+          "0x83df24"
+        ],
+        "0x83df24": [
+          "0x83df26"
+        ],
+        "0x83df26": []
+      },
+      "returns": [
+        "0x83df0a",
+        "0x83df26"
+      ],
+      "instructions": [
+        "0083dee4: 0346 mov r3, r0",
+        "0083dee6: ca02 lsls r2, r1, #0xb",
+        "0083dee8: 400d lsrs r0, r0, #0x15",
+        "0083deea: 10b5 push {r4, lr}",
+        "0083deec: 1043 orrs r0, r2",
+        "0083deee: 0a15 asrs r2, r1, #0x14",
+        "0083def0: 04d0 beq #0x83defc",
+        "0083def2: 0124 movs r4, #1",
+        "0083def4: e407 lsls r4, r4, #0x1f",
+        "0083def6: 2043 orrs r0, r4",
+        "0083def8: 002a cmp r2, #0",
+        "0083defa: 05db blt #0x83df08",
+        "0083defc: 0a4c ldr r4, [pc, #0x28]",
+        "0083defe: a21a subs r2, r4, r2",
+        "0083df00: 04d4 bmi #0x83df0c",
+        "0083df02: d040 lsrs r0, r2",
+        "0083df04: ff2a cmp r2, #0xff",
+        "0083df06: 00dd ble #0x83df0a",
+        "0083df08: 0020 movs r0, #0",
+        "0083df0a: 10bd pop {r4, pc}",
+        "0083df0c: 4a00 lsls r2, r1, #1",
+        "0083df0e: 002b cmp r3, #0",
+        "0083df10: 01d0 beq #0x83df16",
+        "0083df12: 0120 movs r0, #1",
+        "0083df14: 00e0 b #0x83df18",
+        "0083df16: 0020 movs r0, #0",
+        "0083df18: 1018 adds r0, r2, r0",
+        "0083df1a: 0122 movs r2, #1",
+        "0083df1c: 5205 lsls r2, r2, #0x15",
+        "0083df1e: d042 cmn r0, r2",
+        "0083df20: f2d8 bhi #0x83df08",
+        "0083df22: c817 asrs r0, r1, #0x1f",
+        "0083df24: c043 mvns r0, r0",
+        "0083df26: 10bd pop {r4, pc}"
+      ]
+    }
+  ],
+  "changed_original_refusals": 1,
+  "no_global_access_or_calls": true,
+  "native_execution": false,
+  "numeric_bit_exact_semantics_exhaustively_proved": false,
+  "canonical_changes": false,
+  "retirement_approved": false,
+  "flash_ready": false
+}

@@ -1,0 +1,25 @@
+{
+  "contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "checker_sha256": "f2a5c956d374af0b00dbf5d4d4b4c7dda7c419362530707b27a37040a03a5a4d",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "exact_compiled_prefixes_and_source_ranges": true,
+  "focused_native_comparisons": 96,
+  "prior_driver_frames_verified": 9800,
+  "root_reviewed_raw_bytes": 676,
+  "allowed_use": "isolated offline packing only",
+  "production_preconditions": [
+    "Complete intended step-menu retirement separately reviewed.",
+    "Actual final placement and all unchanged native/release gates; raw sum is not fit proof."
+  ],
+  "static_limit": "Observed instruction/ADR/PC-load/full-byte-word references; arbitrary computed references not globally disproved",
+  "substitutions": [
+    "all RAM and profile/input vectors synthetic",
+    "integer magnitude square root modeled; native division,multiply,and all calibration/independent numeric helpers execute",
+    "ROM clear boundary models only existing348-byte zero semantics; no ROM bytes executed"
+  ],
+  "shared_state_and_ram_reclaimed": false,
+  "complete_step_menu_retirement": false,
+  "whole_image_fit_proved": false,
+  "canonical_changes": false,
+  "flash_ready": false
+}

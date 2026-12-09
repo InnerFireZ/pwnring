@@ -1,0 +1,152 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "functions": [
+    {
+      "start": "0x83a19e",
+      "end_exclusive": "0x83a264",
+      "role": "UART_Init",
+      "sha256": "96f526fa6281e95b6f9ff68d06e0f949f8f0ab8d076c6c2ed7989db850f29237",
+      "bytes": 198,
+      "observed_references": {
+        "words": [],
+        "direct_branches": [
+          "0x83b38a"
+        ]
+      }
+    },
+    {
+      "start": "0x83a264",
+      "end_exclusive": "0x83a292",
+      "role": "UART_StructInit",
+      "sha256": "34f6c6331774b3cf2e741eb7f9639f3938925a0fd8bfaf72f722d5bc469701b4",
+      "bytes": 46,
+      "observed_references": {
+        "words": [],
+        "direct_branches": [
+          "0x83b36c"
+        ]
+      }
+    },
+    {
+      "start": "0x83a2a2",
+      "end_exclusive": "0x83a2fe",
+      "role": "UART_INTConfig",
+      "sha256": "db39a81893ee71d942ff477bd77e8fe8a6aa22907a3abbced1a58579f269b6f8",
+      "bytes": 92,
+      "observed_references": {
+        "words": [],
+        "direct_branches": [
+          "0x83b394"
+        ]
+      }
+    },
+    {
+      "start": "0x83a2fe",
+      "end_exclusive": "0x83a312",
+      "role": "UART_SendData",
+      "sha256": "9f023aa8f435f0e9d2fdcfb597be7ddbdc52e939d03cff5d7bd3e354f714bf46",
+      "bytes": 20,
+      "observed_references": {
+        "words": [],
+        "direct_branches": []
+      }
+    }
+  ],
+  "vendor_layout_compile": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-std=c11",
+    "-fsyntax-only",
+    "-Werror",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart0-ownership-review/init_layout.c"
+  ],
+  "cases": [
+    {
+      "case": "native_outer_init",
+      "initial_miscr": "0x0",
+      "final_miscr": "0x0",
+      "interrupt_enable": 0,
+      "dma_global": 8,
+      "tx_dma_request": 0,
+      "rx_dma_request": 0,
+      "config": "4a020f010a0001000000000010001000010000000800000000000f01",
+      "fifo_written": false,
+      "helper_boundaries": [
+        "0x838e60",
+        "0x838e60",
+        "0x838e42",
+        "0x838e42",
+        "0x8393d8"
+      ],
+      "passed": true
+    },
+    {
+      "case": "native_outer_init",
+      "initial_miscr": "0xffffffff",
+      "final_miscr": "0xffffffff",
+      "interrupt_enable": 0,
+      "dma_global": 8,
+      "tx_dma_request": 0,
+      "rx_dma_request": 0,
+      "config": "4a020f010a0001000000000010001000010000000800000000000f01",
+      "fifo_written": false,
+      "helper_boundaries": [
+        "0x838e60",
+        "0x838e60",
+        "0x838e42",
+        "0x838e42",
+        "0x8393d8"
+      ],
+      "passed": true
+    },
+    {
+      "case": "tx_empty_interrupt_toggle",
+      "enable": 0,
+      "final_ier": 5,
+      "only_enable_register_written": true,
+      "handler_or_queue_installed": false,
+      "passed": true
+    },
+    {
+      "case": "tx_empty_interrupt_toggle",
+      "enable": 1,
+      "final_ier": 7,
+      "only_enable_register_written": true,
+      "handler_or_queue_installed": false,
+      "passed": true
+    },
+    {
+      "case": "generic_direct_writer",
+      "bytes": 18,
+      "status_reads": 0,
+      "queued_or_completion_checked": false,
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart0-ownership-review/check_init.py": "3057421608d9bbb72d88a9d661adfe8bb1ae267a552cbe196b114fd051bede44",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart0-ownership-review/init_layout.c": "ae2ecdd9d7ef481cfa88a1dc36de6f7bed49df50c950afff34b7869a36625a2a",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart0-ownership-review/check_map.py": "dd63d81803c6a0fb024816f264278950f238fb0e5c59edf3c2bb1b0ad7b920f5",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/peripheral/rtl876x_uart.c": "de57209c9a37db76a0f6c5b9d84b7d3326b028983d5a5d6b94f85c3d59fc9d28",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_uart.h": "03e684bf131b4d96b7d11ee48eb4f153e3bde07cf8cf9eb1218ffcd2ed6d74e4"
+  },
+  "conclusion": "Configured initializer disables UART interrupts; global DMA mode8 with TX/RX requests0 preserves prior MISCR. No existing TX queue/handler installed by reviewed code.",
+  "substitutions": [
+    "Banked DLH/IER model using actual LCR.DLAB; remaining registers flat",
+    "Pad/pinmux/peripheral-clock calls return without following their bodies"
+  ],
+  "not_proved": [
+    "Inherited IRQ owner and actual hardware delivery",
+    "All indirect/computed UART writers",
+    "Prior MISCR/clock/reset state or reserved DMA channel",
+    "Controller inter-byte gap tolerance/abort/resync"
+  ],
+  "driver_implemented": false,
+  "device_calls": 0,
+  "production_changes": false,
+  "flash_ready": false
+}

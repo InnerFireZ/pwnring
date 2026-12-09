@@ -1,0 +1,713 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "selected_function_pins": [
+    {
+      "start": "0x8387d8",
+      "end_exclusive": "0x838a26",
+      "role": "queued formatter",
+      "sha256": "1c9b51b7a942b9c2534f2b6495910decf34272373ad027f658ff37c8e0505854"
+    },
+    {
+      "start": "0x83afe6",
+      "end_exclusive": "0x83b184",
+      "role": "periodic renderer",
+      "sha256": "9a84e840a1873b864dbd97280eeabc1c91cf0234d1fd71c88aed2dd649556bdb"
+    },
+    {
+      "start": "0x828cce",
+      "end_exclusive": "0x828cda",
+      "role": "charging bit getter",
+      "sha256": "06dabca74c5adf1166a53367b6200f7eae2585b2d479456b5a07a98f37897734"
+    }
+  ],
+  "reused_transition_functions": [
+    "83ae8e config application",
+    "83b1a8 menu transition"
+  ],
+  "queued_cases": [
+    {
+      "kind": "queued",
+      "selector": 1,
+      "input_arg": 0,
+      "controlled_value": 480,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001010050000000000000000101020315000000615e84000000000000000000",
+      "exit": "0001010050000000000000000101020315000000615e84000000000000000000",
+      "frames": [
+        "03003f7f403f3f320315082800000000"
+      ],
+      "captures": [
+        {
+          "current_page": 1,
+          "measurement_page": 1,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8285d6",
+        "0x827746",
+        "0x827746"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 1,
+      "input_arg": 0,
+      "controlled_value": 481,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001010050000000000000000101020315000000615e84000000000000000000",
+      "exit": "0001010050000000000000000101020315000000615e84000000000000000000",
+      "frames": [
+        "03003f7f403f06320315082800000000"
+      ],
+      "captures": [
+        {
+          "current_page": 1,
+          "measurement_page": 1,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8285d6",
+        "0x827746",
+        "0x827746"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 2,
+      "input_arg": 0,
+      "controlled_value": 123,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "exit": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "frames": [
+        "03010000065b4f320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 2,
+          "measurement_page": 2,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x831a46"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 2,
+      "input_arg": 0,
+      "controlled_value": 124,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "exit": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "frames": [
+        "03010000065b66320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 2,
+          "measurement_page": 2,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x831a46"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 2,
+      "input_arg": 999,
+      "controlled_value": 123,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "exit": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "frames": [
+        "03010000065b4f320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 2,
+          "measurement_page": 2,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x831a46"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 0,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001030050000000000000000103020315000000615e84000000000000000000",
+      "exit": "0001030050000000000000000103020315000000615e84000000000000000000",
+      "frames": [
+        "03020000004040320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 3,
+          "measurement_page": 3,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x83b184"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 7,
+      "input_arg": 0,
+      "controlled_value": 0,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001070050000000000000000107020315000000615e84000000000000000000",
+      "exit": "0001070050000000000000000107020315000000615e84000000000000000000",
+      "frames": [
+        "0300006d5e3f5b320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 7,
+          "measurement_page": 7,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x83b184"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 10,
+      "input_arg": 0,
+      "controlled_value": 0,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "00010a005000000000000000010a020315000000615e84000000000000000000",
+      "exit": "00010a005000000000000000010a020315000000615e84000000000000000000",
+      "frames": [
+        "03013977383800640315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 10,
+          "measurement_page": 10,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 16,
+      "input_arg": 0,
+      "controlled_value": 0,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001100050000000000000000110020315000000615e84000000000000000000",
+      "exit": "0001100050000000000000000110020315000000615e84000000000000000000",
+      "frames": [
+        "03000000000000000315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 16,
+          "measurement_page": 16,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [],
+      "controlled_mutations": [],
+      "passed": true
+    }
+  ],
+  "periodic_cases": [
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 80,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001030050000000000000000103020315000000615e84000000000000000000",
+      "exit": "0101030150000000000000000103020315000000615e84000000000000000000",
+      "frames": [
+        "03020000000000320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 3,
+          "measurement_page": 3,
+          "active": 1,
+          "phase": 1,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 80,
+      "counter": 0,
+      "phase": 1,
+      "charging_bit": 0,
+      "entry": "0001030150000000000000000103020315000000615e84000000000000000000",
+      "exit": "0101030250000000000000000103020315000000615e84000000000000000000",
+      "frames": [
+        "03020000004040320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 3,
+          "measurement_page": 3,
+          "active": 1,
+          "phase": 2,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 80,
+      "counter": 30,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "1e01030050000000000000000103020315000000615e84000000000000000000",
+      "exit": "1f01030050000000000000000103020315000000615e84000000000000000000",
+      "frames": [
+        "03020000007f3f320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 3,
+          "measurement_page": 3,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6",
+        "0x835906",
+        "0x83590c"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 81,
+      "counter": 30,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "1e01030050000000000000000103020315000000615e84000000000000000000",
+      "exit": "1f01030051000000000000000103020315000000615e84000000000000000000",
+      "frames": [
+        "03020000007f06320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 3,
+          "measurement_page": 3,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6",
+        "0x835906",
+        "0x83590c"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 7,
+      "input_arg": 0,
+      "controlled_value": 97,
+      "counter": 30,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "1e01070050000000000000000107020315000000615e84000000000000000000",
+      "exit": "1f01070061000000000000000107020315000000615e84000000000000000000",
+      "frames": [
+        "03000000006f07320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 7,
+          "measurement_page": 7,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6",
+        "0x835906",
+        "0x834158"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 7,
+      "input_arg": 0,
+      "controlled_value": 98,
+      "counter": 30,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "1e01070050000000000000000107020315000000615e84000000000000000000",
+      "exit": "1f01070062000000000000000107020315000000615e84000000000000000000",
+      "frames": [
+        "03000000006f7f320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 7,
+          "measurement_page": 7,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6",
+        "0x835906",
+        "0x834158"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 80,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001030050000000000000000105020315000000615e84000000000000000000",
+      "exit": "0101030150000000000000000105020315000000615e84000000000000000000",
+      "frames": [
+        "03020000000000320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 5,
+          "measurement_page": 3,
+          "active": 1,
+          "phase": 1,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x8358f6"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 80,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 1,
+      "entry": "0001030050000000000000000103020315000000615e84000000000000000000",
+      "exit": "0000000050000000000000000103020315000000615e84000000000000000000",
+      "frames": [],
+      "captures": [],
+      "calls": [
+        "0x83af84",
+        "0x829cbc"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    },
+    {
+      "kind": "periodic",
+      "selector": 3,
+      "input_arg": 0,
+      "controlled_value": 80,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 1,
+      "entry": "0001030050000000000000000103020315000000615e84000000000000000000",
+      "exit": "0000000050000000000000000103020315000000615e84000000000000000000",
+      "frames": [],
+      "captures": [],
+      "calls": [
+        "0x83af84",
+        "0x829cbc"
+      ],
+      "controlled_mutations": [],
+      "passed": true
+    }
+  ],
+  "preemption_witnesses": [
+    {
+      "kind": "queued",
+      "selector": 2,
+      "input_arg": 0,
+      "controlled_value": 123,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "exit": "000102005000000000000000010202090c000000615e84000000000000000000",
+      "frames": [
+        "03010000065b4f32030c000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 2,
+          "measurement_page": 2,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            9,
+            12
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x831a46"
+      ],
+      "controlled_mutations": [
+        "brightness update between reads"
+      ],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 2,
+      "input_arg": 0,
+      "controlled_value": 123,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "exit": "0001020050000000000000000105020315000000615e84000000000000000000",
+      "frames": [
+        "03010000065b4f320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 5,
+          "measurement_page": 2,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x831a46"
+      ],
+      "controlled_mutations": [
+        "page2 to5 before getter"
+      ],
+      "passed": true
+    },
+    {
+      "kind": "queued",
+      "selector": 2,
+      "input_arg": 0,
+      "controlled_value": 123,
+      "counter": 0,
+      "phase": 0,
+      "charging_bit": 0,
+      "entry": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "exit": "0001020050000000000000000102020315000000615e84000000000000000000",
+      "frames": [
+        "03010000065b4f320315000000000000"
+      ],
+      "captures": [
+        {
+          "current_page": 2,
+          "measurement_page": 2,
+          "active": 1,
+          "phase": 0,
+          "brightness": [
+            3,
+            21
+          ],
+          "charging": 0
+        }
+      ],
+      "calls": [
+        "0x831a46"
+      ],
+      "controlled_mutations": [
+        "page2 to5 before getter",
+        "page5 to2 before submission"
+      ],
+      "passed": true
+    }
+  ],
+  "cases": 21,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-ownership-review/check_model.py": "2b41615201fadfd80c4b33921f35677a14f5ed2a500676525f11902296252a7b",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/resource-gate-review/resource-checks.json": "fe3d8b0d492df2798bc629971b76e81a03fcd97aa903aacbbca7b5223a871596",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/caller-context-review/caller-checks.json": "e13016a14d8f31d492a12c9332bc9708b08cdee19560a3f2feada07b4e263073"
+  },
+  "substitutions": [
+    "Ordinary time/value/readiness getters return controlled valid data; their implementations are not followed",
+    "Timer create/stop and measurement control are recorded without implementation",
+    "83af72 captures and returns before UART/pad/peripheral code",
+    "Three explicit RAM mutations represent possible producer interleavings; no actual scheduling/context claim"
+  ],
+  "installed_observer": false,
+  "authoritative_generation_proved": false,
+  "physical_completion_proved": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

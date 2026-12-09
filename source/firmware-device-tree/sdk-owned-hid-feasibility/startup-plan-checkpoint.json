@@ -1,0 +1,54 @@
+{
+  "scope": "Three explicitly selected supplied SDK source/config units; no build or target execution",
+  "sdk_root": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk",
+  "new_units": {
+    "src/mcu/rtl876x/system_rtl876x.c": "3efbe81124e93c8b7d34d4b6ad6ab864ad8922518bb9acd41707c7962f811234",
+    "inc/platform/app_define.h": "f5dc7d9bb9d752b28866728ea9b3db0f328549c0b10f42de79139e791e0457e7",
+    "board/evb/ble_peripheral/gcc/mem_define.ld": "ee15b17764c53d764247e651dcfaa4f25725684a4778b0c7865b2c9b00529020"
+  },
+  "generated_peripheral_symbols": {
+    "APP_ADDR": "0x832000",
+    "APP_SIZE": "0x25000",
+    "APP_GLOBAL_SIZE": 7168,
+    "SHARE_CACHE_RAM_SIZE": 0,
+    "keyboard_generated_file_present": false,
+    "valid_current_ring_map": false
+  },
+  "source_contract": {
+    "system_init_passes_global_heap_cache_sizes_to_imported_api": true,
+    "runtime_layout_api_implementation_inspected": false,
+    "data_bss_initialization_uses_linker_symbols": true,
+    "vector_update_skips_initial_sp_and_reset": true,
+    "malloc_delegates_to_data_on_os_allocator": true,
+    "linker_heap_memory_extent_is_not_full_runtime_heap_allocation_proof": true,
+    "forced_header_has_memory_or_cpu_overrides": false,
+    "startup_executable_instruction_forms": ["ldr literal", "bx register", "b self"],
+    "m4_only_instruction_in_reviewed_startup_assembly": false,
+    "physical_cpu_proven": false,
+    "imported_libraries_or_rom_abi_qualified": false
+  },
+  "minimal_target_constraints_not_applied": {
+    "APP_ADDR": "0x826000",
+    "APP_SIZE_max": "0x24000",
+    "app_end_max": "0x84a000",
+    "known_executable_load_base": "0x826400",
+    "known_global_arena": ["0x207c00", "0x20ec00"],
+    "conservative_APP_GLOBAL_SIZE": 28672,
+    "conditional_sdk_formula_heap_bytes": 29696,
+    "conditional_heap_end": "0x216000",
+    "conditional_heap_is_current_target_proof": false,
+    "header_postprocess_boot_compatibility_proven": false
+  },
+  "decision": {
+    "isolated_source_compile_only_can_proceed": true,
+    "compile_is_target_boot_or_board_qualification": false,
+    "target_linked_startup_ready": false,
+    "next_compile_must_not_stub_missing_imports_or_disable_validators": true,
+    "feature_removal_authorized_by_this_review": false
+  },
+  "canonical_files_changed": false,
+  "firmware_builds": 0,
+  "device_operations": 0,
+  "firmware_artifacts_created": 0,
+  "flash_ready": false
+}

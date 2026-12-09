@@ -1,0 +1,30 @@
+{
+  "status": "bounded-common-packet-closure-five-control-functions-complete",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "new_functions": 5,
+  "new_native_cases": 12,
+  "vendor_pad_header_compile": true,
+  "observed_common_wire_point": "83b39c with18B/count18/UART0",
+  "new_resource_ingress": [
+    "83b2d4 via845e70",
+    "83b2fa via845e74"
+  ],
+  "all_native_or_indirect_writer_ownership_proved": false,
+  "remaining_context_edges": [
+    "8307b4 operations table handling/dispatch",
+    "83ae8e config calls83aea0/83aeb0",
+    "82b4c2 refresh stop",
+    "inheritedIRQ/DMA/computed writers"
+  ],
+  "driver_added": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false,
+  "files": {
+    "check_writers.py": "2a93e90c36d2fa6593dd179dab873b802a9aee84f68645c8d4c1157414696ccb",
+    "writer-checks.json": "9907594d6028efade19d3431872f79bb74be5fa9b76307dd44db981ed37d4786",
+    "five-functions.txt": "1c49511cd2a07a0805137732b05b119c70ab4af9899e8cd1e06c30517463d6e0",
+    "pad_contract.c": "61ddcf5eebee65d0db65ebba17649da64c95fad19211af626921258218c5a771",
+    "RE-STATE.md": "78adf8fdd7bdd1b2ef6cc1fe56593fa00c9b2c7751cfb842f9834aeab9820d51"
+  }
+}

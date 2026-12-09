@@ -1,0 +1,21 @@
+{
+  "status": "charging_literal_family_locally_classified_configuration_pending",
+  "native_cases": 9,
+  "additional_static_sites": 1,
+  "files": {
+    "check_chunk2.py": "f34b678558b9761f668271cb853bd4a1382b17aa05da5ac708ee954358fc0796",
+    "chunk2-checks.json": "2c0033dab3183d551d6ac355f8a49ae3bdbfebadb3e007e5d5744b5ccc2758f7",
+    "chunk2-functions.txt": "ed8e14ddef308ba924319bfa9673df44c899038d7c64e7254d43ad42b8459684",
+    "CHUNK2.md": "f916a3f0d86e7dee340bcc57fd32761be1f9e6ae7a24c7773d0213b0288226cd"
+  },
+  "resolved_escape": "83091e actualBXLR",
+  "observed_flag_mutation_sites": [
+    "828cec",
+    "828bf6"
+  ],
+  "source_hooks_installed": false,
+  "config_aliases_pending": true,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

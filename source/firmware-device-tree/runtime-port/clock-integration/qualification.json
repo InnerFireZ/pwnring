@@ -1,0 +1,25 @@
+{
+  "selected_object_sha256": "dec9b89ba59d6283541c2167377a7af7b9de93c33d7cd76a40f22185672435a2",
+  "raw_flash_bytes": 12119,
+  "code_bytes": 11852,
+  "readonly_bytes": 267,
+  "diagnostic_aligned_bytes": 12140,
+  "unresolved_ports": [
+    "runtime_notify",
+    "sec_port_apply_pairable"
+  ],
+  "release_receipt_sha256": "2678bb272c34973f3eeff900e1da77f829f221c0b8cf6f55a8d87af43310ecbd",
+  "fit_receipt_sha256": "e77229f01bf9e54ec18065eccf17d4d0c276a0c4179156fe7a41094df4dc22e3",
+  "final_clock_provider_cases": 45,
+  "final_absolute_ms_cases": 45,
+  "native_wrap_cases": 3,
+  "separate_synthetic_patch_abi_cases": 6,
+  "all_nine_existing_sanitizer_fixtures_passed": true,
+  "additional_helper_bounds_cases": 8436,
+  "additional_clock_unit_cases": 70000,
+  "all_required_final_object_regressions_passed": true,
+  "source_hash_mismatches": [],
+  "hardware_timing_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

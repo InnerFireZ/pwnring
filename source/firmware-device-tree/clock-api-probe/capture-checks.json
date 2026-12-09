@@ -1,0 +1,39 @@
+{
+  "clock_scope_only": true,
+  "trace_sha256": "28d2ce5f7474c704eab6f79868478265d3523e2e350ab2b23bb87e976078c6f7",
+  "apk_sha256": "d3c08b3637fc045140e4a425297811fba7d7f9bb5f5424e6f6391d1e421f4965",
+  "operations": 13,
+  "all_operations_successful": true,
+  "uart_restore_acknowledged": true,
+  "original_uart_cccd": "0100",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+      "repeats_match": true
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x13160",
+      "bytes": 64,
+      "sha256": "3b09380624502bec76caf70649c5b2f0d03e8df16548484c483eb31b8d88756e",
+      "repeats_match": true
+    }
+  ],
+  "firmware_written": false
+}

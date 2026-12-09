@@ -1,0 +1,457 @@
+{
+  "checked_at_utc": "2026-11-25T16:17:53.733398+00:00",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "source_sha256": {
+    "analysis/r11c-1304-stock/display-transport-port/check_notify_consumer.py": "49ea42bf87a792476f61b2e52df445dfe7bd822816b8cf26464c8e7d4ad841d2",
+    "analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "analysis/r11c-1304-stock/prepare.py": "90f404afe86d73db56bc7851a9fe738133ac9147db232fcd8c15701ef6e7389a",
+    "analysis/r11c-1304-stock/platform-port/check_stock_ports.py": "5564ed8ee8d7f878b8a64ede7c45b99da39cae2f1fe5d53b6adc487d0bfc66de"
+  },
+  "cases": 26,
+  "results": {
+    "drain": [
+      {
+        "name": "empty_preserves_retry",
+        "submissions": [],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          0,
+          0,
+          9
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_one",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 1
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          4,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_wrap",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 127,
+            "bytes": 16,
+            "status": 1
+          },
+          {
+            "queue": "uart",
+            "index": 0,
+            "bytes": 16,
+            "status": 1
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          1,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_fail",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          3,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_retry_19",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          3,
+          0,
+          20
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_drop_20",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          5,
+          0,
+          20
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_only_one_is_success",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 2
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          3,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "success_resets_old_retry",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 1
+          },
+          {
+            "queue": "uart",
+            "index": 4,
+            "bytes": 16,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          4,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "ota_one",
+        "submissions": [
+          {
+            "queue": "ota",
+            "index": 3,
+            "bytes": 4,
+            "status": 1
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          0,
+          4,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "ota_wrap",
+        "submissions": [
+          {
+            "queue": "ota",
+            "index": 7,
+            "bytes": 8,
+            "status": 1
+          },
+          {
+            "queue": "ota",
+            "index": 0,
+            "bytes": 1,
+            "status": 1
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "ota_fail",
+        "submissions": [
+          {
+            "queue": "ota",
+            "index": 3,
+            "bytes": 4,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          0,
+          3,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "ota_drop_20",
+        "submissions": [
+          {
+            "queue": "ota",
+            "index": 3,
+            "bytes": 4,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          0,
+          5,
+          20
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_failure_consumes_ota_retry_budget",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 0
+          },
+          {
+            "queue": "ota",
+            "index": 3,
+            "bytes": 4,
+            "status": 0
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          3,
+          4,
+          20
+        ],
+        "passed": true
+      },
+      {
+        "name": "ota_success_resets_uart_retry_budget",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 0
+          },
+          {
+            "queue": "ota",
+            "index": 3,
+            "bytes": 4,
+            "status": 1
+          }
+        ],
+        "delay_arguments": [
+          20
+        ],
+        "final_uart_read_ota_read_retry": [
+          3,
+          4,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "uart_drop_does_not_skip_ota",
+        "submissions": [
+          {
+            "queue": "uart",
+            "index": 3,
+            "bytes": 16,
+            "status": 0
+          },
+          {
+            "queue": "ota",
+            "index": 3,
+            "bytes": 4,
+            "status": 1
+          }
+        ],
+        "delay_arguments": [],
+        "final_uart_read_ota_read_retry": [
+          4,
+          4,
+          0
+        ],
+        "passed": true
+      }
+    ],
+    "scheduling": [
+      {
+        "name": "wake_rejected_then_coalesced",
+        "app_enqueue_result": 0,
+        "wake_count": 1,
+        "latch_seen_by_app_enqueue": [
+          1
+        ],
+        "final_scheduled_flag": 1,
+        "passed": true
+      },
+      {
+        "name": "wake_accepted_then_coalesced",
+        "app_enqueue_result": 1,
+        "wake_count": 1,
+        "latch_seen_by_app_enqueue": [
+          1
+        ],
+        "final_scheduled_flag": 1,
+        "passed": true
+      },
+      {
+        "name": "probe_uart_pending_does_not_latch",
+        "app_enqueue_result": 1,
+        "wake_count": 2,
+        "latch_seen_by_app_enqueue": [
+          0,
+          0
+        ],
+        "final_scheduled_flag": 0,
+        "passed": true
+      },
+      {
+        "name": "probe_ota_pending",
+        "app_enqueue_result": 1,
+        "wake_count": 1,
+        "latch_seen_by_app_enqueue": [
+          0
+        ],
+        "final_scheduled_flag": 0,
+        "passed": true
+      },
+      {
+        "name": "probe_empty",
+        "app_enqueue_result": 1,
+        "wake_count": 0,
+        "latch_seen_by_app_enqueue": [],
+        "final_scheduled_flag": 0,
+        "passed": true
+      },
+      {
+        "name": "probe_suppressed_by_latch",
+        "app_enqueue_result": 1,
+        "wake_count": 0,
+        "latch_seen_by_app_enqueue": [],
+        "final_scheduled_flag": 1,
+        "passed": true
+      }
+    ],
+    "callback_probe": [
+      {
+        "service_argument": 255,
+        "event_first_byte": 1,
+        "event_u16_at_8": 0,
+        "scheduled_flag": 0,
+        "wake_count": 1,
+        "passed": true
+      },
+      {
+        "service_argument": 255,
+        "event_first_byte": 1,
+        "event_u16_at_8": 1,
+        "scheduled_flag": 0,
+        "wake_count": 0,
+        "passed": true
+      },
+      {
+        "service_argument": 255,
+        "event_first_byte": 1,
+        "event_u16_at_8": 0,
+        "scheduled_flag": 1,
+        "wake_count": 0,
+        "passed": true
+      }
+    ],
+    "reset": [
+      {
+        "scheduled_preserved": 0,
+        "retry_preserved": 0,
+        "uart_zero_arguments": [
+          2137122,
+          2052
+        ],
+        "ota_data_pointer": "20a96c",
+        "ota_payload_not_cleared": true,
+        "passed": true
+      },
+      {
+        "scheduled_preserved": 1,
+        "retry_preserved": 20,
+        "uart_zero_arguments": [
+          2137122,
+          2052
+        ],
+        "ota_data_pointer": "20a96c",
+        "ota_payload_not_cleared": true,
+        "passed": true
+      }
+    ]
+  },
+  "native_entries": [
+    "82df9c drain both queues",
+    "82df16 coalescing wake",
+    "82df36 pending-queue probe",
+    "82d064 generic server callback",
+    "82e048 reset and 82e4f8 fixed-buffer getter"
+  ],
+  "substitutions": [
+    "82defc UART server submission return",
+    "82db9c OTA server submission return",
+    "13146 delay argument only; elapsed time/context unproven",
+    "826898 APP enqueue return",
+    "3f914 zero helper and 5aa8 log"
+  ],
+  "delivery_completion_proven": false,
+  "lower_send_copy_or_lifetime_proven": false,
+  "actual_concurrency_or_thread_context_proven": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

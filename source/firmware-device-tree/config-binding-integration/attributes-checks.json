@@ -1,0 +1,11 @@
+{
+  "objects": [
+    "configuration-bound-candidate.o",
+    "boot.o",
+    "scalar-veneer.o",
+    "state.o"
+  ],
+  "v6S_M_Thumb1_attributes": true,
+  "instruction_relocation_or_native_execution_claim": false,
+  "flash_ready": false
+}

@@ -1,0 +1,56 @@
+--- /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/hid_runtime.c
++++ /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/shared-zero/sources/hid_runtime.c
+@@ -1,3 +1,4 @@
++extern void __aeabi_memclr(void *,__SIZE_TYPE__);
+ /* R11C port of the shared runtime. No ROM addresses; control state belongs to app IO. */
+ #include "hid_runtime.h"
+ #include <stddef.h>
+@@ -28,7 +29,7 @@
+         if(!a||a->cookie||a->state)return 255;
+         unsigned frequency=runtime_frequency();if(frequency!=32000&&frequency!=32768)return 255;
+         s=runtime_malloc(sizeof(*s));if(!s)return 255;
+-        uint8_t *p=(uint8_t *)s;for(unsigned i=0;i<sizeof(*s);i++)p[i]=0;
++        __aeabi_memclr(s,sizeof(*s));
+         uint32_t mask=runtime_irq_lock();
+         if(a->cookie||a->state){runtime_irq_unlock(mask);runtime_free(s);return 255;}
+         a->state=s;a->cookie=PRIVATE_COOKIE;runtime_irq_unlock(mask);
+--- /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c
++++ /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/shared-zero/sources/keyboard_adapter.c
+@@ -1,3 +1,4 @@
++extern void __aeabi_memclr(void *,__SIZE_TYPE__);
+ #include "hid_runtime.h"
+ #include "../no-display-security/keyboard_attributes.h"
+ static uint32_t read_value(uint8_t conn,uint8_t service,uint16_t index,uint16_t offset,uint16_t *length,const uint8_t **value){
+@@ -31,7 +32,7 @@
+     (void)callback;struct orbit_keyboard_state *s=orbit_keyboard_state();if(!s)return 255;
+     /* Native failure can retain this table; a second call must not clear or append it. */
+     if(s->registration_attempted)return s->registered?s->service:255;
+-    uint8_t *raw=(uint8_t *)s;for(unsigned i=0;i<sizeof(*s);i++)raw[i]=0;
++    __aeabi_memclr(s,sizeof(*s));
+     s->registration_attempted=1;
+     static const uint8_t offsets[]={0,2,3,4,5,18,24};
+     for(unsigned i=0;i<11;i++)for(unsigned j=0;j<7;j++)s->attrs[i*28+offsets[j]]=pwn_keyboard_schema[i][j];
+--- /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_name.c
++++ /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/shared-zero/sources/stock17_name.c
+@@ -1,3 +1,4 @@
++extern void __aeabi_memclr(void *,__SIZE_TYPE__);
+ /* RAM-only GAP parameter updates. Four constructor call-site hooks are mandatory. */
+ #include "private_store.h"
+ #ifndef PWNRING_SELECT_STOCK17_NAME_ABI
+@@ -45,7 +46,7 @@
+     if(!runtime_private_store_port())return 0;
+     int n=name_length(name);if(!n)return 0;
+     copy_name(name,n);
+-    for(unsigned i=0;i<31;i++)NAME->adv[i]=0;
++    __aeabi_memclr(NAME->adv,31);
+     NAME->adv[0]=2;NAME->adv[1]=1;NAME->adv[2]=6;NAME->adv[3]=n+1;NAME->adv[4]=9;
+     for(int i=0;i<n;i++)NAME->adv[i+5]=name[i];
+     return pwn_stock17_adv_set(0x261,31,NAME->adv)==0&&pwn_stock17_name_set(0x222,40,NAME->name)==0;
+--- /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/source/repo/firmware/mods/hid_libc.c
++++ /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/shared-zero/sources/hid_libc.c
+@@ -10,3 +10,5 @@
+ }
+ void __aeabi_uidiv(void) __attribute__((alias("__aeabi_uidivmod")));
+ #endif
++
++void __aeabi_memclr(void *,size_t) __attribute__((alias("__aeabi_memclr4")));

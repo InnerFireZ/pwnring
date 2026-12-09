@@ -1,0 +1,24 @@
+{
+  "group": "new configuration binding integration",
+  "attempt": 1,
+  "command": [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "--no-undefined",
+    "--fatal-warnings",
+    "--orphan-handling=error",
+    "--sort-section=alignment",
+    "-T",
+    "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/strict-configuration.ld",
+    "-Map=/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/strict-failure.map",
+    "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/must-not-exist.elf"
+  ],
+  "script_sha256": "a7a9d3ec5c283479f96185788a04f8246307a27d80f5f8d4e9b09d9330bc40a8",
+  "object_sha256": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+  "started": true,
+  "no_fake_definitions": true,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "ld.lld: error: undefined symbol: runtime_placement_submit\n>>> referenced by revision_storage.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o:(submit)\n\nld.lld: error: undefined symbol: runtime_placement_model\n>>> referenced by revision_storage.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/config-binding-integration/configuration-bound-candidate.o:(model)\n"
+}

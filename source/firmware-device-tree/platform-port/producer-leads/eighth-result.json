@@ -1,0 +1,28 @@
+{
+  "current_producer_entry": "0x81622c",
+  "current_direct_callback_callsite": "0x816290",
+  "current_producer_verified": true,
+  "sdk_lead_prediction_confirmed_for_producer": true,
+  "epoch_ordering_verified": false,
+  "next_sdk_only_constructor_lead": {
+    "range": "0x816094",
+    "bytes": 192,
+    "predicted_functions": [
+      {
+        "entry": "0x816094",
+        "subtype": 5
+      },
+      {
+        "entry": "0x8160d4",
+        "subtype": 3
+      },
+      {
+        "entry": "0x816114",
+        "subtype": 2
+      }
+    ],
+    "provenance": "SDK a_0 has three immediately preceding 0x40-byte slots, anchored to the freshly verified current 816154 device-state constructor. These entries remain leads until captured."
+  },
+  "hardware_bindings_enabled": false,
+  "flash_ready": false
+}

@@ -1,0 +1,221 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "five_functions": [
+    {
+      "start": "0x83ae0a",
+      "end_exclusive": "0x83ae10",
+      "sha256": "11b5f49321e90c6ef9f45756f530b0d169ec195692ae1d3b5307b1cde73a6eb3"
+    },
+    {
+      "start": "0x83ae18",
+      "end_exclusive": "0x83ae1e",
+      "sha256": "573b3d37b0f8ecc20bea656724e6fa222f7bcaa9bf8953383de9f84a103bcbdd"
+    },
+    {
+      "start": "0x83ae24",
+      "end_exclusive": "0x83ae2a",
+      "sha256": "c254ff8b5a0805d6591a915820693660479f29ca8a5d9e88ae4af222faa7bd21"
+    },
+    {
+      "start": "0x83b1a2",
+      "end_exclusive": "0x83b1a8",
+      "sha256": "f64969baa0a8af5b095ebcd953855accbea7919f22cee4f88b27c407cbd1a512"
+    },
+    {
+      "start": "0x83af3a",
+      "end_exclusive": "0x83af6c",
+      "sha256": "32a7bb9b2ca1ca6d8aaf43e7bcd7b4e28421ac23b9aef538bbec8b5d501e330a"
+    }
+  ],
+  "native_case_count": 15,
+  "cases": [
+    {
+      "entry": "0x83ae0a",
+      "source": "0x20dbc5",
+      "stored": 0,
+      "result": 0,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae0a",
+      "source": "0x20dbc5",
+      "stored": 1,
+      "result": 1,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae0a",
+      "source": "0x20dbc5",
+      "stored": 255,
+      "result": 255,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae18",
+      "source": "0x20dbc0",
+      "stored": 0,
+      "result": 0,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae18",
+      "source": "0x20dbc0",
+      "stored": 1,
+      "result": 1,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae18",
+      "source": "0x20dbc0",
+      "stored": 255,
+      "result": 255,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae24",
+      "source": "0x20dbcc",
+      "stored": 0,
+      "result": 0,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae24",
+      "source": "0x20dbcc",
+      "stored": 1,
+      "result": 1,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83ae24",
+      "source": "0x20dbcc",
+      "stored": 255,
+      "result": 255,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83b1a2",
+      "source": "0x20dbc1",
+      "stored": 0,
+      "result": 0,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83b1a2",
+      "source": "0x20dbc1",
+      "stored": 1,
+      "result": 1,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83b1a2",
+      "source": "0x20dbc1",
+      "stored": 255,
+      "result": 255,
+      "no_writes": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83af3a",
+      "value": 0,
+      "events": [
+        {
+          "pc": "0x83af68",
+          "address": "0x202406",
+          "size": 1,
+          "value": 63
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83af3a",
+      "value": 123,
+      "events": [
+        {
+          "pc": "0x83af54",
+          "address": "0x202406",
+          "size": 1,
+          "value": 79
+        },
+        {
+          "pc": "0x83af54",
+          "address": "0x202405",
+          "size": 1,
+          "value": 91
+        },
+        {
+          "pc": "0x83af54",
+          "address": "0x202404",
+          "size": 1,
+          "value": 6
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83af3a",
+      "value": 12345,
+      "events": [
+        {
+          "pc": "0x83af54",
+          "address": "0x202406",
+          "size": 1,
+          "value": 109
+        },
+        {
+          "pc": "0x83af54",
+          "address": "0x202405",
+          "size": 1,
+          "value": 102
+        },
+        {
+          "pc": "0x83af54",
+          "address": "0x202404",
+          "size": 1,
+          "value": 79
+        },
+        {
+          "pc": "0x83af54",
+          "address": "0x202403",
+          "size": 1,
+          "value": 91
+        },
+        {
+          "pc": "0x83af54",
+          "address": "0x202402",
+          "size": 1,
+          "value": 6
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    }
+  ],
+  "remaining_named_config_aliases": [],
+  "substitutions": [],
+  "pure_divide_helper_executed": true,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/check_chunk4.py": "b1e9a2d4dcb8602c508442580a3c44ededf384dbf3483ecdd21f7bab9afc507b",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/chunk3-checks.json": "9ef0f74a0e724f12c1f664b718744052cc8c01437e216669c9108c0be2970792",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/chunk2-checks.json": "2c0033dab3183d551d6ac355f8a49ae3bdbfebadb3e007e5d5744b5ccc2758f7",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/producer-checks.json": "7f3e2a868221ad5234d2a42fd960bbeef19f31118dc52b6a8317ac78817617b3"
+  },
+  "hooks_installed": false,
+  "transaction_synchronization_proved": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "staged-artifact-measured-review-policy-question-reported",
+  "candidate_sha256": "cf6cdb28340f0e106bb3fdb92bb26bfe1edb144cff51419885d22f144ce69d9f",
+  "flash_bytes": 14707,
+  "bridge_core_addition": 654,
+  "absolute_raw_capacity_shortfall_before_backend": 339,
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "strict_link_rejected": true,
+  "no_executable_or_ota": true,
+  "restore_witness": "Repeated backend calls while pending; no multiple accepted/visible outputs proved; policy handed to runtime owner",
+  "canonical_changes": false,
+  "flash_ready": false,
+  "files": {
+    "fit.json": "3c6a83083464b887c869c1b409de633222222f502d5cde7d6adb49c3bece128f",
+    "REVIEW.md": "e0dae30724ceebcec4442e0663c359078c4bbdd9c2fb4a613ec2a7a436e2dc77",
+    "restore_retry_review.c": "8d97ab8696c122a60c471b914fae05a5239e2055593a51330c15ea32b6e622a6",
+    "restore-retry-review.json": "a2a4cf1b6ea5f1df4e431491088da2f448796c9dcc16acf9573c43c3a3b97a86",
+    "checks.json": "7545429e4a46d6344e182590b71cbb8b66e14240d2bffc620883d98cb0f1b5b8",
+    "commands.json": "dd8bfbe19bb8522331591e101639e1dfa33aa85c8e905484acd068c29aac4667"
+  },
+  "review_script_sha256": "cf6e85055f69bf07a3165aa08d35cb5002ce51928b0adacbc53948691a53c837"
+}

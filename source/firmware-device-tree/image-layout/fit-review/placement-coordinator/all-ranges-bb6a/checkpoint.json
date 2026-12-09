@@ -1,0 +1,18 @@
+{
+  "status": "fixed-all-range-bb6a-diagnostic-fit-only",
+  "candidate_sha256": "bb6a7589389874eca684e035f79edd439e59fa09d9b218235d66b5083410b256",
+  "elf_sha256": "4787c1d22c08a436203994ef27f6ede35d3f1ff7f60c22eb71ac5967a9302773",
+  "actual_append_headroom": 300,
+  "sender_bytes_selected": 256,
+  "callback_bytes_selected": 386,
+  "staged_bridge_measured": false,
+  "canonical_changes": false,
+  "flash_ready": false,
+  "files": {
+    "receipt.json": "19a332c0e30b80c9c64c0f80d79d064cb5f958333071a4d0b239be886ab77623",
+    "all-ranges.ld": "1a5caa5df9bfb7cd9fddf7da1c193aa0b456eff00019495881843c80979b9392",
+    "all-ranges.map": "6dc22b8cfa2b40b57b35ec5defc9639eea4e66719a728e864e1e49c18efda307",
+    "README.md": "aa3d9183af1b9a5e7c58d1b62148f587004192705ae203d9f621b85d82619f65"
+  },
+  "experiment_script_sha256": "2dd2e2bfc1b90dc788eac3cee43b0292430e3f7cc0f4ae66e9815931d0cc00fd"
+}

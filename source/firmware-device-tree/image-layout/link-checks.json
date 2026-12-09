@@ -1,0 +1,21 @@
+{
+  "valid_temporary_fixture": true,
+  "rejected_cases": [
+    "unresolved",
+    "flash_overflow",
+    "extra_ram",
+    "wrong_queue_size",
+    "input_output_alias",
+    "stock_output",
+    "original_directory_output",
+    "non_elf_output",
+    "incomplete_production"
+  ],
+  "tested_negative_input_kind": "historical incomplete dec9 baseline; not current preferred source",
+  "existing_output_preserved_on_failure": true,
+  "production_sha256": "dec9b89ba59d6283541c2167377a7af7b9de93c33d7cd76a40f22185672435a2",
+  "production_link_error": "ld.lld: error: undefined symbol: runtime_notify\n>>> referenced by stock17_services.c\n>>>               /tmp/r11c-final-link-ud7swo1o/runtime.o:(qring_runtime_dispatch)\n>>> referenced by stock17_services.c\n>>>               /tmp/r11c-final-link-ud7swo1o/runtime.o:(publish)\n\nld.lld: error: undefined symbol: sec_port_apply_pairable\n>>> referenced by stock17_services.c\n>>>               /tmp/r11c-final-link-ud7swo1o/runtime.o:(sec_pairing_ports.ports)",
+  "temporary_fixtures_removed": true,
+  "firmware_package_created": false,
+  "flash_ready": false
+}

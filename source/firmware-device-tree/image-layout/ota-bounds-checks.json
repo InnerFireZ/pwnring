@@ -1,0 +1,160 @@
+{
+  "source_sha256": "bb9a1532c222a9e8f02b0a61ddbbbbf491eac08ec1979e85862b833eb8766ec5",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "native_entry": "0x82e552",
+  "range_literal_address": "0x82e820",
+  "range_literal": "0x21851",
+  "unsigned_test": "(uint32_t)(package_bytes-0x2800)<0x21851",
+  "minimum_package_bytes": 10240,
+  "maximum_package_bytes": 147536,
+  "wrapper_bytes_removed_before_staging": 80,
+  "staging_literal_address": "0x82e824",
+  "staging_start": "0x84e000",
+  "maximum_staged_bytes": 147456,
+  "maximum_staging_end": "0x872000",
+  "application_base_from_stock_header": "0x826000",
+  "application_ceiling_if_full_admitted_payload_is_copied": "0x84a000",
+  "ceiling_status": "Exact stock17 OTA admission proved; boot destination/copy bound requires the actual loader contract.",
+  "cases": [
+    {
+      "kind": 1,
+      "package_bytes": 0,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 10239,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 10240,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 135708,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 147535,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 147536,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 147537,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 4294967295,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 0,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 10239,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 10240,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 135708,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 147535,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 147536,
+      "info_length": 9,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 147537,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 4,
+      "package_bytes": 4294967295,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 135708,
+      "info_length": 8,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 1,
+      "package_bytes": 135708,
+      "info_length": 10,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "kind": 2,
+      "package_bytes": 135708,
+      "info_length": 9,
+      "accepted": false,
+      "passed": true
+    }
+  ],
+  "substitutions": [
+    "ACK callback202100 captures arguments and returns arbitrary value"
+  ],
+  "no_flash_writer_executed": true,
+  "no_image_generated": true,
+  "hardware_tested": false,
+  "flash_ready": false
+}

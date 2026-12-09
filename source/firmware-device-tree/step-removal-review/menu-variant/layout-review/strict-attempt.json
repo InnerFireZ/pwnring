@@ -1,0 +1,25 @@
+{
+  "placement_attempt": 3,
+  "command": [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "--no-undefined",
+    "--fatal-warnings",
+    "--orphan-handling=error",
+    "--sort-section=alignment",
+    "-T",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/strict-failure-map.ld",
+    "-Map=/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/strict-failure.map",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-step-menu-combined.o",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/strict-output-must-not-exist.elf"
+  ],
+  "started": true,
+  "no_fake_definitions": true,
+  "missing_ports_preserved": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "ld.lld: error: undefined symbol: runtime_placement_submit\n>>> referenced by stock17_step_menu.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-step-menu-combined.o:(submit)\n\nld.lld: error: undefined symbol: runtime_placement_model\n>>> referenced by stock17_step_menu.c\n>>>               /home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/numeric-step-menu-combined.o:(model)\n"
+}

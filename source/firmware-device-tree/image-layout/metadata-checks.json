@@ -1,0 +1,45 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "source_sha256": {
+    "check_metadata.py": "6ff89bc44c3d2fd52b059a4bed6b7e16783d309f279d58697bbce4215c39f323",
+    "metadata.py": "943749e0896971e36ad6fd05ede25d71043c21c7514563c79b6f208fc4caa6b0"
+  },
+  "version_offsets_from_exact_stock17": [
+    "0x16",
+    "0x1f00",
+    "0x7af0",
+    "0x9474"
+  ],
+  "target_version": "RT11C_1.04.01_251215",
+  "preserved_control_word": "0x0981",
+  "preserved_opaque_header_word_b0": "0x1041",
+  "valid_fixture_cases": [
+    {
+      "package_bytes": 135708,
+      "metadata_only_diff_verified": true,
+      "java_parser_verified": true
+    },
+    {
+      "package_bytes": 135712,
+      "metadata_only_diff_verified": true,
+      "java_parser_verified": true
+    },
+    {
+      "package_bytes": 147536,
+      "metadata_only_diff_verified": true,
+      "java_parser_verified": true
+    }
+  ],
+  "rejected_cases": [
+    "truncated",
+    "unaligned",
+    "oversized",
+    "wrong_hardware",
+    "changed_version"
+  ],
+  "full_linked_runtime_present": false,
+  "boot_flag_semantics_qualified": false,
+  "temporary_fixtures_removed": true,
+  "firmware_artifact_created": false,
+  "flash_ready": false
+}

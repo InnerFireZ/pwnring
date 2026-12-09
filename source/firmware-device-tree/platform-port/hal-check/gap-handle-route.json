@@ -1,0 +1,52 @@
+{
+  "selector": "0x107",
+  "measured_instructions": 35,
+  "stop_before_unmeasured": {
+    "address": "0x815db0",
+    "arguments": [
+      1,
+      2105344,
+      6,
+      257
+    ],
+    "r4": "0x202004",
+    "return": "0x81bce7"
+  },
+  "branch_path": [
+    "0x81b8a8",
+    "0x81b8aa",
+    "0x81b8ac",
+    "0x81b8ae",
+    "0x81b8b0",
+    "0x81b8b2",
+    "0x81b8b4",
+    "0x81b8b6",
+    "0x81b8b8",
+    "0x81b8ba",
+    "0x81b8bc",
+    "0x81b8be",
+    "0x81b8c0",
+    "0x81b8c2",
+    "0x81b8c4",
+    "0x81b8c6",
+    "0x81b8c8",
+    "0x81b8ca",
+    "0x81b8cc",
+    "0x81b8ce",
+    "0x81b8d0",
+    "0x81b8d2",
+    "0x81b8d4",
+    "0x81b8d6",
+    "0x81b8d8",
+    "0x81b8da",
+    "0x81b8dc",
+    "0x81b90a",
+    "0x81b90c",
+    "0x81b90e",
+    "0x81b922",
+    "0x81b924",
+    "0x81ba0c",
+    "0x81bce0",
+    "0x81bce2"
+  ]
+}

@@ -1,0 +1,35 @@
+# CURRENT — queue coupling stopped at the defer/wake prerequisite
+
+**Automatic replay after busy/mismatched native UI-consumer deferral is not established by the qualified paths. No coupling implementation was added.** Three counterexamples and an explicit-wake positive control use the actual native publisher/consumer/wake instructions and frozen compiled M0 revision core. The existing queue, private prefix and proposed two intent stamps remain unchanged/unallocated. `flash_ready=false`.
+
+Original is current R11C stock17 SHA256 `2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2`. The three selected native bodies are publisher `838aca..838b24`, consumer `838a58..838ac8`, and ordinary wake helper `827128..827138`. Previously qualified APP-loop route bytes are reused; no protected component, OS/ROM body, service or peripheral implementation is followed.
+
+## Which task actually services these records
+
+The native two6-byte records are `20d82e..20d83a`. On a new/different cause, publisher `838af2` calls `827128`; **this helper ignores the incoming marker arguments**, loads the semaphore from `208a4c`, and calls `13388` if nonnull. The exact RAM anchor word `827388=208a44` is shared with the `qc_app` loop. SDK map/source identify `13389` as `os_sem_give` and `13361` as `os_sem_take`.
+
+The known `qc_app` loop takes that semaphore at `8272f8` with R1=`0xffffffff`, then services components including `838a58` at `827326`, and returns to the wait. The supplied API explicitly defines this timeout as blocking infinitely until a token is taken. Other component bodies/context are opaque. The fixture stops before their first call at `827302`; it does not enter protected services.
+
+This is **not** the separate selected private APP-IO marker route `826898 ->826804`. Its source/APP-WAKE contract does not establish a give of `qc_app` semaphore `208a4c`. A nominal20ms custom timer/private wake is not a qualified native UI replay service; accepted timer creation also does not prove callback liveness. No indirect wake through unrelated components is assumed.
+
+The publisher's same-cause path `838af8..838b18` coalesces the head arguments and returns **without** `827128`. This is consistent with the original pending-record/wake invariant, but a new busy-return hook would need to preserve or replace that invariant explicitly.
+
+## Concrete witnesses
+
+1. **Before-copy busy deferral strands a pending record without a qualified retry.** Explicit synthetic boot/begin reserves future2. Native publish cause0f/page2 gives one semaphore token; the native wait prefix consumes it. A declared hypothetical busy hook returns from the consumer before copy/clear, retaining the record. The actual M0 final commit makes future2 stable but gives no semaphore token. Native same-cause publish page5 then updates the retained head, still without a give. The next native wait prefix reaches `os_sem_take(handle,0xffffffff)` with no token and would block. Queue payload remains pending and valid; no qualified source calls the consumer again.
+2. **Deferring after native copy/clear loses durable payload.** Original consumer copies12 bytes to its own stack and clears the12 global bytes before routing. Skipping the formatter while busy leaves no persistent native record when that frame returns. Final commit and even an explicit subsequent correct-task wake cannot recover the cleared page2 event. Two intent stamps alone do not retain the expired local payload.
+3. **Older intent mismatch is not temporary busy.** A record's provided future/then-stable generation2 becomes stale after an actual new M0 transaction commits generation3. The genuine old stable-read handle rejects. Waiting for equality2 cannot resolve under this nonwrapping core; repeated wakes alone cannot repair provenance. A stale record needs an explicit source/routing policy, not indefinite deferral or blind retagging with a late generation query.
+
+Positive control: explicitly calling the existing native `827128` after the first witness supplies the **correct** semaphore token. After modeled APP-service completion, invoking the actual consumer drains the retained page5 record and reaches the formatter with `(5,0)`. This proves the local wake target/consumer mechanics; it does not qualify actual scheduler delivery or the opaque services' completion. The formatter is recorded and returned from before frame/peripheral code.
+
+These witnesses are a contract counterexample, not a claim of a measured device hang or an original firmware vulnerability. The new before-copy defer decision is explicitly hypothetical and not compiled/installed. Other native components might cause unrelated future wakes; their unproved behavior cannot supply the required replay guarantee. No caller/OS body is expanded to invent that guarantee.
+
+## Exact required source hook/policy before implementation
+
+- Provide a **last-writer-commit to qc_app replay handshake** for still-pending native records, or another independently qualified bounded qc_app replay service. The current revision commit only updates state; existing wrappers return after bookkeeping. The wake must target semaphore `208a4c` through the real native/API contract, not merely the private APP-IO marker. Wake context, handle readiness/result and failure retention need qualification.
+- Before-copy deferral, intent metadata and final-commit pending checks must share a bounded saved-PRIMASK handoff that cannot lose a wake between the busy check and retained-pending publication. Keep OS work outside the owned mask; do not assume an exception/masked caller can use a normal OS semaphore API. Source contexts remain unqualified.
+- Define stale/unavailable handling separately from busy. Generation0/sticky failure cannot become stable by ordinary commit, and an older intent cannot become current again. Preserve ordinary native payload/routing/order and keep an unqualified custom cache ineligible; an old intent is not a coherent frame. A fresh postcommit read/revalidation is required whenever constructing a new qualified frame.
+
+Until this handshake/policy exists, writing shift/head/coalesce stamp adapters would leave the concrete liveness and stale-data cases unresolved. No detached side queue or fake model/replay provider was created. **New production code/RAM cost is0; coupling cost is unmeasured because implementation stopped at the required first boundary.** Proposed8-byte stamp storage is still unallocated; custom600-byte queue/private prefix are untouched.
+
+`check_wake.py` reproduces all three witnesses plus the positive control. `wake-checks.json` pins source/core/SDK inputs and declares OS copy/clear/semaphore models, hypothetical deferral, formatter recording and explicit positive consumer invocation. `native-units.txt` lists only the selected ordinary bodies, excluding the consumer's inline switch table. The frozen core is linked only into a temporary diagnostic ELF; no core/source wrapper, production object, firmware file, native hook, allocation or canonical source is changed. Only final evidence is reported to the coordinator.

@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-11-25T15:44:42.583575+00:00",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "scan": "Aligned little-endian32-bit words in stock17 body only",
+  "references": [
+    {
+      "file_offset": "0x20ebc",
+      "mapped_address": "0x846e6c",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    },
+    {
+      "file_offset": "0x20ec0",
+      "mapped_address": "0x846e70",
+      "word_value": "0x20e030",
+      "region": "private candidate tail"
+    },
+    {
+      "file_offset": "0x20ec4",
+      "mapped_address": "0x846e74",
+      "word_value": "0x20e030",
+      "region": "private candidate tail"
+    },
+    {
+      "file_offset": "0x20ee0",
+      "mapped_address": "0x846e90",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    },
+    {
+      "file_offset": "0x20ee4",
+      "mapped_address": "0x846e94",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    },
+    {
+      "file_offset": "0x20ee8",
+      "mapped_address": "0x846e98",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    },
+    {
+      "file_offset": "0x20f04",
+      "mapped_address": "0x846eb4",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    },
+    {
+      "file_offset": "0x20f08",
+      "mapped_address": "0x846eb8",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    },
+    {
+      "file_offset": "0x20f0c",
+      "mapped_address": "0x846ebc",
+      "word_value": "0x20df68",
+      "region": "BootOnce overlay"
+    }
+  ],
+  "limitations": [
+    "Raw literal values are leads, not proven pointer uses",
+    "Computed addresses, unaligned packed values, controller ROM and dynamic writes are not covered",
+    "This does not prove private RAM ownership or close a release gate"
+  ],
+  "firmware_image_created": false,
+  "device_action": false
+}

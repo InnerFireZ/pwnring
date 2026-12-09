@@ -1,0 +1,82 @@
+{
+  "ProbeActivity.java": {
+    "sha256": "4645672361bf231905dba5e41314ac5cca68352c57ab119a9444d3edd4a01e3f",
+    "bytes": 13934
+  },
+  "ProbePlan.java": {
+    "sha256": "b98f155029c9e935455ff9e91a0a2c9783948757398cdc01b89d02387ad61e89",
+    "bytes": 7902
+  },
+  "AndroidManifest.xml": {
+    "sha256": "de5a230cc9a15f8a7afc33d50eb8bb74e740eb7b2337d095b39d12375d50e68e",
+    "bytes": 659
+  },
+  "build.py": {
+    "sha256": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c",
+    "bytes": 1977
+  },
+  "build-report.json": {
+    "sha256": "3879eff4f4fdbf0d1468ee796f834fa4fdf9cb962ab7c99577796d28a1f7a96f",
+    "bytes": 610
+  },
+  "fourteenth-build-report.json": {
+    "sha256": "606a39b1b4985a37523991cc10280407c978a7b887d2d3dabb2a73615e7d2b9e",
+    "bytes": 2200
+  },
+  "fourteenth-build.log": {
+    "sha256": "125d300e4a4873e4bcb631ed1891bde4caee1bcd2a46ec8cfd845f2f49d42fbf",
+    "bytes": 2156
+  },
+  "fourteenth-capture-plan.json": {
+    "sha256": "1f2e32a324a470f2e40253ee1b4c2bdfb71ced82b51be59d87672cccc39d72a5",
+    "bytes": 1107
+  },
+  "fourteenth-live-trace.jsonl": {
+    "sha256": "c4abad018ca5c57fb975705d0c3945ed1bcb38bab57dc99a275db013c1c469ac",
+    "bytes": 20963
+  },
+  "fourteenth-live-read-checks.json": {
+    "sha256": "debfd23733942510039421738c5647018717647273991f944dd4e5b8c15461ec",
+    "bytes": 1481
+  },
+  "pwnring-stock-code-probe.apk": {
+    "sha256": "646cf6108e95bf41a6c5995784fc58303c12643569f158f181797ddb5d857ef5",
+    "bytes": 24973
+  },
+  "pwnring-stock-code-probe.apk.idsig": {
+    "sha256": "caa40132ac06ebc82a3115c525f416b240965dc862d1b8375dcc295d966fe849",
+    "bytes": 5520
+  },
+  "verify_thirteenth.py": {
+    "sha256": "f1e6ea5dd06ad3511e603d9fbe2c4f320df0181ec5a6551b8921180556e037b7",
+    "bytes": 4833
+  },
+  "verify_fourteenth.py": {
+    "sha256": "5695ed20aa876264e6239f3cf44e75f3323379e2559358d908895379265451f1",
+    "bytes": 347
+  },
+  "fourteenth-00004b00.sample": {
+    "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+    "bytes": 256
+  },
+  "fourteenth-002016ac.sample": {
+    "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+    "bytes": 4
+  },
+  "fourteenth-0081be00.sample": {
+    "sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+    "bytes": 256
+  },
+  "fourteenth-0081d9bc.sample": {
+    "sha256": "88926aac979e0bbdbf7e70a04286dca79b1b5d90d94e068be53b91cd99240d52",
+    "bytes": 256
+  },
+  "fourteenth-0081de18.sample": {
+    "sha256": "47a32121c1627f987d561a30a26cf6fa26a5e6f318a5e719dca9bb5856f88377",
+    "bytes": 256
+  },
+  "fourteenth-00826400.sample": {
+    "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+    "bytes": 256
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "literal_inventory": [
+    {
+      "literal_address": "0x83ebc4",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83eb28"
+      ]
+    },
+    {
+      "literal_address": "0x83f0e0",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f06a",
+        "0x83f078",
+        "0x83f07c"
+      ]
+    },
+    {
+      "literal_address": "0x83f228",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f0ea",
+        "0x83f124",
+        "0x83f166",
+        "0x83f186",
+        "0x83f1d0"
+      ]
+    },
+    {
+      "literal_address": "0x83f3c4",
+      "value": "0x20dc54",
+      "observed_pc_loads": [
+        "0x83f248",
+        "0x83f296",
+        "0x83f2d4",
+        "0x83f302",
+        "0x83f336",
+        "0x83f350",
+        "0x83f396",
+        "0x83f3b6"
+      ]
+    },
+    {
+      "literal_address": "0x83f3fc",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f3d0"
+      ]
+    },
+    {
+      "literal_address": "0x83f424",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f400"
+      ]
+    },
+    {
+      "literal_address": "0x83f484",
+      "value": "0x20dc68",
+      "observed_pc_loads": [
+        "0x83f42e",
+        "0x83f440"
+      ]
+    },
+    {
+      "literal_address": "0x83f558",
+      "value": "0x20dce8",
+      "observed_pc_loads": [
+        "0x83f4ba",
+        "0x83f4da"
+      ]
+    },
+    {
+      "literal_address": "0x83f55c",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f4e4",
+        "0x83f4fe",
+        "0x83f518"
+      ]
+    },
+    {
+      "literal_address": "0x83f570",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f564"
+      ]
+    },
+    {
+      "literal_address": "0x83f580",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f574"
+      ]
+    },
+    {
+      "literal_address": "0x83f590",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f584"
+      ]
+    },
+    {
+      "literal_address": "0x83f5a0",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f594"
+      ]
+    },
+    {
+      "literal_address": "0x83f5b0",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f5a4"
+      ]
+    },
+    {
+      "literal_address": "0x83f5c4",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f5b4"
+      ]
+    },
+    {
+      "literal_address": "0x83f5ec",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f5ce"
+      ]
+    },
+    {
+      "literal_address": "0x83f7f0",
+      "value": "0x20dbe8",
+      "observed_pc_loads": [
+        "0x83f5f6",
+        "0x83f622",
+        "0x83f64e",
+        "0x83f67a",
+        "0x83f684",
+        "0x83f6c4",
+        "0x83f6f4",
+        "0x83f724",
+        "0x83f75a",
+        "0x83f77e",
+        "0x83f78c",
+        "0x83f7da",
+        "0x83f7e8"
+      ]
+    },
+    {
+      "literal_address": "0x83f7f4",
+      "value": "0x20dce8",
+      "observed_pc_loads": [
+        "0x83f64a"
+      ]
+    },
+    {
+      "literal_address": "0x83f8d8",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f8ca"
+      ]
+    },
+    {
+      "literal_address": "0x83f8e4",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f8dc"
+      ]
+    },
+    {
+      "literal_address": "0x83f900",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f8e8"
+      ]
+    },
+    {
+      "literal_address": "0x83f988",
+      "value": "0x20dc08",
+      "observed_pc_loads": [
+        "0x83f908",
+        "0x83f932"
+      ]
+    },
+    {
+      "literal_address": "0x83f9a4",
+      "value": "0x20dbdc",
+      "observed_pc_loads": [
+        "0x83f98e"
+      ]
+    }
+  ],
+  "inventory_method": "All byte-aligned32-bit words in supplied original, then all halfword-aligned Thumb PC-relative loads; data decodes are not presumed code.",
+  "caller_continuations": [
+    {
+      "call": "0x83f734",
+      "bytes": "fff784fd0028284605d0fff775fea06bb8603d8201e0fff76ffe3e64"
+    },
+    {
+      "call": "0x83f7a4",
+      "bytes": "fff7a0fc002805d0a06bf06075820020b07102e00020fff709fea06b401ca0630099"
+    }
+  ],
+  "independent_coefficient_receipt_sha256": "a6ea844f1162ad7ff589fa46623a124c2bae1ea411efbe6be8061b4ea6026ded",
+  "predicate_receipt_sha256": "3959a2034ffaa8f3eb82d7d9258153395619953baec1d6072195347c3c8afbe4",
+  "remaining_qualification": [
+    "Independent root fixed-range/ABI/state contract review, then actual offline placement if approved."
+  ],
+  "qualified_reclaim_bytes": 0,
+  "potential_bytes": 676,
+  "canonical_changes": false,
+  "flash_ready": false,
+  "resolved_reader_facts": {
+    "83f5ce": "Initializer;3 pinned root executions,no application-state reads;348-byte exact clear retained.",
+    "83f8bc": "Independent contribution preserved,only observed caller kills fullR0return;typed total/output closure in output-checks.json.",
+    "20dbe1/20dbe2": "Only step-weighted contribution reads identified; independent math369-instruction CFG has no global reads.",
+    "20dbe4/20dbe6": "Mixed calorie/distance accumulators;storage,independent updates,drains,total adders and serializers preserved."
+  },
+  "output_receipt_sha256": "8f36bd5e1fc035924610da1320947dab1c976987d4240b38586392e95ba3b49a",
+  "independent_cadence_ordering": "168-instruction normal-return CFG;both mixed-output drains dominate only producer call830d12, independently of pending-step value.",
+  "calibration_math_receipt_sha256": "94e299814c8980c024ccd383f499ddb8f6176581ec54e18111fe705e2d70ef45",
+  "retained_data_output_closure_complete_for_root_review": true
+}

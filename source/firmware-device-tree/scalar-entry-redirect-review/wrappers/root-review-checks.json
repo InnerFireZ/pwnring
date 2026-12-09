@@ -1,0 +1,1467 @@
+{
+  "checker_sha256": "fb7daf02ef9025a9399d8c80096048ce5c46bf9c2ff377c1b64d9c59b4740bd0",
+  "wrapper_source_sha256": "e971bd191a9f171ff9cf822466d90718ee20a4c7f81cf79711ea0e9681d11663",
+  "frozen_core_checkpoint_sha256": "0613764d3ae30bc31b20e95fb059dd8421997edef91940dd2faebb7ea76deef3",
+  "historical_core_log_mismatch": {
+    "commands.json": {
+      "expected": "877e263caa02f2de629e21d7fbdea5c693cff159a4f1bd4f227cc2b5b2f97342",
+      "actual": "176a0410a10f542a8ac2f9aaeb300b96c7719a35815c09c1d0c76a146b2d7083"
+    }
+  },
+  "reused_veneer_checkpoint_sha256": "a1bfcea26615284f9cc9224f83e6af542a52051ad314a52427df5c3744f3f226",
+  "object_audit": {
+    "flash_bytes": 104,
+    "instructions": 43,
+    "undefined": [
+      "UNBOUND_pwn_cfg_revision_state",
+      "pwn_cfg_write_begin",
+      "pwn_cfg_write_commit"
+    ],
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_CPU_unaligned_access: None"
+  },
+  "combined_audit": {
+    "flash_bytes": 396,
+    "instructions": 160,
+    "undefined": [
+      "UNBOUND_pwn_cfg_revision_state"
+    ],
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_CPU_unaligned_access: None"
+  },
+  "exports": [
+    "pwn_cfg_scalar0_write",
+    "pwn_cfg_scalar12_write"
+  ],
+  "wrapper_relocations": [
+    {
+      "offset": 40,
+      "type": 10,
+      "symbol": "pwn_cfg_write_begin"
+    },
+    {
+      "offset": 58,
+      "type": 10,
+      "symbol": "pwn_cfg_write_commit"
+    },
+    {
+      "offset": 96,
+      "type": 2,
+      "symbol": "UNBOUND_pwn_cfg_revision_state"
+    }
+  ],
+  "unselected_build_rejected": true,
+  "wrapper_object_sha256": "c1827b823970a0eceba668788b3522ac80289a5ee5eb49b30d2dff50f3888074",
+  "combined_object_sha256": "174f4b60ce0ea6b39fa39aed2b5884f041e9bdb5e79a3739307dcf3ee2a94877",
+  "linked_sections": {
+    ".redirect0": 2,
+    ".redirect12": 2,
+    ".trampoline0": 8,
+    ".trampoline12": 8,
+    ".wrappers": 104,
+    ".core": 252
+  },
+  "core_stack_frames": {
+    "pwn_cfg_write_begin": 28,
+    "pwn_cfg_write_commit": 16
+  },
+  "static_max_stack_bound": 76,
+  "observed_max_stack": 76,
+  "private_writer_bytes": 8,
+  "wrapper_owned_frame_max": 48,
+  "fixture_only_state_address": "0x201000",
+  "production_state_unbound": true,
+  "state_allocation_performed": false,
+  "genuine_boot_order_proved": false,
+  "synthetic_boot_calls_explicit": true,
+  "actual_compiled_m0_cases": 64,
+  "native_original_comparison_executions": 128,
+  "cases": [
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0xf0000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0x0",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0x60000000",
+      "primask": 0,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0x90000000",
+      "primask": 0,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0x0",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "ready",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        0,
+        1
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0x60000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "outer",
+      "events": [
+        "begin",
+        "native_write",
+        "commit"
+      ],
+      "state_after_wrapper": [
+        2,
+        1,
+        3
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0x90000000",
+      "primask": 1,
+      "incoming_sp_mod8": 4,
+      "scenario": "uninitialized",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        0,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd8",
+      "stack_depth": 72,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "flags": "0xf0000000",
+      "primask": 1,
+      "incoming_sp_mod8": 0,
+      "scenario": "sticky",
+      "events": [
+        "begin",
+        "native_write"
+      ],
+      "state_after_wrapper": [
+        4294967295,
+        0,
+        0
+      ],
+      "writer_address": "0x202fd0",
+      "stack_depth": 76,
+      "native_return_observables_equal": true,
+      "original_store_performed": true
+    }
+  ],
+  "known_own_writer_addresses": [
+    "0x202fd0",
+    "0x202fd8"
+  ],
+  "tracking_failure_never_suppresses_store": true,
+  "primask_preserved": true,
+  "no_opaque_work_under_owned_mask": true,
+  "all_return_registers_including_r12_lr_sp_and_nzcv_preserved": true,
+  "firmware_or_packing_changed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

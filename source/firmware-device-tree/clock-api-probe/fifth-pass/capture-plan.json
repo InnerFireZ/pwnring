@@ -1,0 +1,71 @@
+{
+  "purpose": "CLOCK-only exact unsigned division tail reached by observed100Hz milliseconds path; root/runtime/reviewer requested direct mathproof",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "ranges": [
+    [
+      "0x826400",
+      256
+    ],
+    [
+      "0x4b00",
+      256
+    ],
+    [
+      "0x2016ac",
+      4
+    ],
+    [
+      "0x13160",
+      64
+    ],
+    [
+      "0x132a8",
+      16
+    ],
+    [
+      "0x13850",
+      96
+    ],
+    [
+      "0x13c10",
+      8
+    ],
+    [
+      "0xfcf6",
+      64
+    ],
+    [
+      "0x201580",
+      8
+    ],
+    [
+      "0x20037d",
+      1
+    ],
+    [
+      "0x200484",
+      4
+    ],
+    [
+      "0x10014",
+      4
+    ],
+    [
+      "0x3f97a",
+      64
+    ],
+    [
+      "0x3f9d0",
+      64
+    ]
+  ],
+  "reads_per_range": 2,
+  "expected_operations": 33,
+  "allowed_request_opcode": "vendor stock diagnostic C0 memory read only",
+  "clock_pointer_memory_reads": true,
+  "firmware_flash": false,
+  "restore_uart_cccd_required": true,
+  "preceding_evidence": "../fourth-pass/capture-checks.json"
+}

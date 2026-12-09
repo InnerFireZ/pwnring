@@ -1,0 +1,15 @@
+{
+  "status": "callback-extension-qualified-for-offline-tests-awaiting-root-review",
+  "contract_sha256": "646120049a50a3a71b128f11183e027c1e34c1b73bcbda434a8ff90e032fa894",
+  "raw_bytes": 392,
+  "aligned4_bytes": 388,
+  "abi_cases": 14,
+  "new_cold_comparisons": 2,
+  "files": {
+    "check_callbacks.py": "feb02ff4e300e34df2baee5db5edbe1707d46e18fda4548eca67d3b04c162046",
+    "callback-contract.json": "646120049a50a3a71b128f11183e027c1e34c1b73bcbda434a8ff90e032fa894",
+    "RE-STATE.md": "ab130b821be53c6df053150da885e3a7e9ff296267ebca8c2f129f27b76d2901"
+  },
+  "canonical_changes": false,
+  "flash_ready": false
+}

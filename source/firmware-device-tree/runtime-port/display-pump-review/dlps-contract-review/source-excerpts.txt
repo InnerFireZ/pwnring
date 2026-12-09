@@ -1,0 +1,208 @@
+/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/dlps.h
+52: typedef bool (*DLPSEnterCheckFunc)();
+53: 
+54: /** @brief This CB is used for any module which needs to control the hw before entering or after exiting from DLPS */
+55: typedef void (*DLPSHWControlFunc)();
+56: 
+57: /*============================================================================*
+58:  *                              Platform Unit
+59: *============================================================================*/
+60: 
+61: /** @brief PlatformPMStage struct */
+62: typedef enum
+63: {
+64:     PLATFORM_PM_CHECK       = 0,
+65:     PLATFORM_PM_STORE       = 1,
+66:     PLATFORM_PM_ENTER       = 2,
+67:     PLATFORM_PM_EXIT        = 3,
+68:     PLATFORM_PM_RESTORE     = 4,
+69:     PLATFORM_PM_PEND        = 5,
+70: } PlatformPMStage;
+71: 
+199:   */
+200: 
+201: /**
+202:  * @brief Register Check CB to DlpsPlatform which will call it before entering Dlps.
+203:  * @param  func DLPSEnterCheckFunc
+204:  * @return  Status of Operation.
+205:  * @retval true success
+206:  * @retval false fail
+207: */
+208: static inline bool dlps_check_cb_reg(DLPSEnterCheckFunc func)
+209: {
+210:     platform_pm_register_callback_func(func, PLATFORM_PM_CHECK);
+211:     return true;
+212: }
+213: 
+214: /**
+215:  * @brief Register HW Control CB to DlpsPlatform which will call it before entering Dlps or after exiting from Dlps (according to dlpsState) .
+216:  * @param  func DLPSHWControlFunc
+217:  * @param  dlpsState tell the DlpsPlatform the CB should be called when DLPS_ENTER or DLPS_EXITx_XXX.
+218:  * @return  Status of Operation.
+219:  * @retval true success
+220:  * @retval false fail
+221: */
+222: static inline bool dlps_hw_control_cb_reg(DLPSHWControlFunc func, PlatformPMStage dlpsState)
+223: {
+224:     platform_pm_register_callback_func(func, dlpsState);
+225:     return true;
+226: }
+227: 
+228: /**
+229:  * @brief Keep platform in @ref LPM_ACTIVE_MODE which means will stop platform enter any lower power mode.
+230:  * @param  none
+
+/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_io_dlps.h
+65: extern void DLPS_IORegister(void);
+66: #if USE_USER_DEFINE_DLPS_EXIT_CB
+67: 
+68: extern DLPS_IO_ExitDlpsCB User_IO_ExitDlpsCB;
+69: 
+70: /**
+71:   * @brief  Rrgister user-defined exit dlps callback function
+72:   * @param  func: user-defined callback functon.
+73:   * @retval None
+74:   */
+75: __STATIC_INLINE void DLPS_IORegUserDlpsExitCb(DLPS_IO_ExitDlpsCB func)
+76: {
+77:     User_IO_ExitDlpsCB = func;
+78: }
+79: 
+80: #endif /* USE_USER_DEFINE_DLPS_EXIT_CB */
+81: 
+82: #if USE_USER_DEFINE_DLPS_ENTER_CB
+83: 
+84: extern DLPS_IO_EnterDlpsCB User_IO_EnterDlpsCB;
+85: 
+86: /**
+87:   * @brief  Rrgister user-defined enter dlps callback function
+88:   * @param  func: user-defined callback functon.
+89:   * @retval None
+90:   */
+91: __STATIC_INLINE void DLPS_IORegUserDlpsEnterCb(DLPS_IO_EnterDlpsCB func)
+92: {
+93:     User_IO_EnterDlpsCB = func;
+94: }
+95: 
+96: #endif
+97: 
+
+/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/peripheral/rtl876x_io_dlps.c
+1426: void DLPS_IO_EnterDlpsCb(void) DATA_RAM_FUNCTION;
+1427: void DLPS_IO_EnterDlpsCb(void)
+1428: {
+1429:     /* low stack do it instead */
+1430: //    Pad_ClearAllWakeupINT();
+1431: 
+1432: //    DBG_DIRECT("DLPS_IO_EnterDlpsCb");
+1433:     NVIC_DisableIRQ(System_IRQn);
+1434:     CPU_DLPS_Enter();
+1435: 
+1436:     Pinmux_DLPS_Enter();
+1437: 
+1438: #if USE_USER_DEFINE_DLPS_ENTER_CB
+1439:     if (User_IO_EnterDlpsCB)
+1440:     {
+1441:         User_IO_EnterDlpsCB();
+1442:     }
+1443: #endif
+1444: 
+1445: #if USE_ADC_DLPS
+1585:     UART0_DLPS_Exit();
+1586: #endif
+1587: 
+1588: #if USE_UART1_DLPS
+1589:     UART1_DLPS_Exit();
+1590: #endif
+1591: 
+1592: #if USE_USER_DEFINE_DLPS_EXIT_CB
+1593:     if (User_IO_ExitDlpsCB)
+1594:     {
+1595:         User_IO_ExitDlpsCB();
+1596:     }
+1597: #endif
+1598: 
+1599:     NVIC_InitTypeDef nvic_init_struct;
+1600:     nvic_init_struct.NVIC_IRQChannel         = System_IRQn;
+1601:     nvic_init_struct.NVIC_IRQChannelCmd      = (FunctionalState)ENABLE;
+1602:     nvic_init_struct.NVIC_IRQChannelPriority = 3;
+1603:     NVIC_Init(&nvic_init_struct); //Enable SYSTEM_ON Interrupt
+1604: 
+1605:     CPU_DLPS_Exit();
+1606: }
+1607: 
+1608: /**
+1609:   * @brief  register IO DLPS callback function
+1610:   * @param  None
+1611:   * @retval None
+1612:   */
+1613: void DLPS_IORegister(void)
+1614: {
+1615:     dlps_hw_control_cb_reg(DLPS_IO_EnterDlpsCb, PLATFORM_PM_STORE);
+1616:     dlps_hw_control_cb_reg(DLPS_IO_ExitDlpsCb, PLATFORM_PM_PEND);
+1617: 
+1618:     return;
+
+/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/io_sample/UART/DLPS/io_uart.c
+84:   * @brief  IO enter dlps call back function.
+85:   * @param  No parameter.
+86:   * @return void
+87:   */
+88: void io_uart_dlps_enter(void)
+89: {
+90:     /* Switch pad to Software mode */
+91:     Pad_ControlSelectValue(UART_TX_PIN, PAD_SW_MODE);
+92:     Pad_ControlSelectValue(UART_RX_PIN, PAD_SW_MODE);
+93: 
+94:     System_WakeUpPinEnable(UART_RX_PIN, PAD_WAKEUP_POL_LOW, 0);
+95: }
+96: 
+97: /**
+98:   * @brief  IO exit dlps call back function.
+99:   * @param  No parameter.
+100:   * @return void
+101:   */
+102: void io_uart_dlps_exit(void)
+103: {
+104:     /* Switch pad to Pinmux mode */
+105:     Pad_ControlSelectValue(UART_TX_PIN, PAD_PINMUX_MODE);
+106:     Pad_ControlSelectValue(UART_RX_PIN, PAD_PINMUX_MODE);
+107: 
+108: }
+109: 
+110: /**
+111:   * @brief  IO enter dlps check function.
+112:   * @param  No parameter.
+113:   * @return void
+114:   */
+115: bool io_uart_dlps_check(void)
+116: {
+117:     return IO_UART_DLPS_Enter_Allowed;
+118: }
+
+/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/io_sample/UART/DLPS/ble_peripheral/main.c
+233:   * @brief  Contains the setting about app dlps callback.
+234:   */
+235: bool app_dlps_check_cb(void)
+236: {
+237:     return (io_uart_dlps_check());
+238: }
+239: #endif /* DLPS_EN */
+240: 
+241: /**
+242:   * @brief  The setting about power mode.
+243:   * @param  No parameter.
+244:   * @return void
+245:   */
+246: void pwr_mgr_init(void)
+247: {
+248: #if DLPS_EN
+249:     if (false == dlps_check_cb_reg(app_dlps_check_cb))
+250:     {
+251:         APP_PRINT_ERROR0("Error: dlps_check_cb_reg(app_dlps_check_cb) failed!");
+252:     }
+253:     DLPS_IORegUserDlpsEnterCb(app_enter_dlps_config);
+254:     DLPS_IORegUserDlpsExitCb(app_exit_dlps_config);
+255:     DLPS_IORegister();
+256:     lps_mode_set(PLATFORM_DLPS_PFM);
+257: 

@@ -1,0 +1,368 @@
+{
+  "checked_at_utc": "2026-11-25T15:46:37.408365+00:00",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "source_sha256": {
+    "analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "analysis/r11c-1304-stock/prepare.py": "90f404afe86d73db56bc7851a9fe738133ac9147db232fcd8c15701ef6e7389a",
+    "analysis/r11c-1304-stock/platform-port/check_stock_ports.py": "5564ed8ee8d7f878b8a64ede7c45b99da39cae2f1fe5d53b6adc487d0bfc66de"
+  },
+  "cases": 28,
+  "results": {
+    "registrations": [
+      {
+        "entry": "0x82dc78",
+        "registration_succeeded": false,
+        "stored_slot": "0x209c10",
+        "seen": [
+          {
+            "table": "0x844f2c",
+            "bytes": 168,
+            "callbacks": [
+              "0x82dbdd",
+              "0x82dc07",
+              "0x82dc5b"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "entry": "0x82dc78",
+        "registration_succeeded": true,
+        "stored_slot": "0x209c10",
+        "seen": [
+          {
+            "table": "0x844f2c",
+            "bytes": 168,
+            "callbacks": [
+              "0x82dbdd",
+              "0x82dc07",
+              "0x82dc5b"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "entry": "0x82db62",
+        "registration_succeeded": false,
+        "stored_slot": "0x209c0c",
+        "seen": [
+          {
+            "table": "0x844e68",
+            "bytes": 168,
+            "callbacks": [
+              "0x82dac5",
+              "0x82daef",
+              "0x82db45"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "entry": "0x82db62",
+        "registration_succeeded": true,
+        "stored_slot": "0x209c0c",
+        "seen": [
+          {
+            "table": "0x844e68",
+            "bytes": 168,
+            "callbacks": [
+              "0x82dac5",
+              "0x82daef",
+              "0x82db45"
+            ]
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "writes": [
+      {
+        "entry": "0x82dc06",
+        "attribute": 2,
+        "input_length": 16,
+        "pointer_nonnull": true,
+        "forwarded": [
+          [
+            2105344,
+            16
+          ]
+        ],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82dc06",
+        "attribute": 2,
+        "input_length": 244,
+        "pointer_nonnull": true,
+        "forwarded": [
+          [
+            2105344,
+            244
+          ]
+        ],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82dc06",
+        "attribute": 2,
+        "input_length": 256,
+        "pointer_nonnull": true,
+        "forwarded": [
+          [
+            2105344,
+            256
+          ]
+        ],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82dc06",
+        "attribute": 7,
+        "input_length": 16,
+        "pointer_nonnull": true,
+        "forwarded": [],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82dc06",
+        "attribute": 9,
+        "input_length": 16,
+        "pointer_nonnull": true,
+        "forwarded": [],
+        "return": "0x40a",
+        "passed": true
+      },
+      {
+        "entry": "0x82dc06",
+        "attribute": 2,
+        "input_length": 0,
+        "pointer_nonnull": false,
+        "forwarded": [],
+        "return": "0x40d",
+        "passed": true
+      },
+      {
+        "entry": "0x82daee",
+        "attribute": 2,
+        "input_length": 16,
+        "pointer_nonnull": true,
+        "forwarded": [
+          [
+            2105344,
+            16
+          ]
+        ],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82daee",
+        "attribute": 2,
+        "input_length": 244,
+        "pointer_nonnull": true,
+        "forwarded": [
+          [
+            2105344,
+            244
+          ]
+        ],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82daee",
+        "attribute": 2,
+        "input_length": 256,
+        "pointer_nonnull": true,
+        "forwarded": [
+          [
+            2105344,
+            0
+          ]
+        ],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82daee",
+        "attribute": 7,
+        "input_length": 16,
+        "pointer_nonnull": true,
+        "forwarded": [],
+        "return": "0x0",
+        "passed": true
+      },
+      {
+        "entry": "0x82daee",
+        "attribute": 9,
+        "input_length": 16,
+        "pointer_nonnull": true,
+        "forwarded": [],
+        "return": "0x40a",
+        "passed": true
+      },
+      {
+        "entry": "0x82daee",
+        "attribute": 2,
+        "input_length": 0,
+        "pointer_nonnull": false,
+        "forwarded": [],
+        "return": "0x40d",
+        "passed": true
+      }
+    ],
+    "notify": [
+      {
+        "consumer_index": 0,
+        "producer_equals_consumer_after": true,
+        "link_ready": false,
+        "producer_index": 0,
+        "already_scheduled": false,
+        "input_copied_before_return": false,
+        "wake_count": 0,
+        "passed": true
+      },
+      {
+        "consumer_index": 0,
+        "producer_equals_consumer_after": false,
+        "link_ready": true,
+        "producer_index": 0,
+        "already_scheduled": false,
+        "input_copied_before_return": true,
+        "wake_count": 1,
+        "passed": true
+      },
+      {
+        "consumer_index": 0,
+        "producer_equals_consumer_after": true,
+        "link_ready": true,
+        "producer_index": 127,
+        "already_scheduled": false,
+        "input_copied_before_return": true,
+        "wake_count": 1,
+        "passed": true
+      },
+      {
+        "consumer_index": 0,
+        "producer_equals_consumer_after": false,
+        "link_ready": true,
+        "producer_index": 3,
+        "already_scheduled": true,
+        "input_copied_before_return": true,
+        "wake_count": 0,
+        "passed": true
+      },
+      {
+        "consumer_index": 1,
+        "producer_equals_consumer_after": true,
+        "link_ready": true,
+        "producer_index": 0,
+        "already_scheduled": true,
+        "input_copied_before_return": true,
+        "wake_count": 0,
+        "passed": true
+      }
+    ],
+    "notify_submit": [
+      {
+        "server_return": 0,
+        "submission_arguments": [
+          3,
+          55,
+          4,
+          2105344,
+          16,
+          1
+        ],
+        "input_preserved": true,
+        "passed": true
+      },
+      {
+        "server_return": 1,
+        "submission_arguments": [
+          3,
+          55,
+          4,
+          2105344,
+          16,
+          1
+        ],
+        "input_preserved": true,
+        "passed": true
+      }
+    ],
+    "display_fifo": [
+      {
+        "ready_delayed_reads": 0,
+        "poll_count": 3,
+        "fifo_bytes": "55aa030100064f4f07320315000000000000",
+        "returned": true,
+        "passed": true
+      },
+      {
+        "ready_delayed_reads": 2,
+        "poll_count": 5,
+        "fifo_bytes": "55aa030100064f4f07320315000000000000",
+        "returned": true,
+        "passed": true
+      },
+      {
+        "ready_delayed_reads": null,
+        "poll_count": 41,
+        "fifo_bytes": "",
+        "returned": false,
+        "passed": true
+      }
+    ],
+    "stock_frame_interleave": [
+      {
+        "custom_frame_interleaved_at_submission": false,
+        "submitted_frames": [
+          "03020000000000320000000000000000",
+          "03020000004040320000000000000000"
+        ],
+        "stock_page_state_after": "0000000002010302000000000000000000000000000000000000000000000000",
+        "passed": true
+      },
+      {
+        "custom_frame_interleaved_at_submission": true,
+        "submitted_frames": [
+          "03020000000000320000000000000000",
+          "030100064f4f07320315000000000000",
+          "03020000004040320000000000000000"
+        ],
+        "stock_page_state_after": "0000000002010302000000000000000000000000000000000000000000000000",
+        "passed": true
+      }
+    ]
+  },
+  "substitutions": [
+    "ROM copy/zero/log",
+    "server_register success/failure and allocated service ID",
+    "server_send_data return0/1 at83c0d2; no controller completion",
+    "UART command handler82bd02 and OTA handler82e376",
+    "APP IO queue submission826898",
+    "LCD brightness timer83b6c2",
+    "Peripheral status flag and captured FIFO writes; no physical display",
+    "Stock formatter readiness/page query828cce=0 and8358f6=1; custom interleave modeled at submission boundary"
+  ],
+  "actual_native_executed": [
+    "UART/OTA registration wrappers",
+    "UART/OTA write callbacks",
+    "UART16-byte copied ring enqueue",
+    "LCD frame wrapper/emitter, actual flag test83a37a and synchronous FIFO loop83b39c"
+  ],
+  "input_redzones_and_callee_saved_verified": true,
+  "visible_display_acknowledgment_proven": false,
+  "updater_recovery_proven": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

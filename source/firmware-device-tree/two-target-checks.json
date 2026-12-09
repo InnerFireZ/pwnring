@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "test": "FirmwareCatalogTest",
+      "passed": true,
+      "output": "FirmwareCatalog PASS: automatic exact-HW mapping, immutable two-target metadata, pinned bundled references, corrupt/mixed-base/unknown rejection and old-hardware offline-only gate"
+    },
+    {
+      "test": "FirmwareImageTest",
+      "passed": true,
+      "output": "FirmwareImage PASS: wrapper/hardware/version/bounds/CRC checks, immutable bytes, retired-image rejection and empty release allowlist"
+    },
+    {
+      "test": "FirmwareTransferTest",
+      "passed": true,
+      "output": "FirmwareTransfer PASS: empty release gate, preflight/no writes, exact framing/blocks, serialized local+device acknowledgments, stale/error/timeout/disconnect handling and post-reboot identity verification"
+    }
+  ],
+  "sources_sha256": {
+    "android/src/com/bako/ringlab/FirmwareCatalog.java": "21b14af356a0a750a38f54687db5db1b61a7d43068c56270dacdb425a26481b9",
+    "android/src/com/bako/ringlab/FirmwareImage.java": "32378e6cf8a83c081e1e48e80b33bbcf59ecb05315cfd399ec6cb2d9df2acbbd",
+    "android/src/com/bako/ringlab/FirmwareTransfer.java": "5f43121e3192dc2815026f4db1211b179c7e5234e0772ed6124a9099e707cb84",
+    "android/tests/FirmwareCatalogTest.java": "2619930e82b4fc42c648927d4bba21d3d07392e7ec4caa5bf7769554b4d6c1b8",
+    "android/tests/FirmwareImageTest.java": "1abdea46dd45484ca1ca8a2c4b3ae4a606d1359ac3d109a8c99f57a7ab193fc5",
+    "android/tests/FirmwareTransferTest.java": "fab1e6121f8a7b07b2dd52cf6072879872059d40e3284ce47bf3c07a3b15cad3"
+  },
+  "reference_assets": {
+    "android/assets/firmware/reference/REFERENCE_ONLY_RT11C_1.00.17_251215.bin": {
+      "bytes": 135708,
+      "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2"
+    },
+    "android/assets/firmware/reference/REFERENCE_ONLY_RT11CR_1.00.09_260424.bin": {
+      "bytes": 142744,
+      "sha256": "3f27c47d5ab829ad768e4f4dcfb2aa5153f36dcbb1e3defd721520920ce5a3fb"
+    }
+  },
+  "custom_candidates": 0,
+  "old_target_offline_only": true,
+  "hardware_tested": false,
+  "firmware_written": false,
+  "flash_ready": false
+}

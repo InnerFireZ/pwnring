@@ -1,0 +1,32 @@
+{
+  "placement_attempts": 2,
+  "maximum_authorized_attempts": 3,
+  "stopped_before_third_attempt": true,
+  "method_suitable_for_addressed_layout": false,
+  "reason": "ET_REL output stores0 in all17 allocated sh_addr values and queue st_value; addressed-fit requirement not met",
+  "successful_probe_type": "ET_REL",
+  "successful_probe_sha256": "00de530005928633892f42e12cef44fe6f80393441d84fc39893a0e3febba49b",
+  "actual_addressed_overflow_behavior_verified": false,
+  "candidate_combined": false,
+  "old_menu_sections_removed": false,
+  "reviewed676_ranges_added": false,
+  "new_image_or_package_created": false,
+  "serializer_invoked": false,
+  "fake_definitions_used": false,
+  "unresolved_ignore_options_used": false,
+  "canonical195_inputs_unchanged": true,
+  "input_pins": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/staged-build/placement-staged-candidate.o": "50acb1ae35a2ae0033e91b36f4381592a5c6fa15664bd2fd4604606b0541ad34",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/build/stock17-step-menu.o": "40fa82e52c8581e68e0122fcabb17d899461c557d20619a91b4544b5d94d962f",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/root-range-review.json": "c75df07bb170dcaf2837cf81e2fabd5fd8368ec9eb93e567023e7923a62d0b00",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e"
+  },
+  "canonical_release_status_sha256": "9da80e06efa32c5f12eea5bfbfcf7d5d87e8dd1a9eb274d7b86713b8908a6688",
+  "source_candidate_unbound_ports_still": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "historical_probe_has_new_ports": false,
+  "production_selected": false,
+  "flash_ready": false
+}

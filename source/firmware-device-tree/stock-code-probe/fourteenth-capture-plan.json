@@ -1,0 +1,44 @@
+{
+  "version_code": 14,
+  "expected_operations": 17,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x81de18",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x81d9bc",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x81be00",
+      "bytes": 256,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x81de18": "Continuation after measured thirteen81dde4 source handler reaches partialBL at81de16, ending inside instruction; also begins next called81de20 body. Combine with13sample81dd18.",
+    "0x81d9bc": "Actual thirteen source command8 branch BL81dd88 targets81d9bc.",
+    "0x81be00": "Hash-pinned current dispatcher selects unread81be00 for3104 and81be4c for3108; display-transport-port/server-capture-request.json."
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false
+}

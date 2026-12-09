@@ -1,0 +1,42 @@
+{
+  "ProbeActivity.java": {
+    "sha256": "45f4432c366ee7123118edd4bcf3ab4490ef44f8f8fab0952c6fba34b35b3227",
+    "bytes": 13940
+  },
+  "ProbePlan.java": {
+    "sha256": "4155177dc167f17a7c4f9ea10954e8c754849d00863a7b639c522e1072900fa4",
+    "bytes": 8205
+  },
+  "AndroidManifest.xml": {
+    "sha256": "f1425cd2cfcbdeae96362c24c266f9b012feaba8e8c484fd55f799da7a42271f",
+    "bytes": 659
+  },
+  "build-report.json": {
+    "sha256": "646ebf6ee2e67830d0ee7903ee0289e99d1c1a7998fb174fcda45939c5c0cefa",
+    "bytes": 611
+  },
+  "eighteenth-build-report.json": {
+    "sha256": "362291d7add49da3ac63261aa50921dde4b1aee6d3ce43bfc4d43cb6e021eb6d",
+    "bytes": 2106
+  },
+  "eighteenth-capture-plan.json": {
+    "sha256": "d998a976ec35fc17ba67897567fcfbace97caa780d677b6c60e054e04ad37720",
+    "bytes": 1011
+  },
+  "eighteenth-build.log": {
+    "sha256": "1ab465c4e12fe9371c83515071e0a1c3ae4b3137e4e2c70a710463ee83a5c04a",
+    "bytes": 2157
+  },
+  "pwnring-stock-code-probe.apk": {
+    "sha256": "1d43df798c525b2dfb7728b7cb2df86ddc766017e8d111c55d90c56755cde516",
+    "bytes": 24973
+  },
+  "pwnring-stock-code-probe.apk.idsig": {
+    "sha256": "8e0f186b3fb80a616ec0ff5e61fc00c30bc4aa8e46c9a69adac89b0285aa9f36",
+    "bytes": 5520
+  },
+  "verify_eighteenth.py": {
+    "sha256": "4df13701b8f93ae8c2ec27edf7fa2b294a50ccbad8349c0e766ad34271d1cf71",
+    "bytes": 317
+  }
+}

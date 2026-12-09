@@ -1,0 +1,20 @@
+{
+  "status": "real_bulk_prototype_passed_not_integrated",
+  "files": {
+    "bulk_wrapper.S": "9addc8ee24db6f6759d5e11433342c8097a478ec026c1adc1db1b7aee4aeb45d",
+    "check_wrapper.py": "ab787359f9d85061f4dd2f60780aecad2a7eba3cdce7a84aa864f6d43c464486",
+    "checks.json": "f7d8c51f69b2f87843f3c4f7b58ff623818ae598b6714835258dc52243f2fca5",
+    "commands.json": "8f5765ed4af71c51b0037f0000d356528e1faaa74e824ac95be474046feb3b67",
+    "RE-STATE.md": "7a1233e8268a7338d6a2dcbef5e83f4f962e2d0832433bfb68718a22a6b886c2",
+    "build/bulk-wrapper.o": "a3f670ee57481d9ea5398eb3cc87aee815b20ff2f279414a24fa55649f27d933",
+    "build/bulk-and-core.o": "093f0e918af96b43d80a4deab46ea573e7547b3398504d6ff28de669d2b061a1"
+  },
+  "wrapper_bytes": 112,
+  "conditional_veneer_proxy_bytes": 12,
+  "observed_known_stack": 140,
+  "core_unchanged": true,
+  "state_unbound": true,
+  "slot_allocation": false,
+  "canonical_changes": false,
+  "flash_ready": false
+}

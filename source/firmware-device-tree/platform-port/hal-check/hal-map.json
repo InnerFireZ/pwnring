@@ -1,0 +1,454 @@
+{
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "bindings": [
+    {
+      "name": "gap_set",
+      "entry": "0x83be36",
+      "thumb_pointer": "0x83be37",
+      "selector": "0x102",
+      "abi": "parameter,size,value; status-byte via fifth stack argument",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "bond_set",
+      "entry": "0x83c61c",
+      "thumb_pointer": "0x83c61d",
+      "selector": "0x3600",
+      "abi": "parameter,size,value; status-byte via fifth stack argument",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81c122",
+      "active_implementation_entry": "0x81e17c",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_captured": false
+    },
+    {
+      "name": "get_stored_key_level",
+      "entry": "0x83c74c",
+      "thumb_pointer": "0x83c74d",
+      "selector": "0x3610",
+      "abi": "conn_id,level_out; status byte; not current encryption proof",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81c1ae",
+      "active_implementation_entry": "0x81d934",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_captured": true,
+      "hardware_bound": false,
+      "verified_native_behavior": "Writes output byte0 at entry and one stored-property byte on success; status0/success or3/failure. Normal lookup branch tested; logging block skipped due two unread literals. Not encryption proof."
+    },
+    {
+      "name": "raw_link_address",
+      "entry": "0x83c44a",
+      "thumb_pointer": "0x83c44b",
+      "selector": "0x3502",
+      "abi": "conn_id,address_out[6],type_out; boolean result",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81c048",
+      "active_implementation_entry": "0x81ecd0",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_captured": true,
+      "hardware_bound": false,
+      "verified_native_behavior": "Bounds against byte207781, stride0x38 table from207784, requires record byte0 nonzero, writes peer type byte+0xc and six peer bytes+0xd, returns1; failure returns0 without writes."
+    },
+    {
+      "name": "resolve_rpa",
+      "entry": "0x83c866",
+      "thumb_pointer": "0x83c867",
+      "selector": "0x370c",
+      "abi": "rpa[6],identity_out[6],type_out; boolean result",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81c264",
+      "active_implementation_entry": "0x8200a4",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_partially_captured": true,
+      "verified_prefix": "Checks RPA top bits, performs two possible object lookups, checks object byte+2 bit3, copies 6 identity bytes from object+0x10 and STRB copies type byte from object+0x16. External lookups/memcpy substituted in offline tests; unread tail unverified.",
+      "active_implementation_bytes_captured": true,
+      "hardware_bound": false,
+      "verified_native_behavior": "Complete captured function returns1 on matching valid-identity record, otherwise0; copies six identity bytes and one type byte. It does not validate type value; caller must validate. External object lookups modeled."
+    },
+    {
+      "name": "apply_pairable",
+      "entry": "0x83be68",
+      "thumb_pointer": "0x83be69",
+      "selector": "0x104",
+      "abi": "no inputs; status byte; completion unverified",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "authenticate",
+      "entry": "0x83c64c",
+      "thumb_pointer": "0x83c64d",
+      "selector": "0x3602",
+      "abi": "conn_id; status byte; wait fresh authentication event",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81c13e",
+      "active_implementation_entry": "0x81e0a4",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_captured": true,
+      "hardware_bound": false,
+      "verified_native_behavior": "Checks connection with81f6b4; on success loads handle and two configuration fields, calls811942, ignores its return and returns0. Invalid connection returns4. No completion proof."
+    },
+    {
+      "name": "reject_display",
+      "entry": "0x83c6be",
+      "thumb_pointer": "0x83c6bf",
+      "selector": "0x3607",
+      "abi": "conn_id,cause2",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "reject_input",
+      "entry": "0x83c676",
+      "thumb_pointer": "0x83c677",
+      "selector": "0x3604",
+      "abi": "conn_id,passkey0,cause2",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "reject_oob",
+      "entry": "0x83c692",
+      "thumb_pointer": "0x83c693",
+      "selector": "0x3605",
+      "abi": "conn_id,cause2",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "reject_numeric",
+      "entry": "0x83c6d4",
+      "thumb_pointer": "0x83c6d5",
+      "selector": "0x3608",
+      "abi": "conn_id,cause2",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "just_works",
+      "entry": "0x83c6a8",
+      "thumb_pointer": "0x83c6a9",
+      "selector": "0x3606",
+      "abi": "conn_id,cause1 only for verified current physical window; else2",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false
+    },
+    {
+      "name": "start_stack_queues",
+      "entry": "0x83be08",
+      "thumb_pointer": "0x83be09",
+      "selector": "0x100",
+      "abi": "event_queue,io_queue,uint16 message_capacity; boolean result byte:1 success,0 failure (not GAP status code)",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_verified": true,
+      "active_implementation_entry": "0x816404",
+      "active_implementation_prefix_captured": true
+    },
+    {
+      "name": "direct_gap_state_delivery",
+      "entry": "0x83bef0",
+      "thumb_pointer": "0x83bef1",
+      "selector": "0x3002",
+      "abi": "bool use_msg; void; false requestscallbacktypeB0 inSDK",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81bd28",
+      "active_implementation_entry": "0x81eb88",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_captured": true,
+      "verified_effect": "Three instructions: literal load, byte store at 0x207455, return. No queue drain or producer synchronization."
+    },
+    {
+      "name": "register_le_callback",
+      "entry": "0x83bf10",
+      "thumb_pointer": "0x83bf11",
+      "selector": "0x3004",
+      "abi": "callback pointer; stores stock-owned20de14; chainold82d003",
+      "wrapper_verified": true,
+      "controller_semantics_verified": false,
+      "active_dispatch_entry": "0x81bd3e",
+      "active_implementation_entry": "0x820098",
+      "active_dispatch_verified": true,
+      "active_implementation_bytes_captured": true,
+      "verified_effect": "Three instructions: literal load, callback word store at stock-owned 0x207768, return. Flash wrapper separately stores 0x20de14."
+    }
+  ],
+  "proof": "Actualwrapperinstructions executed with substitutedSystemCallStack; selectors independentlycorroboratedusingprimarySDKgap_utils.a(gap_lib_system_call.o). No target controllercalls.",
+  "checks": "hal-wrapper-checks.json",
+  "check_source_sha256": "538d1da2585b69d2c1cde8f2feee02d7a97a2f7abbca13b11831cf9570e5408e",
+  "sdk_object_sha256": "1eb6a463dfae9e477031ab93e0fe08e6a31ddda59194b43b9ce4137f3cee37c5",
+  "generation_producer": {
+    "native_entry": "0x81622c",
+    "direct_callback_callsite": "0x816290",
+    "mode": "Reads byte0x207455. Zero selects direct callback; nonzero selects legacy queues.",
+    "callback": "Loads callback word0x207768; if nonzero invokes it synchronously with r0=B0 and r1 pointing to a stack-local word containing the original T_IO_MSG pointer. Null callback drops the message.",
+    "lifetime": "B0 callback must dereference the wrapper and copy8 bytes before returning. Constructors build T_IO_MSG on their own stack; neither pointer may be retained.",
+    "queue_branch": "First submits8-byte IO message using handle at207864, then event byte2 using handle at207860. If first submission fails, no event is submitted. These are stock-owned words.",
+    "verified_callers": {
+      "0x8161ec": "device-state subtype1 constructor",
+      "0x81621e": "JustWorks subtype10 constructor",
+      "0x8162d8": "subtype4 constructor",
+      "0x81630c": "display subtype6 constructor",
+      "0x816342": "input subtype7 constructor",
+      "0x8160c4": "Authentication-state5 constructor816094",
+      "0x816104": "Connection-parameter-update3 constructor8160d4",
+      "0x816144": "Connection-state2 constructor816114"
+    },
+    "state_snapshot_order": "Device-state checker816154 copies its new snapshot into20775d only after the synchronous callback/emitter returns. The callback sees the previous snapshot still unchanged.",
+    "stock_callback_limitation": "Stock82d002 ignores B0. A replacement must explicitly preserve copied-message stock dispatch and old callback behavior for other types.",
+    "verified_now": [
+      "Actual producer-side synchronous callback boundary",
+      "Callback union/pointer shape and8-byte copy requirement",
+      "No queue path in direct-mode branch",
+      "State-snapshot update occurs after callback in captured device-state path",
+      "Actual source124 recognized-cause -> original-handle lookup -> AUTH5 COMPLETE/failure -> synchronousB0 chain; lookup return modeled"
+    ],
+    "unverified": [
+      "Original instance/handle validation before constructors",
+      "Source queue FIFO and invalidation across disconnect/reuse",
+      "All constructor caller contexts and ordering",
+      "Startup/overflow handling preserving stock source ownership",
+      "CONNECT2 source construction, record allocation/invalidation and source generation across handle reuse"
+    ],
+    "producer_callback_boundary_verified": true,
+    "producer_generation_verified": false,
+    "connection_auth_schema": "Exact8-byte little-endian layout type:u16=0, subtype:u16, conn_id:u8, state/status:u8, cause/status:u16. R0/R1/R2 are truncated to8/8/16 bits; there is no instance, handle, peer, timestamp, or epoch field.",
+    "constructor_limits": "These constructors only serialize register arguments and emit. They do not validate the originating record/handle, capture generation, enforceCONNECT2 beforeAUTH5, or check task/ISR context."
+  },
+  "no_radio_or_bond_key_reads": true,
+  "firmware_image_created": false,
+  "flash_ready": false,
+  "output_buffer_abi": {
+    "level": "Actual STRB initialization and successful STRB output: byte-wide. Keep guarded aligned staging for safe SDK-facing use.",
+    "resolved_type": "Complete captured function copies one type byte, STRB at8200e8. No type0/1 validation in native function; adapter validates.",
+    "raw_type": "One byte STRB; six-byte address memcpy. Full native function captured."
+  },
+  "buffer_staging_adapter": "buffer_stage.c",
+  "configured_le_links": {
+    "count": 1,
+    "caller": "0x82699e movsR0,#1;0x8269a0 BL83bede",
+    "wrapper": "0x83bede",
+    "selector": "0x3001",
+    "semantics": "Configuredlinkcount,notcontrollermaximumcapacity",
+    "offline_caller_fixture": "hal-wrapper-checks.json: stock_link_configuration"
+  },
+  "apply_pairable_implementation": {
+    "entry": "0x816350",
+    "measured_source": "stock-code-probe/fifth-00816350.sample",
+    "controller_callee": "0x8139ae",
+    "arguments": "pairable boolean, auth flags uint16, IO capability byte, OOB boolean",
+    "config_addresses": {
+      "pairable_io_auth": "0x20744e",
+      "oob": "0x207724"
+    },
+    "status": "Nonzero internal result becomes API status 0; zero becomes status 7. Completion is unverified.",
+    "checks": "pairable-implementation-checks.json",
+    "offline_cases": 9,
+    "controller_executed": false
+  },
+  "continuation": {
+    "capture": "sixteenth-live-read-checks.json",
+    "next_exact_primary_ranges": [
+      {
+        "address": "0x81f620",
+        "bytes": 512,
+        "purpose": "Actual allocator called by source12a; full bounded code+literal neighborhood"
+      },
+      {
+        "address": "0x81fa78",
+        "bytes": 512,
+        "purpose": "Actual source127/source73 handler and cleanup81fbcc neighborhood"
+      }
+    ],
+    "producer_epoch_gate_open": false,
+    "hardware_bindings_enabled": false
+  },
+  "new_stock_owned_globals": {
+    "0x207455": "Controller GAP delivery-mode byte",
+    "0x207768": "Controller LE app callback pointer",
+    "0x20de14": "Existing application-side LE callback word",
+    "0x20775c..0x20775f": "Controller device-state/current and previous snapshot",
+    "0x207780..0x207787": "Controller link control: count byte+1, record table pointer+4",
+    "0x207860": "Controller event queue handle",
+    "0x207864": "Controller IO queue handle",
+    "0x20772c": "Optional native common-message extension callback",
+    "0x207730": "Native source-message pointer queue handle",
+    "0x207734": "Native application event queue handle"
+  },
+  "implementation_check_source_sha256": "d092e3f372a5d13041ab062399c159cc50f2f8ec3bbb979399b4e67231a4fdc3",
+  "native_connection_context": {
+    "entry": "0x81ed08",
+    "thumb_pointer": "0x81ed09",
+    "abi": "conn_id -> uint16 handle orffff",
+    "native_code_verified": true,
+    "hardware_bound": false,
+    "control_base": "0x207780",
+    "configured_links_byte": "0x207781",
+    "record_table_pointer": "0x207784",
+    "record_stride": 56,
+    "connected_record_check": "byte0==1",
+    "handle_offset": 20,
+    "raw_peer_type_offset": 12,
+    "raw_peer_address_offset": 13,
+    "limitations": "Fresh peer tuple+handle is useful context, not a unique reconnect generation. Handles may be reused; producer epoch ordering remains required."
+  },
+  "latest_test_source_sha256": {
+    "check_native_producer.py": "d2cec26a416f9ef4d8995eba92ed0a1d7be251fd6f763a2f777efd039246e199",
+    "check_native_security_outputs.py": "cae749075979964a9a25b9f304662443b35ffcb3fe32aad990aaf45e4883c8ca",
+    "check_native_constructors.py": "971f928e25224134656ca3ab27179fcd4d2f4d362398dc8cffc143e94d7415bf",
+    "check_app_gap_task.py": "d5fbe4c5ae218acd70d34f11e70815e0ac53051d54da2581155bc886d572a282",
+    "check_native_gap_dispatch.py": "d7f44ed6ef1adf5f8c2a8cb5f128538242789b49976ee5cddcdc6c4c75672f38",
+    "check_native_source_callback.py": "5b30743f7204e70d61d82fa710fe97d2e703554da1db0b9425da4e8e94a8ffd1",
+    "check_native_source_dispatch.py": "5cd508acd748da23343f4b475917ce7aca2f7816c3d3a50198567413520dac0b",
+    "check_native_auth_source.py": "d39ab041d39eee51aa90fdcf789076f2573bb9c496eb9b8af45ab7714269bd69",
+    "check_native_state_delivery.py": "55cc9c81d31373386f2fda31cf6e764bcb8c1d94e1b8deda5d1604755cc67330",
+    "check_native_connection_source.py": "49e200915553079c868e181501399c9928d8b346ccf0b039756e0b96e60fc78f"
+  },
+  "application_task_lead": {
+    "verified_path": "Task creator82687e creates entry826805. Task non-IO branch82685c calls wrapper83bea0; wrapper calls selector107; current measured dispatcher selects815db0.",
+    "checked": "native-gap-dispatch-checks.json:13cases",
+    "meaning": "Verified app-task native source-dispatch chain. Reaching state constructors and excluding all other contexts remain unproved.",
+    "unverified": "All source constructor paths and original callback contexts, source-instance invalidation across reconnect/reuse; no universal serialization/non-ISR proof.",
+    "native_handler_verified": true,
+    "native_handler": "0x815db0",
+    "source_receive": "Event1 only: queue handle207730, four-byte pointer output, no wait.",
+    "source_dispatch": "Optional extension callback20772c may consume/control release. Otherwise calls815b6a then81f298 synchronously. Release810e48 only when requested.",
+    "common_handler_verified": "815b6a:source command5 registration response calls815ac8; successful response copies6 own-address bytes and invokes stock816350. Source commands0e/0f route vendor handlers. Other commands return.",
+    "second_handler_partial": "Complete81f298 dispatcher and literal pool verified with actual80e768 inline-switch thunk. Source8/124 AUTH branches now identified; source-origin freshness and other handler bodies remain incomplete."
+  },
+  "stack_start_lead": {
+    "verified_selector": "0x100",
+    "native_entry": "0x816404",
+    "prefix_source": "fifth-00816350.sample",
+    "actual_calls": [
+      "0x810ed0 at81640c",
+      "0x81eb94 queue-handle setter at816418",
+      "0x12de0 internal4-byte queue creation at816428",
+      "0x813afc at816434"
+    ],
+    "missing": "Original callback producer context and source-instance invalidation; source callback815a4c/common815b6a and complete source dispatcher81f298 are now captured and qualified separately.",
+    "boolean_result_contract": "Primary gap.h declares bool; true1 success/false0 failure. Wrapper fixtures updated to use0/1.",
+    "registered_callback": "0x815a4d",
+    "source_pointer_queue": "0x207730",
+    "event_queue": "0x207734",
+    "allocation_result": "Internal pointer-queue creation result ignored. Final API result is the registration813afc result after ready guard passes; true is not queue-allocation/completion proof."
+  },
+  "native_source_callback": {
+    "entry": "0x815a4c",
+    "verified": "Queues the original source pointer unchanged to207730 and event1 to207734. Does not dereference source data or construct GAP state. Failed pointer enqueue releases810e48; failed wakeup leaves pointer queued.",
+    "checks": "native-source-callback-checks.json",
+    "origin_thread_verified": false,
+    "hardware_bound": false
+  },
+  "native_source_command_dispatch": {
+    "entry": "0x81f298",
+    "complete_code_captured": true,
+    "inline_switch_thunk": "0x80e768 current captured bytes",
+    "checked_commands": 513,
+    "zero_handler_result_cases": 21,
+    "proof": "Handler call addresses/order and release-result forwarding only; all downstream functions substituted.",
+    "focused_targets": {
+      "0x81d314": [
+        "0x132",
+        "0x134",
+        "0x136",
+        "0x167",
+        "0x182"
+      ],
+      "0x81dd18": [
+        "0x8",
+        "0x12",
+        "0x15",
+        "0x17",
+        "0x19",
+        "0x1b",
+        "0x1e",
+        "0x1f",
+        "0x100",
+        "0x124",
+        "0x125",
+        "0x1b8",
+        "0x1b9",
+        "0x1bb"
+      ]
+    },
+    "roles_verified": false,
+    "checks": "native-source-dispatch-checks.json",
+    "focused_roles_verified": {
+      "0x81d314": "Source132 updates advertising/device-state bits and calls816154; not AUTH5.",
+      "0x81dd18": "Source8 routes81d9bc AUTH state source; source124 recognized errors route81dde4 handle-gated AUTH5 completion/failure."
+    }
+  },
+  "native_state_delivery_contract": {
+    "constructor": "0x816154",
+    "emitter": "0x81622c",
+    "snapshot_update": "0x8161b0",
+    "current_state": "0x20775c",
+    "previous_state": "0x20775d",
+    "verified": "Previous-state advances after emitter return even if callback absent or either queue send fails. Unchanged-state second invocation emits nothing.",
+    "receipt": "native-state-delivery-checks.json",
+    "cases": 5,
+    "all_ram_and_queue_results_synthetic": true,
+    "consumer_delivery_or_hardware_proven": false
+  },
+  "native_auth_source": {
+    "source_command": "0x8",
+    "entry": "0x81d9bc",
+    "source_handle_field": "payload+0x10:u16",
+    "source_state_field": "payload+7:u8",
+    "handle_validator": "0x81f784",
+    "connection_id_field": "native record+3:u8",
+    "constructor": "0x816094",
+    "constructor_callsite": "0x81da70",
+    "failure_source_command": "0x124",
+    "failure_source_entry": "0x81dde4",
+    "failure_source_handle_field": "payload+0:u16",
+    "failure_cause_field": "payload+4:u16",
+    "recognized_failure_causes": [
+      "0x5e6",
+      "0x5e3",
+      "0x5ef",
+      "0x5e7"
+    ],
+    "failure_constructor_callsite": "0x81de16",
+    "checked": "native-auth-source-checks.json",
+    "validator_body_qualified": true,
+    "source_instance_freshness_proven": false,
+    "hardware_bound": false,
+    "validator_semantics": "Count207781/table207784/stride0x38; matches record byte0 nonzero and u16 record+0x14 source handle. No peer or generation comparison.",
+    "started_order": "Source8 state3 clears record+4 before STARTED0 event.",
+    "completion": "Source8 state4 emits COMPLETE1/cause0. State5 emits source cause; zero corrected5ed.",
+    "reconnect_freshness_limit": "Synthetic changed-peer/same-handle case produces identical successful AUTH5 bytes. Native source-instance freshness is not established."
+  },
+  "native_connection_source": {
+    "dispatcher": "0x81f81c",
+    "connecting_source_command": "0x12a",
+    "connecting_handler": "0x81f96c",
+    "connecting_handle_field": "source payload+8:u16",
+    "record_allocator": "0x81f620",
+    "connecting_callback": "0x81fa18 calls816114 CONNECT1 before controller acceptance81326e",
+    "connected_source_command": "0x12c",
+    "connected_handler": "0x81f8ac",
+    "connected_handle_field": "source payload+2:u16",
+    "connected_cause_field": "source payload+0:u16",
+    "connected_peer_field": "source payload+15:6bytes",
+    "connected_peer_type_field": "source payload+14:u8",
+    "record_allocated_flag_offset": 0,
+    "record_connection_state_offset": 1,
+    "record_role_offset": 2,
+    "record_connection_id_offset": 3,
+    "connected_order": "Copies handle/state2/peer/type/params to native record before CONNECT2 at81f926.",
+    "failed_connection_order": "Emits CONNECT0 at81f942 before calling actual cleanup81fbcc at81f948; record still exists during callback.",
+    "source73_handler": "0x81fb74 pending read",
+    "checks": "native-connection-source-checks.json",
+    "allocator_cleanup_bodies_qualified": false,
+    "source_instance_freshness_proven": false
+  }
+}

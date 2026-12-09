@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "name": "direct_callback",
+      "mode": 0,
+      "first_actions": [
+        "callback"
+      ],
+      "queue_results": [],
+      "previous_state_updated_without_delivery_ack": true,
+      "unchanged_state_retried": false,
+      "passed": true
+    },
+    {
+      "name": "direct_without_callback",
+      "mode": 0,
+      "first_actions": [],
+      "queue_results": [],
+      "previous_state_updated_without_delivery_ack": true,
+      "unchanged_state_retried": false,
+      "passed": true
+    },
+    {
+      "name": "both_queue_sends_accepted",
+      "mode": 1,
+      "first_actions": [
+        "io_send",
+        "wakeup_send"
+      ],
+      "queue_results": [
+        1,
+        1
+      ],
+      "previous_state_updated_without_delivery_ack": true,
+      "unchanged_state_retried": false,
+      "passed": true
+    },
+    {
+      "name": "io_queue_rejected",
+      "mode": 1,
+      "first_actions": [
+        "io_send"
+      ],
+      "queue_results": [
+        0
+      ],
+      "previous_state_updated_without_delivery_ack": true,
+      "unchanged_state_retried": false,
+      "passed": true
+    },
+    {
+      "name": "wakeup_queue_rejected",
+      "mode": 1,
+      "first_actions": [
+        "io_send",
+        "wakeup_send"
+      ],
+      "queue_results": [
+        1,
+        0
+      ],
+      "previous_state_updated_without_delivery_ack": true,
+      "unchanged_state_retried": false,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "source_sha256": {
+    "eighth-00816154.sample": "118426c031ae00d4f5c49e3b7d5d0ae5f9c5789ae4e9ce24848057ac4966f955",
+    "eighth-00816254.sample": "2d16585ecde7a48fa71fc4c713eb9cf5168d05b2423a6cac27ef5b586a0178ab"
+  },
+  "actual_code": [
+    "state comparator/constructor816154->8161c0",
+    "direct/queued emitter81622c"
+  ],
+  "evidence": "Native8161b0 updates previous-state byte20775d after the emitter returns, including missing callback and either queue-send failure. A second unchanged-state call emits nothing.",
+  "substitutions": [
+    "synthetic RAM/queues",
+    "queue_send12ed6 return values",
+    "callback202100",
+    "ROM logger5aa8"
+  ],
+  "limits": [
+    "Queue-full conditions and late installation are synthetic; no live loss rate is measured.",
+    "Successful queue submission is not proof of consumer delivery.",
+    "CONNECT2/AUTH5 source ordering and original instance remain unproven."
+  ],
+  "hardware_tested": false,
+  "hardware_bindings_enabled": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

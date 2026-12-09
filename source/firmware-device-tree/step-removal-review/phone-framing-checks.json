@@ -1,0 +1,13 @@
+{
+  "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+  "checker_sha256": "2c4c33982798fe686da4d4b4314e269ec7b916b9b133397c3efaaec3f59e6a9f",
+  "evidence_sha256": "994fe50411b619e5dca2d89d538ea8071ebab0a3553ede498026647394bdf252",
+  "both_parsers_strip_command_and_checksum": true,
+  "command72_selects_named_today_step_decoder": true,
+  "first_three_payload_bytes_named_total_steps": true,
+  "actual_apk_byte_order_vectors": 5,
+  "wire_step_bytes": "frame[1..3], big-endian24",
+  "apk_executed": false,
+  "device_calls": false,
+  "flash_ready": false
+}

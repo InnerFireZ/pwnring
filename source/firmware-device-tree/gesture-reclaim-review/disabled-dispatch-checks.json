@@ -1,0 +1,219 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "bdd9eaf94898d2da33a5395973533fb188e556fb6f0ba7680260d82dec278aae",
+  "native_dispatch_cases": [
+    {
+      "selector": 0,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 1,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 2,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": true,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 3,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 4,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": true,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 5,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 6,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 7,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 8,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 9,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 10,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 11,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 12,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 255,
+      "protocol": 1,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 0,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 1,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 2,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": true,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 3,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 4,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": true,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 5,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 6,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 7,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 8,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 9,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 10,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 11,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 12,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    },
+    {
+      "selector": 255,
+      "protocol": 2,
+      "native_trajectory_scheduling_removed": false,
+      "other_native_calls_preserved": true,
+      "callee_saved_and_stack_preserved": true
+    }
+  ],
+  "retained_entry_cases": 2,
+  "reclaimed_interiors_poisoned": true,
+  "actual_switch_helper_executed": true,
+  "substitutions": [
+    "native selector getter and report-format getter return controlled valid selections",
+    "external actions/timer creation recorded without peripheral side effects",
+    "isolated cold-zero RAM"
+  ],
+  "proves": "Observed native selector paths preserve unrelated calls and never enter reclaimed interiors after disabling trajectory entries",
+  "does_not_prove": [
+    "all computed firmware ingress",
+    "physical behavior",
+    "final full-image integration"
+  ],
+  "production_modified": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

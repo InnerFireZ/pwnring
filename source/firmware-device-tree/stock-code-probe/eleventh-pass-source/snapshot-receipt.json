@@ -1,0 +1,70 @@
+{
+  "ProbeActivity.java": {
+    "sha256": "4645672361bf231905dba5e41314ac5cca68352c57ab119a9444d3edd4a01e3f",
+    "bytes": 13934
+  },
+  "ProbePlan.java": {
+    "sha256": "4e23a7433a6711a12197d08a60442bdf6d827b76e0d06d8d5037999662f3fbec",
+    "bytes": 7778
+  },
+  "AndroidManifest.xml": {
+    "sha256": "9a4831762e32f91a2ee4f8f3323aeab672b03ed56776d9e228edc36c8be8eb0d",
+    "bytes": 659
+  },
+  "build.py": {
+    "sha256": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c",
+    "bytes": 1977
+  },
+  "build-report.json": {
+    "sha256": "e28a3597c7cd081f2a7e02022ae09a3b326ac48510e642e216cab5aeca2f0ef3",
+    "bytes": 610
+  },
+  "eleventh-build.log": {
+    "sha256": "af42237ab37a977124bc53dbc170fda6d8b3c729806177d6441d6ab3c3a4784a",
+    "bytes": 2156
+  },
+  "eleventh-build-report.json": {
+    "sha256": "0adcec2fb5f2960334a26d106546f8ee99acff84208b01089363c684c9375fe6",
+    "bytes": 1872
+  },
+  "eleventh-live-trace.jsonl": {
+    "sha256": "c6c53d5a3662de02ee6e0f5c81cd180f978879739dccefeb1137a31d37431ce7",
+    "bytes": 20963
+  },
+  "eleventh-live-read-checks.json": {
+    "sha256": "1421bec3eaf9c1701df38f7e8f9676be097e41ca058f4af62c88cf4330e06151",
+    "bytes": 1346
+  },
+  "pwnring-stock-code-probe.apk": {
+    "sha256": "63603cdbd6ca2aae74ba029f351c49e1d3d7f0a55479a69c0cba9da24bec3892",
+    "bytes": 24973
+  },
+  "pwnring-stock-code-probe.apk.idsig": {
+    "sha256": "6f3618c3800f2bba05a2896a4c5d5aa57da89f38198b821b4529093307e58fa2",
+    "bytes": 5520
+  },
+  "eleventh-00004b00.sample": {
+    "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+    "bytes": 256
+  },
+  "eleventh-002016ac.sample": {
+    "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+    "bytes": 4
+  },
+  "eleventh-00815a4c.sample": {
+    "sha256": "f8d5799d8a325c65530302e04d888052162c2eecbf1196514ca04f80cbde53bf",
+    "bytes": 256
+  },
+  "eleventh-00815b4c.sample": {
+    "sha256": "f4e94a8fb3e803dbbec9b67f1d327633d92d9acd7d6adec10d9b0a2a91b6f049",
+    "bytes": 256
+  },
+  "eleventh-0081f298.sample": {
+    "sha256": "8d27c5bee3190ead96f0a20f6b643cbefe90ce85e8f5b5f73020d35f17b71bee",
+    "bytes": 256
+  },
+  "eleventh-00826400.sample": {
+    "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+    "bytes": 256
+  }
+}

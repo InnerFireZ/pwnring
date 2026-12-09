@@ -1,0 +1,18 @@
+{
+  "status": "bounded_owner_metadata_complete_backend_unqualified",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "cases": 21,
+  "stable_page_metadata_proved": true,
+  "refresh_data_changes_owner": false,
+  "charging_transition_may_emit_no_frame": true,
+  "coherent_owner_generation_supplied": false,
+  "installed_observer": false,
+  "files": {
+    "check_model.py": "2b41615201fadfd80c4b33921f35677a14f5ed2a500676525f11902296252a7b",
+    "model-checks.json": "12ac6af9e538f357669592df35242f6b4f692761bcb27aab1c282a33ea791fcc",
+    "RE-STATE.md": "1febdb1ba7f7b87b5e3c8f311af218a5574258a3bfc0515a0fb36d9685a50474"
+  },
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

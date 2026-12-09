@@ -1,0 +1,56 @@
+{
+  "selected_production_sha256_before_after": "dec9b89ba59d6283541c2167377a7af7b9de93c33d7cd76a40f22185672435a2",
+  "ordinary_rebuild_exact": true,
+  "full_lto_raw": 12035,
+  "full_lto_saving": 84,
+  "full_lto_17_roots_and_two_staging_exports_retained": true,
+  "full_lto_addressed_helpers_removed": [
+    "event_queue_epoch",
+    "now_ms",
+    "orbit_device_restore_name",
+    "orbit_hid_name",
+    "runtime_brightness_off",
+    "runtime_brightness_on",
+    "runtime_connection",
+    "runtime_current_epoch",
+    "runtime_disconnect",
+    "runtime_display",
+    "runtime_frequency",
+    "runtime_irq_lock",
+    "runtime_irq_unlock",
+    "runtime_link",
+    "runtime_server_register",
+    "runtime_server_send",
+    "runtime_stock_hold",
+    "runtime_stock_ota",
+    "runtime_stock_single",
+    "runtime_stock_uart",
+    "runtime_ticks",
+    "sec_hal_link_context",
+    "sec_pairing_ports",
+    "sec_port_authenticate",
+    "sec_stack_ready"
+  ],
+  "explicit_abi_retention_raw": 12399,
+  "explicit_abi_retention_growth": 280,
+  "final_gate_failures": [
+    {
+      "candidate": "full-lto",
+      "type": "KeyError",
+      "detail": "'runtime_frequency'",
+      "passed": false
+    },
+    {
+      "candidate": "retained-abi",
+      "type": "AssertionError",
+      "detail": "Required FINAL now_ms symbol missing",
+      "passed": false
+    }
+  ],
+  "production_source_hash_mismatches": [],
+  "production_selection_changed": false,
+  "major_fixture_rewrite_not_pursued_per_root": true,
+  "hardware_actions": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

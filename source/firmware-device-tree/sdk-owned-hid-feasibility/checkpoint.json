@@ -1,0 +1,67 @@
+{
+  "status": "sdk_owned_task_source_found_target_application_not_qualified",
+  "sdk_units_read": 3,
+  "sdk_units": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/app/keyboard/app_task.c": {
+      "sha256": "35fb23519b1065d50d2835e1816167c897d30a6619f45560fa2b499f5de8bcfc",
+      "lines": 120
+    },
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/rtl876x/arm/startup_rtl876x_gcc.s": {
+      "sha256": "6c3cf7d13b8c10f6b2664c70b18006cfeb3c6a0c76eb70bdac1f0d9e574f8f65",
+      "lines": 371
+    },
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/keyboard/gcc/app.ld": {
+      "sha256": "27f95c890eae66e02c015990fdd3a7d2a6f3bf27ef3df1d964c46f812a0ada91",
+      "lines": 105
+    }
+  },
+  "anchors": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/app/keyboard/app_task.c": {
+      "#define APP_TASK_PRIORITY": 38,
+      "void app_task_init()": 60,
+      "bool app_send_msg_to_apptask": 66,
+      "void app_main_task(void *p_param)\n{": 88
+    },
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/rtl876x/arm/startup_rtl876x_gcc.s": {
+      ".cpu cortex-m4": 11,
+      ".equ _estack": 20,
+      "Reset_Handler:": 30
+    },
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/keyboard/gcc/app.ld": {
+      "INPUT(mem_define.ld)": 3,
+      "APP_DATA_ON (rwx)": 7,
+      "RAM_VECTOR_TABLE 0x00200000:": 45
+    }
+  },
+  "qualified_target_inputs": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid-only-selection-review/selection.json": "e131fc08e34d4e6c33b562ec17bda8ceb96be024ee2679b9c12b8b9325d56440",
+    "/home/bako/ring/analysis/r11c-1304-stock/boot-transition-review/vendor-metadata-checks.json": "bdac8e1da0503edaee88eec149aafe22211fd1c963a3152f7f7ef0fa6ff0e9ac",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/metadata-checks.json": "6a403df17ab5f9b575fc27d4323b1a8913a825ed77ac1a1c89c23b63416f3dcf",
+    "/home/bako/ring/analysis/r11c-1304-stock/ram-init-port/RE-STATE.md": "5f4e4659ccbe2c8c7b646d4f55708f7db617be300f53e14dc1b88d872e6ce162",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/RE-STATE.md": "e4b87c44882f34a41b6188b6c86c2c8d6a511cf92cf6c818269b6771ee9c92d0"
+  },
+  "facts": {
+    "sdk_task_stack_bytes": 1024,
+    "event_payload_bytes": 64,
+    "io_queue_entries": 32,
+    "io_object_size_not_read": true,
+    "stack_plus_event_payload_floor": 1088,
+    "retained_append_free": 292,
+    "retained_private_free": 200,
+    "whole_image_limit": 147456,
+    "header_span": 1024,
+    "whole_body_geometry_limit": 146432
+  },
+  "own_app_queue_serialization_proved": true,
+  "service_callback_instance_lifetime_proved": false,
+  "target_bsp_provided": false,
+  "full_image_fit_proved": false,
+  "boot_transition_proved": false,
+  "new_source_implementation": false,
+  "builds_run": 0,
+  "device_calls": 0,
+  "held_native_work_resumed": false,
+  "firmware_artifacts_created": 0,
+  "flash_ready": false,
+  "review_sha256": "f4f9bde4983994221a680d1e823b6a609b1dee13785c45c5413572cd3a9b841c"
+}

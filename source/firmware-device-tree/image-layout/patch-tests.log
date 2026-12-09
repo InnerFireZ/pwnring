@@ -1,0 +1,22 @@
+{
+  "native_patch_sites_verified": 8,
+  "decoded_replacement_calls": 6,
+  "bl_boundary_cases": 18,
+  "rejected_cases": [
+    "missing",
+    "even",
+    "out_of_flash",
+    "odd_pc",
+    "odd_target",
+    "too_far_positive",
+    "too_far_negative",
+    "middle_instruction",
+    "missing_hooks",
+    "literal_target",
+    "not_function"
+  ],
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "complete_activation_manifest": false,
+  "firmware_package_created": false,
+  "flash_ready": false
+}

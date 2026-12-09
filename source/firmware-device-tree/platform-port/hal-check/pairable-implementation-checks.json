@@ -1,0 +1,133 @@
+{
+  "source": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/fifth-00816350.sample",
+  "source_sha256": "d97b3680977718de3360023603aa7459cd001c24f9f2cd0b9cae3e620e2ea2e1",
+  "entry": "0x816350",
+  "substituted_callee": "0x8139ae",
+  "stock_owned_config_addresses": [
+    "0x207724",
+    "0x20744e"
+  ],
+  "checks": [
+    {
+      "pairable_byte": 0,
+      "oob_byte": 0,
+      "mock_internal_result": 0,
+      "observed_arguments": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "status": 7,
+      "passed": true
+    },
+    {
+      "pairable_byte": 0,
+      "oob_byte": 0,
+      "mock_internal_result": 1,
+      "observed_arguments": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "status": 0,
+      "passed": true
+    },
+    {
+      "pairable_byte": 0,
+      "oob_byte": 0,
+      "mock_internal_result": 255,
+      "observed_arguments": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "status": 0,
+      "passed": true
+    },
+    {
+      "pairable_byte": 1,
+      "oob_byte": 1,
+      "mock_internal_result": 0,
+      "observed_arguments": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "status": 7,
+      "passed": true
+    },
+    {
+      "pairable_byte": 1,
+      "oob_byte": 1,
+      "mock_internal_result": 1,
+      "observed_arguments": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "status": 0,
+      "passed": true
+    },
+    {
+      "pairable_byte": 1,
+      "oob_byte": 1,
+      "mock_internal_result": 255,
+      "observed_arguments": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "status": 0,
+      "passed": true
+    },
+    {
+      "pairable_byte": 255,
+      "oob_byte": 2,
+      "mock_internal_result": 0,
+      "observed_arguments": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "status": 7,
+      "passed": true
+    },
+    {
+      "pairable_byte": 255,
+      "oob_byte": 2,
+      "mock_internal_result": 1,
+      "observed_arguments": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "status": 0,
+      "passed": true
+    },
+    {
+      "pairable_byte": 255,
+      "oob_byte": 2,
+      "mock_internal_result": 255,
+      "observed_arguments": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "status": 0,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "limits": "The internal controller function is never executed. A zero API status proves only modeled request acceptance, not radio transition or completion.",
+  "controller_calls": false,
+  "flash_ready": false
+}

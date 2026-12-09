@@ -1,0 +1,164 @@
+{
+  "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+  "records": [
+    {
+      "evidence_id": "ev_55f6d6c7620bdf01254c0835496c0103b439c39238e5ddbb7b22f6003b62411b",
+      "operation": "inspect_android_method",
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.communication.req.ReadTotalSportDataReq",
+        "method": {
+          "name": "<init>",
+          "reported_signature": "<init>(int): void",
+          "overload_index": 0,
+          "is_constructor": true,
+          "dex_descriptor": "(I)V"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    public ReadTotalSportDataReq(int i) {\n        super((byte) 7);\n        this.theDayOffset = 0;\n        this.theDayOffset = i;\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_8c7dc00690949262c1c59091443d39a23e5d769fa011f0d63f2eca11e6726b17",
+      "operation": "inspect_android_method",
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.communication.rsp.TotalSportDataRsp",
+        "method": {
+          "name": "acceptData",
+          "reported_signature": "acceptData(byte[]): boolean",
+          "overload_index": 0,
+          "is_constructor": false,
+          "dex_descriptor": "([B)Z"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    @Override // com.oudmon.ble.base.communication.rsp.BaseRspCmd\n    public boolean acceptData(byte[] bArr) {\n        byte b = bArr[0];\n        int i = this.curIndex;\n        if (b != i || b >= this.pocketCount) {\n            Log.e(\"Jxr35\", \"acceptData: index 错误 need=\" + this.curIndex + \" received=\" + ((int) b));\n            this.bleStepTotal = null;\n            return false;\n        }\n        if (bArr[2] == 0 && bArr[3] == 0 && bArr[4] == 0) {\n            Log.d(\"Jxr35\", \"没有存储数据\");\n            this.bleStepTotal = null;\n            return false;\n        }\n        if (i == 0) {\n            BleStepTotal bleStepTotal = new BleStepTotal();\n            this.bleStepTotal = bleStepTotal;\n            bleStepTotal.setDaysAgo(BLEDataFormatUtils.BCDToDecimal(bArr[1]));\n            this.bleStepTotal.setYear(BLEDataFormatUtils.BCDToDecimal(bArr[2]) + 2000);\n            this.bleStepTotal.setMonth(BLEDataFormatUtils.BCDToDecimal(bArr[3]));\n            this.bleStepTotal.setDay(BLEDataFormatUtils.BCDToDecimal(bArr[4]));\n            this.bleStepTotal.setTotalSteps(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[5], bArr[6], bArr[7]}));\n            this.bleStepTotal.setRunningSteps(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[8], bArr[9], bArr[10]}));\n            this.bleStepTotal.setCalorie(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[11], bArr[12], bArr[13]}));\n        } else if (i == 1) {\n            int iBCDToDecimal = BLEDataFormatUtils.BCDToDecimal(bArr[1]);\n            int iBCDToDecimal2 = BLEDataFormatUtils.BCDToDecimal(bArr[2]) + 2000;\n            int iBCDToDecimal3 = BLEDataFormatUtils.BCDToDecimal(bArr[3]);\n            int iBCDToDecimal4 = BLEDataFormatUtils.BCDToDecimal(bArr[4]);\n            BleStepTotal bleStepTotal2 = this.bleStepTotal;\n            if (bleStepTotal2 != null && bleStepTotal2.getDaysAgo() == iBCDToDecimal && this.bleStepTotal.getYear() == iBCDToDecimal2 && this.bleStepTotal.getMonth() == iBCDToDecimal3 && this.bleStepTotal.getDay() == iBCDToDecimal4) {\n                this.bleStepTotal.setWalkDistance(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[5], bArr[6], bArr[7]}));\n                this.bleStepTotal.setSportDuration(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[8], bArr[9]}) * 60);\n                this.bleStepTotal.setSleepDuration(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[10], bArr[11]}) * 60);\n            }\n        }\n        int i2 = this.curIndex + 1;\n        this.curIndex = i2;\n        return i2 != this.pocketCount;\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_237efb972c4a4e71795677315c76e702c8007637d0d22419d5498e48a5e3d88e",
+      "operation": "inspect_android_method",
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.communication.req.ReadDetailSportDataReq",
+        "method": {
+          "name": "<init>",
+          "reported_signature": "<init>(int, int, int): void",
+          "overload_index": 0,
+          "is_constructor": true,
+          "dex_descriptor": "(III)V"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    public ReadDetailSportDataReq(int i, int i2, int i3) {\n        super(Constants.CMD_GET_STEP_SOMEDAY_DETAIL);\n        if (i > 29) {\n            throw new IllegalArgumentException(\"dayOffset 最大只到29\");\n        }\n        if (i2 > i3 || i3 > 95) {\n            throw new IllegalArgumentException(\"数据段索引值异常\");\n        }\n        this.data = new byte[]{(byte) i, 15, (byte) i2, (byte) i3, 1};\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_893e04a012d162141cfe579503879c00845addedbca162171516c2f9d48e3133",
+      "operation": "inspect_android_method",
+      "normalized_result": {
+        "engine": {
+          "name": "jadx-headless-mcp",
+          "version": "0.7.1",
+          "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+          "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+          "worker_count": 1,
+          "heap_limit_mib": 768
+        },
+        "class_name": "com.oudmon.ble.base.communication.rsp.TodaySportDataRsp",
+        "method": {
+          "name": "acceptData",
+          "reported_signature": "acceptData(byte[]): boolean",
+          "overload_index": 0,
+          "is_constructor": false,
+          "dex_descriptor": "([B)Z"
+        },
+        "overload_count": 1,
+        "representation": "java",
+        "body_status": "available",
+        "fell_back": false,
+        "markers": [],
+        "source": {
+          "status": "complete",
+          "text": "    @Override // com.oudmon.ble.base.communication.rsp.BaseRspCmd\n    public boolean acceptData(byte[] bArr) {\n        BleStepTotal bleStepTotal = new BleStepTotal();\n        this.sportTotal = bleStepTotal;\n        bleStepTotal.setTotalSteps(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[0], bArr[1], bArr[2]}));\n        this.sportTotal.setRunningSteps(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[3], bArr[4], bArr[5]}));\n        this.sportTotal.setCalorie(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[6], bArr[7], bArr[8]}));\n        this.sportTotal.setWalkDistance(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[9], bArr[10], bArr[11]}));\n        this.sportTotal.setSportDuration(BLEDataFormatUtils.bytes2Int(new byte[]{bArr[12], bArr[13]}) * 60);\n        Calendar calendar = Calendar.getInstance();\n        this.sportTotal.setDaysAgo(0);\n        this.sportTotal.setYear(calendar.get(1));\n        this.sportTotal.setMonth(calendar.get(2) + 1);\n        this.sportTotal.setDay(calendar.get(5));\n        return false;\n    }",
+          "reported_total_bytes": null
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_8e4d0223e969e28149a5819af7071765d44082c1f4881afc8268f1476596e4e4",
+      "operation": "inspect_android_class",
+      "class_name": "com.oudmon.ble.base.communication.Constants",
+      "fields": [
+        {
+          "name": "CMD_GET_STEP_SOMEDAY_DETAIL",
+          "reported_type": "byte",
+          "dex_static_value": {
+            "type": "byte",
+            "value": 67
+          }
+        },
+        {
+          "name": "CMD_GET_STEP_TODAY",
+          "reported_type": "byte",
+          "dex_static_value": {
+            "type": "byte",
+            "value": 72
+          }
+        },
+        {
+          "name": "CMD_GET_STEP_TOTAL_SOMEDAY",
+          "reported_type": "byte",
+          "dex_static_value": {
+            "type": "byte",
+            "value": 7
+          }
+        }
+      ]
+    }
+  ]
+}

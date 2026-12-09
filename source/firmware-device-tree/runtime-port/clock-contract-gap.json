@@ -1,0 +1,99 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "production_object_sha256_before_after": "e72c424576a4b4de2f0199e140cfe3eb4757d2a7f2ff7d538bde2caaa7ea3293",
+  "script_sha256": "261735286152356aeb64f5577fbc5cb0a91d90577f5b99edc8f330e832b27a7b",
+  "source_functions_sha256": {
+    "0x8278ac": "55a68fa06511acf1e034c475d6a7177f2ba5da5657ad3176fa1a599c4ecf5bb9",
+    "0x8279e4": "3c8e3e331d861ab774a5e0d090f8503732452800f8cc729c94c6827c61c9f308",
+    "0x8279f2": "fddea5635a079a019647b605cfb0c192bebc8207e5c0b28fea715b4306a6d43f"
+  },
+  "sdk_sha256": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/os/os_sched.h": "d0b16b2a1a6dc03f7f4bd7388305b50ee2994f1acfd0c7f739c7a807c9aafadb",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_rtc.h": "b4fe0f292d7eb7d39eef0a336e37832c44ab123bbe65a019dfe65a5a1124aa60",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/rtl876x.h": "176be5f523c9d0f08e3bc7282a744ce4d5587e6be04ad01cff55193376a7b077",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/peripheral/rtl876x_rtc.c": "2cb59c3bb4006cf370007f5d204c040a9c21ede1ba1edc14e8cac841a00c2f3b"
+  },
+  "native_wall_clock_cases": [
+    {
+      "source_flag": 0,
+      "frequency": 32768,
+      "native_seconds_before": 101,
+      "native_seconds_after_wall_set": 51,
+      "wall_setter_wrote_base_before_rebase": true,
+      "rebase_body_modeled": true,
+      "raw_counter_unchanged_in_fixture": true,
+      "passed": true
+    },
+    {
+      "source_flag": 0,
+      "case": "native_getter_discards_half_second",
+      "passed": true
+    },
+    {
+      "source_flag": 0,
+      "case": "independent_seconds_offset_changes_output",
+      "passed": true
+    },
+    {
+      "source_flag": 1,
+      "frequency": 32000,
+      "native_seconds_before": 101,
+      "native_seconds_after_wall_set": 51,
+      "wall_setter_wrote_base_before_rebase": true,
+      "rebase_body_modeled": true,
+      "raw_counter_unchanged_in_fixture": true,
+      "passed": true
+    },
+    {
+      "source_flag": 1,
+      "case": "native_getter_discards_half_second",
+      "passed": true
+    },
+    {
+      "source_flag": 1,
+      "case": "independent_seconds_offset_changes_output",
+      "passed": true
+    }
+  ],
+  "counter_domain_examples": [
+    {
+      "frequency": 32000,
+      "hypothetical_24bit_wrap": [
+        16777200,
+        16
+      ],
+      "runtime_uint32_delta": 4278190112,
+      "24bit_delta": 32,
+      "uint32_elapsed_millis": 133693441,
+      "24bit_elapsed_millis": 1,
+      "actual_ring_counter_width_claimed": false
+    },
+    {
+      "frequency": 32768,
+      "hypothetical_24bit_wrap": [
+        16777200,
+        16
+      ],
+      "runtime_uint32_delta": 4278190112,
+      "24bit_delta": 32,
+      "uint32_elapsed_millis": 130560000,
+      "24bit_elapsed_millis": 0,
+      "actual_ring_counter_width_claimed": false
+    }
+  ],
+  "prior_negative_leads_reused": {
+    "13163/13181": "No exact current-unit symbol/entry/return-unit qualification; not rescanned or called",
+    "raw40000130": "Hardware counter width, prescaler, stop/reset lifetime and source transitions unproved"
+  },
+  "missing_minimum_contract": [
+    "An exact current-unit monotonic API entry with return width/units and scheduler/low-power lifetime, OR exact RTC width/prescaler/reset/source-transition contract",
+    "A common monotonic domain for elapsed deadlines and genuine physical press-start timestamps"
+  ],
+  "selected_provider": null,
+  "runtime_ticks_still_unresolved": true,
+  "production_source_or_object_changed": false,
+  "blocked_lifecycle_auth_or_ROM_task_resumed": false,
+  "new_live_calls": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

@@ -1,0 +1,13 @@
+{
+  "service_compile": "PASS",
+  "compile_scope": "Real service and dependencies; temporary MainActivity stub because FirmwareActivity is being added independently",
+  "method_tests": "Service method checks PASS: 17 checks; read-only legacy action normalization, button modes, pending/connection/HID guards.",
+  "hardware_and_firmware_gate_byte_identical": true,
+  "release_zero_ack_and_timeout_preserved": true,
+  "hid_enter_ack_handoff_preserved": true,
+  "legacy_source_not_in_apk_sources": true,
+  "service_sha256": "b27767e0e101d6bd134a7545f6015bdc0b94acbc1c561659010edb57af312f28",
+  "test_directory": "/tmp/pwnring-service-no-motion-qgi7x_21",
+  "device_access": false,
+  "radio_or_firmware_writes": false
+}

@@ -1,0 +1,28 @@
+{
+  "checks": 408,
+  "captured_clock_entrypoints": [
+    "0x13162",
+    "0x13180"
+  ],
+  "sdk_header_sha256": "d0b16b2a1a6dc03f7f4bd7388305b50ee2994f1acfd0c7f739c7a807c9aafadb",
+  "capture_trace_sha256": "70f046b87e66fdc5c966be36bfda6f98466e85edfa706c2124cec2c26209f647",
+  "capture_firmware": "RT11C_1.00.12_250610",
+  "capture_clock_patch_slots_zero": true,
+  "compiled_m0_uint64_wrapper_abi_checked": true,
+  "modeled_inputs": [
+    "kernel getter result at fcf6; default modeled mode does not consume captured10014 metadata",
+    "configHz at captured pointer200464+20",
+    "guard byte at captured pointer200364+19",
+    "integer quotient/remainder at3f97a",
+    "synthetic bool(uint64_t*) clock patch callback; never installed on device"
+  ],
+  "quantization_examples": {
+    "hz100_quantum_ms": 10,
+    "hz128_reported_ms_per128ticks": 896,
+    "hz1024_quantum_ms": 0
+  },
+  "pre_scheduler_api_qualified": false,
+  "sleep_reset_continuity_proven": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

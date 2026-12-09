@@ -1,0 +1,68 @@
+{
+  "worker_receipt_sha256": "185b1684a9c08a52a64669bb13cc8a88047bc36afc9b3280d152a9bd8f52ef95",
+  "prior_contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "prior_root_review_sha256": "c75df07bb170dcaf2837cf81e2fabd5fd8368ec9eb93e567023e7923a62d0b00",
+  "root_reviewed_aligned_bytes": 140,
+  "ranges": [
+    {
+      "start": "0x83f06c",
+      "end_exclusive": "0x83f0e0",
+      "bytes": 116,
+      "sha256": "ac4fab9dfd6808e8d3a231018e943717de12491bdc940c5ee71f9c0aace7cb39"
+    },
+    {
+      "start": "0x83f8ec",
+      "end_exclusive": "0x83f904",
+      "bytes": 24,
+      "sha256": "1491b203edde77505386c1ca163291ebd9b748866c70caa9148e0f293fac1231"
+    }
+  ],
+  "mandatory_entry_patches": [
+    {
+      "address": "0x83f068",
+      "expected": "f8b5",
+      "replacement": "7047"
+    },
+    {
+      "address": "0x83f8e8",
+      "expected": "0549",
+      "replacement": "7047"
+    }
+  ],
+  "unclaimed_alignment_bytes_preserved": [
+    {
+      "address": "0x83f06a",
+      "bytes": "1d4c"
+    },
+    {
+      "address": "0x83f8ea",
+      "bytes": "4a79"
+    }
+  ],
+  "retained_neighbor_guards": [
+    {
+      "address": "0x83f064",
+      "expected": "70bd0000"
+    },
+    {
+      "address": "0x83f0e0",
+      "expected": "e8db200098852000"
+    },
+    {
+      "address": "0x83f8e4",
+      "expected": "dcdb2000"
+    },
+    {
+      "address": "0x83f904",
+      "expected": "f3b581b01f4b0093"
+    }
+  ],
+  "allowed_use": "isolated offline packing only after exact676 guard replacement",
+  "not_selected_in_current_676_layout": true,
+  "whole_entry_reuse_approved": false,
+  "static_limit": "Observed whole-image halfword direct branch/ADR/PC-load encodings and all byte-aligned32-bit address words only; arbitrary computed ingress not globally disproved.",
+  "final_reference_requirement": "No retained-original ABI ingress into retired bodies; intentional new symbols in reused ranges require normal linked-call/relocation validation",
+  "variable_original_returns_not_preserved": true,
+  "canonical_changes": false,
+  "flash_ready": false
+}

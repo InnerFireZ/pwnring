@@ -1,0 +1,154 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "compile_guards": [
+    "PWNRING_SELECT_STOCK17_MENU_ABI",
+    "PWNRING_NO_HEART_MENU",
+    "PWNRING_NO_STEP_MENU"
+  ],
+  "missing_selector_rejections": [
+    {
+      "selected": [],
+      "rejected": true
+    },
+    {
+      "selected": [
+        "PWNRING_NO_STEP_MENU"
+      ],
+      "rejected": true
+    },
+    {
+      "selected": [
+        "PWNRING_NO_HEART_MENU"
+      ],
+      "rejected": true
+    },
+    {
+      "selected": [
+        "PWNRING_NO_HEART_MENU",
+        "PWNRING_NO_STEP_MENU"
+      ],
+      "rejected": true
+    },
+    {
+      "selected": [
+        "PWNRING_SELECT_STOCK17_MENU_ABI"
+      ],
+      "rejected": true
+    },
+    {
+      "selected": [
+        "PWNRING_SELECT_STOCK17_MENU_ABI",
+        "PWNRING_NO_STEP_MENU"
+      ],
+      "rejected": true
+    },
+    {
+      "selected": [
+        "PWNRING_SELECT_STOCK17_MENU_ABI",
+        "PWNRING_NO_HEART_MENU"
+      ],
+      "rejected": true
+    }
+  ],
+  "arm": {
+    "heart_identity_proof": {
+      "receipt_sha256": "fb33cef9fda4e29817d35f70d8ae2d2eb795579e35dfe82f7948b104813c552f",
+      "checker_sha256": "8f74d65568d9ef8423b36362672bf8d71f7e344e02a140ad1d3caec1c841c924",
+      "phone_source_sha256": "63445797f4b5ba437ec120ceaa1c0996fc02167cd203014eb56bebeec6b88002",
+      "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+      "native_cases": 8
+    },
+    "functions": {
+      "pwn_stock17_menu_next": {
+        "bytes": 16,
+        "code": "401cc0b2022801d0032800d105207047",
+        "instructions": [
+          "adds r0, r0, #1",
+          "uxtb r0, r0",
+          "cmp r0, #2",
+          "beq #0xc",
+          "cmp r0, #3",
+          "bne #0xe",
+          "movs r0, #5",
+          "bx lr"
+        ]
+      },
+      "pwn_stock17_menu_restore": {
+        "bytes": 18,
+        "code": "6879022801d0032801d10520687100287047",
+        "instructions": [
+          "ldrb r0, [r5, #5]",
+          "cmp r0, #2",
+          "beq #0xa",
+          "cmp r0, #3",
+          "bne #0xe",
+          "movs r0, #5",
+          "strb r0, [r5, #5]",
+          "cmp r0, #0",
+          "bx lr"
+        ]
+      }
+    },
+    "native_caller_checks": {
+      "original_candidate_comparisons": 1044,
+      "cycle": [
+        1,
+        5,
+        1,
+        5,
+        1,
+        5,
+        1
+      ],
+      "page12_tap_preserved": true,
+      "stale_current3_and_saved3_or4_handled": true,
+      "callee_saved_sp_redzones_preserved": true
+    },
+    "code_bytes": 34,
+    "cantunwind_bytes": 16,
+    "writable_allocated_bytes": 0,
+    "undefined_symbols": [],
+    "executable_relocations": false
+  },
+  "leaf_abi": {
+    "cases": 512,
+    "next_upper_input_bits_and_uxtb_cases": 256,
+    "restore_cmp0_nzcv_cases": 256,
+    "other_registers_preserved": true,
+    "only_saved_byte_written": true
+  },
+  "code_bytes": 34,
+  "baseline_code_bytes": 26,
+  "code_delta_bytes": 8,
+  "cantunwind_bytes": 16,
+  "new_ram_bytes": 0,
+  "current_and_saved12_preserved": true,
+  "native_expectation_changes": [
+    [
+      "if current==2:expected[13]=expected[5]=5",
+      "if current in (1,2):expected[13]=expected[5]=5"
+    ],
+    [
+      "if saved==3:expected[13]=expected[5]=5",
+      "if saved in (2,3):expected[13]=expected[5]=5"
+    ],
+    [
+      "assert cycle==[1,2,5,1,2,5,1]",
+      "assert cycle==[1,5,1,5,1,5,1]"
+    ]
+  ],
+  "object_path": "analysis/r11c-1304-stock/step-removal-review/menu-variant/build/stock17-step-menu.o",
+  "object_sha256": "40fa82e52c8581e68e0122fcabb17d899461c557d20619a91b4544b5d94d962f",
+  "source_sha256": {
+    "analysis/r11c-1304-stock/step-removal-review/menu-variant/stock17_step_menu.c": "bec80649ab47e4d5edb0a4928c6ca66d4abd8a4b95e61e0b6fe5867460c76cc1",
+    "analysis/r11c-1304-stock/step-removal-review/menu-variant/check_menu_variant.py": "abcb686c0c0c0395e4f6c9f894122b92e1baad6747c347fcb399a4fe8ebbd981",
+    "analysis/r11c-1304-stock/runtime-port/menu-binding/check_menu.py": "087f8a825edb43b864c0d8bc68c832a5c1bd6fd8090ce8bb1bff01d7e3d6b657",
+    "analysis/r11c-1304-stock/pulse-removal-review/menu-check.py": "a5c5398212f2bacf3117d14ad53e600cd89561c1998dabdaa4ba77952451adb1"
+  },
+  "frozen195_inputs_unchanged": true,
+  "canonical_menu_unchanged": true,
+  "production_selected": false,
+  "full_step_removal_proved": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

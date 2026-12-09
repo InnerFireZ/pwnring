@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "test": "FirmwareImageTest",
+      "passed": true,
+      "output": "FirmwareImage PASS: wrapper/hardware/version/bounds/CRC checks, immutable bytes, retired-image rejection and empty release allowlist"
+    },
+    {
+      "test": "FirmwareTransferTest",
+      "passed": true,
+      "output": "FirmwareTransfer PASS: empty release gate, preflight/no writes, exact framing/blocks, serialized local+device acknowledgments, stale/error/timeout/disconnect handling and post-reboot identity verification"
+    }
+  ],
+  "sources_sha256": {
+    "android/src/com/bako/ringlab/FirmwareImage.java": "7d407b57affd76cf7e2cee6748a1edb39b16b8dfce46d2be59443757176a6765",
+    "android/src/com/bako/ringlab/FirmwareTransfer.java": "5f43121e3192dc2815026f4db1211b179c7e5234e0772ed6124a9099e707cb84",
+    "android/tests/FirmwareImageTest.java": "f35b5676b6e1a4163d08bcfce684cc54d4ba2492b4b646c116f541bd7afa545b",
+    "android/tests/FirmwareTransferTest.java": "fab1e6121f8a7b07b2dd52cf6072879872059d40e3284ce47bf3c07a3b15cad3"
+  },
+  "hardware_tested": false,
+  "approved_releases": 0,
+  "firmware_written": false,
+  "flash_ready": false
+}

@@ -1,0 +1,24 @@
+{
+  "status": "fixed_two_owner_prototype_passed_routes_and_state_uninstalled",
+  "files": {
+    "owner_wrappers.S": "00dc3fd2dfd9ab49a0abe95f984e9040de4e35294cc7ef0be3705f60407e3b51",
+    "check_owners.py": "8800a332aee8ff943ca5dc0cae3af0b86df1713b9eb426c08be64ed88891b86d",
+    "checks.json": "52116924db5cdb341d313e0e70c28f822e0a420e7ec20ebe80174aa27bd730ae",
+    "commands.json": "2e2d1567a8b58994bfc1083f1b03c9b39e4312bcbe8fea8de98d4fd85316660b",
+    "RE-STATE.md": "d4182fb30b5c8e63c724ed2a16d3452fc8627496dd0068561ee99a95babb4db7",
+    "build/owner-wrappers.o": "c436c79955a269b9af1aa9bd10e3109c5c335473ae51b77d1932676e9f98ce71",
+    "build/owners-and-core.o": "207bd2cea205f23e412ef2801de7e5bc49053dc37fb04c044f9247ce9f25ee9e"
+  },
+  "wrapper_bytes": 136,
+  "conditional_veneer_proxy_bytes": 12,
+  "known_stack_max": 84,
+  "main_paired_cases": 40,
+  "main_native_executions": 80,
+  "additional_default_executions": 4,
+  "state_unbound": true,
+  "default_caller_route_installed": false,
+  "allocation": false,
+  "core_modified": false,
+  "canonical_changes": false,
+  "flash_ready": false
+}

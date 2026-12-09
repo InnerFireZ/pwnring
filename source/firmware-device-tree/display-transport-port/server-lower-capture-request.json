@@ -1,0 +1,377 @@
+{
+  "prepared_at_utc": "2026-11-25T16:47:58.026019+00:00",
+  "identity": {
+    "device": "R11C_1304",
+    "mac": "XX:XX:XX:XX:XX:XX",
+    "hardware": "RT11C_V1.0",
+    "firmware": "RT11C_1.00.12_250610"
+  },
+  "verified_live_receipt": "stock-code-probe/fourteenth-live-read-checks.json",
+  "adapter_page_sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+  "measured_dispatch_routes": [
+    {
+      "selector": "0x3104",
+      "measured_instructions": 35,
+      "stop_before_unmeasured": {
+        "address": "0x82157c",
+        "arguments": [
+          8573029,
+          2105344,
+          259,
+          257
+        ],
+        "r4": "0x202004",
+        "return": "0x81be07"
+      },
+      "branch_path": [
+        "0x81b8a8",
+        "0x81b8aa",
+        "0x81b8ac",
+        "0x81b8ae",
+        "0x81b8b0",
+        "0x81b8b2",
+        "0x81b8b4",
+        "0x81b8b6",
+        "0x81b8b8",
+        "0x81b8ba",
+        "0x81b8bc",
+        "0x81b8be",
+        "0x81b8c0",
+        "0x81b8c2",
+        "0x81b8c4",
+        "0x81b8c6",
+        "0x81b8c8",
+        "0x81b8ca",
+        "0x81b8cc",
+        "0x81b8ce",
+        "0x81b8d0",
+        "0x81b8d2",
+        "0x81b93e",
+        "0x81b940",
+        "0x81b942",
+        "0x81b956",
+        "0x81b958",
+        "0x81b95a",
+        "0x81b95c",
+        "0x81b95e",
+        "0x81b974",
+        "0x81b976",
+        "0x81ba56",
+        "0x81be00",
+        "0x81be02"
+      ]
+    },
+    {
+      "selector": "0x3108",
+      "measured_instructions": 43,
+      "stop_before_unmeasured": {
+        "address": "0x8216a8",
+        "arguments": [
+          3,
+          55,
+          4,
+          2106112
+        ],
+        "r4": "0x202320",
+        "return": "0x81be67"
+      },
+      "branch_path": [
+        "0x81b8a8",
+        "0x81b8aa",
+        "0x81b8ac",
+        "0x81b8ae",
+        "0x81b8b0",
+        "0x81b8b2",
+        "0x81b8b4",
+        "0x81b8b6",
+        "0x81b8b8",
+        "0x81b8ba",
+        "0x81b8bc",
+        "0x81b8be",
+        "0x81b8c0",
+        "0x81b8c2",
+        "0x81b8c4",
+        "0x81b8c6",
+        "0x81b8c8",
+        "0x81b982",
+        "0x81b984",
+        "0x81b986",
+        "0x81b988",
+        "0x81b98a",
+        "0x81b98c",
+        "0x81b98e",
+        "0x81b990",
+        "0x81b992",
+        "0x81b994",
+        "0x81b996",
+        "0x81b998",
+        "0x81b99a",
+        "0x81ba78",
+        "0x81be4c",
+        "0x81be4e",
+        "0x81be50",
+        "0x81be52",
+        "0x81be54",
+        "0x81be56",
+        "0x81be58",
+        "0x81be5a",
+        "0x81be5c",
+        "0x81be5e",
+        "0x81be60",
+        "0x81be62"
+      ]
+    },
+    {
+      "selector": "0x3102",
+      "measured_instructions": 52,
+      "stop_before_unmeasured": {
+        "address": "0x820b30",
+        "arguments": [
+          2106112,
+          2106368,
+          308,
+          8716545
+        ],
+        "r4": "0x202320",
+        "return": "0x81bddb"
+      },
+      "branch_path": [
+        "0x81b8a8",
+        "0x81b8aa",
+        "0x81b8ac",
+        "0x81b8ae",
+        "0x81b8b0",
+        "0x81b8b2",
+        "0x81b8b4",
+        "0x81b8b6",
+        "0x81b8b8",
+        "0x81b8ba",
+        "0x81b8bc",
+        "0x81b8be",
+        "0x81b8c0",
+        "0x81b8c2",
+        "0x81b8c4",
+        "0x81b8c6",
+        "0x81b8c8",
+        "0x81b8ca",
+        "0x81b8cc",
+        "0x81b8ce",
+        "0x81b8d0",
+        "0x81b8d2",
+        "0x81b93e",
+        "0x81b940",
+        "0x81b942",
+        "0x81b956",
+        "0x81b958",
+        "0x81b95a",
+        "0x81b95c",
+        "0x81b95e",
+        "0x81b960",
+        "0x81b962",
+        "0x81b964",
+        "0x81b966",
+        "0x81b968",
+        "0x81b96a",
+        "0x81b96c",
+        "0x81b96e",
+        "0x81b970",
+        "0x81b972",
+        "0x81bdc0",
+        "0x81bdc2",
+        "0x81bdc4",
+        "0x81bdc6",
+        "0x81bdc8",
+        "0x81bdca",
+        "0x81bdcc",
+        "0x81bdce",
+        "0x81bdd0",
+        "0x81bdd2",
+        "0x81bdd4",
+        "0x81bdd6"
+      ]
+    }
+  ],
+  "native_abi_observations": [
+    {
+      "adapter_entry": "0x81be00",
+      "input_words": [
+        8573029
+      ],
+      "target": "0x82157c",
+      "register_arguments": [
+        8573029
+      ],
+      "stack_arguments": [],
+      "output_pointer_r4": "0x202004"
+    },
+    {
+      "adapter_entry": "0x81be00",
+      "input_words": [
+        0
+      ],
+      "target": "0x82157c",
+      "register_arguments": [
+        0
+      ],
+      "stack_arguments": [],
+      "output_pointer_r4": "0x202004"
+    },
+    {
+      "adapter_entry": "0x81be4c",
+      "input_words": [
+        3,
+        55,
+        4,
+        2106112,
+        16,
+        1,
+        2106144
+      ],
+      "target": "0x8216a8",
+      "register_arguments": [
+        3,
+        55,
+        4,
+        2106112
+      ],
+      "stack_arguments": [
+        16,
+        1
+      ],
+      "output_pointer_r4": "0x202320"
+    },
+    {
+      "adapter_entry": "0x81be4c",
+      "input_words": [
+        291,
+        311,
+        65540,
+        2106112,
+        65552,
+        257,
+        2106144
+      ],
+      "target": "0x8216a8",
+      "register_arguments": [
+        35,
+        55,
+        4,
+        2106112
+      ],
+      "stack_arguments": [
+        16,
+        1
+      ],
+      "output_pointer_r4": "0x202320"
+    },
+    {
+      "adapter_entry": "0x81bdc0",
+      "input_words": [
+        2106112,
+        2106368,
+        308,
+        8716545,
+        8716801,
+        8717057,
+        2106144
+      ],
+      "target": "0x820b30",
+      "register_arguments": [
+        2106112,
+        2106368,
+        308,
+        8716545
+      ],
+      "stack_arguments": [
+        8716801,
+        8717057
+      ],
+      "output_pointer_r4": "0x202320"
+    },
+    {
+      "adapter_entry": "0x81bdc0",
+      "input_words": [
+        2106112,
+        2106368,
+        65844,
+        8716545,
+        8716801,
+        8717057,
+        2106144
+      ],
+      "target": "0x820b30",
+      "register_arguments": [
+        2106112,
+        2106368,
+        308,
+        8716545
+      ],
+      "stack_arguments": [
+        8716801,
+        8717057
+      ],
+      "output_pointer_r4": "0x202320"
+    }
+  ],
+  "next_exact_code_ranges": [
+    {
+      "address": "0x82157c",
+      "bytes": 256,
+      "repeat": 2,
+      "edge": "3104 adapter81be02 BL; general callback registration"
+    },
+    {
+      "address": "0x8216a8",
+      "bytes": 256,
+      "repeat": 2,
+      "edge": "3108 adapter81be62 BL; native send data"
+    },
+    {
+      "address": "0x820b30",
+      "bytes": 256,
+      "repeat": 2,
+      "edge": "3102 adapter81bdd6 BL; actual service registration"
+    },
+    {
+      "address": "0x81bbd4",
+      "bytes": 64,
+      "repeat": 2,
+      "edge": "3102 branch81bdda and3108 branch81be66; shared output return"
+    },
+    {
+      "address": "0x81c416",
+      "bytes": 32,
+      "repeat": 2,
+      "edge": "3104 branch81be06; common dispatcher exit"
+    }
+  ],
+  "retained_guards": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeat": 2,
+      "must_match": "Existing exact stock12 anchor in guarded ProbePlan"
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeat": 2,
+      "must_match": "word+12=0x2016ac"
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeat": 2,
+      "must_match": "0x81b8a9"
+    }
+  ],
+  "no_safe_binding_yet_reason": "Adapters resolve exact native ABIs, but lower bodies and shared return remain unread; no send-copy/acceptance/resource or callback ownership inference",
+  "sources_sha256": {
+    "display-transport-port/plan_server_lower_capture.py": "28947729ab7cf5597dbed4b629dd47f5c52d301806624400cdacd2e152aaca13",
+    "platform-port/hal-check/trace_dispatch_routes.py": "a7fb42879bf046382da9165faa28b23acd8a3fa348b3f1beaf3522d5a24115f0"
+  },
+  "phone_actions_performed": false,
+  "production_binding_added": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

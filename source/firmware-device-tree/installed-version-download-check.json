@@ -1,0 +1,11 @@
+{
+  "available": true,
+  "source_url": "https://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.12_250610.bin",
+  "url_provenance": "Exact installed version substituted into the observed official same-model download path; not an app-advertised update URL",
+  "path": "firmware/original/R11C_1304/RT11C_1.00.12_250610.bin",
+  "bytes": 135816,
+  "sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+  "matches_reported_installed_version": true,
+  "read_from_device": false,
+  "full_flash_backup": false
+}

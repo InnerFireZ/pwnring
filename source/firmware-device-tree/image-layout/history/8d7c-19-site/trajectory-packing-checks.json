@@ -1,0 +1,72 @@
+{
+  "contract_sha256": "d200fdb0741bcfa47594afbfd375c9162b88c9563e25c1bb02086da8dcf8d2aa",
+  "fixed_range_capacity_bytes": 820,
+  "temporary_three_range_fixture_passed": true,
+  "mandatory_bx_lr_stubs_and_neighbors_checked": true,
+  "all_other_original_bytes_preserved": true,
+  "rejected_cases": [
+    "literal_reclaimed_hook",
+    "mid_instruction_reclaimed_hook",
+    "outside_fixed_range",
+    "writeable_reclaim",
+    "wrong_reclaim_alignment",
+    "reclaimed_unsupported_instruction",
+    "missing_first_stub",
+    "missing_second_stub",
+    "unused_reclaim_byte",
+    "outside_original_byte"
+  ],
+  "whole_dec9_diagnostic": {
+    "object_sha256": "dec9b89ba59d6283541c2167377a7af7b9de93c33d7cd76a40f22185672435a2",
+    "input_flash_sections_retained": 154,
+    "input_flash_bytes_retained": 12119,
+    "global_function_exports_retained": 116,
+    "staging_exports_retained": true,
+    "actual_link_map_sections": {
+      ".reclaim_a": {
+        "start": 8619594,
+        "bytes": 114,
+        "end_exclusive": 8619708
+      },
+      ".reclaim_b": {
+        "start": 8619712,
+        "bytes": 148,
+        "end_exclusive": 8619860
+      },
+      ".reclaim_c": {
+        "start": 8672340,
+        "bytes": 556,
+        "end_exclusive": 8672896
+      },
+      ".text": {
+        "start": 8679884,
+        "bytes": 11034,
+        "end_exclusive": 8690918
+      },
+      ".rodata": {
+        "start": 8690920,
+        "bytes": 267,
+        "end_exclusive": 8691187
+      }
+    },
+    "reclaim_bytes_actually_selected": 818,
+    "append_span_bytes": 11303,
+    "append_span_rounded4": 11304,
+    "append_headroom_before_missing_providers_bytes": 524,
+    "undefined_symbols": [
+      "runtime_notify",
+      "sec_port_apply_pairable"
+    ],
+    "undefined_substitutions": false,
+    "extra_gc_or_icf": false,
+    "strict_final_link_passed": false,
+    "production_elf_published": false,
+    "current_object_allocation_fits": true,
+    "complete_firmware_fit_proven": false
+  },
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "temporary_artifacts_removed": true,
+  "complete_activation_manifest": false,
+  "install_approved": false,
+  "flash_ready": false
+}

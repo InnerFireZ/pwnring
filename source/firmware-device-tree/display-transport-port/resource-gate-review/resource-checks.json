@@ -1,0 +1,236 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "selected_application_functions": [
+    {
+      "start": "0x8307b4",
+      "end_exclusive": "0x8307c6",
+      "role": "operations pointer append",
+      "bytes": 18,
+      "sha256": "4f07026909a1ab940c4065a99b4398ed436e8ad42f6ea76fd1b95afbaf45e007",
+      "references": {
+        "branches": [
+          "0x828cc0",
+          "0x828cc8",
+          "0x831e56",
+          "0x833b74",
+          "0x83b324",
+          "0x83b6bc"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x830832",
+      "end_exclusive": "0x830868",
+      "role": "aggregate slot3 admission",
+      "bytes": 54,
+      "sha256": "9681454a8b6e8aee2c802f632d3961719dcf803fe8ffd2f2ae5ca04fab683b2f",
+      "references": {
+        "branches": [],
+        "words": [
+          "0x8269cc"
+        ]
+      }
+    },
+    {
+      "start": "0x83ae8e",
+      "end_exclusive": "0x83aeda",
+      "role": "configuration record application",
+      "bytes": 76,
+      "sha256": "e30e1aae5b09f0a6a0931890ebb188a04cbceb39977aa00745494e407c1f55bb",
+      "references": {
+        "branches": [
+          "0x82acac"
+        ],
+        "words": []
+      }
+    }
+  ],
+  "registration_case": {
+    "append_order": [
+      "0x845e6c",
+      "0x202400"
+    ],
+    "count": 2,
+    "no_callback_invoked": true,
+    "passed": true
+  },
+  "admission_cases": [
+    {
+      "gate_result": 0,
+      "registered_tables": [
+        "display"
+      ],
+      "callback_order": [
+        "display"
+      ],
+      "aggregate_return": 1,
+      "no_pad_callback_invoked": true,
+      "passed": true
+    },
+    {
+      "gate_result": 4,
+      "registered_tables": [
+        "display"
+      ],
+      "callback_order": [],
+      "aggregate_return": 0,
+      "no_pad_callback_invoked": true,
+      "passed": true
+    },
+    {
+      "gate_result": 0,
+      "registered_tables": [
+        "display",
+        "reject",
+        "allow"
+      ],
+      "callback_order": [
+        "display",
+        "reject"
+      ],
+      "aggregate_return": 0,
+      "no_pad_callback_invoked": true,
+      "passed": true
+    },
+    {
+      "gate_result": 0,
+      "registered_tables": [
+        "reject",
+        "display"
+      ],
+      "callback_order": [
+        "reject"
+      ],
+      "aggregate_return": 0,
+      "no_pad_callback_invoked": true,
+      "passed": true
+    },
+    {
+      "gate_result": 0,
+      "registered_tables": [
+        "null",
+        "allow"
+      ],
+      "callback_order": [
+        "allow"
+      ],
+      "aggregate_return": 1,
+      "no_pad_callback_invoked": true,
+      "passed": true
+    },
+    {
+      "gate_result": 0,
+      "registered_tables": [],
+      "callback_order": [],
+      "aggregate_return": 1,
+      "no_pad_callback_invoked": true,
+      "passed": true
+    }
+  ],
+  "config_cases": [
+    {
+      "input_record": "00000101020001081e142d0000000000",
+      "read_offsets": [
+        2,
+        4,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "calls": [
+        [
+          "opaque_setter83ae10",
+          1
+        ],
+        [
+          "notification82c7c2",
+          17
+        ]
+      ],
+      "first_setter_body_deferred": true,
+      "direct_flag": 1,
+      "start_minutes": 510,
+      "end_minutes": 1245,
+      "passed": true
+    },
+    {
+      "input_record": "000002020000000000173b0000000000",
+      "read_offsets": [
+        2,
+        4,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "calls": [
+        [
+          "opaque_setter83ae10",
+          0
+        ],
+        [
+          "notification82c7c2",
+          17
+        ]
+      ],
+      "first_setter_body_deferred": true,
+      "direct_flag": 0,
+      "start_minutes": 0,
+      "end_minutes": 1439,
+      "passed": true
+    }
+  ],
+  "display_operations_table": {
+    "address": "0x845e6c",
+    "callbacks": [
+      "83b32b/init",
+      "83b2d5/software-pad",
+      "83b2fb/pinmux-pad",
+      "83b2cd/always1-admission",
+      "83b2d1/always0-other"
+    ]
+  },
+  "initialization_order": "Observed adjacent8308b8 registers display, then8308bc invokes separate index0 init dispatcher; append8307b4 itself invokes no callback",
+  "callback_pointer_escape_loads": [
+    {
+      "load": "0x826948",
+      "literal": "0x8269cc",
+      "value": "0x830833"
+    },
+    {
+      "load": "0x826952",
+      "literal": "0x8269d0",
+      "value": "0x8307eb"
+    },
+    {
+      "load": "0x826958",
+      "literal": "0x8269d8",
+      "value": "0x83080f"
+    }
+  ],
+  "config_ingress": "Only observed direct caller82acac to83ae8e; upstream body/source/context deferred",
+  "callable_aggregate_veto_proved": true,
+  "current_display_tx_busy_check": false,
+  "pad_check_transition_atomicity_proved": false,
+  "external_dispatcher_contract_proved": false,
+  "substitutions": [
+    "Opaque query827db8 controlled0/4",
+    "Declared synthetic predicate callbacks return0/1",
+    "Opaque setter83ae10 and notification82c7c2 return without bodies"
+  ],
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/resource-gate-review/check_resource_gate.py": "5d50d95cb902c54163a2c3ad40ad7e9b21752530c981b3121b534762c0ef990d",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/writer-closure-review/writer-checks.json": "9907594d6028efade19d3431872f79bb74be5fa9b76307dd44db981ed37d4786"
+  },
+  "driver_added": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,18 @@
+{
+  "author_checkpoint_sha256": "0613764d3ae30bc31b20e95fb059dd8421997edef91940dd2faebb7ea76deef3",
+  "root_action": "Root repeated check_revision.py; temporary build paths regenerated commands.json",
+  "artifact_differences": {
+    "commands.json": {
+      "expected": "877e263caa02f2de629e21d7fbdea5c693cff159a4f1bd4f227cc2b5b2f97342",
+      "actual": "176a0410a10f542a8ac2f9aaeb300b96c7719a35815c09c1d0c76a146b2d7083"
+    }
+  },
+  "all_other_author_pins_match": true,
+  "c_h_test_checker_object_and_semantic_receipts_unchanged": true,
+  "rerun_log_path": "root-rerun-commands.json",
+  "rerun_log_sha256": "176a0410a10f542a8ac2f9aaeb300b96c7719a35815c09c1d0c76a146b2d7083",
+  "author_checkpoint_modified": false,
+  "expected_hash_not_relaxed": true,
+  "release_approval": false,
+  "flash_ready": false
+}

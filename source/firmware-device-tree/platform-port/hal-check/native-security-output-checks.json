@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "name": "first_match",
+      "success": true,
+      "type": 0,
+      "type_output_write_bytes": 1,
+      "passed": true
+    },
+    {
+      "name": "fallback_match",
+      "success": true,
+      "type": 1,
+      "type_output_write_bytes": 1,
+      "passed": true
+    },
+    {
+      "name": "not_rpa",
+      "success": false,
+      "type": 1,
+      "type_output_write_bytes": 0,
+      "passed": true
+    },
+    {
+      "name": "not_found",
+      "success": false,
+      "type": 1,
+      "type_output_write_bytes": 0,
+      "passed": true
+    },
+    {
+      "name": "identity_not_valid",
+      "success": false,
+      "type": 1,
+      "type_output_write_bytes": 0,
+      "passed": true
+    },
+    {
+      "name": "unvalidated_type_copied",
+      "success": true,
+      "type": 255,
+      "type_output_write_bytes": 1,
+      "passed": true
+    },
+    {
+      "name": "no_link",
+      "success": false,
+      "status": 3,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": false,
+      "passed": true
+    },
+    {
+      "name": "no_record",
+      "success": false,
+      "status": 3,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": false,
+      "passed": true
+    },
+    {
+      "name": "no_property",
+      "success": false,
+      "status": 3,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": false,
+      "passed": true
+    },
+    {
+      "name": "level_0",
+      "success": true,
+      "status": 0,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": true,
+      "passed": true
+    },
+    {
+      "name": "level_4",
+      "success": true,
+      "status": 0,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": true,
+      "passed": true
+    },
+    {
+      "name": "level_5",
+      "success": true,
+      "status": 0,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": true,
+      "passed": true
+    },
+    {
+      "name": "level_7",
+      "success": true,
+      "status": 0,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": true,
+      "passed": true
+    },
+    {
+      "name": "level_8",
+      "success": true,
+      "status": 0,
+      "output_write_bytes": 1,
+      "initializes_output_on_failure": true,
+      "log_block_only_skipped": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "proof": "Captured resolver including return paths and stored-level output stores. All identity and property records are synthetic. No actual bond/key data is read.",
+  "resolver": "One byte type output; invalid identity type values are copied without validation. Guarded adapter must validate0/1.",
+  "stored_level": "One byte output initialized0 even on failure, then one byte copied on success. Status0 or3. The feature-flag-zero lookup branch is modeled; privacy branch dependencies remain unbound.",
+  "limits": [
+    "Stored-level logger block81d998..81d99f skipped because its two literals are outside capture.",
+    "Object lookups/property getter/memcpy/logger are substituted.",
+    "Stored strength is not current encryption or freshness proof."
+  ],
+  "hardware_bindings_enabled": false,
+  "actual_bond_or_key_reads": false,
+  "flash_ready": false
+}

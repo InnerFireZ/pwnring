@@ -1,0 +1,10 @@
+{
+  "apk": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/pwnring-stock-code-probe.apk",
+  "sha256": "1d43df798c525b2dfb7728b7cb2df86ddc766017e8d111c55d90c56755cde516",
+  "bytes": 24973,
+  "package": "com.bako.pwnringstockprobe",
+  "trace": "/data/user/0/com.bako.pwnringstockprobe/files/trace.jsonl",
+  "plan_check": "PASS: four exact C0 ranges read twice, 128 packet mutations rejected; repeated stock/literal/current-pointer gates; no write commands",
+  "purpose": "Fixed allowlisted read twice with identity pin stock R11C1.00.12; exact address/length in ProbePlan.java",
+  "installed": false
+}

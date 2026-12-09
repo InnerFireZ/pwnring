@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "name": "source_callback",
+      "queued": 0,
+      "wakeup": 0,
+      "actions": [
+        "queue_original_pointer",
+        "release_original"
+      ],
+      "source_data_not_dereferenced": true,
+      "passed": true
+    },
+    {
+      "name": "source_callback",
+      "queued": 1,
+      "wakeup": 0,
+      "actions": [
+        "queue_original_pointer",
+        "queue_event1"
+      ],
+      "source_data_not_dereferenced": true,
+      "passed": true
+    },
+    {
+      "name": "source_callback",
+      "queued": 1,
+      "wakeup": 1,
+      "actions": [
+        "queue_original_pointer",
+        "queue_event1"
+      ],
+      "source_data_not_dereferenced": true,
+      "passed": true
+    },
+    {
+      "name": "common_source_handler",
+      "source_command": 0,
+      "cause": 0,
+      "actions": [],
+      "passed": true
+    },
+    {
+      "name": "common_source_handler",
+      "source_command": 5,
+      "cause": 0,
+      "actions": [
+        "apply_stock_pairable_config"
+      ],
+      "passed": true
+    },
+    {
+      "name": "common_source_handler",
+      "source_command": 5,
+      "cause": 1,
+      "actions": [],
+      "passed": true
+    },
+    {
+      "name": "common_source_handler",
+      "source_command": 14,
+      "cause": 0,
+      "actions": [
+        "vendor_response"
+      ],
+      "passed": true
+    },
+    {
+      "name": "common_source_handler",
+      "source_command": 15,
+      "cause": 0,
+      "actions": [
+        "vendor_event"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "source_callback": "Registered815a4c submits original source pointer unchanged to207730 and event1 to207734. Pointer-queue failure releases the original; event-queue failure leaves the already queued pointer owned by the source queue.",
+  "common_handler": "815b6a handles source command5 successful registration by copying six local-address bytes and invoking stock pairability application816350. Commands0e/0f go to vendor handlers. These are source-command values, not T_IO_MSG subtypes.",
+  "substitutions": [
+    "queue_send12ed6",
+    "release810e48",
+    "logger5aa8",
+    "memcpy3f848",
+    "apply816350",
+    "vendor815e68/815eb0"
+  ],
+  "proof_limit": "Source callback origin thread is unproven. Original native event data survives the queue, but instance/ordering validation in second handler81f298 is not yet established.",
+  "live_controller_operations": false,
+  "hardware_bindings_enabled": false,
+  "flash_ready": false
+}

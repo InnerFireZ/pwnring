@@ -1,0 +1,18 @@
+{
+  "scope": "Public/vendor document check only, no native lifecycle/authentication workflow or device operations",
+  "bounded_searches": [
+    "RT11C firmware source ring",
+    "RT11C_1.00.17_251215",
+    "Realtek BEE3 GATT callback task gap_handle_msg"
+  ],
+  "ring_specific_source_found": false,
+  "absence_is_not_proved": true,
+  "official_indexed_manual_url": "https://www.realmcu.com/img/ipd/en_638246671419420618.pdf",
+  "remote_pdf_fetch": "timed out; inspected supplied local SDK manual instead",
+  "local_manual_path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/doc/EN/Bluetooth LE Stack User Manual EN.pdf",
+  "local_manual_sha256": "1733dfe89fe614181fb515cca52676a3e3018797529daaf9e46204fa57b35090",
+  "established_vendor_precondition": "SDK manual p19 requires API calls and message handling in the same task; synchronous and asynchronous outcomes differ",
+  "not_established": "Current ring source-origin/lifetime chronology, actual callback serialization and installed native producer bindings",
+  "release_approved": false,
+  "flash_ready": false
+}

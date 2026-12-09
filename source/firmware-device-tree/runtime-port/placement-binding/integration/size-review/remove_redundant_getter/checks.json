@@ -1,0 +1,167 @@
+{
+  "host_regression_and_placement_variants": [
+    {
+      "hot_layout": false,
+      "variant": "direct",
+      "result": "R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails\nStaged placement PASS:231 checks; real core/owner/cache/queue guards; model+submit explicitly modeled"
+    },
+    {
+      "hot_layout": false,
+      "variant": "queue",
+      "result": "R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails\nStaged placement PASS:231 checks; real core/owner/cache/queue guards; model+submit explicitly modeled"
+    },
+    {
+      "hot_layout": false,
+      "variant": "private",
+      "result": "R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails\nStaged placement PASS:231 checks; real core/owner/cache/queue guards; model+submit explicitly modeled"
+    },
+    {
+      "hot_layout": true,
+      "variant": "direct",
+      "result": "R11C runtime PASS: host-state=2120; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails\nStaged placement PASS:231 checks; real core/owner/cache/queue guards; model+submit explicitly modeled"
+    },
+    {
+      "hot_layout": true,
+      "variant": "queue",
+      "result": "R11C runtime PASS: host-state=2120; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails\nStaged placement PASS:231 checks; real core/owner/cache/queue guards; model+submit explicitly modeled"
+    },
+    {
+      "hot_layout": true,
+      "variant": "private",
+      "result": "R11C runtime PASS: host-state=2120; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails\nStaged placement PASS:231 checks; real core/owner/cache/queue guards; model+submit explicitly modeled"
+    }
+  ],
+  "compiled_m0": {
+    "checks": 231,
+    "actual_staged_core_bridge_and_fixed_tail_executed": true,
+    "declared_standard_library_boundaries": [
+      "__aeabi_lmul",
+      "__aeabi_memcpy",
+      "__aeabi_memcpy4",
+      "__aeabi_uidiv",
+      "__aeabi_uldivmod",
+      "memcmp",
+      "memcpy",
+      "memset",
+      "printf",
+      "strcpy"
+    ],
+    "peripheral_model_submit_ports_compiled_from_fixture_only": true,
+    "native_or_hardware_behavior_executed": false
+  },
+  "candidate_path": "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/size-review/remove_redundant_getter/build/placement-staged-candidate.o",
+  "candidate_sha256": "168ef091815255d3b28852a0164c2871ef51b621633127465a63c35ce2772f0d",
+  "candidate_audit": {
+    "allocated_bytes": 15375,
+    "code_bytes": 14508,
+    "unwind_bytes": 0,
+    "instructions_checked": 6534,
+    "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+    "unbound_symbols": [
+      "runtime_placement_model",
+      "runtime_placement_submit"
+    ],
+    "writable_allocated_sections": true
+  },
+  "flash_bytes": 14775,
+  "new_flash_vs_canonical_bytes": 1356,
+  "roots": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_release",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "runtime_notify",
+    "pwn_uart_notify_observe",
+    "pwn_stock17_menu_next",
+    "pwn_stock17_menu_restore",
+    "pwn_stock17_heart_request_gate"
+  ],
+  "staging_exports": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "storage": {
+    "start": "20eb38",
+    "end_exclusive": "20eb64",
+    "new_tail_bytes": 44,
+    "coordinator_bytes": 36,
+    "generation_bytes": 4,
+    "restore_attempt_latch_bytes": 4,
+    "total_private_bytes": 2868,
+    "remaining_private_bytes": 156,
+    "runtime_state_bytes": 2108,
+    "prefix_bytes": 2124,
+    "queue_bytes": 600,
+    "queue_address": "20e87c",
+    "new_writable_elf_allocation_bytes": 0
+  },
+  "source_sha256": {
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/hid_runtime_staged.c": "a63c1f0a563690b5f1842e16bdc727cd03459f1c6238b22ba362acf8d5ffbfdb",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/placement_bridge.h": "9e48e8ef10a2945c3b74fdd835a984b1d0fef734addd2d36fcaab73af778d242",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/staged_test.c": "388b0750e06dd1d1246eba8461e8da921420adf7c7683f26cdec9a2fe82394cb",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/check_staged.py": "cc0e929efe96fdca26fcce04ae57bb3e00a548762dd086135286483f645f732d",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/m0_staged_check.py": "b25946f56b818346212a64ddaa426ad7d23dc68d671e00bde72097bf4a0f87d5",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/source-transform.json": "4d84da2e4e0f51ce222cb519ad40234f337637e385f78441c531951e85617e26",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/placement.c": "9284ffc86c1ad0e94b44093d0546a6feb99ec2ae4468f7f5e607bd6f700c3d5b",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/placement.h": "4f3b6d29fc51874f84a459f32a4af3f0942b96b70677a97b1addc062ddd83f4d",
+    "analysis/r11c-1304-stock/runtime-port/hid_runtime.c": "a70e1121f280c8566373743472fd67370fb40c40b2ef329b3ad30c6239d93192",
+    "analysis/r11c-1304-stock/runtime-port/runtime_test.c": "9a551a8adf6587a08174fe5d338b70a5d11ee29665bfcc9c6daaadc7b13cda4d",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/size-review/remove_redundant_getter/placement_bridge.c": "a4a32181f76a74fd98b6b12558a1a8e542edf4c79dc7cb65ec3c2fd253da3092",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/size-review/remove_redundant_getter/placement_bridge.h": "9e48e8ef10a2945c3b74fdd835a984b1d0fef734addd2d36fcaab73af778d242",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/integration/size-review/validate_variant.py": "8e005500e54741aec19f4b05a812514fe8f72d6bb8207aa49095630af216c8d0"
+  },
+  "canonical_object_unchanged": true,
+  "canonical_sources_unchanged": true,
+  "model_and_submit_only_modeled_in_fixtures": true,
+  "peripheral_contracts_qualified": false,
+  "production_selected": false,
+  "flash_ready": false,
+  "bridge_only_variant": true,
+  "frozen_subject_sha256": "16307e88e2d6d716d4612d4c3df38e202f1b87d6d2e91d5b34d4254a3b85a4fd",
+  "flash_saving_vs_frozen_bytes": 12,
+  "test_adapter": {
+    "frozen_checker_sha256": "cc0e929efe96fdca26fcce04ae57bb3e00a548762dd086135286483f645f732d",
+    "only_input_output_path_substitutions": [
+      [
+        "HERE/'placement_bridge.c'",
+        "VARIANT/'placement_bridge.c'"
+      ],
+      [
+        "build=HERE/'build'",
+        "build=VARIANT/'build'"
+      ],
+      [
+        "(HERE/'checks.json').write_text",
+        "(VARIANT/'checks.json').write_text"
+      ],
+      [
+        "(HERE/'commands.json').write_text",
+        "(VARIANT/'commands.json').write_text"
+      ]
+    ],
+    "changed_test_assertions": false
+  },
+  "original_frozen_files_unchanged": true
+}

@@ -1,0 +1,53 @@
+{
+  "captured_at_utc": "2026-11-25T11:14:50.731907+00:00",
+  "source": "Official QRing response to its normal startup update check; download performed by laptop only",
+  "request": {
+    "appId": 1,
+    "country": "BG",
+    "dev": 2,
+    "hardwareVersion": "RT11C_V1.0",
+    "mac": "XX:XX:XX:XX:XX:XX",
+    "os": 1,
+    "romVersion": "RT11C_1.00.12_250610",
+    "uid": 1
+  },
+  "response": {
+    "appId": 1,
+    "downloadUrl": "http://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.17_251215.bin",
+    "hardwareVersion": "RT11C_V1.0",
+    "isEnforceUpdate": "1",
+    "openOrNot": 2,
+    "os": 1,
+    "version": "RT11C_1.00.17_251215"
+  },
+  "download_url": "http://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.17_251215.bin",
+  "final_url": "http://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.17_251215.bin",
+  "response_headers": {
+    "Content-Type": "application/octet-stream",
+    "Content-Length": "135708",
+    "ETag": "\"69fd7a79-2121c\"",
+    "Last-Modified": "Fri, 08 May 2026 05:54:01 GMT"
+  },
+  "original_path": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "bytes": 135708,
+  "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "hardware": "RT11C_V1.0",
+  "version": "RT11C_1.00.17_251215",
+  "wrapper_lengths_match": true,
+  "wrapper_checksum_matches": true,
+  "inner_length_matches": true,
+  "stored_application_crc": 0,
+  "calculated_application_crc": 44693,
+  "application_crc_status": "zero field in unmodified vendor image",
+  "installed_on_ring": false,
+  "is_backup_of_current_1_00_12": false,
+  "custom_flash_ready": false,
+  "https_crosscheck": {
+    "url": "https://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.17_251215.bin",
+    "final_url": "https://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.17_251215.bin",
+    "certificate_validation": true,
+    "identical_bytes": true,
+    "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+    "checked_at_utc": "2026-11-25T11:16:33.147281+00:00"
+  }
+}

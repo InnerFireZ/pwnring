@@ -1,0 +1,324 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checks": [
+    {
+      "name": "gap_flags",
+      "entry": "0x83be36",
+      "selector": "0x102",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "gap_flags",
+      "entry": "0x83be36",
+      "selector": "0x102",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "gap_io",
+      "entry": "0x83be36",
+      "selector": "0x102",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "gap_io",
+      "entry": "0x83be36",
+      "selector": "0x102",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "bond_auto",
+      "entry": "0x83c61c",
+      "selector": "0x3600",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "bond_auto",
+      "entry": "0x83c61c",
+      "selector": "0x3600",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "apply_pairable",
+      "entry": "0x83be68",
+      "selector": "0x104",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "apply_pairable",
+      "entry": "0x83be68",
+      "selector": "0x104",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "authenticate",
+      "entry": "0x83c64c",
+      "selector": "0x3602",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "authenticate",
+      "entry": "0x83c64c",
+      "selector": "0x3602",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "configured_one_link",
+      "entry": "0x83bede",
+      "selector": "0x3001",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "configured_one_link",
+      "entry": "0x83bede",
+      "selector": "0x3001",
+      "mock_result": 1,
+      "passed": true
+    },
+    {
+      "name": "stored_key_level",
+      "entry": "0x83c74c",
+      "selector": "0x3610",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "stored_key_level",
+      "entry": "0x83c74c",
+      "selector": "0x3610",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "raw_peer_address",
+      "entry": "0x83c44a",
+      "selector": "0x3502",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "raw_peer_address",
+      "entry": "0x83c44a",
+      "selector": "0x3502",
+      "mock_result": 1,
+      "passed": true
+    },
+    {
+      "name": "resolve_rpa",
+      "entry": "0x83c866",
+      "selector": "0x370c",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "resolve_rpa",
+      "entry": "0x83c866",
+      "selector": "0x370c",
+      "mock_result": 1,
+      "passed": true
+    },
+    {
+      "name": "reply_display",
+      "entry": "0x83c6be",
+      "selector": "0x3607",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "reply_display",
+      "entry": "0x83c6be",
+      "selector": "0x3607",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "reply_input",
+      "entry": "0x83c676",
+      "selector": "0x3604",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "reply_input",
+      "entry": "0x83c676",
+      "selector": "0x3604",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "reply_oob",
+      "entry": "0x83c692",
+      "selector": "0x3605",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "reply_oob",
+      "entry": "0x83c692",
+      "selector": "0x3605",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "reply_numeric",
+      "entry": "0x83c6d4",
+      "selector": "0x3608",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "reply_numeric",
+      "entry": "0x83c6d4",
+      "selector": "0x3608",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "reply_just_works",
+      "entry": "0x83c6a8",
+      "selector": "0x3606",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "reply_just_works",
+      "entry": "0x83c6a8",
+      "selector": "0x3606",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "stack_queue_registration",
+      "entry": "0x83be08",
+      "selector": "0x100",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "stack_queue_registration",
+      "entry": "0x83be08",
+      "selector": "0x100",
+      "mock_result": 1,
+      "passed": true
+    },
+    {
+      "name": "direct_state_delivery",
+      "entry": "0x83bef0",
+      "selector": "0x3002",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "direct_state_delivery",
+      "entry": "0x83bef0",
+      "selector": "0x3002",
+      "mock_result": 7,
+      "passed": true
+    },
+    {
+      "name": "le_callback_registration",
+      "entry": "0x83bf10",
+      "selector": "0x3004",
+      "mock_result": 0,
+      "passed": true
+    },
+    {
+      "name": "le_callback_registration",
+      "entry": "0x83bf10",
+      "selector": "0x3004",
+      "mock_result": 7,
+      "passed": true
+    }
+  ],
+  "stock_pairing_configuration": {
+    "initializer": "0x82d630",
+    "executed_segments": [
+      "0x82d630..0x82d666 locals",
+      "0x82d742..0x82d7a6 setters/callback registration"
+    ],
+    "setters": [
+      {
+        "selector": "0x102",
+        "parameter": "0x202",
+        "size": 1,
+        "value": "01"
+      },
+      {
+        "selector": "0x102",
+        "parameter": "0x203",
+        "size": 2,
+        "value": "0100"
+      },
+      {
+        "selector": "0x102",
+        "parameter": "0x204",
+        "size": 1,
+        "value": "03"
+      },
+      {
+        "selector": "0x3600",
+        "parameter": "0x211",
+        "size": 4,
+        "value": "00000000"
+      },
+      {
+        "selector": "0x3600",
+        "parameter": "0x212",
+        "size": 1,
+        "value": "00"
+      },
+      {
+        "selector": "0x3600",
+        "parameter": "0x213",
+        "size": 1,
+        "value": "00"
+      },
+      {
+        "selector": "0x3600",
+        "parameter": "0x214",
+        "size": 2,
+        "value": "0100"
+      }
+    ],
+    "stock_le_callback": "0x82d003",
+    "stock_le_callback_slot": "0x20de14",
+    "passed": true,
+    "limits": "Hardware/identity/advertising middle skipped; SystemCall_Stack returns modeled success. This proves stock values/widths and callback ownership, not controller completion."
+  },
+  "stock_link_configuration": {
+    "caller": "0x82699e movs r0,#1; 0x8269a0 bl 0x83bede",
+    "executed": [
+      {
+        "selector": "0x3001",
+        "configured_links": 1
+      }
+    ],
+    "passed": true,
+    "limits": "Configured link count only. The controller initialization result is modeled; hardware maximum is not inferred."
+  },
+  "stock_direct_state_callback": {
+    "entry": "0x82d002",
+    "callback_type": "0xb0",
+    "passed": true,
+    "observed": "Logs unknown callback type and returns 0; no message dereference or stock GAP dispatch.",
+    "integration_requirement": "A replacement callback must explicitly copy/forward B0 state messages and preserve existing callback behavior for other types. Calling the old callback alone cannot preserve state delivery after switching to direct mode.",
+    "limits": "Logger substituted; does not prove the controller implements or serializes direct callback delivery."
+  },
+  "passed": true,
+  "scope": "Actual Thumb API wrappers, selector and argument/status forwarding only. SystemCall_Stack is a model; no current controller state, raw address, key or identity is read.",
+  "completion_verified": false,
+  "event_generation_producer_verified": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

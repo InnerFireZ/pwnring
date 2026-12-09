@@ -1,0 +1,61 @@
+{
+  "verified_at_utc": "2026-11-25T15:34:28.151248+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.7.0",
+  "version_code": 27,
+  "apk_sha256": "6286519c2298501afab6a86202fb13892b4c8b4dba765640e2a14a0685c52b41",
+  "installed_bytes_match_build": true,
+  "upgrade_install": true,
+  "launched": true,
+  "caption_visible": true,
+  "preview_description": "Ring display. Disconnected.",
+  "placement_visual_only": true,
+  "minimum_inside_contacts": 3,
+  "two_contact_fallback_removed": true,
+  "area": "Invisible view-local square centered on drawing,10% margin",
+  "scroll_alignment_device_check": {
+    "app_version": "0.7.0",
+    "before": [
+      65,
+      1105,
+      1051,
+      1788
+    ],
+    "corner_inside_square_outside_old_circle": [
+      65,
+      1105,
+      1051,
+      1788
+    ],
+    "after_outside_square_scroll": [
+      65,
+      766,
+      1051,
+      1449
+    ],
+    "after_scrolled_square_corner_swipe": [
+      65,
+      766,
+      1051,
+      1449
+    ],
+    "restored": [
+      65,
+      1105,
+      1051,
+      1788
+    ],
+    "square_corner_locks": true,
+    "outside_square_scrolls": true,
+    "square_follows_scrolled_view": true,
+    "restored_to_top": true,
+    "scope": "Real Android single-pointer scrolling/hit-area check; three-contact threshold covered by host tests and pending owner test"
+  },
+  "lift_grace_ms": 500,
+  "entrance_completes_before_exit": true,
+  "firmware_written": false,
+  "host_helper_checks": 255,
+  "host_controller_checks": 53,
+  "captured_replay": "5 variation placements and3 prior pulses under strict3 rule",
+  "physical_trigger_test": "awaiting owner feedback"
+}

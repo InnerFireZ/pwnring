@@ -1,0 +1,25 @@
+{
+  "ui_structure": "PASS",
+  "order": [
+    "HID Scripts",
+    "Text",
+    "Button",
+    "LEDs",
+    "Notifications"
+  ],
+  "default": "HID Scripts",
+  "page_bindings": {
+    "buildHidScripts": 0,
+    "buildText": 1,
+    "buildButton": 2,
+    "buildLeds": 3,
+    "buildNotifications": 4
+  },
+  "gesture_ui_references": 0,
+  "normal_button_press_actions_preserved": true,
+  "firmware_setup_entry": "Always accessible device-card button launching FirmwareActivity",
+  "version": "0.6.1",
+  "version_code": 18,
+  "device_install": false,
+  "full_build": "Parent to run after service and FirmwareActivity edits"
+}

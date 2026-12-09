@@ -1,0 +1,43 @@
+{
+  "canonical_source_sha256": "a70e1121f280c8566373743472fd67370fb40c40b2ef329b3ad30c6239d93192",
+  "exact_replacements": [
+    {
+      "original": "#include \"hid_runtime.h\"",
+      "staged": "#include \"hid_runtime.h\"\n#include \"placement_bridge.h\""
+    },
+    {
+      "original": "static void exit_mode(struct orbit_runtime *s){",
+      "staged": "static void exit_mode(struct orbit_runtime *s){\n    pwn_placement_preempt(s);"
+    },
+    {
+      "original": "    if(s->epoch==latest)return;",
+      "staged": "    if(s->epoch==latest)return;\n    pwn_placement_invalidate(s);"
+    },
+    {
+      "original": "frame[9]=brightness_off;runtime_display(frame,16);",
+      "staged": "frame[9]=brightness_off;pwn_placement_invalidate(s);runtime_display(frame,16);"
+    },
+    {
+      "original": "else if(op==4)used=6;",
+      "staged": "else if(op==4)used=6;else if(op==9)used=12;"
+    },
+    {
+      "original": "    if(op>=1&&op<=4&&(!s->operational||!s->keyboard.registered))return 5;",
+      "staged": "    if(op==9)return pwn_placement_request(s,p,now);\n    if(op>=1&&op<=4&&(!s->operational||!s->keyboard.registered))return 5;\n    if(op==1||op==4||op==5||op==6)pwn_placement_preempt(s);"
+    },
+    {
+      "original": "static void button(struct orbit_runtime *s,const struct runtime_event *e,uint32_t now){",
+      "staged": "static void button(struct orbit_runtime *s,const struct runtime_event *e,uint32_t now){\n    pwn_placement_preempt(s);"
+    },
+    {
+      "original": "    if(!mode){if(kind==1)runtime_stock_single",
+      "staged": "    if(!mode){pwn_placement_invalidate(s);if(kind==1)runtime_stock_single"
+    },
+    {
+      "original": "void qring_runtime_dispatch(const struct runtime_event *e){",
+      "staged": "static void staged_dispatch_body(const struct runtime_event *e){"
+    }
+  ],
+  "dispatch_postlude": "pwn_placement_poll after unchanged guarded body",
+  "canonical_modified": false
+}

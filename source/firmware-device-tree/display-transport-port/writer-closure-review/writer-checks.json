@@ -1,0 +1,333 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "common_entry_and_interior_references": {
+    "0x83af72": {
+      "branches": [
+        [
+          "0x838a1e",
+          "bl",
+          "0x83af72"
+        ],
+        [
+          "0x83b17e",
+          "bl",
+          "0x83af72"
+        ]
+      ],
+      "words_any_byte": [],
+      "adr_candidates": []
+    },
+    "0x83b39c": {
+      "branches": [
+        [
+          "0x83b44e",
+          "bl",
+          "0x83b39c"
+        ]
+      ],
+      "words_any_byte": [],
+      "adr_candidates": []
+    },
+    "0x83b3f6": {
+      "branches": [
+        [
+          "0x83af76",
+          "bl",
+          "0x83b3f6"
+        ]
+      ],
+      "words_any_byte": [],
+      "adr_candidates": []
+    }
+  },
+  "new_functions": [
+    {
+      "start": "0x83adf8",
+      "end_exclusive": "0x83ae0a",
+      "bytes": 18,
+      "role": "orientation/config setter",
+      "sha256": "af2bdd82984d209c642b4332625d019ef0be42bf20fe41c5f10fae99b04723d0",
+      "incoming": {
+        "branches": [
+          "0x83aeb0",
+          "0x83b2b6"
+        ],
+        "words_any_byte": []
+      },
+      "calls": [
+        {
+          "address": "0x83ae04",
+          "target": "#0x82c7c2"
+        }
+      ]
+    },
+    {
+      "start": "0x83ae2a",
+      "end_exclusive": "0x83ae5c",
+      "bytes": 50,
+      "role": "brightness lookup setter",
+      "sha256": "211e1d940b980085143c3f787cef1bc3e0d482b97527fd854716e4e2f9bd5de7",
+      "incoming": {
+        "branches": [
+          "0x83aea0",
+          "0x83b2b0"
+        ],
+        "words_any_byte": []
+      },
+      "calls": []
+    },
+    {
+      "start": "0x83afc4",
+      "end_exclusive": "0x83afe6",
+      "bytes": 34,
+      "role": "refresh-mode stop",
+      "sha256": "671b03b33b99770d55a26b2ef090a7f60c977fac7935675833abbaef00689335",
+      "incoming": {
+        "branches": [
+          "0x82b4c2",
+          "0x83b00e"
+        ],
+        "words_any_byte": []
+      },
+      "calls": [
+        {
+          "address": "0x83afd2",
+          "target": "#0x83af84"
+        },
+        {
+          "address": "0x83afe0",
+          "target": "#0x829cbc"
+        }
+      ]
+    },
+    {
+      "start": "0x83b2d4",
+      "end_exclusive": "0x83b2fa",
+      "bytes": 38,
+      "role": "UART pads to software mode",
+      "sha256": "6bd8d0b9e689a5a4abde80fe68787ac8693acf9ae7e5d75c1fa43a71aa5d2a73",
+      "incoming": {
+        "branches": [],
+        "words_any_byte": [
+          "0x845e70"
+        ]
+      },
+      "calls": [
+        {
+          "address": "0x83b2e4",
+          "target": "#0x838e60"
+        },
+        {
+          "address": "0x83b2f4",
+          "target": "#0x838e60"
+        }
+      ]
+    },
+    {
+      "start": "0x83b2fa",
+      "end_exclusive": "0x83b320",
+      "bytes": 38,
+      "role": "UART pads to pinmux mode",
+      "sha256": "2fdcb444b9d7b52d1f7d40922780c2d1a73b937df59a09c6df2b8316970f4053",
+      "incoming": {
+        "branches": [],
+        "words_any_byte": [
+          "0x845e74"
+        ]
+      },
+      "calls": [
+        {
+          "address": "0x83b30a",
+          "target": "#0x838e60"
+        },
+        {
+          "address": "0x83b31a",
+          "target": "#0x838e60"
+        }
+      ]
+    }
+  ],
+  "settings_cases": [
+    {
+      "kind": "orientation",
+      "input": 0,
+      "notification": 17,
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "orientation",
+      "input": 1,
+      "notification": 17,
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "orientation",
+      "input": 255,
+      "notification": 17,
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "brightness",
+      "input": 0,
+      "level": 1,
+      "on": 1,
+      "off": 21,
+      "uninterpreted_return_register": "0x6030100",
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "brightness",
+      "input": 1,
+      "level": 1,
+      "on": 1,
+      "off": 21,
+      "uninterpreted_return_register": "0x6030100",
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "brightness",
+      "input": 2,
+      "level": 2,
+      "on": 3,
+      "off": 21,
+      "uninterpreted_return_register": "0x6030100",
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "brightness",
+      "input": 5,
+      "level": 5,
+      "on": 12,
+      "off": 12,
+      "uninterpreted_return_register": "0x6030100",
+      "logical_ram_only": true,
+      "passed": true
+    },
+    {
+      "kind": "brightness",
+      "input": 255,
+      "level": 5,
+      "on": 12,
+      "off": 12,
+      "uninterpreted_return_register": "0x6030100",
+      "logical_ram_only": true,
+      "passed": true
+    }
+  ],
+  "refresh_stop_cases": [
+    {
+      "prior_mode": 0,
+      "calls": [
+        [
+          "timer_stop",
+          "0x20dbbc"
+        ]
+      ],
+      "packet_sent": false,
+      "passed": true
+    },
+    {
+      "prior_mode": 3,
+      "calls": [
+        [
+          "deferred_mode_stop",
+          0,
+          3
+        ],
+        [
+          "timer_stop",
+          "0x20dbbc"
+        ]
+      ],
+      "packet_sent": false,
+      "passed": true
+    }
+  ],
+  "pad_cases": [
+    {
+      "entry": "0x83b2d4",
+      "pad_config_arguments": [
+        [
+          8,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          33,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "callbacks_only_modeled": true,
+      "packet_sent": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83b2fa",
+      "pad_config_arguments": [
+        [
+          8,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          33,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "callbacks_only_modeled": true,
+      "packet_sent": false,
+      "passed": true
+    }
+  ],
+  "common_observed_wire_point": "83b39c receivesUART0 base40012000,complete18-byte packet and count18 from83b44e",
+  "other_raw_writer": "Existing83a2fe generic UART_SendData remains separate and has no observed app entry references in prior inventory",
+  "pad_callback_ingress": "845e6c table prefix hands off83b32b/init,83b2d5/software-pad,83b2fb/pinmux-pad through existing83b320->8307b4; dispatcher body/context deferred",
+  "reference_scope": "Fixed address words at every byte of supplied package; branch/ADR encodings at payload halfwords only; computed/indirect references not globally disproved",
+  "all_native_or_indirect_writers_proved": false,
+  "sole_uart_or_pad_owner_proved": false,
+  "physical_completion_proved": false,
+  "vendor_pad_contract_compile": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-std=c11",
+    "-fsyntax-only",
+    "-Werror",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/writer-closure-review/pad_contract.c"
+  ],
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/writer-closure-review/check_writers.py": "2a93e90c36d2fa6593dd179dab873b802a9aee84f68645c8d4c1157414696ccb",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/writer-closure-review/pad_contract.c": "61ddcf5eebee65d0db65ebba17649da64c95fad19211af626921258218c5a771",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/display-pump-review/receipt.json": "a7708ac7592aa5bd922c0f547429c6761f7c3ad4032bd0e3bf4e6a1b74ca523e",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart0-ownership-review/init-checks.json": "9924553fbd6230d5d8e67ad23ee453a0d8e9bd81b271043089917f03585093a3",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_pinmux.h": "cb581504c2fa1bc53ec197b7f1b06211adf033bf124eac6faa630edf72cbcb48"
+  },
+  "driver_added": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

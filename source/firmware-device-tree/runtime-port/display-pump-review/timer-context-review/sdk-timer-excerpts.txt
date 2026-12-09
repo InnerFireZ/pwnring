@@ -1,0 +1,120 @@
+SDK User Guide OSIF overview, printed page10
+
+4.2 Operating System
+FreeRTOS V10.2 is used in RTL8762E, it is integrated in RTL8762E ROM code, and consists of the following
+components.
+
+1. Task Management
+2. Queue Management
+3. Interrupt Management
+4. Resource Management
+5. Memory Management
+6. Time Management
+
+
+
+
+                                                                                        a l
+4.3 OS Interfaces
+                                                                                    t i
+                                                                           e      n
+                                                                         d
+As depicted by Figure 4-2, the OSIF layer aims to provide a consistent and uniform RTOS API set by wrapping the
+
+
+
+                                                                  f i
+specific RTOS interfaces. Vendors can also provide their own RTOS implementation inside the OSIF layer, but
+
+
+
+                                                                n
+without any modifications from upper layer software components.
+
+
+
+
+                                                       C o
+So, it is strongly recommended to use the OSIF API in software development instead of accessing the specific RTOS
+
+
+
+                                               k
+interfaces.
+
+
+
+
+                                       l t   e
+                               e     a
+                             R
+
+
+
+                                            Figure 4-2 OSIF Overview
+
+
+
+
+                                    Copyright 2022 Realtek Semiconductor Corporation.
+                                                    All Rights Reserved.                                     10
+                                                                                           RTL8762E SDK User Guide
+
+
+SDK User Guide task table and notes, printed pages11–12
+
+4.4 Task and Priority
+
+4.4.1 Task
+
+As shown in Figure 4-3, five tasks have been created for user application.
+
+
+
+
+                                                                                         a l
+                                                                                     t i
+                                                                            e      n
+                                                                   f i    d
+                                                          o      n
+                                                        C
+                                              e k
+                                        l t
+                                e     a
+                              R
+                                            Figure 4-3 RTL8762E Tasks
+
+
+                                             Table 4-1 RTL8762E Tasks
+
+       Task                Description                                                         Priority
+       Timer               implement software timer required by FreeRTOS                       6
+
+       Lower stack         implement BT stack protocols below HCI                              6
+
+       Upper stack         implement BT stack protocols above HCI                              5
+
+       App                 handles user application requirement and interacts with stack       1~4
+
+       Idle                runs background tasks including DLPS                                0
+
+
+
+
+                                     Copyright 2022 Realtek Semiconductor Corporation.
+                                                     All Rights Reserved.                                     11
+                                                                                                      RTL8762E SDK User Guide
+
+Note:
+1. Multiple app tasks can be created, and memory resource will be then allocated.
+2. Idle task and timer task are provided by FreeRTOS.
+3. Tasks have been configured as preemptive based on its priority.
+4. Additionally, hardware interrupt service routines(ISR) are implemented by vendor as well.
+
+
+
+
+4.4.2 Priority
+
+Tasks are performed in 7 priorities: Priority SW Timer = Priority lower stack > Priority upper stack > Priority app> Priority Idle.
+The priority of APP can be from 1 to 4.

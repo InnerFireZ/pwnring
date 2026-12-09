@@ -1,0 +1,62 @@
+{
+  "ProbeActivity.java": {
+    "sha256": "ea7a2f6cc7458d35b2d724ec28d9021e33f0cdf70f2c04424f942cbe5658b711",
+    "bytes": 13932
+  },
+  "ProbePlan.java": {
+    "sha256": "83c3d8c30dfbb4ca087ae9121fc28dcd9e5e56dcc10b321f1998b55c14bdf44e",
+    "bytes": 7791
+  },
+  "AndroidManifest.xml": {
+    "sha256": "9d5973312a2dae1bd2bc6c33859a3a16130949f5535267d82382e1c013faf86e",
+    "bytes": 659
+  },
+  "build.py": {
+    "sha256": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c",
+    "bytes": 1977
+  },
+  "build-report.json": {
+    "sha256": "9281c4a94ab4a635a45a64effe1fe28a4b5c75b46298f305ee08244da0f6e895",
+    "bytes": 611
+  },
+  "twelfth-build.log": {
+    "sha256": "95893a2ad856fd6b1fb4627639ed796fc5f398627ae04dd192bc017e4011edcc",
+    "bytes": 2157
+  },
+  "twelfth-build-report.json": {
+    "sha256": "616d98a7d22d3dd957506d7081a0cd76845916e8db457535740e7206b7d4f2ae",
+    "bytes": 1600
+  },
+  "twelfth-live-trace.jsonl": {
+    "sha256": "fb1fd0a1b294aac289e0e12d162f66a0bb452d1ea6fcd5c35436604d4a2dede9",
+    "bytes": 14843
+  },
+  "twelfth-live-read-checks.json": {
+    "sha256": "00d4d21a077f96653758832113aa98452f84bf0be43582d90df1b695ef9f7cfa",
+    "bytes": 998
+  },
+  "pwnring-stock-code-probe.apk": {
+    "sha256": "c6edbf2a628977049ab47d3bc58cc8b585a94e218cc0cac5fefd4bc0f379c6d5",
+    "bytes": 24973
+  },
+  "pwnring-stock-code-probe.apk.idsig": {
+    "sha256": "4ba179a5abe5a62ba229b1bcbbfb04366973eafa7be156dfc1ff151f660e4699",
+    "bytes": 5520
+  },
+  "twelfth-00004b00.sample": {
+    "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+    "bytes": 256
+  },
+  "twelfth-002016ac.sample": {
+    "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+    "bytes": 4
+  },
+  "twelfth-0081f398.sample": {
+    "sha256": "c2baacc91c0d10cbaf6e301954a4c050aac1506abfa4e3a898ecdf8bd9909738",
+    "bytes": 256
+  },
+  "twelfth-00826400.sample": {
+    "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+    "bytes": 256
+  }
+}

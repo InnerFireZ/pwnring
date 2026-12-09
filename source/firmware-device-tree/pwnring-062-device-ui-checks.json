@@ -1,0 +1,34 @@
+{
+  "tagline_rendered": true,
+  "default_hid_page_rendered": true,
+  "setup_opened": true,
+  "install_disabled_without_approved_image": true,
+  "setup_buttons": [
+    {
+      "text": "Find ring",
+      "enabled": "true"
+    },
+    {
+      "text": "Read selected ring identity",
+      "enabled": "false"
+    },
+    {
+      "text": "Import firmware file",
+      "enabled": "true"
+    },
+    {
+      "text": "Review installation",
+      "enabled": "false"
+    },
+    {
+      "text": "Verify rebooted ring",
+      "enabled": "false"
+    },
+    {
+      "text": "Done",
+      "enabled": "true"
+    }
+  ],
+  "scan_started": false,
+  "ring_writes": false
+}

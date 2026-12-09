@@ -1,0 +1,168 @@
+Pinned stock17 application instruction evidence. RTOS/controller calls modeled.
+SHA256 2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2
+Address=file offset+0x825fb0. Inline switch bytes below are data.
+
+Range 0x826854..0x82687e
+00826854 6846       mov      r0, sp
+00826856 0079       ldrb     r0, [r0, #4]
+00826858 0228       cmp      r0, #2
+0082685a 02d0       beq      #0x826862
+0082685c 15f020fb   bl       #0x83bea0
+00826860 efe7       b        #0x826842
+00826862 0096       str      r6, [sp]
+00826864 214b       ldr      r3, [pc, #0x84]
+00826866 0022       movs     r2, #0
+00826868 02a9       add      r1, sp, #8
+0082686a a068       ldr      r0, [r4, #8]
+0082686c ecf761db   bl       #0x12f32
+00826870 0028       cmp      r0, #0
+00826872 e6d0       beq      #0x826842
+00826874 0399       ldr      r1, [sp, #0xc]
+00826876 0298       ldr      r0, [sp, #8]
+00826878 06f0adfb   bl       #0x82cfd6
+0082687c e1e7       b        #0x826842
+
+Range 0x826898..0x8268ec
+00826898 7cb5       push     {r2, r3, r4, r5, r6, lr}
+0082689a 0222       movs     r2, #2
+0082689c 6946       mov      r1, sp
+0082689e 0a71       strb     r2, [r1, #4]
+008268a0 4822       movs     r2, #0x48
+008268a2 134c       ldr      r4, [pc, #0x4c]
+008268a4 114b       ldr      r3, [pc, #0x44]
+008268a6 0092       str      r2, [sp]
+008268a8 0146       mov      r1, r0
+008268aa 083c       subs     r4, #8
+008268ac 183b       subs     r3, #0x18
+008268ae 0022       movs     r2, #0
+008268b0 a068       ldr      r0, [r4, #8]
+008268b2 ecf710db   bl       #0x12ed6
+008268b6 114d       ldr      r5, [pc, #0x44]
+008268b8 0028       cmp      r0, #0
+008268ba 0cd0       beq      #0x8268d6
+008268bc 4d20       movs     r0, #0x4d
+008268be 0b4b       ldr      r3, [pc, #0x2c]
+008268c0 0090       str      r0, [sp]
+008268c2 183b       subs     r3, #0x18
+008268c4 0022       movs     r2, #0
+008268c6 01a9       add      r1, sp, #4
+008268c8 6068       ldr      r0, [r4, #4]
+008268ca ecf704db   bl       #0x12ed6
+008268ce 0028       cmp      r0, #0
+008268d0 04d0       beq      #0x8268dc
+008268d2 0120       movs     r0, #1
+008268d4 7cbd       pop      {r2, r3, r4, r5, r6, pc}
+008268d6 0022       movs     r2, #0
+008268d8 0949       ldr      r1, [pc, #0x24]
+008268da 02e0       b        #0x8268e2
+008268dc 0849       ldr      r1, [pc, #0x20]
+008268de 0022       movs     r2, #0
+008268e0 2431       adds     r1, #0x24
+008268e2 2846       mov      r0, r5
+008268e4 dff7e0d8   bl       #0x5aa8
+008268e8 0020       movs     r0, #0
+008268ea 7cbd       pop      {r2, r3, r4, r5, r6, pc}
+
+Range 0x82cfd6..0x82d002
+0082cfd6 13b5       push     {r0, r1, r4, lr}
+0082cfd8 6846       mov      r0, sp
+0082cfda 0088       ldrh     r0, [r0]
+0082cfdc 0028       cmp      r0, #0
+0082cfde 08d0       beq      #0x82cff2
+0082cfe0 0e28       cmp      r0, #0xe
+0082cfe2 0ad0       beq      #0x82cffa
+0082cfe4 1128       cmp      r0, #0x11
+0082cfe6 03d0       beq      #0x82cff0
+0082cfe8 1928       cmp      r0, #0x19
+0082cfea 01d1       bne      #0x82cff0
+0082cfec e5f7ffdc   bl       #0x129ee
+0082cff0 1cbd       pop      {r2, r3, r4, pc}
+0082cff2 6846       mov      r0, sp
+0082cff4 fff770ff   bl       #0x82ced8
+0082cff8 1cbd       pop      {r2, r3, r4, pc}
+0082cffa 6846       mov      r0, sp
+0082cffc 00f0fbf8   bl       #0x82d1f6
+0082d000 1cbd       pop      {r2, r3, r4, pc}
+
+Range 0x82d1f6..0x82d200
+0082d1f6 10b5       push     {r4, lr}
+0082d1f8 8178       ldrb     r1, [r0, #2]
+0082d1fa 0b00       movs     r3, r1
+0082d1fc 11f07efb   bl       #0x83e8fc
+
+Range 0x82d210..0x82d248
+0082d210 0120       movs     r0, #1
+0082d212 02f071fb   bl       #0x82f8f8
+0082d216 10bd       pop      {r4, pc}
+0082d218 fff7e4ff   bl       #0x82d1e4
+0082d21c 10bd       pop      {r4, pc}
+0082d21e 0ff09bf8   bl       #0x83c358
+0082d222 10bd       pop      {r4, pc}
+0082d224 0ff08ff8   bl       #0x83c346
+0082d228 10bd       pop      {r4, pc}
+0082d22a 0ff09ef8   bl       #0x83c36a
+0082d22e 10bd       pop      {r4, pc}
+0082d230 00f0b4fe   bl       #0x82df9c
+0082d234 10bd       pop      {r4, pc}
+0082d236 02f081fa   bl       #0x82f73c
+0082d23a 10bd       pop      {r4, pc}
+0082d23c 0022       movs     r2, #0
+0082d23e 0179       ldrb     r1, [r0, #4]
+0082d240 1046       mov      r0, r2
+0082d242 0ff0a4f8   bl       #0x83c38e
+0082d246 10bd       pop      {r4, pc}
+
+Range 0x82d8c4..0x82d8ca
+0082d8c4 0748       ldr      r0, [pc, #0x1c]
+0082d8c6 0ef0cbfb   bl       #0x83c060
+
+Range 0x83c060..0x83c06e
+0083c060 0146       mov      r1, r0
+0083c062 6c48       ldr      r0, [pc, #0x1b0]
+0083c064 10b5       push     {r4, lr}
+0083c066 c01c       adds     r0, r0, #3
+0083c068 c8f75ddc   bl       #0x4926
+0083c06c 10bd       pop      {r4, pc}
+
+Range 0x83c0d2..0x83c0fc
+0083c0d2 70b5       push     {r4, r5, r6, lr}
+0083c0d4 86b0       sub      sp, #0x18
+0083c0d6 1446       mov      r4, r2
+0083c0d8 0d46       mov      r5, r1
+0083c0da 0b9a       ldr      r2, [sp, #0x2c]
+0083c0dc 0a99       ldr      r1, [sp, #0x28]
+0083c0de 0191       str      r1, [sp, #4]
+0083c0e0 0146       mov      r1, r0
+0083c0e2 4c48       ldr      r0, [pc, #0x130]
+0083c0e4 04ae       add      r6, sp, #0x10
+0083c0e6 0093       str      r3, [sp]
+0083c0e8 0292       str      r2, [sp, #8]
+0083c0ea 0396       str      r6, [sp, #0xc]
+0083c0ec 2346       mov      r3, r4
+0083c0ee 2a46       mov      r2, r5
+0083c0f0 c01d       adds     r0, r0, #7
+0083c0f2 c8f718dc   bl       #0x4926
+0083c0f6 6846       mov      r0, sp
+0083c0f8 007c       ldrb     r0, [r0, #0x10]
+0083c0fa 99e7       b        #0x83c030
+
+Range 0x83e8fc..0x83e916
+0083e8fc 30b4       push     {r4, r5}
+0083e8fe 7446       mov      r4, lr
+0083e900 641e       subs     r4, r4, #1
+0083e902 2578       ldrb     r5, [r4]
+0083e904 641c       adds     r4, r4, #1
+0083e906 ab42       cmp      r3, r5
+0083e908 00d2       bhs      #0x83e90c
+0083e90a 1d46       mov      r5, r3
+0083e90c 635d       ldrb     r3, [r4, r5]
+0083e90e 5b00       lsls     r3, r3, #1
+0083e910 e318       adds     r3, r4, r3
+0083e912 30bc       pop      {r4, r5}
+0083e914 1847       bx       r3
+
+82d200 inline switch table bytes: 0e0b080b0b0c0f12150b0b1b1e0b180b
+008268f0 .word 0x0020875c
+0082d8e4 .word 0x0082d065
+0083c214 .word 0x00003101
+0083c218 .word 0x00003201

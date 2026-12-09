@@ -1,0 +1,94 @@
+{
+  "scope": "Cross-language encoder/payload vectors; authorization/source/epoch and physical completion require separate checks",
+  "common_request_token": 257,
+  "cases": [
+    {
+      "name": "show_little_endian_boundaries",
+      "request_hex": "72f30901010178563412881300000020",
+      "verb": 1,
+      "session": 305419896,
+      "lease_ms": 5000,
+      "payload_valid": true
+    },
+    {
+      "name": "show_smallest_lease",
+      "request_hex": "72f30901010101000000010000000073",
+      "verb": 1,
+      "session": 1,
+      "lease_ms": 1,
+      "payload_valid": true
+    },
+    {
+      "name": "restore",
+      "request_hex": "72f30901010278563412000000000086",
+      "verb": 2,
+      "session": 305419896,
+      "lease_ms": 0,
+      "payload_valid": true
+    },
+    {
+      "name": "session_zero",
+      "request_hex": "72f3090101010000000088130000000c",
+      "verb": 1,
+      "session": 0,
+      "lease_ms": 5000,
+      "payload_valid": false
+    },
+    {
+      "name": "show_lease_zero",
+      "request_hex": "72f30901010101000000000000000072",
+      "verb": 1,
+      "session": 1,
+      "lease_ms": 0,
+      "payload_valid": false
+    },
+    {
+      "name": "show_lease_too_long",
+      "request_hex": "72f3090101010100000089130000000e",
+      "verb": 1,
+      "session": 1,
+      "lease_ms": 5001,
+      "payload_valid": false
+    },
+    {
+      "name": "restore_nonzero_lease",
+      "request_hex": "72f30901010201000000010000000074",
+      "verb": 2,
+      "session": 1,
+      "lease_ms": 1,
+      "payload_valid": false
+    },
+    {
+      "name": "unknown_verb",
+      "request_hex": "72f30901010301000000000000000074",
+      "verb": 3,
+      "session": 1,
+      "lease_ms": 0,
+      "payload_valid": false
+    },
+    {
+      "name": "reserved_12",
+      "request_hex": "72f30901010178563412881301000021",
+      "payload_valid": false
+    },
+    {
+      "name": "reserved_13",
+      "request_hex": "72f30901010178563412881300010021",
+      "payload_valid": false
+    },
+    {
+      "name": "reserved_14",
+      "request_hex": "72f30901010178563412881300000121",
+      "payload_valid": false
+    },
+    {
+      "name": "show_session_maximum",
+      "request_hex": "72f309010101ffffffff881300000008",
+      "verb": 1,
+      "session": 4294967295,
+      "lease_ms": 5000,
+      "payload_valid": true
+    }
+  ],
+  "flash_ready": false
+}

@@ -1,0 +1,134 @@
+{
+  "checks": [
+    {
+      "entry": "0x816094",
+      "subtype": 5,
+      "name": "authentication",
+      "arguments": [
+        0,
+        1,
+        0
+      ],
+      "message": "0000050000010000",
+      "passed": true
+    },
+    {
+      "entry": "0x816094",
+      "subtype": 5,
+      "name": "authentication",
+      "arguments": [
+        3,
+        2,
+        13398
+      ],
+      "message": "0000050003025634",
+      "passed": true
+    },
+    {
+      "entry": "0x816094",
+      "subtype": 5,
+      "name": "authentication",
+      "arguments": [
+        259,
+        258,
+        74565
+      ],
+      "message": "0000050003024523",
+      "passed": true
+    },
+    {
+      "entry": "0x8160d4",
+      "subtype": 3,
+      "name": "parameter_update",
+      "arguments": [
+        0,
+        1,
+        0
+      ],
+      "message": "0000030000010000",
+      "passed": true
+    },
+    {
+      "entry": "0x8160d4",
+      "subtype": 3,
+      "name": "parameter_update",
+      "arguments": [
+        3,
+        2,
+        13398
+      ],
+      "message": "0000030003025634",
+      "passed": true
+    },
+    {
+      "entry": "0x8160d4",
+      "subtype": 3,
+      "name": "parameter_update",
+      "arguments": [
+        259,
+        258,
+        74565
+      ],
+      "message": "0000030003024523",
+      "passed": true
+    },
+    {
+      "entry": "0x816114",
+      "subtype": 2,
+      "name": "connection",
+      "arguments": [
+        0,
+        1,
+        0
+      ],
+      "message": "0000020000010000",
+      "passed": true
+    },
+    {
+      "entry": "0x816114",
+      "subtype": 2,
+      "name": "connection",
+      "arguments": [
+        3,
+        2,
+        13398
+      ],
+      "message": "0000020003025634",
+      "passed": true
+    },
+    {
+      "entry": "0x816114",
+      "subtype": 2,
+      "name": "connection",
+      "arguments": [
+        259,
+        258,
+        74565
+      ],
+      "message": "0000020003024523",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "schema": "8 little-endian bytes: type:u16=0, subtype:u16, conn_id:u8, state_or_status:u8, cause_or_status:u16.",
+  "constructors_validate_source_instance": false,
+  "context_independence_fixture": {
+    "different_current_handles": [
+      "0x1111",
+      "0x2222"
+    ],
+    "same_auth_arguments": [
+      0,
+      1,
+      0
+    ],
+    "identical_serialized_message": "0000050000010000",
+    "passed": true,
+    "limits": "Synthetic model demonstrates constructor+copy does not bind source arguments to a connection instance. It does not establish that the real native callers permit this stale-event interleaving."
+  },
+  "ordering": "Constructors independently copy their register arguments and call81622c; they perform no peer/handle lookup, generation capture, ordering check or connection-state validation.",
+  "producer_thread_verified": false,
+  "source_event_freshness_verified": false,
+  "hardware_bindings_enabled": false,
+  "flash_ready": false
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "source_command": "0x24",
+    "targets": [
+      "0x81fb38"
+    ]
+  },
+  {
+    "source_command": "0x73",
+    "targets": [
+      "0x81fb74"
+    ]
+  },
+  {
+    "source_command": "0x127",
+    "targets": [
+      "0x81fa78"
+    ]
+  },
+  {
+    "source_command": "0x129",
+    "targets": []
+  },
+  {
+    "source_command": "0x12a",
+    "targets": [
+      "0x81f96c"
+    ]
+  },
+  {
+    "source_command": "0x12c",
+    "targets": [
+      "0x81f8ac"
+    ]
+  },
+  {
+    "source_command": "0x12e",
+    "targets": [
+      "0x81fa50"
+    ]
+  },
+  {
+    "source_command": "0x12f",
+    "targets": [
+      "0x81fa38"
+    ]
+  },
+  {
+    "source_command": "0x13f",
+    "targets": [
+      "0x81fac6"
+    ]
+  },
+  {
+    "source_command": "0x140",
+    "targets": []
+  },
+  {
+    "source_command": "0x142",
+    "targets": [
+      "0x81fa94"
+    ]
+  },
+  {
+    "source_command": "0x192",
+    "targets": []
+  },
+  {
+    "source_command": "0x1ab",
+    "targets": []
+  },
+  {
+    "source_command": "0x1b6",
+    "targets": [
+      "0x81faec"
+    ]
+  }
+]

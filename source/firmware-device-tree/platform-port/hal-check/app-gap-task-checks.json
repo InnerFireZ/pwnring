@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "event": 1,
+      "selector107_calls": 1,
+      "passed": true
+    },
+    {
+      "event": 2,
+      "selector107_calls": 0,
+      "passed": true
+    },
+    {
+      "event": 3,
+      "selector107_calls": 1,
+      "passed": true
+    }
+  ],
+  "task_creation": [
+    {
+      "entry": "0x826805",
+      "stack_size": 1024,
+      "priority": 2
+    }
+  ],
+  "passed": true,
+  "actual_path": "Stock task826804 is created with entry826805. Its non-IO event branch82685c calls83bea0, which invokes selector107. Current measured controller dispatcher routes107 to815db0.",
+  "limits": "This proves the application task edge, not that815db0 reaches all state constructors or that no other producer contexts exist. RTOS task creation and SystemCall execution are substituted.",
+  "global_producer_thread_proven": false,
+  "flash_ready": false
+}

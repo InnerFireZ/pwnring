@@ -1,0 +1,200 @@
+{
+  "checked_at_utc": "2026-11-25T16:31:07.445064+00:00",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "source_sha256": {
+    "analysis/r11c-1304-stock/display-transport-port/check_notify_task_route.py": "29467eb20df56fbb84b80afdb1ff847a6bd661d6d765eb847b002cc61325836c",
+    "analysis/r11c-1304-stock/display-transport-port/check_notify_consumer.py": "49ea42bf87a792476f61b2e52df445dfe7bd822816b8cf26464c8e7d4ad841d2",
+    "analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "analysis/r11c-1304-stock/prepare.py": "90f404afe86d73db56bc7851a9fe738133ac9147db232fcd8c15701ef6e7389a",
+    "analysis/r11c-1304-stock/platform-port/check_stock_ports.py": "5564ed8ee8d7f878b8a64ede7c45b99da39cae2f1fe5d53b6adc487d0bfc66de",
+    "analysis/hid-project/keyboard-port/profile_server.h": "d52865445e5e3c260b3473b07d09962c1aa04662c9819e8b75b37254248aabce"
+  },
+  "cases": 11,
+  "results": {
+    "routes": [
+      {
+        "io_enqueue_result": 0,
+        "event_enqueue_result": 1,
+        "enqueue_attempts": [
+          "io"
+        ],
+        "initially_posted_events": [],
+        "callback_did_not_retry_latched_wake": true,
+        "later_event2_explicitly_supplied": false,
+        "actual_app_instruction_path": [],
+        "uart_submissions": [],
+        "passed": true
+      },
+      {
+        "io_enqueue_result": 1,
+        "event_enqueue_result": 0,
+        "enqueue_attempts": [
+          "io",
+          "event2"
+        ],
+        "initially_posted_events": [],
+        "callback_did_not_retry_latched_wake": true,
+        "later_event2_explicitly_supplied": true,
+        "actual_app_instruction_path": [
+          "0x826862",
+          "0x82cfd6",
+          "0x82d1f6",
+          "0x83e8fc",
+          "0x82df9c"
+        ],
+        "uart_submissions": [
+          "00000000000000000000000000000000"
+        ],
+        "passed": true
+      },
+      {
+        "io_enqueue_result": 1,
+        "event_enqueue_result": 1,
+        "enqueue_attempts": [
+          "io",
+          "event2"
+        ],
+        "initially_posted_events": [
+          2
+        ],
+        "callback_did_not_retry_latched_wake": true,
+        "later_event2_explicitly_supplied": true,
+        "actual_app_instruction_path": [
+          "0x826862",
+          "0x82cfd6",
+          "0x82d1f6",
+          "0x83e8fc",
+          "0x82df9c"
+        ],
+        "uart_submissions": [
+          "00000000000000000000000000000000"
+        ],
+        "passed": true
+      }
+    ],
+    "task_controls": [
+      {
+        "io_message_available": false,
+        "io_message_type": 14,
+        "dispatched": [],
+        "scheduled_flag_unchanged": true,
+        "passed": true
+      },
+      {
+        "io_message_available": true,
+        "io_message_type": 17,
+        "dispatched": [
+          "0x82cfd6"
+        ],
+        "scheduled_flag_unchanged": true,
+        "passed": true
+      }
+    ],
+    "callback_fields": [
+      {
+        "input_hex": "01000000000000000000",
+        "input_reads_offset_size": [
+          [
+            0,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "wake_count": 1,
+        "passed": true
+      },
+      {
+        "input_hex": "01ffffffffffffff0000",
+        "input_reads_offset_size": [
+          [
+            0,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "wake_count": 1,
+        "passed": true
+      },
+      {
+        "input_hex": "01000000000000000100",
+        "input_reads_offset_size": [
+          [
+            0,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "wake_count": 0,
+        "passed": true
+      }
+    ],
+    "registration": [
+      {
+        "initialization_slice": "82d8c4..82d8ca",
+        "calls": [
+          {
+            "selector": "0x3104",
+            "callback": "0x82d065"
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "send_selector": [
+      {
+        "output_byte": 0,
+        "calls": [
+          {
+            "selector": "0x3108",
+            "connection": 3,
+            "service": 55,
+            "attribute": 4,
+            "bytes": 16,
+            "kind": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "output_byte": 1,
+        "calls": [
+          {
+            "selector": "0x3108",
+            "connection": 3,
+            "service": 55,
+            "attribute": 4,
+            "bytes": 16,
+            "kind": 1
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "substitutions": [
+    "12ed6 RTOS send results and queue-copy model",
+    "12f32 IO receive result and copy",
+    "82defc UART submission accepted",
+    "5aa8 log",
+    "4926 callback registration3104 and send3108 output byte"
+  ],
+  "limits": [
+    "APP path begins at verified task event branch826854 after initialization; actual RTOS scheduling unproven",
+    "Later event2 after rejected event send is explicitly supplied; no eventual wake guarantee",
+    "SDK header names event1 SEND_DATA_COMPLETE with credits/connection/service/attribute/cause fields; actual lower producer/layout/lifetime unproven",
+    "No lower send buffer-copy, controller credit accounting or remote delivery proof"
+  ],
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "runtime_notify_bindable": false,
+  "flash_ready": false
+}

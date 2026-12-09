@@ -1,0 +1,3501 @@
+R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails
+Runtime queue PASS: 600 bytes/capacity16, owned FIFO wrap, full/wakeup faults quarantine pending work, lifecycle/stale epochs, reentrant producer, preserved IRQ mask and no epoch rollover reuse; wakeup remains mocked
+REAL QUEUE R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails
+ABI candidate PASS: unbound APP/source guards, byte/aligned enum staging, immutable failed outputs, reject-only no-passkey replies, auth WAIT not completion, B0 pointer-word copy and non-B0 chaining; hardware/order unverified
+Private store PASS: address-free provider remains unbound, cold-zero-only init, dirty/live refusal, one allocation, occupied-anchor preservation, saved IRQ mask and redzones
+REAL PRIVATE R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails
+{
+  "arm_layout": {
+    "runtime_state_bytes": 2108,
+    "runtime_anchor_bytes": 8,
+    "runtime_event_bytes": 36,
+    "runtime_state_alignment": 4
+  },
+  "arm_partial_link": {
+    "allocated_bytes": 9785,
+    "code_bytes": 8914,
+    "unwind_bytes": 656,
+    "instructions_checked": 4055,
+    "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+    "unbound_symbols": [
+      "__aeabi_uidiv",
+      "__aeabi_uidivmod",
+      "runtime_anchor_port",
+      "runtime_brightness_off",
+      "runtime_brightness_on",
+      "runtime_connection",
+      "runtime_current_epoch",
+      "runtime_disconnect",
+      "runtime_display",
+      "runtime_enqueue_event",
+      "runtime_free",
+      "runtime_frequency",
+      "runtime_irq_lock",
+      "runtime_irq_unlock",
+      "runtime_link",
+      "runtime_malloc",
+      "runtime_mark_queue_fault",
+      "runtime_name_apply",
+      "runtime_name_restore",
+      "runtime_notify",
+      "runtime_server_register",
+      "runtime_server_send",
+      "runtime_stock_gap",
+      "runtime_stock_hold",
+      "runtime_stock_ota",
+      "runtime_stock_single",
+      "runtime_stock_uart",
+      "runtime_take_queue_fault",
+      "runtime_ticks",
+      "runtime_timer_start",
+      "sec_hal_bond_set",
+      "sec_hal_gap_set",
+      "sec_hal_get_level",
+      "sec_hal_link_context",
+      "sec_hal_pair_reply",
+      "sec_hal_resolved_identity",
+      "sec_port_apply_pairable",
+      "sec_port_authenticate"
+    ],
+    "writable_allocated_sections": false
+  },
+  "event_queue": {
+    "host_test": "Runtime queue PASS: 600 bytes/capacity16, owned FIFO wrap, full/wakeup faults quarantine pending work, lifecycle/stale epochs, reentrant producer, preserved IRQ mask and no epoch rollover reuse; wakeup remains mocked",
+    "arm_component": {
+      "allocated_bytes": 1360,
+      "code_bytes": 696,
+      "unwind_bytes": 64,
+      "instructions_checked": 320,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "__aeabi_memcpy",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_queue_wakeup_request"
+      ],
+      "writable_allocated_sections": true
+    },
+    "storage_bytes": 600,
+    "capacity": 16,
+    "state_plus_queue_bytes": 2708,
+    "private_capacity_after_proposed_state_base": 3008,
+    "remaining_other_private_bytes": 300,
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/event-queue-m0.o",
+    "object_sha256": "b2839b2fc78d5265fbbc0204e87fcd5a92d5147573d0fe5a8c3daf25d026c6cc",
+    "wakeup_task_binding_verified": false,
+    "lifecycle_producer_binding_verified": false
+  },
+  "core_queue_integration": {
+    "host_test": "R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails",
+    "division_abi_test": {
+      "cases_per_entrypoint": 2532,
+      "entrypoints": 2,
+      "actual_m0_emulation": true,
+      "quotient_r0_remainder_r1_verified": true,
+      "no_undefined_helpers": true,
+      "callee_saved_registers_and_sp_preserved": true,
+      "zero_denominator": "explicit quotient UINT32_MAX/remainder numerator; runtime initializes clock only for verified frequency 32000/32768",
+      "native_stock_entry": null,
+      "native_nonzero_cases": 0,
+      "native_stock_body_executed_without_substitution": false
+    },
+    "arm_component": {
+      "allocated_bytes": 10775,
+      "code_bytes": 9960,
+      "unwind_bytes": 0,
+      "instructions_checked": 4522,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "runtime_anchor_port",
+        "runtime_brightness_off",
+        "runtime_brightness_on",
+        "runtime_connection",
+        "runtime_disconnect",
+        "runtime_display",
+        "runtime_free",
+        "runtime_frequency",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_link",
+        "runtime_malloc",
+        "runtime_name_apply",
+        "runtime_name_restore",
+        "runtime_notify",
+        "runtime_queue_wakeup_request",
+        "runtime_server_register",
+        "runtime_server_send",
+        "runtime_stock_gap",
+        "runtime_stock_hold",
+        "runtime_stock_ota",
+        "runtime_stock_single",
+        "runtime_stock_uart",
+        "runtime_ticks",
+        "runtime_timer_start",
+        "sec_hal_bond_set",
+        "sec_hal_gap_set",
+        "sec_hal_get_level",
+        "sec_hal_link_context",
+        "sec_hal_pair_reply",
+        "sec_hal_resolved_identity",
+        "sec_port_apply_pairable",
+        "sec_port_authenticate"
+      ],
+      "writable_allocated_sections": true
+    },
+    "raw_before_gc": {
+      "allocated_bytes": 11587,
+      "code_bytes": 9980,
+      "unwind_bytes": 792,
+      "instructions_checked": 4532,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "runtime_anchor_port",
+        "runtime_brightness_off",
+        "runtime_brightness_on",
+        "runtime_connection",
+        "runtime_disconnect",
+        "runtime_display",
+        "runtime_free",
+        "runtime_frequency",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_link",
+        "runtime_malloc",
+        "runtime_name_apply",
+        "runtime_name_restore",
+        "runtime_notify",
+        "runtime_queue_wakeup_request",
+        "runtime_server_register",
+        "runtime_server_send",
+        "runtime_stock_gap",
+        "runtime_stock_hold",
+        "runtime_stock_ota",
+        "runtime_stock_single",
+        "runtime_stock_uart",
+        "runtime_ticks",
+        "runtime_timer_start",
+        "sec_hal_bond_set",
+        "sec_hal_gap_set",
+        "sec_hal_get_level",
+        "sec_hal_link_context",
+        "sec_hal_pair_reply",
+        "sec_hal_resolved_identity",
+        "sec_port_apply_pairable",
+        "sec_port_authenticate"
+      ],
+      "writable_allocated_sections": true
+    },
+    "after_gc_before_cantunwind_discard": {
+      "allocated_bytes": 11559,
+      "code_bytes": 9960,
+      "unwind_bytes": 784,
+      "instructions_checked": 4522,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "runtime_anchor_port",
+        "runtime_brightness_off",
+        "runtime_brightness_on",
+        "runtime_connection",
+        "runtime_disconnect",
+        "runtime_display",
+        "runtime_free",
+        "runtime_frequency",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_link",
+        "runtime_malloc",
+        "runtime_name_apply",
+        "runtime_name_restore",
+        "runtime_notify",
+        "runtime_queue_wakeup_request",
+        "runtime_server_register",
+        "runtime_server_send",
+        "runtime_stock_gap",
+        "runtime_stock_hold",
+        "runtime_stock_ota",
+        "runtime_stock_single",
+        "runtime_stock_uart",
+        "runtime_ticks",
+        "runtime_timer_start",
+        "sec_hal_bond_set",
+        "sec_hal_gap_set",
+        "sec_hal_get_level",
+        "sec_hal_link_context",
+        "sec_hal_pair_reply",
+        "sec_hal_resolved_identity",
+        "sec_port_apply_pairable",
+        "sec_port_authenticate"
+      ],
+      "writable_allocated_sections": true
+    },
+    "cantunwind_only_verified": true,
+    "freestanding_no_unwind_contract_required": true,
+    "flash_component_bytes": 10175,
+    "available_appended_flash_bytes": 11828,
+    "remaining_before_hardware_bindings_bytes": 1653,
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-queued-m0.o",
+    "object_sha256": "5292bf0708716691d6a370f50497f8167a45054f9e97e709817104f98d303b42",
+    "link_roots": [
+      "qring_hid_register",
+      "pwn_uart_write",
+      "pwn_ota_write",
+      "qring_command_produce",
+      "qring_gap_produce",
+      "qring_button_produce",
+      "qring_signal_produce",
+      "qring_keyboard_produce",
+      "qring_runtime_queue_boot_init",
+      "qring_runtime_lifecycle_produce",
+      "qring_runtime_dispatch_queued"
+    ],
+    "hardware_binding_complete": false
+  },
+  "abi_candidates": {
+    "host_test": "ABI candidate PASS: unbound APP/source guards, byte/aligned enum staging, immutable failed outputs, reject-only no-passkey replies, auth WAIT not completion, B0 pointer-word copy and non-B0 chaining; hardware/order unverified",
+    "arm_argument_fixture": {
+      "cases": 24,
+      "actual_compiled_m0": true,
+      "native_callees": "synthetic hooks only; no device/ROM calls",
+      "b0_word_then_message_copy_verified": true,
+      "enum_staging_alignment_and_failed_outputs_verified": true,
+      "reject_reply_registers_verified": true,
+      "source_and_app_guards_unbound": true,
+      "hardware_bound": false
+    },
+    "arm_partial": {
+      "allocated_bytes": 11573,
+      "code_bytes": 10706,
+      "unwind_bytes": 0,
+      "instructions_checked": 4851,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "candidate_native_authenticate",
+        "candidate_native_raw_address",
+        "candidate_native_reject_display",
+        "candidate_native_reject_input",
+        "candidate_native_reject_just_works",
+        "candidate_native_reject_numeric",
+        "candidate_native_reject_oob",
+        "candidate_native_resolve",
+        "candidate_native_stored_level",
+        "candidate_old_le_callback",
+        "candidate_publish_gap_copy",
+        "candidate_require_app_io",
+        "candidate_require_ordered_producer",
+        "runtime_anchor_port",
+        "runtime_brightness_off",
+        "runtime_brightness_on",
+        "runtime_connection",
+        "runtime_disconnect",
+        "runtime_display",
+        "runtime_free",
+        "runtime_frequency",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_link",
+        "runtime_malloc",
+        "runtime_name_apply",
+        "runtime_name_restore",
+        "runtime_notify",
+        "runtime_queue_wakeup_request",
+        "runtime_server_register",
+        "runtime_server_send",
+        "runtime_stock_gap",
+        "runtime_stock_hold",
+        "runtime_stock_ota",
+        "runtime_stock_single",
+        "runtime_stock_uart",
+        "runtime_ticks",
+        "runtime_timer_start",
+        "sec_hal_bond_set",
+        "sec_hal_gap_set",
+        "sec_hal_get_level",
+        "sec_hal_link_context",
+        "sec_hal_pair_reply",
+        "sec_hal_resolved_identity",
+        "sec_port_apply_pairable",
+        "sec_port_authenticate"
+      ],
+      "writable_allocated_sections": true
+    },
+    "additional_flash_bytes": 798,
+    "remaining_before_other_hardware_bindings_bytes": 855,
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-abi-candidates-m0.o",
+    "object_sha256": "b81d5de7172ad05d47963ff1c119400fd2b114e85c16f2842666eef76d2b344d",
+    "real_hardware_port_replacements": 0,
+    "remaining_real_port_count": 33,
+    "native_evidence_cases_reviewed": {
+      "producer_context": 21,
+      "security_outputs": 14
+    },
+    "candidate_cantunwind_only_verified": true,
+    "source_order_verified": false,
+    "hardware_bound": false
+  },
+  "selected_stock17_nonradio": {
+    "checks": {
+      "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "cases": [
+        {
+          "kind": "display",
+          "rotated": 0,
+          "running": 0,
+          "color": 0,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 0,
+          "running": 0,
+          "color": 1,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 0,
+          "running": 0,
+          "color": 2,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 0,
+          "running": 1,
+          "color": 0,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 0,
+          "running": 1,
+          "color": 1,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 0,
+          "running": 1,
+          "color": 2,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 1,
+          "running": 0,
+          "color": 0,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 1,
+          "running": 0,
+          "color": 1,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 1,
+          "running": 0,
+          "color": 2,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 1,
+          "running": 1,
+          "color": 0,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 1,
+          "running": 1,
+          "color": 1,
+          "passed": true
+        },
+        {
+          "kind": "display",
+          "rotated": 1,
+          "running": 1,
+          "color": 2,
+          "passed": true
+        },
+        {
+          "kind": "invalid_display",
+          "passed": true
+        },
+        {
+          "kind": "invalid_display",
+          "passed": true
+        },
+        {
+          "kind": "invalid_display",
+          "passed": true
+        },
+        {
+          "kind": "invalid_display",
+          "passed": true
+        },
+        {
+          "kind": "single_actual_early_return",
+          "cause": 15,
+          "passed": true
+        },
+        {
+          "kind": "single_actual_early_return",
+          "cause": 17,
+          "passed": true
+        },
+        {
+          "kind": "single_actual_early_return",
+          "cause": 255,
+          "passed": true
+        },
+        {
+          "kind": "hold_actual_stores",
+          "cause": 18,
+          "first": -123,
+          "second": 456,
+          "passed": true
+        },
+        {
+          "kind": "hold_actual_stores",
+          "cause": 19,
+          "first": -32768,
+          "second": 32767,
+          "passed": true
+        },
+        {
+          "kind": "hold_actual_stores",
+          "cause": 18,
+          "first": 0,
+          "second": 0,
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "short_next",
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "short_wake",
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "hold_first",
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "hold_later",
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "hold_between",
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "release_other",
+          "passed": true
+        },
+        {
+          "kind": "physical_sites_only",
+          "case": "release_after_hold",
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 0,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 1,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 2,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 3,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 4,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 5,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 6,
+          "security_fallback_blocked": true,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 7,
+          "security_fallback_blocked": true,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 8,
+          "security_fallback_blocked": true,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 9,
+          "security_fallback_blocked": true,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 10,
+          "security_fallback_blocked": true,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 11,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "app_io_gap_chain",
+          "subtype": 12,
+          "security_fallback_blocked": false,
+          "passed": true
+        },
+        {
+          "kind": "unaligned_event_data_copied_to_aligned_gap_input",
+          "passed": true
+        },
+        {
+          "kind": "invalid_gap",
+          "passed": true
+        },
+        {
+          "kind": "invalid_gap",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "source_addresses": {
+        "runtime_display": "0x83af72",
+        "runtime_stock_single": "0x83b1a8",
+        "runtime_stock_hold": "0x838aca",
+        "runtime_stock_gap": "0x82ced8"
+      },
+      "selected_binding_count": 4,
+      "stock_shared_functions_unmodified": true,
+      "actual_native_paths": "display emitter/transform, single early return, hold stores, physical poll, APP IO/GAP switch",
+      "substitutions": [
+        "ROM clear/copy/logger",
+        "display peripheral submission/mode",
+        "single busy-query returns1",
+        "hold redraw",
+        "button downstream actions/timer",
+        "GAP downstream actions"
+      ],
+      "physical_hook_ownership": "Only in-memory fixture BL83b4f8/83b4dc;83b506 release remains stock; no patch artifact emitted",
+      "task_context_and_producer_order_verified": false,
+      "physical_display_charge_recovery_verified": false,
+      "hardware_activated": false,
+      "firmware_image_created": false
+    },
+    "object_audit": {
+      "allocated_bytes": 144,
+      "code_bytes": 112,
+      "unwind_bytes": 32,
+      "instructions_checked": 48,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [],
+      "writable_allocated_sections": false
+    },
+    "selected_partial": {
+      "allocated_bytes": 11685,
+      "code_bytes": 10818,
+      "unwind_bytes": 0,
+      "instructions_checked": 4899,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "candidate_native_authenticate",
+        "candidate_native_raw_address",
+        "candidate_native_reject_display",
+        "candidate_native_reject_input",
+        "candidate_native_reject_just_works",
+        "candidate_native_reject_numeric",
+        "candidate_native_reject_oob",
+        "candidate_native_resolve",
+        "candidate_native_stored_level",
+        "candidate_old_le_callback",
+        "candidate_publish_gap_copy",
+        "candidate_require_app_io",
+        "candidate_require_ordered_producer",
+        "runtime_anchor_port",
+        "runtime_brightness_off",
+        "runtime_brightness_on",
+        "runtime_connection",
+        "runtime_disconnect",
+        "runtime_free",
+        "runtime_frequency",
+        "runtime_irq_lock",
+        "runtime_irq_unlock",
+        "runtime_link",
+        "runtime_malloc",
+        "runtime_name_apply",
+        "runtime_name_restore",
+        "runtime_notify",
+        "runtime_queue_wakeup_request",
+        "runtime_server_register",
+        "runtime_server_send",
+        "runtime_stock_ota",
+        "runtime_stock_uart",
+        "runtime_ticks",
+        "runtime_timer_start",
+        "sec_hal_bond_set",
+        "sec_hal_gap_set",
+        "sec_hal_get_level",
+        "sec_hal_link_context",
+        "sec_hal_pair_reply",
+        "sec_hal_resolved_identity",
+        "sec_port_apply_pairable",
+        "sec_port_authenticate"
+      ],
+      "writable_allocated_sections": true
+    },
+    "source_abi_bindings": [
+      "runtime_display",
+      "runtime_stock_gap",
+      "runtime_stock_hold",
+      "runtime_stock_single"
+    ],
+    "remaining_real_port_count": 29,
+    "unaligned_gap_input_regression_verified": true,
+    "hardware_port_activation_verified": false,
+    "added_flash_bytes": 112,
+    "total_flash_component_bytes": 11085,
+    "remaining_before_other_bindings_bytes": 743,
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-selected-stock17-m0.o",
+    "object_sha256": "6bb446e5d228ef61c800e1cd983f6cee45ac3d871e690bfc1b45b08347e51a8a",
+    "selected_by_default": false,
+    "hardware_activated": false,
+    "full_fit_verified": false
+  },
+  "production_preparation": {
+    "final_object_regressions": {
+      "source_object_sha256": "ac892c504e0c5d61162b40d26bcdf1513f1d4f8f0fc1ee1989f3fce0e2c12a77",
+      "integrated_boot": {
+        "cases": [
+          {
+            "dirty_fill": "a5",
+            "actual_runtime_anchor_state_and_metadata_survived": true,
+            "actual_stock_overlays_and_uart_registration_survived": true,
+            "private_span_bytes": 3024,
+            "passed": true
+          },
+          {
+            "dirty_fill": "5a178ec3",
+            "actual_runtime_anchor_state_and_metadata_survived": true,
+            "actual_stock_overlays_and_uart_registration_survived": true,
+            "private_span_bytes": 3024,
+            "passed": true
+          }
+        ],
+        "source_package_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "final_production_object_sha256": "ac892c504e0c5d61162b40d26bcdf1513f1d4f8f0fc1ee1989f3fce0e2c12a77",
+        "bss_change": "Emulator memory only: length5814->64ac at826730; no modified firmware file",
+        "queue_placement": "Selected20e87c; actual compiled provider refuses any other final queue address",
+        "compiled_boot_hook_and_provider_executed": true,
+        "missing_expanded_zero_and_wrong_queue_refused": true,
+        "boot_call_site": "826708 original BL826450; wrapper chains original before private init",
+        "modeled_ports": [
+          "frequency32768/ticks0",
+          "HID registration/resource acceptance",
+          "security cached-setter status0",
+          "ROM copies/clear/log/server registration from existing fixture"
+        ],
+        "actual_boot_hook_or_hardware_provider_proven": false,
+        "actual_controller_or_charging_proven": false,
+        "firmware_image_created": false,
+        "flash_ready": false
+      },
+      "clock_timer": {
+        "brightness_cases": [
+          {
+            "on": 0,
+            "off": 0,
+            "native_constructor_matches_compiled_getters": true,
+            "stock_neighbors_preserved": true,
+            "passed": true
+          },
+          {
+            "on": 3,
+            "off": 21,
+            "native_constructor_matches_compiled_getters": true,
+            "stock_neighbors_preserved": true,
+            "passed": true
+          },
+          {
+            "on": 1,
+            "off": 255,
+            "native_constructor_matches_compiled_getters": true,
+            "stock_neighbors_preserved": true,
+            "passed": true
+          },
+          {
+            "on": 255,
+            "off": 1,
+            "native_constructor_matches_compiled_getters": true,
+            "stock_neighbors_preserved": true,
+            "passed": true
+          }
+        ],
+        "timer_cases": [
+          {
+            "existing": true,
+            "create_result": 0,
+            "start_restart_result": 0,
+            "reload": false,
+            "calls": [
+              "restart"
+            ],
+            "native_ignores_create_failure": false,
+            "passed": true
+          },
+          {
+            "existing": true,
+            "create_result": 0,
+            "start_restart_result": 1,
+            "reload": true,
+            "calls": [
+              "restart"
+            ],
+            "native_ignores_create_failure": false,
+            "passed": true
+          },
+          {
+            "existing": false,
+            "create_result": 0,
+            "start_restart_result": 0,
+            "reload": true,
+            "calls": [
+              "create",
+              "start"
+            ],
+            "native_ignores_create_failure": true,
+            "passed": true
+          },
+          {
+            "existing": false,
+            "create_result": 0,
+            "start_restart_result": 1,
+            "reload": true,
+            "calls": [
+              "create",
+              "start"
+            ],
+            "native_ignores_create_failure": true,
+            "passed": true
+          },
+          {
+            "existing": false,
+            "create_result": 1,
+            "start_restart_result": 0,
+            "reload": true,
+            "calls": [
+              "create",
+              "start"
+            ],
+            "native_ignores_create_failure": false,
+            "passed": true
+          },
+          {
+            "existing": false,
+            "create_result": 1,
+            "start_restart_result": 1,
+            "reload": true,
+            "calls": [
+              "create",
+              "start"
+            ],
+            "native_ignores_create_failure": false,
+            "passed": true
+          }
+        ],
+        "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "brightness_source_bytes": [
+          "20dbc3",
+          "20dbc4"
+        ],
+        "brightness_ram_reads_proven": true,
+        "timer_helper_entry": "829c90",
+        "timer_rom_calls": [
+          "13634 create6args",
+          "13670 start1arg",
+          "13694 restart2args"
+        ],
+        "timer_port_selected": false,
+        "rtc_evidence": "Native8279f2 reads40000130 and selects32000/32768 from2001ec but converts to seconds/rebased offsets; not a ticks API.",
+        "missing_timer_facts": [
+          "ROM create/start failure/handle contract",
+          "callback scheduler/context and liveness",
+          "APP wake integration"
+        ],
+        "missing_clock_facts": [
+          "counter reset/wrap and monotonic lifetime",
+          "2001ec frequency-source immutability or rebase protocol"
+        ],
+        "actual_hardware_or_timebase_proven": false,
+        "hardware_activated": false
+      },
+      "link": {
+        "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "getter_byte_pairs": 256,
+        "native_app_transition_cases": [
+          {
+            "state": 0,
+            "field_writes_in_order": [
+              [
+                "0x209bdd",
+                0
+              ]
+            ],
+            "connection_query_intermediate_app_state": [],
+            "app_state_and_id_after": [
+              0,
+              7
+            ],
+            "modeled_calls": [
+              "0x5aa8",
+              "0x82d3a6",
+              "0x5aa8",
+              "0x82cbfe",
+              "0x82f77c",
+              "0x82e044",
+              "0x82f466",
+              "0x82e35c"
+            ],
+            "passed": true
+          },
+          {
+            "state": 1,
+            "field_writes_in_order": [],
+            "connection_query_intermediate_app_state": [],
+            "app_state_and_id_after": [
+              2,
+              7
+            ],
+            "modeled_calls": [
+              "0x5aa8"
+            ],
+            "passed": true
+          },
+          {
+            "state": 2,
+            "field_writes_in_order": [
+              [
+                "0x209bdd",
+                2
+              ],
+              [
+                "0x209bde",
+                3
+              ]
+            ],
+            "connection_query_intermediate_app_state": [
+              [
+                2,
+                7
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                2,
+                7
+              ]
+            ],
+            "app_state_and_id_after": [
+              2,
+              3
+            ],
+            "modeled_calls": [
+              "0x5aa8",
+              "0x83c414",
+              "0x83c414",
+              "0x83c414",
+              "0x83c44a",
+              "0x5dde",
+              "0x5aa8",
+              "0x82d3c2",
+              "0x82f77a",
+              "0x82f44c",
+              "0x8276a0",
+              "0x83a9c8"
+            ],
+            "passed": true
+          },
+          {
+            "state": 255,
+            "field_writes_in_order": [],
+            "connection_query_intermediate_app_state": [],
+            "app_state_and_id_after": [
+              2,
+              7
+            ],
+            "modeled_calls": [
+              "0x5aa8"
+            ],
+            "passed": true
+          }
+        ],
+        "source_ports": [
+          "runtime_connection",
+          "runtime_link",
+          "runtime_disconnect"
+        ],
+        "native_ready_entry": "82d322",
+        "disconnect_request_cases": [
+          {
+            "connection": 0,
+            "native_request_status": 0,
+            "request_count": 1,
+            "passed": true
+          },
+          {
+            "connection": 0,
+            "native_request_status": 255,
+            "request_count": 1,
+            "passed": true
+          },
+          {
+            "connection": 254,
+            "native_request_status": 0,
+            "request_count": 1,
+            "passed": true
+          },
+          {
+            "connection": 254,
+            "native_request_status": 255,
+            "request_count": 1,
+            "passed": true
+          },
+          {
+            "connection": 255,
+            "native_request_status": 0,
+            "request_count": 0,
+            "passed": true
+          },
+          {
+            "connection": 255,
+            "native_request_status": 255,
+            "request_count": 0,
+            "passed": true
+          },
+          {
+            "connection": 256,
+            "native_request_status": 0,
+            "request_count": 0,
+            "passed": true
+          },
+          {
+            "connection": 256,
+            "native_request_status": 255,
+            "request_count": 0,
+            "passed": true
+          }
+        ],
+        "disconnect_native_entry": "83c4a6",
+        "disconnect_completion_proven": false,
+        "app_state_source": "209bdd",
+        "app_connection_source": "209bde",
+        "connect_state_before_id_proven": true,
+        "disconnect_ready_clear_proven": true,
+        "substitutions": [
+          "downstream APP actions/logging",
+          "controller parameter/peer query values"
+        ],
+        "source_epoch_or_current_unit_rom_proven": false,
+        "hardware_activated": false,
+        "flash_ready": false
+      },
+      "gatt_send": {
+        "cases": [
+          {
+            "name": "accepted_copied",
+            "accepted": true,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": true,
+            "transferred": [
+              {
+                "buffer": "0x206000",
+                "bytes": 8,
+                "payload": "0001020304050607",
+                "native_submit_result": 1
+              }
+            ],
+            "freed_buffers": [],
+            "credits_after": 0,
+            "passed": true
+          },
+          {
+            "name": "submit_rejected_frees",
+            "accepted": false,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": false,
+            "transferred": [
+              {
+                "buffer": "0x206000",
+                "bytes": 8,
+                "payload": "0001020304050607",
+                "native_submit_result": 0
+              }
+            ],
+            "freed_buffers": [
+              "0x206000"
+            ],
+            "credits_after": 3,
+            "passed": true
+          },
+          {
+            "name": "nonzero_submit_is_accepted",
+            "accepted": true,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": true,
+            "transferred": [
+              {
+                "buffer": "0x206000",
+                "bytes": 8,
+                "payload": "0001020304050607",
+                "native_submit_result": 2
+              }
+            ],
+            "freed_buffers": [],
+            "credits_after": 2,
+            "passed": true
+          },
+          {
+            "name": "allocation_failed",
+            "accepted": false,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": false,
+            "transferred": [],
+            "freed_buffers": [],
+            "credits_after": 3,
+            "passed": true
+          },
+          {
+            "name": "invalid_connection",
+            "accepted": false,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": false,
+            "transferred": [],
+            "freed_buffers": [],
+            "credits_after": 3,
+            "passed": true
+          },
+          {
+            "name": "mtu_overflow_rejected",
+            "accepted": false,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": false,
+            "transferred": [],
+            "freed_buffers": [],
+            "credits_after": 3,
+            "passed": true
+          },
+          {
+            "name": "no_credits",
+            "accepted": false,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": false,
+            "transferred": [],
+            "freed_buffers": [],
+            "credits_after": 0,
+            "passed": true
+          },
+          {
+            "name": "invalid_service",
+            "accepted": false,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": false,
+            "transferred": [],
+            "freed_buffers": [],
+            "credits_after": 3,
+            "passed": true
+          },
+          {
+            "name": "mtu_exact_limit",
+            "accepted": true,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": true,
+            "transferred": [
+              {
+                "buffer": "0x206000",
+                "bytes": 20,
+                "payload": "000102030405060708090a0b0c0d0e0f10111213",
+                "native_submit_result": 1
+              }
+            ],
+            "freed_buffers": [],
+            "credits_after": 2,
+            "passed": true
+          },
+          {
+            "name": "null_payload_becomes_zero_length",
+            "accepted": true,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": true,
+            "transferred": [
+              {
+                "buffer": "0x206000",
+                "bytes": 0,
+                "payload": "",
+                "native_submit_result": 1
+              }
+            ],
+            "freed_buffers": [],
+            "credits_after": 2,
+            "passed": true
+          },
+          {
+            "name": "zero_length",
+            "accepted": true,
+            "native_path": [
+              "0x83c0d2",
+              "0x4926",
+              "0x81b8a8",
+              "0x81be4c",
+              "0x8216a8",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "input_reuse_preserves_native_copy": true,
+            "transferred": [
+              {
+                "buffer": "0x206000",
+                "bytes": 0,
+                "payload": "",
+                "native_submit_result": 1
+              }
+            ],
+            "freed_buffers": [],
+            "credits_after": 2,
+            "passed": true
+          }
+        ],
+        "original_stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "current_unit_pages": [
+          {
+            "address": "0x81b8a8",
+            "bytes": 512,
+            "sha256": "f2f5e373a174101baf98fad656bc957d10ea78b3d0f73314c11b2419d0479d17",
+            "file": "stock-code-probe/active-dispatcher-0081b8a8-512.sample"
+          },
+          {
+            "address": "0x81bc00",
+            "bytes": 256,
+            "sha256": "867d101eac11b9c70e64a40557f6265a515ce0a529b3ee68620d208d3dd138b1",
+            "file": "stock-code-probe/fourth-0081bc00.sample"
+          },
+          {
+            "address": "0x81baa8",
+            "bytes": 256,
+            "sha256": "f8541b1baae6823da53177c10b2d5440c24192e395bb72c1ae4765f6cdab3aef",
+            "file": "stock-code-probe/fifth-0081baa8.sample"
+          },
+          {
+            "address": "0x80e768",
+            "bytes": 48,
+            "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+            "file": "stock-code-probe/fifth-0080e768.sample"
+          },
+          {
+            "address": "0x81bd00",
+            "bytes": 256,
+            "sha256": "370e6c2c3623ede304397674377d2c5b2f6f21bf0da7230a34623590bf75cc72",
+            "file": "stock-code-probe/sixth-0081bd00.sample"
+          },
+          {
+            "address": "0x81c100",
+            "bytes": 256,
+            "sha256": "79455d941ca61a7144c8709ea293901a7c8e1fd078fa7a6dd8436bad0a7e6119",
+            "file": "stock-code-probe/sixth-0081c100.sample"
+          },
+          {
+            "address": "0x81c000",
+            "bytes": 256,
+            "sha256": "92104cacc22b0d20f6d3e3616e124906008a405f8586f9d7e2dabb0ef58ed983",
+            "file": "stock-code-probe/sixth-0081c000.sample"
+          },
+          {
+            "address": "0x81c260",
+            "bytes": 64,
+            "sha256": "feb56dff0362f00493f6e3bde231f1dcf6ba9c98c666701e0fdc50ed7a293834",
+            "file": "stock-code-probe/seventh-0081c260.sample"
+          },
+          {
+            "address": "0x4900",
+            "bytes": 256,
+            "sha256": "67f9ccc76d9b5637c5c4a574a34cd288a20cf1000eaa404b5d52b3b317e8edff",
+            "path": "analysis/r11c-1304-stock/stock-code-probe/code-00004900.sample",
+            "repeat_match": true
+          },
+          {
+            "address": "0x81be00",
+            "bytes": 256,
+            "sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+            "repeats_match": true,
+            "file": "stock-code-probe/fourteenth-0081be00.sample"
+          },
+          {
+            "address": "0x4b00",
+            "bytes": 256,
+            "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-00004b00.sample"
+          },
+          {
+            "address": "0x2016ac",
+            "bytes": 4,
+            "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-002016ac.sample"
+          },
+          {
+            "address": "0x82157c",
+            "bytes": 256,
+            "sha256": "3303870d8ea8f8abb987c68dc11bdba85c73abe7d75d65e70d5e1aa650324a25",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-0082157c.sample"
+          },
+          {
+            "address": "0x8216a8",
+            "bytes": 256,
+            "sha256": "1f83f887ff08d7935937a61eef55c9c100aaa3d532c98c7016b63d6f5539af2d",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-008216a8.sample"
+          },
+          {
+            "address": "0x820b30",
+            "bytes": 256,
+            "sha256": "23ab1186cedf159bb2dcc4a6d63725c6e9880f93796ff40b578f41b148844826",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-00820b30.sample"
+          },
+          {
+            "address": "0x81bbd4",
+            "bytes": 64,
+            "sha256": "2b797ee3b01e7e00e97da2a8d62d362cf616cb02271681f9f8abdb1a2608e6ec",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-0081bbd4.sample"
+          },
+          {
+            "address": "0x81c416",
+            "bytes": 32,
+            "sha256": "0ed851550153c8794054b4c3d760c36c35b95d54612a25f8ab22641205551252",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-0081c416.sample"
+          }
+        ],
+        "source_port": "runtime_server_send",
+        "caller_buffer_copied_before_acceptance": true,
+        "native_rejection_and_credit_guards_executed": true,
+        "substitutions": [
+          "connection validator result",
+          "allocator/copy/free",
+          "lower submit acceptance/ownership boundary",
+          "log"
+        ],
+        "remote_delivery_or_completion_proven": false,
+        "hardware_tested": false,
+        "flash_ready": false
+      },
+      "gatt_registration": {
+        "cases": {
+          "registration": [
+            {
+              "name": "append_before_ready",
+              "return": 1,
+              "out_service_even_on_failure": 5,
+              "record_appended": true,
+              "attribute_storage_retained": true,
+              "activation_request_attempted": false,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            },
+            {
+              "name": "activation_accepted",
+              "return": 1,
+              "out_service_even_on_failure": 5,
+              "record_appended": true,
+              "attribute_storage_retained": true,
+              "activation_request_attempted": true,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x821588",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            },
+            {
+              "name": "activation_failure_keeps_appended_record",
+              "return": 0,
+              "out_service_even_on_failure": 5,
+              "record_appended": true,
+              "attribute_storage_retained": true,
+              "activation_request_attempted": true,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x821588",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            },
+            {
+              "name": "activation_allocation_failed",
+              "return": 0,
+              "out_service_even_on_failure": 5,
+              "record_appended": true,
+              "attribute_storage_retained": true,
+              "activation_request_attempted": true,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x821588",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            },
+            {
+              "name": "pending_activation_skips_resubmit",
+              "return": 1,
+              "out_service_even_on_failure": 5,
+              "record_appended": true,
+              "attribute_storage_retained": true,
+              "activation_request_attempted": false,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            },
+            {
+              "name": "full_service_table",
+              "return": 0,
+              "out_service_even_on_failure": 6,
+              "record_appended": false,
+              "attribute_storage_retained": false,
+              "activation_request_attempted": false,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            },
+            {
+              "name": "busy_service_table",
+              "return": 0,
+              "out_service_even_on_failure": 5,
+              "record_appended": false,
+              "attribute_storage_retained": false,
+              "activation_request_attempted": false,
+              "native_path": [
+                "0x83c008",
+                "0x4926",
+                "0x81b8a8",
+                "0x81bdc0",
+                "0x820b30",
+                "0x820b54",
+                "0x81bbd4",
+                "0x81c416"
+              ],
+              "general_stock_callback_preserved": true,
+              "passed": true
+            }
+          ],
+          "capacity": [
+            {
+              "requested_custom_capacity": 5,
+              "builtins_enabled": 0,
+              "actual_capacity": 5,
+              "table_bytes": 140,
+              "allocation_succeeded": true,
+              "calls": [
+                {
+                  "allocate_table_bytes": 140
+                }
+              ],
+              "passed": true
+            },
+            {
+              "requested_custom_capacity": 6,
+              "builtins_enabled": 0,
+              "actual_capacity": 6,
+              "table_bytes": 168,
+              "allocation_succeeded": true,
+              "calls": [
+                {
+                  "allocate_table_bytes": 168
+                }
+              ],
+              "passed": true
+            },
+            {
+              "requested_custom_capacity": 5,
+              "builtins_enabled": 1,
+              "actual_capacity": 7,
+              "table_bytes": 196,
+              "allocation_succeeded": true,
+              "calls": [
+                {
+                  "allocate_table_bytes": 196
+                },
+                {
+                  "builtin_initialization_args": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "passed": true
+            },
+            {
+              "requested_custom_capacity": 6,
+              "builtins_enabled": 1,
+              "actual_capacity": 8,
+              "table_bytes": 224,
+              "allocation_succeeded": true,
+              "calls": [
+                {
+                  "allocate_table_bytes": 224
+                },
+                {
+                  "builtin_initialization_args": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "passed": true
+            },
+            {
+              "requested_custom_capacity": 6,
+              "builtins_enabled": 0,
+              "actual_capacity": 6,
+              "table_bytes": 168,
+              "allocation_succeeded": false,
+              "calls": [
+                {
+                  "allocate_table_bytes": 168
+                }
+              ],
+              "passed": true
+            }
+          ],
+          "general_callback": [
+            {
+              "callback": "0x0",
+              "stock_owned_slot": "0x2077ac",
+              "null_or_replacement_accepted_without_ownership_check": true,
+              "passed": true
+            },
+            {
+              "callback": "0x850101",
+              "stock_owned_slot": "0x2077ac",
+              "null_or_replacement_accepted_without_ownership_check": true,
+              "passed": true
+            }
+          ]
+        },
+        "original_stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "current_unit_pages": [
+          {
+            "address": "0x81b8a8",
+            "bytes": 512,
+            "sha256": "f2f5e373a174101baf98fad656bc957d10ea78b3d0f73314c11b2419d0479d17",
+            "file": "stock-code-probe/active-dispatcher-0081b8a8-512.sample"
+          },
+          {
+            "address": "0x81bc00",
+            "bytes": 256,
+            "sha256": "867d101eac11b9c70e64a40557f6265a515ce0a529b3ee68620d208d3dd138b1",
+            "file": "stock-code-probe/fourth-0081bc00.sample"
+          },
+          {
+            "address": "0x81baa8",
+            "bytes": 256,
+            "sha256": "f8541b1baae6823da53177c10b2d5440c24192e395bb72c1ae4765f6cdab3aef",
+            "file": "stock-code-probe/fifth-0081baa8.sample"
+          },
+          {
+            "address": "0x80e768",
+            "bytes": 48,
+            "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+            "file": "stock-code-probe/fifth-0080e768.sample"
+          },
+          {
+            "address": "0x81bd00",
+            "bytes": 256,
+            "sha256": "370e6c2c3623ede304397674377d2c5b2f6f21bf0da7230a34623590bf75cc72",
+            "file": "stock-code-probe/sixth-0081bd00.sample"
+          },
+          {
+            "address": "0x81c100",
+            "bytes": 256,
+            "sha256": "79455d941ca61a7144c8709ea293901a7c8e1fd078fa7a6dd8436bad0a7e6119",
+            "file": "stock-code-probe/sixth-0081c100.sample"
+          },
+          {
+            "address": "0x81c000",
+            "bytes": 256,
+            "sha256": "92104cacc22b0d20f6d3e3616e124906008a405f8586f9d7e2dabb0ef58ed983",
+            "file": "stock-code-probe/sixth-0081c000.sample"
+          },
+          {
+            "address": "0x81c260",
+            "bytes": 64,
+            "sha256": "feb56dff0362f00493f6e3bde231f1dcf6ba9c98c666701e0fdc50ed7a293834",
+            "file": "stock-code-probe/seventh-0081c260.sample"
+          },
+          {
+            "address": "0x4900",
+            "bytes": 256,
+            "sha256": "67f9ccc76d9b5637c5c4a574a34cd288a20cf1000eaa404b5d52b3b317e8edff",
+            "path": "analysis/r11c-1304-stock/stock-code-probe/code-00004900.sample",
+            "repeat_match": true
+          },
+          {
+            "address": "0x81be00",
+            "bytes": 256,
+            "sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+            "repeats_match": true,
+            "file": "stock-code-probe/fourteenth-0081be00.sample"
+          },
+          {
+            "address": "0x4b00",
+            "bytes": 256,
+            "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-00004b00.sample"
+          },
+          {
+            "address": "0x2016ac",
+            "bytes": 4,
+            "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-002016ac.sample"
+          },
+          {
+            "address": "0x82157c",
+            "bytes": 256,
+            "sha256": "3303870d8ea8f8abb987c68dc11bdba85c73abe7d75d65e70d5e1aa650324a25",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-0082157c.sample"
+          },
+          {
+            "address": "0x8216a8",
+            "bytes": 256,
+            "sha256": "1f83f887ff08d7935937a61eef55c9c100aaa3d532c98c7016b63d6f5539af2d",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-008216a8.sample"
+          },
+          {
+            "address": "0x820b30",
+            "bytes": 256,
+            "sha256": "23ab1186cedf159bb2dcc4a6d63725c6e9880f93796ff40b578f41b148844826",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-00820b30.sample"
+          },
+          {
+            "address": "0x81bbd4",
+            "bytes": 64,
+            "sha256": "2b797ee3b01e7e00e97da2a8d62d362cf616cb02271681f9f8abdb1a2608e6ec",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-0081bbd4.sample"
+          },
+          {
+            "address": "0x81c416",
+            "bytes": 32,
+            "sha256": "0ed851550153c8794054b4c3d760c36c35b95d54612a25f8ab22641205551252",
+            "repeats_match": true,
+            "file": "stock-code-probe/fifteenth-0081c416.sample"
+          },
+          {
+            "address": "0x821518",
+            "bytes": 100,
+            "sha256": "c868adba3d9cec5ca7ef988044d608b4bae559518111c9f7aca5b8a4f44f7180",
+            "repeats_match": true,
+            "file": "stock-code-probe/sixteenth-00821518.sample"
+          },
+          {
+            "address": "0x82167c",
+            "bytes": 44,
+            "sha256": "8a73753b3df5c8dc1bc0a825491c3cf98d56e8c57081c904dc06a7b3563583a9",
+            "repeats_match": true,
+            "file": "stock-code-probe/sixteenth-0082167c.sample"
+          }
+        ],
+        "source_port": "runtime_server_register",
+        "attribute_and_callback_storage_retained": true,
+        "failure_may_append_record_and_must_not_retry": true,
+        "extra_native_service_heap_bytes": 28,
+        "required_capacity_patch": {
+          "address": "0x82d7f6",
+          "from": "0520",
+          "to": "0620"
+        },
+        "substitutions": [
+          "zero allocator/free",
+          "native divide result",
+          "registration request acceptance",
+          "init readiness/built-in initialization",
+          "log"
+        ],
+        "registration_completion_or_live_capacity_change_proven": false,
+        "hardware_tested": false,
+        "flash_ready": false
+      },
+      "stock": {
+        "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "cases": [
+          {
+            "kind": "display",
+            "rotated": 0,
+            "running": 0,
+            "color": 0,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 0,
+            "running": 0,
+            "color": 1,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 0,
+            "running": 0,
+            "color": 2,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 0,
+            "running": 1,
+            "color": 0,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 0,
+            "running": 1,
+            "color": 1,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 0,
+            "running": 1,
+            "color": 2,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 1,
+            "running": 0,
+            "color": 0,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 1,
+            "running": 0,
+            "color": 1,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 1,
+            "running": 0,
+            "color": 2,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 1,
+            "running": 1,
+            "color": 0,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 1,
+            "running": 1,
+            "color": 1,
+            "passed": true
+          },
+          {
+            "kind": "display",
+            "rotated": 1,
+            "running": 1,
+            "color": 2,
+            "passed": true
+          },
+          {
+            "kind": "invalid_display",
+            "passed": true
+          },
+          {
+            "kind": "invalid_display",
+            "passed": true
+          },
+          {
+            "kind": "invalid_display",
+            "passed": true
+          },
+          {
+            "kind": "invalid_display",
+            "passed": true
+          },
+          {
+            "kind": "single_actual_early_return",
+            "cause": 15,
+            "passed": true
+          },
+          {
+            "kind": "single_actual_early_return",
+            "cause": 17,
+            "passed": true
+          },
+          {
+            "kind": "single_actual_early_return",
+            "cause": 255,
+            "passed": true
+          },
+          {
+            "kind": "hold_actual_stores",
+            "cause": 18,
+            "first": -123,
+            "second": 456,
+            "passed": true
+          },
+          {
+            "kind": "hold_actual_stores",
+            "cause": 19,
+            "first": -32768,
+            "second": 32767,
+            "passed": true
+          },
+          {
+            "kind": "hold_actual_stores",
+            "cause": 18,
+            "first": 0,
+            "second": 0,
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "short_next",
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "short_wake",
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "hold_first",
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "hold_later",
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "hold_between",
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "release_other",
+            "passed": true
+          },
+          {
+            "kind": "physical_sites_only",
+            "case": "release_after_hold",
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 0,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 1,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 2,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 3,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 4,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 5,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 6,
+            "security_fallback_blocked": true,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 7,
+            "security_fallback_blocked": true,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 8,
+            "security_fallback_blocked": true,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 9,
+            "security_fallback_blocked": true,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 10,
+            "security_fallback_blocked": true,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 11,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "app_io_gap_chain",
+            "subtype": 12,
+            "security_fallback_blocked": false,
+            "passed": true
+          },
+          {
+            "kind": "unaligned_event_data_copied_to_aligned_gap_input",
+            "passed": true
+          },
+          {
+            "kind": "invalid_gap",
+            "passed": true
+          },
+          {
+            "kind": "invalid_gap",
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "source_addresses": {
+          "runtime_display": "0x83af72",
+          "runtime_stock_single": "0x83b1a8",
+          "runtime_stock_hold": "0x838aca",
+          "runtime_stock_gap": "0x82ced8"
+        },
+        "selected_binding_count": 4,
+        "stock_shared_functions_unmodified": true,
+        "actual_native_paths": "display emitter/transform, single early return, hold stores, physical poll, APP IO/GAP switch",
+        "substitutions": [
+          "ROM clear/copy/logger",
+          "display peripheral submission/mode",
+          "single busy-query returns1",
+          "hold redraw",
+          "button downstream actions/timer",
+          "GAP downstream actions"
+        ],
+        "physical_hook_ownership": "Only in-memory fixture BL83b4f8/83b4dc;83b506 release remains stock; no patch artifact emitted",
+        "task_context_and_producer_order_verified": false,
+        "physical_display_charge_recovery_verified": false,
+        "hardware_activated": false,
+        "firmware_image_created": false
+      },
+      "transport": {
+        "cases": [
+          {
+            "source": "runtime_stock_uart",
+            "attribute": 2,
+            "length": 16,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_uart",
+            "attribute": 2,
+            "length": 244,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_uart",
+            "attribute": 2,
+            "length": 256,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_uart",
+            "attribute": 7,
+            "length": 16,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_uart",
+            "attribute": 9,
+            "length": 16,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_uart",
+            "attribute": 2,
+            "length": 0,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_ota",
+            "attribute": 2,
+            "length": 16,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_ota",
+            "attribute": 2,
+            "length": 244,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_ota",
+            "attribute": 2,
+            "length": 256,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_ota",
+            "attribute": 7,
+            "length": 16,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_ota",
+            "attribute": 9,
+            "length": 16,
+            "original_callback_entered_once": true,
+            "passed": true
+          },
+          {
+            "source": "runtime_stock_ota",
+            "attribute": 2,
+            "length": 0,
+            "original_callback_entered_once": true,
+            "passed": true
+          }
+        ],
+        "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "callback_tables_proven": true,
+        "shared_entries_unmodified": true,
+        "native_parser_handlers_substituted": true,
+        "actual_registration_activation_owned": false,
+        "updater_recovery_proven": false,
+        "hardware_activated": false
+      },
+      "security": {
+        "cases": 67,
+        "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "actual_compiled_and_stock_wrapper_execution": true,
+        "dispatcher": "4926 substituted; native35-case evidence separate",
+        "staged_outputs_redzones_verified": true,
+        "identity_context_race_rejected": true,
+        "same_tuple_reconnect_generation_proven": false,
+        "no_display_flags1_and_reject_only_numeric_verified": true,
+        "authenticate_status0_means_wait_only": true,
+        "controller_completion_or_thread_proven": false,
+        "hardware_activated": false
+      },
+      "plumbing": {
+        "cases": 28,
+        "actual_m0_primask": true,
+        "nested_saved_mask_verified": true,
+        "actual_queue_wake_mask_verified": true,
+        "private_arm_bytes": 2124,
+        "private_state_offset": 16,
+        "state_bytes": 2108,
+        "private_metadata_in_existing_gap_bytes": 8,
+        "private_ram_address_bound": false,
+        "provider": "synthetic provider in this generic ABI fixture; selected actual boot/provider checked separately",
+        "cold_boot_context_and_interrupt_delivery_verified": false,
+        "hardware_activated": false
+      },
+      "division": {
+        "cases_per_entrypoint": 2532,
+        "entrypoints": 2,
+        "actual_m0_emulation": true,
+        "quotient_r0_remainder_r1_verified": true,
+        "no_undefined_helpers": true,
+        "callee_saved_registers_and_sp_preserved": true,
+        "zero_denominator": "explicit quotient UINT32_MAX/remainder numerator; runtime initializes clock only for verified frequency 32000/32768",
+        "native_stock_entry": "0x83d57e",
+        "native_nonzero_cases": 5020,
+        "native_stock_body_executed_without_substitution": true
+      },
+      "hardware_sentinels_never_executed": true
+    },
+    "security_abi_checks": {
+      "cases": 67,
+      "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "actual_compiled_and_stock_wrapper_execution": true,
+      "dispatcher": "4926 substituted; native35-case evidence separate",
+      "staged_outputs_redzones_verified": true,
+      "identity_context_race_rejected": true,
+      "same_tuple_reconnect_generation_proven": false,
+      "no_display_flags1_and_reject_only_numeric_verified": true,
+      "authenticate_status0_means_wait_only": true,
+      "controller_completion_or_thread_proven": false,
+      "hardware_activated": false
+    },
+    "security_source_ports": [
+      "sec_hal_bond_set",
+      "sec_hal_gap_set",
+      "sec_hal_get_level",
+      "sec_hal_link_context",
+      "sec_hal_pair_reply",
+      "sec_hal_resolved_identity",
+      "sec_port_authenticate"
+    ],
+    "clock_timer_checks": {
+      "brightness_cases": [
+        {
+          "on": 0,
+          "off": 0,
+          "native_constructor_matches_compiled_getters": true,
+          "stock_neighbors_preserved": true,
+          "passed": true
+        },
+        {
+          "on": 3,
+          "off": 21,
+          "native_constructor_matches_compiled_getters": true,
+          "stock_neighbors_preserved": true,
+          "passed": true
+        },
+        {
+          "on": 1,
+          "off": 255,
+          "native_constructor_matches_compiled_getters": true,
+          "stock_neighbors_preserved": true,
+          "passed": true
+        },
+        {
+          "on": 255,
+          "off": 1,
+          "native_constructor_matches_compiled_getters": true,
+          "stock_neighbors_preserved": true,
+          "passed": true
+        }
+      ],
+      "timer_cases": [
+        {
+          "existing": true,
+          "create_result": 0,
+          "start_restart_result": 0,
+          "reload": false,
+          "calls": [
+            "restart"
+          ],
+          "native_ignores_create_failure": false,
+          "passed": true
+        },
+        {
+          "existing": true,
+          "create_result": 0,
+          "start_restart_result": 1,
+          "reload": true,
+          "calls": [
+            "restart"
+          ],
+          "native_ignores_create_failure": false,
+          "passed": true
+        },
+        {
+          "existing": false,
+          "create_result": 0,
+          "start_restart_result": 0,
+          "reload": true,
+          "calls": [
+            "create",
+            "start"
+          ],
+          "native_ignores_create_failure": true,
+          "passed": true
+        },
+        {
+          "existing": false,
+          "create_result": 0,
+          "start_restart_result": 1,
+          "reload": true,
+          "calls": [
+            "create",
+            "start"
+          ],
+          "native_ignores_create_failure": true,
+          "passed": true
+        },
+        {
+          "existing": false,
+          "create_result": 1,
+          "start_restart_result": 0,
+          "reload": true,
+          "calls": [
+            "create",
+            "start"
+          ],
+          "native_ignores_create_failure": false,
+          "passed": true
+        },
+        {
+          "existing": false,
+          "create_result": 1,
+          "start_restart_result": 1,
+          "reload": true,
+          "calls": [
+            "create",
+            "start"
+          ],
+          "native_ignores_create_failure": false,
+          "passed": true
+        }
+      ],
+      "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "brightness_source_bytes": [
+        "20dbc3",
+        "20dbc4"
+      ],
+      "brightness_ram_reads_proven": true,
+      "timer_helper_entry": "829c90",
+      "timer_rom_calls": [
+        "13634 create6args",
+        "13670 start1arg",
+        "13694 restart2args"
+      ],
+      "timer_port_selected": false,
+      "rtc_evidence": "Native8279f2 reads40000130 and selects32000/32768 from2001ec but converts to seconds/rebased offsets; not a ticks API.",
+      "missing_timer_facts": [
+        "ROM create/start failure/handle contract",
+        "callback scheduler/context and liveness",
+        "APP wake integration"
+      ],
+      "missing_clock_facts": [
+        "counter reset/wrap and monotonic lifetime",
+        "2001ec frequency-source immutability or rebase protocol"
+      ],
+      "actual_hardware_or_timebase_proven": false,
+      "hardware_activated": false
+    },
+    "brightness_source_ports": [
+      "runtime_brightness_on",
+      "runtime_brightness_off"
+    ],
+    "link_checks": {
+      "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "getter_byte_pairs": 256,
+      "native_app_transition_cases": [
+        {
+          "state": 0,
+          "field_writes_in_order": [
+            [
+              "0x209bdd",
+              0
+            ]
+          ],
+          "connection_query_intermediate_app_state": [],
+          "app_state_and_id_after": [
+            0,
+            7
+          ],
+          "modeled_calls": [
+            "0x5aa8",
+            "0x82d3a6",
+            "0x5aa8",
+            "0x82cbfe",
+            "0x82f77c",
+            "0x82e044",
+            "0x82f466",
+            "0x82e35c"
+          ],
+          "passed": true
+        },
+        {
+          "state": 1,
+          "field_writes_in_order": [],
+          "connection_query_intermediate_app_state": [],
+          "app_state_and_id_after": [
+            2,
+            7
+          ],
+          "modeled_calls": [
+            "0x5aa8"
+          ],
+          "passed": true
+        },
+        {
+          "state": 2,
+          "field_writes_in_order": [
+            [
+              "0x209bdd",
+              2
+            ],
+            [
+              "0x209bde",
+              3
+            ]
+          ],
+          "connection_query_intermediate_app_state": [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "app_state_and_id_after": [
+            2,
+            3
+          ],
+          "modeled_calls": [
+            "0x5aa8",
+            "0x83c414",
+            "0x83c414",
+            "0x83c414",
+            "0x83c44a",
+            "0x5dde",
+            "0x5aa8",
+            "0x82d3c2",
+            "0x82f77a",
+            "0x82f44c",
+            "0x8276a0",
+            "0x83a9c8"
+          ],
+          "passed": true
+        },
+        {
+          "state": 255,
+          "field_writes_in_order": [],
+          "connection_query_intermediate_app_state": [],
+          "app_state_and_id_after": [
+            2,
+            7
+          ],
+          "modeled_calls": [
+            "0x5aa8"
+          ],
+          "passed": true
+        }
+      ],
+      "source_ports": [
+        "runtime_connection",
+        "runtime_link",
+        "runtime_disconnect"
+      ],
+      "native_ready_entry": "82d322",
+      "disconnect_request_cases": [
+        {
+          "connection": 0,
+          "native_request_status": 0,
+          "request_count": 1,
+          "passed": true
+        },
+        {
+          "connection": 0,
+          "native_request_status": 255,
+          "request_count": 1,
+          "passed": true
+        },
+        {
+          "connection": 254,
+          "native_request_status": 0,
+          "request_count": 1,
+          "passed": true
+        },
+        {
+          "connection": 254,
+          "native_request_status": 255,
+          "request_count": 1,
+          "passed": true
+        },
+        {
+          "connection": 255,
+          "native_request_status": 0,
+          "request_count": 0,
+          "passed": true
+        },
+        {
+          "connection": 255,
+          "native_request_status": 255,
+          "request_count": 0,
+          "passed": true
+        },
+        {
+          "connection": 256,
+          "native_request_status": 0,
+          "request_count": 0,
+          "passed": true
+        },
+        {
+          "connection": 256,
+          "native_request_status": 255,
+          "request_count": 0,
+          "passed": true
+        }
+      ],
+      "disconnect_native_entry": "83c4a6",
+      "disconnect_completion_proven": false,
+      "app_state_source": "209bdd",
+      "app_connection_source": "209bde",
+      "connect_state_before_id_proven": true,
+      "disconnect_ready_clear_proven": true,
+      "substitutions": [
+        "downstream APP actions/logging",
+        "controller parameter/peer query values"
+      ],
+      "source_epoch_or_current_unit_rom_proven": false,
+      "hardware_activated": false,
+      "flash_ready": false
+    },
+    "link_source_ports": [
+      "runtime_connection",
+      "runtime_link",
+      "runtime_disconnect"
+    ],
+    "native_division_reuse_checks": {
+      "cases_per_entrypoint": 2532,
+      "entrypoints": 2,
+      "actual_m0_emulation": true,
+      "quotient_r0_remainder_r1_verified": true,
+      "no_undefined_helpers": true,
+      "callee_saved_registers_and_sp_preserved": true,
+      "zero_denominator": "explicit quotient UINT32_MAX/remainder numerator; runtime initializes clock only for verified frequency 32000/32768",
+      "native_stock_entry": "0x83d57e",
+      "native_nonzero_cases": 5020,
+      "native_stock_body_executed_without_substitution": true
+    },
+    "gatt_send_checks": {
+      "cases": [
+        {
+          "name": "accepted_copied",
+          "accepted": true,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": true,
+          "transferred": [
+            {
+              "buffer": "0x206000",
+              "bytes": 8,
+              "payload": "0001020304050607",
+              "native_submit_result": 1
+            }
+          ],
+          "freed_buffers": [],
+          "credits_after": 0,
+          "passed": true
+        },
+        {
+          "name": "submit_rejected_frees",
+          "accepted": false,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": false,
+          "transferred": [
+            {
+              "buffer": "0x206000",
+              "bytes": 8,
+              "payload": "0001020304050607",
+              "native_submit_result": 0
+            }
+          ],
+          "freed_buffers": [
+            "0x206000"
+          ],
+          "credits_after": 3,
+          "passed": true
+        },
+        {
+          "name": "nonzero_submit_is_accepted",
+          "accepted": true,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": true,
+          "transferred": [
+            {
+              "buffer": "0x206000",
+              "bytes": 8,
+              "payload": "0001020304050607",
+              "native_submit_result": 2
+            }
+          ],
+          "freed_buffers": [],
+          "credits_after": 2,
+          "passed": true
+        },
+        {
+          "name": "allocation_failed",
+          "accepted": false,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": false,
+          "transferred": [],
+          "freed_buffers": [],
+          "credits_after": 3,
+          "passed": true
+        },
+        {
+          "name": "invalid_connection",
+          "accepted": false,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": false,
+          "transferred": [],
+          "freed_buffers": [],
+          "credits_after": 3,
+          "passed": true
+        },
+        {
+          "name": "mtu_overflow_rejected",
+          "accepted": false,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": false,
+          "transferred": [],
+          "freed_buffers": [],
+          "credits_after": 3,
+          "passed": true
+        },
+        {
+          "name": "no_credits",
+          "accepted": false,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": false,
+          "transferred": [],
+          "freed_buffers": [],
+          "credits_after": 0,
+          "passed": true
+        },
+        {
+          "name": "invalid_service",
+          "accepted": false,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": false,
+          "transferred": [],
+          "freed_buffers": [],
+          "credits_after": 3,
+          "passed": true
+        },
+        {
+          "name": "mtu_exact_limit",
+          "accepted": true,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": true,
+          "transferred": [
+            {
+              "buffer": "0x206000",
+              "bytes": 20,
+              "payload": "000102030405060708090a0b0c0d0e0f10111213",
+              "native_submit_result": 1
+            }
+          ],
+          "freed_buffers": [],
+          "credits_after": 2,
+          "passed": true
+        },
+        {
+          "name": "null_payload_becomes_zero_length",
+          "accepted": true,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": true,
+          "transferred": [
+            {
+              "buffer": "0x206000",
+              "bytes": 0,
+              "payload": "",
+              "native_submit_result": 1
+            }
+          ],
+          "freed_buffers": [],
+          "credits_after": 2,
+          "passed": true
+        },
+        {
+          "name": "zero_length",
+          "accepted": true,
+          "native_path": [
+            "0x83c0d2",
+            "0x4926",
+            "0x81b8a8",
+            "0x81be4c",
+            "0x8216a8",
+            "0x81bbd4",
+            "0x81c416"
+          ],
+          "input_reuse_preserves_native_copy": true,
+          "transferred": [
+            {
+              "buffer": "0x206000",
+              "bytes": 0,
+              "payload": "",
+              "native_submit_result": 1
+            }
+          ],
+          "freed_buffers": [],
+          "credits_after": 2,
+          "passed": true
+        }
+      ],
+      "original_stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "current_unit_pages": [
+        {
+          "address": "0x81b8a8",
+          "bytes": 512,
+          "sha256": "f2f5e373a174101baf98fad656bc957d10ea78b3d0f73314c11b2419d0479d17",
+          "file": "stock-code-probe/active-dispatcher-0081b8a8-512.sample"
+        },
+        {
+          "address": "0x81bc00",
+          "bytes": 256,
+          "sha256": "867d101eac11b9c70e64a40557f6265a515ce0a529b3ee68620d208d3dd138b1",
+          "file": "stock-code-probe/fourth-0081bc00.sample"
+        },
+        {
+          "address": "0x81baa8",
+          "bytes": 256,
+          "sha256": "f8541b1baae6823da53177c10b2d5440c24192e395bb72c1ae4765f6cdab3aef",
+          "file": "stock-code-probe/fifth-0081baa8.sample"
+        },
+        {
+          "address": "0x80e768",
+          "bytes": 48,
+          "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+          "file": "stock-code-probe/fifth-0080e768.sample"
+        },
+        {
+          "address": "0x81bd00",
+          "bytes": 256,
+          "sha256": "370e6c2c3623ede304397674377d2c5b2f6f21bf0da7230a34623590bf75cc72",
+          "file": "stock-code-probe/sixth-0081bd00.sample"
+        },
+        {
+          "address": "0x81c100",
+          "bytes": 256,
+          "sha256": "79455d941ca61a7144c8709ea293901a7c8e1fd078fa7a6dd8436bad0a7e6119",
+          "file": "stock-code-probe/sixth-0081c100.sample"
+        },
+        {
+          "address": "0x81c000",
+          "bytes": 256,
+          "sha256": "92104cacc22b0d20f6d3e3616e124906008a405f8586f9d7e2dabb0ef58ed983",
+          "file": "stock-code-probe/sixth-0081c000.sample"
+        },
+        {
+          "address": "0x81c260",
+          "bytes": 64,
+          "sha256": "feb56dff0362f00493f6e3bde231f1dcf6ba9c98c666701e0fdc50ed7a293834",
+          "file": "stock-code-probe/seventh-0081c260.sample"
+        },
+        {
+          "address": "0x4900",
+          "bytes": 256,
+          "sha256": "67f9ccc76d9b5637c5c4a574a34cd288a20cf1000eaa404b5d52b3b317e8edff",
+          "path": "analysis/r11c-1304-stock/stock-code-probe/code-00004900.sample",
+          "repeat_match": true
+        },
+        {
+          "address": "0x81be00",
+          "bytes": 256,
+          "sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+          "repeats_match": true,
+          "file": "stock-code-probe/fourteenth-0081be00.sample"
+        },
+        {
+          "address": "0x4b00",
+          "bytes": 256,
+          "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-00004b00.sample"
+        },
+        {
+          "address": "0x2016ac",
+          "bytes": 4,
+          "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-002016ac.sample"
+        },
+        {
+          "address": "0x82157c",
+          "bytes": 256,
+          "sha256": "3303870d8ea8f8abb987c68dc11bdba85c73abe7d75d65e70d5e1aa650324a25",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-0082157c.sample"
+        },
+        {
+          "address": "0x8216a8",
+          "bytes": 256,
+          "sha256": "1f83f887ff08d7935937a61eef55c9c100aaa3d532c98c7016b63d6f5539af2d",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-008216a8.sample"
+        },
+        {
+          "address": "0x820b30",
+          "bytes": 256,
+          "sha256": "23ab1186cedf159bb2dcc4a6d63725c6e9880f93796ff40b578f41b148844826",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-00820b30.sample"
+        },
+        {
+          "address": "0x81bbd4",
+          "bytes": 64,
+          "sha256": "2b797ee3b01e7e00e97da2a8d62d362cf616cb02271681f9f8abdb1a2608e6ec",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-0081bbd4.sample"
+        },
+        {
+          "address": "0x81c416",
+          "bytes": 32,
+          "sha256": "0ed851550153c8794054b4c3d760c36c35b95d54612a25f8ab22641205551252",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-0081c416.sample"
+        }
+      ],
+      "source_port": "runtime_server_send",
+      "caller_buffer_copied_before_acceptance": true,
+      "native_rejection_and_credit_guards_executed": true,
+      "substitutions": [
+        "connection validator result",
+        "allocator/copy/free",
+        "lower submit acceptance/ownership boundary",
+        "log"
+      ],
+      "remote_delivery_or_completion_proven": false,
+      "hardware_tested": false,
+      "flash_ready": false
+    },
+    "gatt_registration_checks": {
+      "cases": {
+        "registration": [
+          {
+            "name": "append_before_ready",
+            "return": 1,
+            "out_service_even_on_failure": 5,
+            "record_appended": true,
+            "attribute_storage_retained": true,
+            "activation_request_attempted": false,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          },
+          {
+            "name": "activation_accepted",
+            "return": 1,
+            "out_service_even_on_failure": 5,
+            "record_appended": true,
+            "attribute_storage_retained": true,
+            "activation_request_attempted": true,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x821588",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          },
+          {
+            "name": "activation_failure_keeps_appended_record",
+            "return": 0,
+            "out_service_even_on_failure": 5,
+            "record_appended": true,
+            "attribute_storage_retained": true,
+            "activation_request_attempted": true,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x821588",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          },
+          {
+            "name": "activation_allocation_failed",
+            "return": 0,
+            "out_service_even_on_failure": 5,
+            "record_appended": true,
+            "attribute_storage_retained": true,
+            "activation_request_attempted": true,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x821588",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          },
+          {
+            "name": "pending_activation_skips_resubmit",
+            "return": 1,
+            "out_service_even_on_failure": 5,
+            "record_appended": true,
+            "attribute_storage_retained": true,
+            "activation_request_attempted": false,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          },
+          {
+            "name": "full_service_table",
+            "return": 0,
+            "out_service_even_on_failure": 6,
+            "record_appended": false,
+            "attribute_storage_retained": false,
+            "activation_request_attempted": false,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          },
+          {
+            "name": "busy_service_table",
+            "return": 0,
+            "out_service_even_on_failure": 5,
+            "record_appended": false,
+            "attribute_storage_retained": false,
+            "activation_request_attempted": false,
+            "native_path": [
+              "0x83c008",
+              "0x4926",
+              "0x81b8a8",
+              "0x81bdc0",
+              "0x820b30",
+              "0x820b54",
+              "0x81bbd4",
+              "0x81c416"
+            ],
+            "general_stock_callback_preserved": true,
+            "passed": true
+          }
+        ],
+        "capacity": [
+          {
+            "requested_custom_capacity": 5,
+            "builtins_enabled": 0,
+            "actual_capacity": 5,
+            "table_bytes": 140,
+            "allocation_succeeded": true,
+            "calls": [
+              {
+                "allocate_table_bytes": 140
+              }
+            ],
+            "passed": true
+          },
+          {
+            "requested_custom_capacity": 6,
+            "builtins_enabled": 0,
+            "actual_capacity": 6,
+            "table_bytes": 168,
+            "allocation_succeeded": true,
+            "calls": [
+              {
+                "allocate_table_bytes": 168
+              }
+            ],
+            "passed": true
+          },
+          {
+            "requested_custom_capacity": 5,
+            "builtins_enabled": 1,
+            "actual_capacity": 7,
+            "table_bytes": 196,
+            "allocation_succeeded": true,
+            "calls": [
+              {
+                "allocate_table_bytes": 196
+              },
+              {
+                "builtin_initialization_args": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "passed": true
+          },
+          {
+            "requested_custom_capacity": 6,
+            "builtins_enabled": 1,
+            "actual_capacity": 8,
+            "table_bytes": 224,
+            "allocation_succeeded": true,
+            "calls": [
+              {
+                "allocate_table_bytes": 224
+              },
+              {
+                "builtin_initialization_args": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "passed": true
+          },
+          {
+            "requested_custom_capacity": 6,
+            "builtins_enabled": 0,
+            "actual_capacity": 6,
+            "table_bytes": 168,
+            "allocation_succeeded": false,
+            "calls": [
+              {
+                "allocate_table_bytes": 168
+              }
+            ],
+            "passed": true
+          }
+        ],
+        "general_callback": [
+          {
+            "callback": "0x0",
+            "stock_owned_slot": "0x2077ac",
+            "null_or_replacement_accepted_without_ownership_check": true,
+            "passed": true
+          },
+          {
+            "callback": "0x850101",
+            "stock_owned_slot": "0x2077ac",
+            "null_or_replacement_accepted_without_ownership_check": true,
+            "passed": true
+          }
+        ]
+      },
+      "original_stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "current_unit_pages": [
+        {
+          "address": "0x81b8a8",
+          "bytes": 512,
+          "sha256": "f2f5e373a174101baf98fad656bc957d10ea78b3d0f73314c11b2419d0479d17",
+          "file": "stock-code-probe/active-dispatcher-0081b8a8-512.sample"
+        },
+        {
+          "address": "0x81bc00",
+          "bytes": 256,
+          "sha256": "867d101eac11b9c70e64a40557f6265a515ce0a529b3ee68620d208d3dd138b1",
+          "file": "stock-code-probe/fourth-0081bc00.sample"
+        },
+        {
+          "address": "0x81baa8",
+          "bytes": 256,
+          "sha256": "f8541b1baae6823da53177c10b2d5440c24192e395bb72c1ae4765f6cdab3aef",
+          "file": "stock-code-probe/fifth-0081baa8.sample"
+        },
+        {
+          "address": "0x80e768",
+          "bytes": 48,
+          "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+          "file": "stock-code-probe/fifth-0080e768.sample"
+        },
+        {
+          "address": "0x81bd00",
+          "bytes": 256,
+          "sha256": "370e6c2c3623ede304397674377d2c5b2f6f21bf0da7230a34623590bf75cc72",
+          "file": "stock-code-probe/sixth-0081bd00.sample"
+        },
+        {
+          "address": "0x81c100",
+          "bytes": 256,
+          "sha256": "79455d941ca61a7144c8709ea293901a7c8e1fd078fa7a6dd8436bad0a7e6119",
+          "file": "stock-code-probe/sixth-0081c100.sample"
+        },
+        {
+          "address": "0x81c000",
+          "bytes": 256,
+          "sha256": "92104cacc22b0d20f6d3e3616e124906008a405f8586f9d7e2dabb0ef58ed983",
+          "file": "stock-code-probe/sixth-0081c000.sample"
+        },
+        {
+          "address": "0x81c260",
+          "bytes": 64,
+          "sha256": "feb56dff0362f00493f6e3bde231f1dcf6ba9c98c666701e0fdc50ed7a293834",
+          "file": "stock-code-probe/seventh-0081c260.sample"
+        },
+        {
+          "address": "0x4900",
+          "bytes": 256,
+          "sha256": "67f9ccc76d9b5637c5c4a574a34cd288a20cf1000eaa404b5d52b3b317e8edff",
+          "path": "analysis/r11c-1304-stock/stock-code-probe/code-00004900.sample",
+          "repeat_match": true
+        },
+        {
+          "address": "0x81be00",
+          "bytes": 256,
+          "sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+          "repeats_match": true,
+          "file": "stock-code-probe/fourteenth-0081be00.sample"
+        },
+        {
+          "address": "0x4b00",
+          "bytes": 256,
+          "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-00004b00.sample"
+        },
+        {
+          "address": "0x2016ac",
+          "bytes": 4,
+          "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-002016ac.sample"
+        },
+        {
+          "address": "0x82157c",
+          "bytes": 256,
+          "sha256": "3303870d8ea8f8abb987c68dc11bdba85c73abe7d75d65e70d5e1aa650324a25",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-0082157c.sample"
+        },
+        {
+          "address": "0x8216a8",
+          "bytes": 256,
+          "sha256": "1f83f887ff08d7935937a61eef55c9c100aaa3d532c98c7016b63d6f5539af2d",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-008216a8.sample"
+        },
+        {
+          "address": "0x820b30",
+          "bytes": 256,
+          "sha256": "23ab1186cedf159bb2dcc4a6d63725c6e9880f93796ff40b578f41b148844826",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-00820b30.sample"
+        },
+        {
+          "address": "0x81bbd4",
+          "bytes": 64,
+          "sha256": "2b797ee3b01e7e00e97da2a8d62d362cf616cb02271681f9f8abdb1a2608e6ec",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-0081bbd4.sample"
+        },
+        {
+          "address": "0x81c416",
+          "bytes": 32,
+          "sha256": "0ed851550153c8794054b4c3d760c36c35b95d54612a25f8ab22641205551252",
+          "repeats_match": true,
+          "file": "stock-code-probe/fifteenth-0081c416.sample"
+        },
+        {
+          "address": "0x821518",
+          "bytes": 100,
+          "sha256": "c868adba3d9cec5ca7ef988044d608b4bae559518111c9f7aca5b8a4f44f7180",
+          "repeats_match": true,
+          "file": "stock-code-probe/sixteenth-00821518.sample"
+        },
+        {
+          "address": "0x82167c",
+          "bytes": 44,
+          "sha256": "8a73753b3df5c8dc1bc0a825491c3cf98d56e8c57081c904dc06a7b3563583a9",
+          "repeats_match": true,
+          "file": "stock-code-probe/sixteenth-0082167c.sample"
+        }
+      ],
+      "source_port": "runtime_server_register",
+      "attribute_and_callback_storage_retained": true,
+      "failure_may_append_record_and_must_not_retry": true,
+      "extra_native_service_heap_bytes": 28,
+      "required_capacity_patch": {
+        "address": "0x82d7f6",
+        "from": "0520",
+        "to": "0620"
+      },
+      "substitutions": [
+        "zero allocator/free",
+        "native divide result",
+        "registration request acceptance",
+        "init readiness/built-in initialization",
+        "log"
+      ],
+      "registration_completion_or_live_capacity_change_proven": false,
+      "hardware_tested": false,
+      "flash_ready": false
+    },
+    "gatt_source_ports": [
+      "runtime_server_send",
+      "runtime_server_register"
+    ],
+    "transport_abi_checks": {
+      "cases": [
+        {
+          "source": "runtime_stock_uart",
+          "attribute": 2,
+          "length": 16,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_uart",
+          "attribute": 2,
+          "length": 244,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_uart",
+          "attribute": 2,
+          "length": 256,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_uart",
+          "attribute": 7,
+          "length": 16,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_uart",
+          "attribute": 9,
+          "length": 16,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_uart",
+          "attribute": 2,
+          "length": 0,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_ota",
+          "attribute": 2,
+          "length": 16,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_ota",
+          "attribute": 2,
+          "length": 244,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_ota",
+          "attribute": 2,
+          "length": 256,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_ota",
+          "attribute": 7,
+          "length": 16,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_ota",
+          "attribute": 9,
+          "length": 16,
+          "original_callback_entered_once": true,
+          "passed": true
+        },
+        {
+          "source": "runtime_stock_ota",
+          "attribute": 2,
+          "length": 0,
+          "original_callback_entered_once": true,
+          "passed": true
+        }
+      ],
+      "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "callback_tables_proven": true,
+      "shared_entries_unmodified": true,
+      "native_parser_handlers_substituted": true,
+      "actual_registration_activation_owned": false,
+      "updater_recovery_proven": false,
+      "hardware_activated": false
+    },
+    "transport_source_ports": [
+      "runtime_stock_uart",
+      "runtime_stock_ota"
+    ],
+    "guarded_staging_reused_once": true,
+    "private_store_host_test": "Private store PASS: address-free provider remains unbound, cold-zero-only init, dirty/live refusal, one allocation, occupied-anchor preservation, saved IRQ mask and redzones",
+    "private_runtime_host_test": "R11C runtime PASS: host-state=2112; max512 RAM upload, physical repeat/LCD1337, no unknown autoauth, identity/epoch claims, copied producer queues, stale A-to-B rejection, handoff/cancel/hold, owner-independent stock UART/OTA fallback when keyboard allocation/registration fails",
+    "plumbing_arm_test": {
+      "cases": 28,
+      "actual_m0_primask": true,
+      "nested_saved_mask_verified": true,
+      "actual_queue_wake_mask_verified": true,
+      "private_arm_bytes": 2124,
+      "private_state_offset": 16,
+      "state_bytes": 2108,
+      "private_metadata_in_existing_gap_bytes": 8,
+      "private_ram_address_bound": false,
+      "provider": "synthetic provider in this generic ABI fixture; selected actual boot/provider checked separately",
+      "cold_boot_context_and_interrupt_delivery_verified": false,
+      "hardware_activated": false
+    },
+    "arm_partial": {
+      "allocated_bytes": 12429,
+      "code_bytes": 11562,
+      "unwind_bytes": 0,
+      "instructions_checked": 5204,
+      "cpu_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+      "unbound_symbols": [
+        "runtime_frequency",
+        "runtime_name_apply",
+        "runtime_name_restore",
+        "runtime_notify",
+        "runtime_queue_wakeup_request",
+        "runtime_ticks",
+        "runtime_timer_start",
+        "sec_port_apply_pairable"
+      ],
+      "writable_allocated_sections": true
+    },
+    "remaining_ports": 8,
+    "excluded_review_layer_flash_bytes": 798,
+    "review_candidate_symbols_present": false,
+    "flash_component_bytes": 11829,
+    "remaining_before_other_bindings_bytes": -1,
+    "private_prefix_and_state_bytes": 2124,
+    "queue_bytes": 600,
+    "private_total_bytes": 2724,
+    "reserved_anchor_to_end_bytes": 3024,
+    "remaining_private_bytes": 300,
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-production-prep-m0.o",
+    "object_sha256": "ac892c504e0c5d61162b40d26bcdf1513f1d4f8f0fc1ee1989f3fce0e2c12a77",
+    "ram_placement_and_boot_provider_bound": true,
+    "required_queue_address": "0x20e87c",
+    "required_stock_bss_length_patch": {
+      "address": "0x826730",
+      "value": "0x64ac"
+    },
+    "required_boot_hook": {
+      "call_site": "0x826708",
+      "original_target": "0x826450",
+      "replacement": "pwn_stock17_ram_initialize"
+    },
+    "all_indirect_stock_ownership_or_hardware_proven": false,
+    "hardware_activated": false,
+    "flash_ready": false
+  },
+  "object_sha256": "e2c7b2ee95d868bc903d105fe5489cb988bf23bb44d2bd627a91a8eea5bc354a",
+  "flash_ready": false
+}

@@ -1,0 +1,39 @@
+{
+  "purpose": "Read-only current-ring OS clock literal/fallback qualification; exact targets from actual first-pass CLOCK instructions",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "ranges": [
+    [
+      "0x826400",
+      256
+    ],
+    [
+      "0x4b00",
+      256
+    ],
+    [
+      "0x2016ac",
+      4
+    ],
+    [
+      "0x13160",
+      64
+    ],
+    [
+      "0x132a8",
+      16
+    ],
+    [
+      "0x13850",
+      96
+    ]
+  ],
+  "reads_per_range": 2,
+  "expected_operations": 17,
+  "allowed_request_opcode": "vendor stock diagnostic C0 memory read only",
+  "clock_pointer_memory_reads": false,
+  "firmware_flash": false,
+  "restore_uart_cccd_required": true,
+  "preceding_evidence": "../capture-checks.json"
+}

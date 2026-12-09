@@ -1,0 +1,3791 @@
+{
+  "selected_sha256": "e72c424576a4b4de2f0199e140cfe3eb4757d2a7f2ff7d538bde2caaa7ea3293",
+  "source_units": 28,
+  "production_roots": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set"
+  ],
+  "required_staging_exports": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "source_manifest": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.c": {
+      "sha256": "74d8f07421bbee93876560f0609921e4f9174b6acc08d193ace0ec6d702dd24f",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/hid_runtime.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.h": {
+      "sha256": "c576896ad06c3f02bc89fbd3949a9ae04f7e4219ce63b61d2bd5a20f35a8e81b",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/hid_runtime.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/platform.h": {
+      "sha256": "1b13b868843bf2c12fc27db8179e5620a6389e297f561538d306ac6dfaf921d1",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/platform.h"
+    },
+    "/home/bako/ring/firmware/mods/hid_core.h": {
+      "sha256": "a3c90ffb7671787d06500d69810d1b88e554b23307f2d3361bbaec5c8b73bd3e",
+      "copy": "current-e72c/source/repo/firmware/mods/hid_core.h"
+    },
+    "/home/bako/ring/firmware/mods/hid_upload.h": {
+      "sha256": "ed453af2798145bb27528ba8f88c2f37db196e157c41a5ef21c7904a81fa850e",
+      "copy": "current-e72c/source/repo/firmware/mods/hid_upload.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.h": {
+      "sha256": "5ca094f08df2ad05ab628f0f8ba33f0fc513d190041816f9cdb2d08c16b96637",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_policy.h": {
+      "sha256": "72612e2224a08f47766cdb5636f90f0d25999e788bee94d93c35bfb5a52d01b5",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/security_policy.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/pairing_activation.h": {
+      "sha256": "8942222db985f0f99ae65830ce642232ad56d6f1e4a13a714fc235a0923fe639",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/pairing_activation.h"
+    },
+    "/home/bako/ring/firmware/mods/hid_clock.h": {
+      "sha256": "969d69eaeb9e21a255b346b50a191b3fe68cbb1644e094324ed979ae0c0fe2d5",
+      "copy": "current-e72c/source/repo/firmware/mods/hid_clock.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c": {
+      "sha256": "a68d51d709e714e6a6f5d8ef21237ac7b83ef48c998e6cb84253bd76bc71e5b8",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.h": {
+      "sha256": "a5f9d70d0ea49b51f0f862acaa7b5429e990f0b3cb3f82e59a05df7e3b780c2d",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.h"
+    },
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile/gatt.h": {
+      "sha256": "16844743ec682d2595104a7c0a429c73f04a29388445873098a72e741e3a1cf1",
+      "copy": "current-e72c/source/sdk-profile/gatt.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/device.c": {
+      "sha256": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/device.c"
+    },
+    "/home/bako/ring/firmware/mods/hid_upload.c": {
+      "sha256": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+      "copy": "current-e72c/source/repo/firmware/mods/hid_upload.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/pairing_activation.c": {
+      "sha256": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/pairing_activation.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_policy.c": {
+      "sha256": "405857d8b2a48b32dfd0a58e23b843ae9082bd62f3e02a8237f2943b4c84092e",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/security_policy.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_ports.c": {
+      "sha256": "bda1f834caf3840a625cbaadc83edb3091ee532dc500f840f9f62d458b970cf7",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/security_ports.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_ports.h": {
+      "sha256": "088e1ee27f1ae88d004251829acf1f0fe25ea01a483724ae5cb0e242cecc2658",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/security_ports.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.c": {
+      "sha256": "538a887bfd11c3e55e4a66b98941514b23d22088fe61a1a22f54df4ea104d68e",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.c"
+    },
+    "/home/bako/ring/firmware/mods/hid_libc.c": {
+      "sha256": "e70d0228768bfb9827f05a23ab47b1a764caf5b2b20c9b477fe852e8851c4e34",
+      "copy": "current-e72c/source/repo/firmware/mods/hid_libc.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/event_queue.c": {
+      "sha256": "6d501e2978011a5fa2e6907d52e1f973fd3ef8e07f06cba54eaf8d3f0768f42a",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/event_queue.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/event_queue.h": {
+      "sha256": "e2cdb3a2a39bdf4c772d0a0fefe12d8084c197c965eb54fa9482aa9d86d71782",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/event_queue.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/runtime_bridge.c": {
+      "sha256": "b732867e4c9d2cf988ade570771e9b203c146453e8dab2a592bd0530afbc546b",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/runtime_bridge.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/runtime_bridge.h": {
+      "sha256": "afafa97c50f395c01d0abf7a8888fce2ca8137e48bcef166c2cca6405238fd9d",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/runtime_bridge.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_division.c": {
+      "sha256": "a81b8cbdabb9bcb8bd015c7c8e37f5eef60187cb67be2f4fde03722b6ee27f49",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_division.c"
+    },
+    "/home/bako/ring/firmware/mods/hid_core.c": {
+      "sha256": "81bee035832b4a70bc9982d272dd3375bc2367a2793aeee8021f13b55f8f6bd0",
+      "copy": "current-e72c/source/repo/firmware/mods/hid_core.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_crc.h": {
+      "sha256": "4a69b42ac2b4280bf6b00a4b30f4e4f6056c92a54dfa879b39e243c1d85346e9",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_crc.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_nonradio.c": {
+      "sha256": "1837e47a29b92a9a4db01148c40bbbd19a44c7027cdd25d848bf9c3d4cf37bf5",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_nonradio.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/irq_m0.c": {
+      "sha256": "f811c3b8a07a7c874f5e59e7fb9eb1bdd68324dcc065436133236a29df228e9c",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/irq_m0.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/private_store.c": {
+      "sha256": "1b6f0bbe135814fc70678afba685c2e3a4fc1ca346ef301d5b5381979bc9678f",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/private_store.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/private_store.h": {
+      "sha256": "e156224cf06343f18ffa8d8f71cd70eee86d82e810f463cde6ff0d241c019a8f",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/private_store.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_security.c": {
+      "sha256": "10b7f4975b3baacc3da0509ee1ed6e546a4939ef2b62830a900a76435eaf092c",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_security.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.h": {
+      "sha256": "11b1284398c290b2e93ec404714e8875a470c94458d7ba987cb4a60a5e8891e8",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.c": {
+      "sha256": "e8cedc0c0516ffa713d74b04137c609b30c362e6002d06f6c263f45197792de8",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_transport.c": {
+      "sha256": "8e1ac11ace164e65c157f6cd775dd47529df2b0334140415095aaa47fafad17a",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_transport.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_brightness.c": {
+      "sha256": "f80b8f8279aad04d565afb719df11a1b77c53a3c70c21b69df445c1634e8c673",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_brightness.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_link.c": {
+      "sha256": "a54e746d39127c1e1446fa2710d45c295b6639ddbd55d339da7fee996a3fdd9d",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_link.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_gatt.c": {
+      "sha256": "de273d4cc088d9e4aad766142508755a59e28b5e72cbb2468c8c0bcfb3347c9a",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_gatt.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_gatt_register.c": {
+      "sha256": "feaba4e10efdc2dca1d7e8dbc3cfe7942b8696ce64d0c4b30f076383a3298686",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_gatt_register.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_boot.c": {
+      "sha256": "56ce2838bee61853f7270f54b780615015667b13a780023195c2bffe49cd7328",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_boot.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_timer.c": {
+      "sha256": "7b89bad461d65ce3fb9db1ebaee2fc27f99d1219515d4331f695886488032b61",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_timer.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_clock.c": {
+      "sha256": "ca7eb0c1ee902d3372529d5bf463569333fb6b3d14a561f215ed3e0745410d29",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_clock.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_app_io.c": {
+      "sha256": "d49935197d0f47117fb4bc63d1ba3ecf204e956d65dc47032e60c1a5ab0e762a",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_app_io.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_name.c": {
+      "sha256": "1760507ca0740aabbe703b5c06896363932924eb0eb883c22234bd318e20a967",
+      "copy": "current-e72c/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_name.c"
+    }
+  },
+  "compile_flags": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-mfloat-abi=soft",
+    "-mfpu=none",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-fno-jump-tables",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-DPWNRING_R11C_HOT_LAYOUT",
+    "-I",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/source/repo/firmware/mods",
+    "-I",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/current-e72c/source/sdk-profile"
+  ],
+  "results": {
+    "no-lto": {
+      "partial": {
+        "sha256": "e72c424576a4b4de2f0199e140cfe3eb4757d2a7f2ff7d538bde2caaa7ea3293",
+        "function_symbols": {
+          "sum": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "enqueue": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "invalidate_epoch": {
+            "bytes": 160,
+            "address": "0x1"
+          },
+          "exit_mode": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "now_ms": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "peer_matches": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "timer_tick": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "status_ack": {
+            "bytes": 208,
+            "address": "0x1"
+          },
+          "publish": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "cccd": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "write_value": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "read_value": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "submit": {
+            "bytes": 132,
+            "address": "0x1"
+          },
+          "sync_window": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "context_matches": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "known_peer": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "close_window": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "equal7": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "peer": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "copy7": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "configure_pairable": {
+            "bytes": 176,
+            "address": "0x1"
+          },
+          "wake": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "zero_bytes": {
+            "bytes": 30,
+            "address": "0x1"
+          },
+          "query_level": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "raw_context": {
+            "bytes": 136,
+            "address": "0x1"
+          },
+          "query_resolve": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "name_length": {
+            "bytes": 66,
+            "address": "0x1"
+          },
+          "copy_name": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "qring_hid_register": {
+            "bytes": 176,
+            "address": "0x1"
+          },
+          "pwn_uart_write": {
+            "bytes": 96,
+            "address": "0x1"
+          },
+          "pwn_ota_write": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 80,
+            "address": "0x1"
+          },
+          "pwn_private_initialize": {
+            "bytes": 80,
+            "address": "0x1"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "orbit_runtime_state": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "runtime_anchor_port": {
+            "bytes": 40,
+            "address": "0x1"
+          },
+          "orbit_keyboard_state": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "orbit_runtime_owner": {
+            "bytes": 68,
+            "address": "0x1"
+          },
+          "runtime_current_epoch": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "runtime_link": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "runtime_connection": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "sec_role": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "orbit_runtime_active": {
+            "bytes": 44,
+            "address": "0x1"
+          },
+          "orbit_keyboard_authorized": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "orbit_keyboard_register": {
+            "bytes": 172,
+            "address": "0x1"
+          },
+          "runtime_frequency": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "runtime_malloc": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "runtime_irq_lock": {
+            "bytes": 8,
+            "address": "0x1"
+          },
+          "runtime_irq_unlock": {
+            "bytes": 6,
+            "address": "0x1"
+          },
+          "runtime_free": {
+            "bytes": 68,
+            "address": "0x1"
+          },
+          "sec_init": {
+            "bytes": 42,
+            "address": "0x1"
+          },
+          "__aeabi_memclr4": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "runtime_enqueue_event": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "runtime_mark_queue_fault": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch": {
+            "bytes": 2236,
+            "address": "0x1"
+          },
+          "runtime_timer_start": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "runtime_take_queue_fault": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "sec_pairing_applied": {
+            "bytes": 42,
+            "address": "0x1"
+          },
+          "sec_stack_ready": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "runtime_stock_gap": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "sec_connect": {
+            "bytes": 118,
+            "address": "0x1"
+          },
+          "orbit_keyboard_event": {
+            "bytes": 94,
+            "address": "0x1"
+          },
+          "sec_tick": {
+            "bytes": 62,
+            "address": "0x1"
+          },
+          "orbit_hid_connected": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "runtime_disconnect": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "orbit_hid_poll": {
+            "bytes": 160,
+            "address": "0x1"
+          },
+          "orbit_keyboard_send": {
+            "bytes": 118,
+            "address": "0x1"
+          },
+          "orbit_hid_sent": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "orbit_hid_arm": {
+            "bytes": 38,
+            "address": "0x1"
+          },
+          "orbit_hid_led": {
+            "bytes": 136,
+            "address": "0x1"
+          },
+          "sec_gap": {
+            "bytes": 450,
+            "address": "0x1"
+          },
+          "sec_port_pair_reply": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "runtime_stock_single": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "__aeabi_uidiv": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "orbit_device_execution_indicator": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "runtime_stock_hold": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "sec_confirm_owner_physical": {
+            "bytes": 124,
+            "address": "0x1"
+          },
+          "sec_disconnect": {
+            "bytes": 30,
+            "address": "0x1"
+          },
+          "orbit_hid_start": {
+            "bytes": 54,
+            "address": "0x1"
+          },
+          "sec_open_physical_window": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "sec_request_owner_claim": {
+            "bytes": 98,
+            "address": "0x1"
+          },
+          "orbit_hid_enter": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_hid_name": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "orbit_device_name": {
+            "bytes": 66,
+            "address": "0x1"
+          },
+          "runtime_brightness_on": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "runtime_brightness_off": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "runtime_display": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "orbit_hid_cancel": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "orbit_device_indicator": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "orbit_upload_command": {
+            "bytes": 300,
+            "address": "0x1"
+          },
+          "orbit_keyboard_disconnected": {
+            "bytes": 34,
+            "address": "0x1"
+          },
+          "sec_pairing_ports": {
+            "bytes": 8,
+            "address": "0x1"
+          },
+          "pair_request": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_hid_exit": {
+            "bytes": 14,
+            "address": "0x1"
+          },
+          "orbit_device_restore_name": {
+            "bytes": 8,
+            "address": "0x1"
+          },
+          "sec_port_link_context": {
+            "bytes": 26,
+            "address": "0x1"
+          },
+          "runtime_stock_uart": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "runtime_stock_ota": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "sec_level": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "runtime_server_register": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "runtime_server_send": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "runtime_name_apply": {
+            "bytes": 140,
+            "address": "0x1"
+          },
+          "runtime_name_restore": {
+            "bytes": 60,
+            "address": "0x1"
+          },
+          "orbit_hid_load": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "pair_init": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "pair_is_open": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "pair_complete": {
+            "bytes": 124,
+            "address": "0x1"
+          },
+          "pair_tick": {
+            "bytes": 62,
+            "address": "0x1"
+          },
+          "sec_port_boot_config": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "sec_port_authenticate": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "sec_port_identity": {
+            "bytes": 42,
+            "address": "0x1"
+          },
+          "sec_port_level": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "sec_hal_get_level": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "sec_hal_resolved_identity": {
+            "bytes": 180,
+            "address": "0x1"
+          },
+          "sec_hal_link_context": {
+            "bytes": 8,
+            "address": "0x1"
+          },
+          "sec_hal_gap_set": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "sec_hal_bond_set": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "sec_hal_pair_reply": {
+            "bytes": 92,
+            "address": "0x1"
+          },
+          "__aeabi_memcpy": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "event_queue_push": {
+            "bytes": 170,
+            "address": "0x1"
+          },
+          "runtime_queue_wakeup_request": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "event_queue_lifecycle": {
+            "bytes": 230,
+            "address": "0x1"
+          },
+          "event_queue_pop": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "event_queue_epoch": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "event_queue_mark_fault": {
+            "bytes": 40,
+            "address": "0x1"
+          },
+          "event_queue_take_fault": {
+            "bytes": 34,
+            "address": "0x1"
+          },
+          "__aeabi_uidivmod": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "orbit_hid_valid": {
+            "bytes": 352,
+            "address": "0x1"
+          },
+          "runtime_private_store_port": {
+            "bytes": 60,
+            "address": "0x1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x1"
+          }
+        },
+        "required_symbols": {
+          "qring_hid_register": {
+            "bytes": 176,
+            "address": "0x1"
+          },
+          "pwn_uart_write": {
+            "bytes": 96,
+            "address": "0x1"
+          },
+          "pwn_ota_write": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 80,
+            "address": "0x1"
+          },
+          "pwn_private_initialize": {
+            "bytes": 80,
+            "address": "0x1"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x1"
+          }
+        },
+        "undefined": [
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "flash_section_bytes": 12183,
+        "flash_span_bytes": null,
+        "bss_bytes": 600,
+        "instructions_audited": 5394,
+        "arm_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "final": {
+        "sha256": "d82ddba72430ee15f942e79d84c7ddb26df26f4920352ea5adbb1c71889b8184",
+        "function_symbols": {
+          "sum": {
+            "bytes": 20,
+            "address": "0x851cbb"
+          },
+          "enqueue": {
+            "bytes": 22,
+            "address": "0x851ccf"
+          },
+          "invalidate_epoch": {
+            "bytes": 160,
+            "address": "0x851e41"
+          },
+          "exit_mode": {
+            "bytes": 114,
+            "address": "0x851ee1"
+          },
+          "now_ms": {
+            "bytes": 72,
+            "address": "0x851f53"
+          },
+          "peer_matches": {
+            "bytes": 100,
+            "address": "0x851f9b"
+          },
+          "timer_tick": {
+            "bytes": 20,
+            "address": "0x852015"
+          },
+          "status_ack": {
+            "bytes": 208,
+            "address": "0x8509f1"
+          },
+          "publish": {
+            "bytes": 18,
+            "address": "0x852029"
+          },
+          "cccd": {
+            "bytes": 56,
+            "address": "0x852099"
+          },
+          "write_value": {
+            "bytes": 112,
+            "address": "0x850bb9"
+          },
+          "read_value": {
+            "bytes": 76,
+            "address": "0x850b6d"
+          },
+          "submit": {
+            "bytes": 132,
+            "address": "0x850c8d"
+          },
+          "sync_window": {
+            "bytes": 104,
+            "address": "0x85242f"
+          },
+          "context_matches": {
+            "bytes": 46,
+            "address": "0x852497"
+          },
+          "known_peer": {
+            "bytes": 88,
+            "address": "0x8524c5"
+          },
+          "close_window": {
+            "bytes": 46,
+            "address": "0x85253b"
+          },
+          "equal7": {
+            "bytes": 32,
+            "address": "0x852615"
+          },
+          "peer": {
+            "bytes": 56,
+            "address": "0x8525dd"
+          },
+          "copy7": {
+            "bytes": 16,
+            "address": "0x85274b"
+          },
+          "configure_pairable": {
+            "bytes": 176,
+            "address": "0x850d8d"
+          },
+          "wake": {
+            "bytes": 46,
+            "address": "0x852aeb"
+          },
+          "zero_bytes": {
+            "bytes": 30,
+            "address": "0x852e25"
+          },
+          "query_level": {
+            "bytes": 12,
+            "address": "0x8513bd"
+          },
+          "raw_context": {
+            "bytes": 136,
+            "address": "0x8513c9"
+          },
+          "query_resolve": {
+            "bytes": 12,
+            "address": "0x851505"
+          },
+          "name_length": {
+            "bytes": 66,
+            "address": "0x852e4b"
+          },
+          "copy_name": {
+            "bytes": 32,
+            "address": "0x851a65"
+          },
+          "qring_hid_register": {
+            "bytes": 176,
+            "address": "0x850025"
+          },
+          "pwn_uart_write": {
+            "bytes": 96,
+            "address": "0x850991"
+          },
+          "pwn_ota_write": {
+            "bytes": 22,
+            "address": "0x851fff"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x851c41"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x851ce5"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x851d49"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x851d8f"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x851dcf"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x850e89"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 80,
+            "address": "0x850ef9"
+          },
+          "pwn_private_initialize": {
+            "bytes": 80,
+            "address": "0x85128d"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x851869"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x851929"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x851971"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x8519a5"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x8519fd"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x851645"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x8516bd"
+          },
+          "orbit_runtime_state": {
+            "bytes": 36,
+            "address": "0x850001"
+          },
+          "runtime_anchor_port": {
+            "bytes": 40,
+            "address": "0x8512dd"
+          },
+          "orbit_keyboard_state": {
+            "bytes": 32,
+            "address": "0x851b4d"
+          },
+          "orbit_runtime_owner": {
+            "bytes": 68,
+            "address": "0x851b6d"
+          },
+          "runtime_current_epoch": {
+            "bytes": 16,
+            "address": "0x850e45"
+          },
+          "runtime_link": {
+            "bytes": 12,
+            "address": "0x8517e9"
+          },
+          "runtime_connection": {
+            "bytes": 12,
+            "address": "0x8517dd"
+          },
+          "sec_role": {
+            "bytes": 70,
+            "address": "0x852597"
+          },
+          "orbit_runtime_active": {
+            "bytes": 44,
+            "address": "0x851bb1"
+          },
+          "orbit_keyboard_authorized": {
+            "bytes": 100,
+            "address": "0x851bdd"
+          },
+          "orbit_keyboard_register": {
+            "bytes": 172,
+            "address": "0x850ac1"
+          },
+          "runtime_frequency": {
+            "bytes": 32,
+            "address": "0x8518d5"
+          },
+          "runtime_malloc": {
+            "bytes": 88,
+            "address": "0x851305"
+          },
+          "runtime_irq_lock": {
+            "bytes": 8,
+            "address": "0x852e17"
+          },
+          "runtime_irq_unlock": {
+            "bytes": 6,
+            "address": "0x852e1f"
+          },
+          "runtime_free": {
+            "bytes": 68,
+            "address": "0x85135d"
+          },
+          "sec_init": {
+            "bytes": 42,
+            "address": "0x852385"
+          },
+          "__aeabi_memclr4": {
+            "bytes": 16,
+            "address": "0x852a1f"
+          },
+          "runtime_enqueue_event": {
+            "bytes": 20,
+            "address": "0x850e55"
+          },
+          "runtime_mark_queue_fault": {
+            "bytes": 16,
+            "address": "0x850e69"
+          },
+          "qring_runtime_dispatch": {
+            "bytes": 2236,
+            "address": "0x8500d5"
+          },
+          "runtime_timer_start": {
+            "bytes": 84,
+            "address": "0x851881"
+          },
+          "runtime_take_queue_fault": {
+            "bytes": 16,
+            "address": "0x850e79"
+          },
+          "sec_pairing_applied": {
+            "bytes": 42,
+            "address": "0x852681"
+          },
+          "sec_stack_ready": {
+            "bytes": 10,
+            "address": "0x8523af"
+          },
+          "runtime_stock_gap": {
+            "bytes": 64,
+            "address": "0x85124d"
+          },
+          "sec_connect": {
+            "bytes": 118,
+            "address": "0x8523b9"
+          },
+          "orbit_keyboard_event": {
+            "bytes": 94,
+            "address": "0x85203b"
+          },
+          "sec_tick": {
+            "bytes": 62,
+            "address": "0x8526ab"
+          },
+          "orbit_hid_connected": {
+            "bytes": 18,
+            "address": "0x852d71"
+          },
+          "runtime_disconnect": {
+            "bytes": 16,
+            "address": "0x8517f5"
+          },
+          "orbit_hid_poll": {
+            "bytes": 160,
+            "address": "0x8510f5"
+          },
+          "orbit_keyboard_send": {
+            "bytes": 118,
+            "address": "0x8520d1"
+          },
+          "orbit_hid_sent": {
+            "bytes": 56,
+            "address": "0x852ddf"
+          },
+          "orbit_hid_arm": {
+            "bytes": 38,
+            "address": "0x852d83"
+          },
+          "orbit_hid_led": {
+            "bytes": 136,
+            "address": "0x851195"
+          },
+          "sec_gap": {
+            "bytes": 450,
+            "address": "0x8527d7"
+          },
+          "sec_port_pair_reply": {
+            "bytes": 32,
+            "address": "0x8529ff"
+          },
+          "runtime_stock_single": {
+            "bytes": 12,
+            "address": "0x851235"
+          },
+          "__aeabi_uidiv": {
+            "bytes": 24,
+            "address": "0x850f69"
+          },
+          "orbit_device_execution_indicator": {
+            "bytes": 100,
+            "address": "0x850c29"
+          },
+          "runtime_stock_hold": {
+            "bytes": 12,
+            "address": "0x851241"
+          },
+          "sec_confirm_owner_physical": {
+            "bytes": 124,
+            "address": "0x85275b"
+          },
+          "sec_disconnect": {
+            "bytes": 30,
+            "address": "0x85251d"
+          },
+          "orbit_hid_start": {
+            "bytes": 54,
+            "address": "0x852da9"
+          },
+          "sec_open_physical_window": {
+            "bytes": 76,
+            "address": "0x852635"
+          },
+          "sec_request_owner_claim": {
+            "bytes": 98,
+            "address": "0x8526e9"
+          },
+          "orbit_hid_enter": {
+            "bytes": 46,
+            "address": "0x852d1f"
+          },
+          "orbit_hid_name": {
+            "bytes": 20,
+            "address": "0x8510e1"
+          },
+          "orbit_device_name": {
+            "bytes": 66,
+            "address": "0x852169"
+          },
+          "runtime_brightness_on": {
+            "bytes": 12,
+            "address": "0x8517c5"
+          },
+          "runtime_brightness_off": {
+            "bytes": 12,
+            "address": "0x8517d1"
+          },
+          "runtime_display": {
+            "bytes": 24,
+            "address": "0x85121d"
+          },
+          "orbit_hid_cancel": {
+            "bytes": 22,
+            "address": "0x852d4d"
+          },
+          "orbit_device_indicator": {
+            "bytes": 10,
+            "address": "0x8521b3"
+          },
+          "orbit_upload_command": {
+            "bytes": 300,
+            "address": "0x8521bd"
+          },
+          "orbit_keyboard_disconnected": {
+            "bytes": 34,
+            "address": "0x852147"
+          },
+          "sec_pairing_ports": {
+            "bytes": 8,
+            "address": "0x850e3d"
+          },
+          "pair_request": {
+            "bytes": 46,
+            "address": "0x852319"
+          },
+          "orbit_hid_exit": {
+            "bytes": 14,
+            "address": "0x852d63"
+          },
+          "orbit_device_restore_name": {
+            "bytes": 8,
+            "address": "0x8521ab"
+          },
+          "sec_port_link_context": {
+            "bytes": 26,
+            "address": "0x8529db"
+          },
+          "runtime_stock_uart": {
+            "bytes": 28,
+            "address": "0x85178d"
+          },
+          "runtime_stock_ota": {
+            "bytes": 28,
+            "address": "0x8517a9"
+          },
+          "sec_level": {
+            "bytes": 46,
+            "address": "0x852569"
+          },
+          "runtime_server_register": {
+            "bytes": 20,
+            "address": "0x851819"
+          },
+          "runtime_server_send": {
+            "bytes": 20,
+            "address": "0x851805"
+          },
+          "runtime_name_apply": {
+            "bytes": 140,
+            "address": "0x851a85"
+          },
+          "runtime_name_restore": {
+            "bytes": 60,
+            "address": "0x851b11"
+          },
+          "orbit_hid_load": {
+            "bytes": 70,
+            "address": "0x852cd9"
+          },
+          "pair_init": {
+            "bytes": 16,
+            "address": "0x8522e9"
+          },
+          "pair_is_open": {
+            "bytes": 32,
+            "address": "0x8522f9"
+          },
+          "pair_complete": {
+            "bytes": 124,
+            "address": "0x850d11"
+          },
+          "pair_tick": {
+            "bytes": 62,
+            "address": "0x852347"
+          },
+          "sec_port_boot_config": {
+            "bytes": 10,
+            "address": "0x8529f5"
+          },
+          "sec_port_authenticate": {
+            "bytes": 28,
+            "address": "0x851629"
+          },
+          "sec_port_identity": {
+            "bytes": 42,
+            "address": "0x8529b1"
+          },
+          "sec_port_level": {
+            "bytes": 24,
+            "address": "0x852999"
+          },
+          "sec_hal_get_level": {
+            "bytes": 28,
+            "address": "0x8513a1"
+          },
+          "sec_hal_resolved_identity": {
+            "bytes": 180,
+            "address": "0x851451"
+          },
+          "sec_hal_link_context": {
+            "bytes": 8,
+            "address": "0x852e43"
+          },
+          "sec_hal_gap_set": {
+            "bytes": 112,
+            "address": "0x851511"
+          },
+          "sec_hal_bond_set": {
+            "bytes": 76,
+            "address": "0x851581"
+          },
+          "sec_hal_pair_reply": {
+            "bytes": 92,
+            "address": "0x8515cd"
+          },
+          "__aeabi_memcpy": {
+            "bytes": 18,
+            "address": "0x852a2f"
+          },
+          "event_queue_push": {
+            "bytes": 170,
+            "address": "0x852a41"
+          },
+          "runtime_queue_wakeup_request": {
+            "bytes": 52,
+            "address": "0x8518f5"
+          },
+          "event_queue_lifecycle": {
+            "bytes": 230,
+            "address": "0x852b19"
+          },
+          "event_queue_pop": {
+            "bytes": 122,
+            "address": "0x852bff"
+          },
+          "event_queue_epoch": {
+            "bytes": 22,
+            "address": "0x852c79"
+          },
+          "event_queue_mark_fault": {
+            "bytes": 40,
+            "address": "0x852c8f"
+          },
+          "event_queue_take_fault": {
+            "bytes": 34,
+            "address": "0x852cb7"
+          },
+          "__aeabi_uidivmod": {
+            "bytes": 32,
+            "address": "0x850f49"
+          },
+          "orbit_hid_valid": {
+            "bytes": 352,
+            "address": "0x850f81"
+          },
+          "runtime_private_store_port": {
+            "bytes": 60,
+            "address": "0x85182d"
+          }
+        },
+        "required_symbols": {
+          "qring_hid_register": {
+            "bytes": 176,
+            "address": "0x850025"
+          },
+          "pwn_uart_write": {
+            "bytes": 96,
+            "address": "0x850991"
+          },
+          "pwn_ota_write": {
+            "bytes": 22,
+            "address": "0x851fff"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x851c41"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x851ce5"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x851d49"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x851d8f"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x851dcf"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x850e89"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 80,
+            "address": "0x850ef9"
+          },
+          "pwn_private_initialize": {
+            "bytes": 80,
+            "address": "0x85128d"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x851869"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x851929"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x851971"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x8519a5"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x8519fd"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x851645"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x8516bd"
+          }
+        },
+        "undefined": [],
+        "flash_section_bytes": 12183,
+        "flash_span_bytes": 12183,
+        "bss_bytes": 600
+      },
+      "lto_flags": []
+    },
+    "full-lto": {
+      "partial": {
+        "sha256": "e6162673186c85b5fae1250668b7efa4be2afda5fa6d0caca28e5f7f91e40280",
+        "function_symbols": {
+          "sum": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "enqueue": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "invalidate_epoch": {
+            "bytes": 160,
+            "address": "0x1"
+          },
+          "exit_mode": {
+            "bytes": 116,
+            "address": "0x1"
+          },
+          "now_ms": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "peer_matches": {
+            "bytes": 128,
+            "address": "0x1"
+          },
+          "timer_tick": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "status_ack": {
+            "bytes": 200,
+            "address": "0x1"
+          },
+          "publish": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "cccd": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "write_value": {
+            "bytes": 140,
+            "address": "0x1"
+          },
+          "read_value": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "submit": {
+            "bytes": 132,
+            "address": "0x1"
+          },
+          "sync_window": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "context_matches": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "known_peer": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "close_window": {
+            "bytes": 40,
+            "address": "0x1"
+          },
+          "equal7": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "peer": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "copy7": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "raw_context": {
+            "bytes": 136,
+            "address": "0x1"
+          },
+          "configure_pairable": {
+            "bytes": 204,
+            "address": "0x1"
+          },
+          "wake": {
+            "bytes": 48,
+            "address": "0x1"
+          },
+          "zero_bytes": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "query_level": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "query_resolve": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "name_length": {
+            "bytes": 62,
+            "address": "0x1"
+          },
+          "copy_name": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x1"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x1"
+          },
+          "orbit_runtime_state": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "orbit_keyboard_state": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "orbit_runtime_owner": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "orbit_runtime_active": {
+            "bytes": 44,
+            "address": "0x1"
+          },
+          "orbit_keyboard_authorized": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch": {
+            "bytes": 2344,
+            "address": "0x1"
+          },
+          "runtime_anchor_port": {
+            "bytes": 40,
+            "address": "0x1"
+          },
+          "sec_role": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "runtime_malloc": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "runtime_free": {
+            "bytes": 68,
+            "address": "0x1"
+          },
+          "sec_init": {
+            "bytes": 38,
+            "address": "0x1"
+          },
+          "orbit_keyboard_register": {
+            "bytes": 176,
+            "address": "0x1"
+          },
+          "runtime_take_queue_fault": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "sec_pairing_applied": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "runtime_stock_gap": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "sec_connect": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "sec_disconnect": {
+            "bytes": 30,
+            "address": "0x1"
+          },
+          "sec_gap": {
+            "bytes": 450,
+            "address": "0x1"
+          },
+          "sec_port_pair_reply": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "orbit_keyboard_event": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "sec_tick": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "runtime_enqueue_event": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "runtime_mark_queue_fault": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "orbit_hid_connected": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "orbit_keyboard_disconnected": {
+            "bytes": 34,
+            "address": "0x1"
+          },
+          "runtime_timer_start": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "pair_request": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_hid_exit": {
+            "bytes": 14,
+            "address": "0x1"
+          },
+          "orbit_device_indicator": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "sec_port_link_context": {
+            "bytes": 26,
+            "address": "0x1"
+          },
+          "sec_request_owner_claim": {
+            "bytes": 98,
+            "address": "0x1"
+          },
+          "orbit_upload_command": {
+            "bytes": 300,
+            "address": "0x1"
+          },
+          "orbit_hid_enter": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_device_name": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "orbit_hid_cancel": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "sec_level": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_hid_poll": {
+            "bytes": 160,
+            "address": "0x1"
+          },
+          "orbit_keyboard_send": {
+            "bytes": 116,
+            "address": "0x1"
+          },
+          "orbit_hid_sent": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "orbit_hid_arm": {
+            "bytes": 38,
+            "address": "0x1"
+          },
+          "orbit_hid_led": {
+            "bytes": 136,
+            "address": "0x1"
+          },
+          "orbit_device_execution_indicator": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "sec_open_physical_window": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "orbit_hid_start": {
+            "bytes": 54,
+            "address": "0x1"
+          },
+          "sec_confirm_owner_physical": {
+            "bytes": 124,
+            "address": "0x1"
+          },
+          "runtime_name_apply": {
+            "bytes": 140,
+            "address": "0x1"
+          },
+          "runtime_name_restore": {
+            "bytes": 60,
+            "address": "0x1"
+          },
+          "orbit_hid_load": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "pair_init": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "pair_is_open": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "pair_complete": {
+            "bytes": 124,
+            "address": "0x1"
+          },
+          "pair_tick": {
+            "bytes": 62,
+            "address": "0x1"
+          },
+          "sec_port_boot_config": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "sec_port_level": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "sec_port_identity": {
+            "bytes": 42,
+            "address": "0x1"
+          },
+          "sec_hal_get_level": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "sec_hal_resolved_identity": {
+            "bytes": 180,
+            "address": "0x1"
+          },
+          "sec_hal_pair_reply": {
+            "bytes": 92,
+            "address": "0x1"
+          },
+          "sec_hal_gap_set": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "sec_hal_bond_set": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "__aeabi_memclr4": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "__aeabi_memcpy": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "event_queue_push": {
+            "bytes": 152,
+            "address": "0x1"
+          },
+          "event_queue_lifecycle": {
+            "bytes": 206,
+            "address": "0x1"
+          },
+          "event_queue_pop": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "event_queue_mark_fault": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "event_queue_take_fault": {
+            "bytes": 34,
+            "address": "0x1"
+          },
+          "runtime_queue_wakeup_request": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "__aeabi_uidivmod": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "__aeabi_uidiv": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "orbit_hid_valid": {
+            "bytes": 356,
+            "address": "0x1"
+          },
+          "runtime_private_store_port": {
+            "bytes": 60,
+            "address": "0x1"
+          }
+        },
+        "required_symbols": {
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x1"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x1"
+          }
+        },
+        "undefined": [
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "flash_section_bytes": 12091,
+        "flash_span_bytes": null,
+        "bss_bytes": 600,
+        "instructions_audited": 5347,
+        "arm_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Needed\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "final": {
+        "sha256": "381e0ff63ad16604facc511eb6cad2ab4a38e830c1d35e57a121703a9052e89f",
+        "function_symbols": {
+          "sum": {
+            "bytes": 20,
+            "address": "0x85209b"
+          },
+          "enqueue": {
+            "bytes": 22,
+            "address": "0x8520af"
+          },
+          "invalidate_epoch": {
+            "bytes": 160,
+            "address": "0x852221"
+          },
+          "exit_mode": {
+            "bytes": 116,
+            "address": "0x850b11"
+          },
+          "now_ms": {
+            "bytes": 72,
+            "address": "0x8522c1"
+          },
+          "peer_matches": {
+            "bytes": 128,
+            "address": "0x850b85"
+          },
+          "timer_tick": {
+            "bytes": 36,
+            "address": "0x850aed"
+          },
+          "status_ack": {
+            "bytes": 200,
+            "address": "0x850c05"
+          },
+          "publish": {
+            "bytes": 18,
+            "address": "0x852309"
+          },
+          "cccd": {
+            "bytes": 88,
+            "address": "0x850f39"
+          },
+          "write_value": {
+            "bytes": 140,
+            "address": "0x850ead"
+          },
+          "read_value": {
+            "bytes": 76,
+            "address": "0x850e61"
+          },
+          "submit": {
+            "bytes": 132,
+            "address": "0x85106d"
+          },
+          "sync_window": {
+            "bytes": 112,
+            "address": "0x8511e5"
+          },
+          "context_matches": {
+            "bytes": 46,
+            "address": "0x85257b"
+          },
+          "known_peer": {
+            "bytes": 88,
+            "address": "0x8525a9"
+          },
+          "close_window": {
+            "bytes": 40,
+            "address": "0x851255"
+          },
+          "equal7": {
+            "bytes": 36,
+            "address": "0x852601"
+          },
+          "peer": {
+            "bytes": 56,
+            "address": "0x8526b7"
+          },
+          "copy7": {
+            "bytes": 16,
+            "address": "0x852751"
+          },
+          "raw_context": {
+            "bytes": 136,
+            "address": "0x85192d"
+          },
+          "configure_pairable": {
+            "bytes": 204,
+            "address": "0x85132d"
+          },
+          "wake": {
+            "bytes": 48,
+            "address": "0x852adf"
+          },
+          "zero_bytes": {
+            "bytes": 32,
+            "address": "0x852dd3"
+          },
+          "query_level": {
+            "bytes": 12,
+            "address": "0x851921"
+          },
+          "query_resolve": {
+            "bytes": 12,
+            "address": "0x851a69"
+          },
+          "name_length": {
+            "bytes": 62,
+            "address": "0x852df3"
+          },
+          "copy_name": {
+            "bytes": 32,
+            "address": "0x851eed"
+          },
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x8500ed"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x850ccd"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x850d31"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x852021"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x8520c5"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x852129"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x85216f"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x8521af"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x85142d"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x85149d"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x8517f5"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x851d11"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x851db1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x851df9"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x851e2d"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x851e85"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x851b8d"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x851c05"
+          },
+          "orbit_runtime_state": {
+            "bytes": 36,
+            "address": "0x850001"
+          },
+          "orbit_keyboard_state": {
+            "bytes": 32,
+            "address": "0x851fd5"
+          },
+          "orbit_runtime_owner": {
+            "bytes": 88,
+            "address": "0x850025"
+          },
+          "orbit_runtime_active": {
+            "bytes": 44,
+            "address": "0x851ff5"
+          },
+          "orbit_keyboard_authorized": {
+            "bytes": 112,
+            "address": "0x85007d"
+          },
+          "qring_runtime_dispatch": {
+            "bytes": 2344,
+            "address": "0x8501c5"
+          },
+          "runtime_anchor_port": {
+            "bytes": 40,
+            "address": "0x851841"
+          },
+          "sec_role": {
+            "bytes": 70,
+            "address": "0x852671"
+          },
+          "runtime_malloc": {
+            "bytes": 88,
+            "address": "0x851869"
+          },
+          "runtime_free": {
+            "bytes": 68,
+            "address": "0x8518c1"
+          },
+          "sec_init": {
+            "bytes": 38,
+            "address": "0x852555"
+          },
+          "orbit_keyboard_register": {
+            "bytes": 176,
+            "address": "0x850db1"
+          },
+          "runtime_take_queue_fault": {
+            "bytes": 16,
+            "address": "0x85141d"
+          },
+          "sec_pairing_applied": {
+            "bytes": 36,
+            "address": "0x8512c9"
+          },
+          "runtime_stock_gap": {
+            "bytes": 64,
+            "address": "0x8517b5"
+          },
+          "sec_connect": {
+            "bytes": 120,
+            "address": "0x85116d"
+          },
+          "sec_disconnect": {
+            "bytes": 30,
+            "address": "0x852625"
+          },
+          "sec_gap": {
+            "bytes": 450,
+            "address": "0x8527dd"
+          },
+          "sec_port_pair_reply": {
+            "bytes": 32,
+            "address": "0x852a05"
+          },
+          "orbit_keyboard_event": {
+            "bytes": 100,
+            "address": "0x850d4d"
+          },
+          "sec_tick": {
+            "bytes": 64,
+            "address": "0x8512ed"
+          },
+          "runtime_enqueue_event": {
+            "bytes": 20,
+            "address": "0x8513f9"
+          },
+          "runtime_mark_queue_fault": {
+            "bytes": 16,
+            "address": "0x85140d"
+          },
+          "orbit_hid_connected": {
+            "bytes": 18,
+            "address": "0x852d2d"
+          },
+          "orbit_keyboard_disconnected": {
+            "bytes": 34,
+            "address": "0x85231b"
+          },
+          "runtime_timer_start": {
+            "bytes": 84,
+            "address": "0x851d29"
+          },
+          "pair_request": {
+            "bytes": 46,
+            "address": "0x8524e9"
+          },
+          "orbit_hid_exit": {
+            "bytes": 14,
+            "address": "0x852d1f"
+          },
+          "orbit_device_indicator": {
+            "bytes": 10,
+            "address": "0x852383"
+          },
+          "sec_port_link_context": {
+            "bytes": 26,
+            "address": "0x8529e1"
+          },
+          "sec_request_owner_claim": {
+            "bytes": 98,
+            "address": "0x8526ef"
+          },
+          "orbit_upload_command": {
+            "bytes": 300,
+            "address": "0x85238d"
+          },
+          "orbit_hid_enter": {
+            "bytes": 46,
+            "address": "0x852cdb"
+          },
+          "orbit_device_name": {
+            "bytes": 70,
+            "address": "0x85233d"
+          },
+          "orbit_hid_cancel": {
+            "bytes": 22,
+            "address": "0x852d09"
+          },
+          "sec_level": {
+            "bytes": 46,
+            "address": "0x852643"
+          },
+          "orbit_hid_poll": {
+            "bytes": 160,
+            "address": "0x85168d"
+          },
+          "orbit_keyboard_send": {
+            "bytes": 116,
+            "address": "0x850f91"
+          },
+          "orbit_hid_sent": {
+            "bytes": 56,
+            "address": "0x852d9b"
+          },
+          "orbit_hid_arm": {
+            "bytes": 38,
+            "address": "0x852d3f"
+          },
+          "orbit_hid_led": {
+            "bytes": 136,
+            "address": "0x85172d"
+          },
+          "orbit_device_execution_indicator": {
+            "bytes": 104,
+            "address": "0x851005"
+          },
+          "sec_open_physical_window": {
+            "bytes": 76,
+            "address": "0x85127d"
+          },
+          "orbit_hid_start": {
+            "bytes": 54,
+            "address": "0x852d65"
+          },
+          "sec_confirm_owner_physical": {
+            "bytes": 124,
+            "address": "0x852761"
+          },
+          "runtime_name_apply": {
+            "bytes": 140,
+            "address": "0x851f0d"
+          },
+          "runtime_name_restore": {
+            "bytes": 60,
+            "address": "0x851f99"
+          },
+          "orbit_hid_load": {
+            "bytes": 70,
+            "address": "0x852c95"
+          },
+          "pair_init": {
+            "bytes": 16,
+            "address": "0x8524b9"
+          },
+          "pair_is_open": {
+            "bytes": 32,
+            "address": "0x8524c9"
+          },
+          "pair_complete": {
+            "bytes": 124,
+            "address": "0x8510f1"
+          },
+          "pair_tick": {
+            "bytes": 62,
+            "address": "0x852517"
+          },
+          "sec_port_boot_config": {
+            "bytes": 10,
+            "address": "0x8529fb"
+          },
+          "sec_port_level": {
+            "bytes": 24,
+            "address": "0x85299f"
+          },
+          "sec_port_identity": {
+            "bytes": 42,
+            "address": "0x8529b7"
+          },
+          "sec_hal_get_level": {
+            "bytes": 28,
+            "address": "0x851905"
+          },
+          "sec_hal_resolved_identity": {
+            "bytes": 180,
+            "address": "0x8519b5"
+          },
+          "sec_hal_pair_reply": {
+            "bytes": 92,
+            "address": "0x851b31"
+          },
+          "sec_hal_gap_set": {
+            "bytes": 112,
+            "address": "0x851a75"
+          },
+          "sec_hal_bond_set": {
+            "bytes": 76,
+            "address": "0x851ae5"
+          },
+          "__aeabi_memclr4": {
+            "bytes": 16,
+            "address": "0x852a25"
+          },
+          "__aeabi_memcpy": {
+            "bytes": 18,
+            "address": "0x852a35"
+          },
+          "event_queue_push": {
+            "bytes": 152,
+            "address": "0x852a47"
+          },
+          "event_queue_lifecycle": {
+            "bytes": 206,
+            "address": "0x852b0f"
+          },
+          "event_queue_pop": {
+            "bytes": 114,
+            "address": "0x852bdd"
+          },
+          "event_queue_mark_fault": {
+            "bytes": 36,
+            "address": "0x852c4f"
+          },
+          "event_queue_take_fault": {
+            "bytes": 34,
+            "address": "0x852c73"
+          },
+          "runtime_queue_wakeup_request": {
+            "bytes": 52,
+            "address": "0x851d7d"
+          },
+          "__aeabi_uidivmod": {
+            "bytes": 32,
+            "address": "0x8514f1"
+          },
+          "__aeabi_uidiv": {
+            "bytes": 24,
+            "address": "0x851511"
+          },
+          "orbit_hid_valid": {
+            "bytes": 356,
+            "address": "0x851529"
+          },
+          "runtime_private_store_port": {
+            "bytes": 60,
+            "address": "0x851cd5"
+          }
+        },
+        "required_symbols": {
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x8500ed"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x850ccd"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x850d31"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x852021"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x8520c5"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x852129"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x85216f"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x8521af"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x85142d"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x85149d"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x8517f5"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x851d11"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x851db1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x851df9"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x851e2d"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x851e85"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x851b8d"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x851c05"
+          }
+        },
+        "undefined": [],
+        "flash_section_bytes": 12091,
+        "flash_span_bytes": 12091,
+        "bss_bytes": 600
+      },
+      "lto_flags": []
+    },
+    "full-lto-inline0": {
+      "partial": {
+        "sha256": "21c22c8d0ab4eefb9f9d0995343f924d4ba832da3c3a9a9bf9dc96b0621f573a",
+        "function_symbols": {
+          "sum": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "enqueue": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "invalidate_epoch": {
+            "bytes": 160,
+            "address": "0x1"
+          },
+          "exit_mode": {
+            "bytes": 116,
+            "address": "0x1"
+          },
+          "now_ms": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "peer_matches": {
+            "bytes": 128,
+            "address": "0x1"
+          },
+          "timer_tick": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "status_ack": {
+            "bytes": 200,
+            "address": "0x1"
+          },
+          "publish": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "cccd": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "write_value": {
+            "bytes": 140,
+            "address": "0x1"
+          },
+          "read_value": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "submit": {
+            "bytes": 132,
+            "address": "0x1"
+          },
+          "sync_window": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "context_matches": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "known_peer": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "close_window": {
+            "bytes": 40,
+            "address": "0x1"
+          },
+          "equal7": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "peer": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "copy7": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "configure_pairable": {
+            "bytes": 204,
+            "address": "0x1"
+          },
+          "wake": {
+            "bytes": 48,
+            "address": "0x1"
+          },
+          "zero_bytes": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "raw_context": {
+            "bytes": 136,
+            "address": "0x1"
+          },
+          "query_resolve": {
+            "bytes": 12,
+            "address": "0x1"
+          },
+          "name_length": {
+            "bytes": 62,
+            "address": "0x1"
+          },
+          "copy_name": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x1"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x1"
+          },
+          "orbit_runtime_state": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "orbit_keyboard_state": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "orbit_runtime_owner": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "orbit_runtime_active": {
+            "bytes": 44,
+            "address": "0x1"
+          },
+          "orbit_keyboard_authorized": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch": {
+            "bytes": 2344,
+            "address": "0x1"
+          },
+          "runtime_anchor_port": {
+            "bytes": 40,
+            "address": "0x1"
+          },
+          "sec_role": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "runtime_malloc": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "runtime_free": {
+            "bytes": 68,
+            "address": "0x1"
+          },
+          "sec_init": {
+            "bytes": 38,
+            "address": "0x1"
+          },
+          "orbit_keyboard_register": {
+            "bytes": 176,
+            "address": "0x1"
+          },
+          "runtime_take_queue_fault": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "sec_pairing_applied": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "runtime_stock_gap": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "sec_connect": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "sec_disconnect": {
+            "bytes": 30,
+            "address": "0x1"
+          },
+          "sec_gap": {
+            "bytes": 450,
+            "address": "0x1"
+          },
+          "sec_port_pair_reply": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "orbit_keyboard_event": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "sec_tick": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "runtime_enqueue_event": {
+            "bytes": 20,
+            "address": "0x1"
+          },
+          "runtime_mark_queue_fault": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "orbit_hid_connected": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "orbit_keyboard_disconnected": {
+            "bytes": 34,
+            "address": "0x1"
+          },
+          "runtime_timer_start": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "pair_request": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_hid_exit": {
+            "bytes": 14,
+            "address": "0x1"
+          },
+          "orbit_device_restore_name": {
+            "bytes": 8,
+            "address": "0x1"
+          },
+          "orbit_device_indicator": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "sec_port_link_context": {
+            "bytes": 26,
+            "address": "0x1"
+          },
+          "sec_request_owner_claim": {
+            "bytes": 98,
+            "address": "0x1"
+          },
+          "orbit_upload_command": {
+            "bytes": 300,
+            "address": "0x1"
+          },
+          "orbit_hid_enter": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_device_name": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "orbit_hid_cancel": {
+            "bytes": 22,
+            "address": "0x1"
+          },
+          "sec_level": {
+            "bytes": 46,
+            "address": "0x1"
+          },
+          "orbit_hid_poll": {
+            "bytes": 160,
+            "address": "0x1"
+          },
+          "orbit_keyboard_send": {
+            "bytes": 116,
+            "address": "0x1"
+          },
+          "orbit_hid_sent": {
+            "bytes": 56,
+            "address": "0x1"
+          },
+          "orbit_hid_arm": {
+            "bytes": 38,
+            "address": "0x1"
+          },
+          "orbit_hid_led": {
+            "bytes": 136,
+            "address": "0x1"
+          },
+          "orbit_device_execution_indicator": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "sec_open_physical_window": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "orbit_hid_start": {
+            "bytes": 54,
+            "address": "0x1"
+          },
+          "sec_confirm_owner_physical": {
+            "bytes": 124,
+            "address": "0x1"
+          },
+          "runtime_name_apply": {
+            "bytes": 140,
+            "address": "0x1"
+          },
+          "runtime_name_restore": {
+            "bytes": 60,
+            "address": "0x1"
+          },
+          "orbit_hid_load": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "pair_init": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "pair_is_open": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "pair_complete": {
+            "bytes": 124,
+            "address": "0x1"
+          },
+          "pair_tick": {
+            "bytes": 62,
+            "address": "0x1"
+          },
+          "sec_port_boot_config": {
+            "bytes": 10,
+            "address": "0x1"
+          },
+          "sec_port_level": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "sec_port_identity": {
+            "bytes": 42,
+            "address": "0x1"
+          },
+          "sec_hal_get_level": {
+            "bytes": 116,
+            "address": "0x1"
+          },
+          "sec_hal_resolved_identity": {
+            "bytes": 180,
+            "address": "0x1"
+          },
+          "sec_hal_link_context": {
+            "bytes": 8,
+            "address": "0x1"
+          },
+          "sec_hal_pair_reply": {
+            "bytes": 92,
+            "address": "0x1"
+          },
+          "sec_hal_gap_set": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "sec_hal_bond_set": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "__aeabi_memclr4": {
+            "bytes": 16,
+            "address": "0x1"
+          },
+          "__aeabi_memcpy": {
+            "bytes": 18,
+            "address": "0x1"
+          },
+          "event_queue_push": {
+            "bytes": 152,
+            "address": "0x1"
+          },
+          "event_queue_lifecycle": {
+            "bytes": 206,
+            "address": "0x1"
+          },
+          "event_queue_pop": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "event_queue_mark_fault": {
+            "bytes": 36,
+            "address": "0x1"
+          },
+          "event_queue_take_fault": {
+            "bytes": 34,
+            "address": "0x1"
+          },
+          "runtime_queue_wakeup_request": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "__aeabi_uidivmod": {
+            "bytes": 32,
+            "address": "0x1"
+          },
+          "__aeabi_uidiv": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "orbit_hid_valid": {
+            "bytes": 356,
+            "address": "0x1"
+          },
+          "runtime_private_store_port": {
+            "bytes": 60,
+            "address": "0x1"
+          }
+        },
+        "required_symbols": {
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x1"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x1"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x1"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x1"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x1"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x1"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x1"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x1"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x1"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x1"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x1"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x1"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x1"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x1"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x1"
+          }
+        },
+        "undefined": [
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "flash_section_bytes": 12183,
+        "flash_span_bytes": null,
+        "bss_bytes": 600,
+        "instructions_audited": 5388,
+        "arm_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Needed\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "final": {
+        "sha256": "608bb82484ee8aaf8d0920a7694aa5f63e70acfa2841ff38134e77f4f0655cf9",
+        "function_symbols": {
+          "sum": {
+            "bytes": 20,
+            "address": "0x8520e7"
+          },
+          "enqueue": {
+            "bytes": 22,
+            "address": "0x8520fb"
+          },
+          "invalidate_epoch": {
+            "bytes": 160,
+            "address": "0x85226d"
+          },
+          "exit_mode": {
+            "bytes": 116,
+            "address": "0x850b11"
+          },
+          "now_ms": {
+            "bytes": 72,
+            "address": "0x85230d"
+          },
+          "peer_matches": {
+            "bytes": 128,
+            "address": "0x850b85"
+          },
+          "timer_tick": {
+            "bytes": 36,
+            "address": "0x850aed"
+          },
+          "status_ack": {
+            "bytes": 200,
+            "address": "0x850c05"
+          },
+          "publish": {
+            "bytes": 18,
+            "address": "0x852355"
+          },
+          "cccd": {
+            "bytes": 88,
+            "address": "0x850f39"
+          },
+          "write_value": {
+            "bytes": 140,
+            "address": "0x850ead"
+          },
+          "read_value": {
+            "bytes": 76,
+            "address": "0x850e61"
+          },
+          "submit": {
+            "bytes": 132,
+            "address": "0x85106d"
+          },
+          "sync_window": {
+            "bytes": 112,
+            "address": "0x8511e5"
+          },
+          "context_matches": {
+            "bytes": 46,
+            "address": "0x8525cf"
+          },
+          "known_peer": {
+            "bytes": 88,
+            "address": "0x8525fd"
+          },
+          "close_window": {
+            "bytes": 40,
+            "address": "0x851255"
+          },
+          "equal7": {
+            "bytes": 36,
+            "address": "0x852655"
+          },
+          "peer": {
+            "bytes": 56,
+            "address": "0x85270b"
+          },
+          "copy7": {
+            "bytes": 16,
+            "address": "0x8527a5"
+          },
+          "configure_pairable": {
+            "bytes": 204,
+            "address": "0x85132d"
+          },
+          "wake": {
+            "bytes": 48,
+            "address": "0x852b33"
+          },
+          "zero_bytes": {
+            "bytes": 32,
+            "address": "0x852e27"
+          },
+          "raw_context": {
+            "bytes": 136,
+            "address": "0x851979"
+          },
+          "query_resolve": {
+            "bytes": 12,
+            "address": "0x851ab5"
+          },
+          "name_length": {
+            "bytes": 62,
+            "address": "0x852e4f"
+          },
+          "copy_name": {
+            "bytes": 32,
+            "address": "0x851f39"
+          },
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x8500ed"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x850ccd"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x850d31"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x85206d"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x852111"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x852175"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x8521bb"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x8521fb"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x85142d"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x85149d"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x8517f5"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x851d5d"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x851dfd"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x851e45"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x851e79"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x851ed1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x851bd9"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x851c51"
+          },
+          "orbit_runtime_state": {
+            "bytes": 36,
+            "address": "0x850001"
+          },
+          "orbit_keyboard_state": {
+            "bytes": 32,
+            "address": "0x852021"
+          },
+          "orbit_runtime_owner": {
+            "bytes": 88,
+            "address": "0x850025"
+          },
+          "orbit_runtime_active": {
+            "bytes": 44,
+            "address": "0x852041"
+          },
+          "orbit_keyboard_authorized": {
+            "bytes": 112,
+            "address": "0x85007d"
+          },
+          "qring_runtime_dispatch": {
+            "bytes": 2344,
+            "address": "0x8501c5"
+          },
+          "runtime_anchor_port": {
+            "bytes": 40,
+            "address": "0x851841"
+          },
+          "sec_role": {
+            "bytes": 70,
+            "address": "0x8526c5"
+          },
+          "runtime_malloc": {
+            "bytes": 88,
+            "address": "0x851869"
+          },
+          "runtime_free": {
+            "bytes": 68,
+            "address": "0x8518c1"
+          },
+          "sec_init": {
+            "bytes": 38,
+            "address": "0x8525a9"
+          },
+          "orbit_keyboard_register": {
+            "bytes": 176,
+            "address": "0x850db1"
+          },
+          "runtime_take_queue_fault": {
+            "bytes": 16,
+            "address": "0x85141d"
+          },
+          "sec_pairing_applied": {
+            "bytes": 36,
+            "address": "0x8512c9"
+          },
+          "runtime_stock_gap": {
+            "bytes": 64,
+            "address": "0x8517b5"
+          },
+          "sec_connect": {
+            "bytes": 120,
+            "address": "0x85116d"
+          },
+          "sec_disconnect": {
+            "bytes": 30,
+            "address": "0x852679"
+          },
+          "sec_gap": {
+            "bytes": 450,
+            "address": "0x852831"
+          },
+          "sec_port_pair_reply": {
+            "bytes": 32,
+            "address": "0x852a59"
+          },
+          "orbit_keyboard_event": {
+            "bytes": 100,
+            "address": "0x850d4d"
+          },
+          "sec_tick": {
+            "bytes": 64,
+            "address": "0x8512ed"
+          },
+          "runtime_enqueue_event": {
+            "bytes": 20,
+            "address": "0x8513f9"
+          },
+          "runtime_mark_queue_fault": {
+            "bytes": 16,
+            "address": "0x85140d"
+          },
+          "orbit_hid_connected": {
+            "bytes": 18,
+            "address": "0x852d81"
+          },
+          "orbit_keyboard_disconnected": {
+            "bytes": 34,
+            "address": "0x852367"
+          },
+          "runtime_timer_start": {
+            "bytes": 84,
+            "address": "0x851d75"
+          },
+          "pair_request": {
+            "bytes": 46,
+            "address": "0x85253d"
+          },
+          "orbit_hid_exit": {
+            "bytes": 14,
+            "address": "0x852d73"
+          },
+          "orbit_device_restore_name": {
+            "bytes": 8,
+            "address": "0x8523cf"
+          },
+          "orbit_device_indicator": {
+            "bytes": 10,
+            "address": "0x8523d7"
+          },
+          "sec_port_link_context": {
+            "bytes": 26,
+            "address": "0x852a35"
+          },
+          "sec_request_owner_claim": {
+            "bytes": 98,
+            "address": "0x852743"
+          },
+          "orbit_upload_command": {
+            "bytes": 300,
+            "address": "0x8523e1"
+          },
+          "orbit_hid_enter": {
+            "bytes": 46,
+            "address": "0x852d2f"
+          },
+          "orbit_device_name": {
+            "bytes": 70,
+            "address": "0x852389"
+          },
+          "orbit_hid_cancel": {
+            "bytes": 22,
+            "address": "0x852d5d"
+          },
+          "sec_level": {
+            "bytes": 46,
+            "address": "0x852697"
+          },
+          "orbit_hid_poll": {
+            "bytes": 160,
+            "address": "0x85168d"
+          },
+          "orbit_keyboard_send": {
+            "bytes": 116,
+            "address": "0x850f91"
+          },
+          "orbit_hid_sent": {
+            "bytes": 56,
+            "address": "0x852def"
+          },
+          "orbit_hid_arm": {
+            "bytes": 38,
+            "address": "0x852d93"
+          },
+          "orbit_hid_led": {
+            "bytes": 136,
+            "address": "0x85172d"
+          },
+          "orbit_device_execution_indicator": {
+            "bytes": 104,
+            "address": "0x851005"
+          },
+          "sec_open_physical_window": {
+            "bytes": 76,
+            "address": "0x85127d"
+          },
+          "orbit_hid_start": {
+            "bytes": 54,
+            "address": "0x852db9"
+          },
+          "sec_confirm_owner_physical": {
+            "bytes": 124,
+            "address": "0x8527b5"
+          },
+          "runtime_name_apply": {
+            "bytes": 140,
+            "address": "0x851f59"
+          },
+          "runtime_name_restore": {
+            "bytes": 60,
+            "address": "0x851fe5"
+          },
+          "orbit_hid_load": {
+            "bytes": 70,
+            "address": "0x852ce9"
+          },
+          "pair_init": {
+            "bytes": 16,
+            "address": "0x85250d"
+          },
+          "pair_is_open": {
+            "bytes": 32,
+            "address": "0x85251d"
+          },
+          "pair_complete": {
+            "bytes": 124,
+            "address": "0x8510f1"
+          },
+          "pair_tick": {
+            "bytes": 62,
+            "address": "0x85256b"
+          },
+          "sec_port_boot_config": {
+            "bytes": 10,
+            "address": "0x852a4f"
+          },
+          "sec_port_level": {
+            "bytes": 24,
+            "address": "0x8529f3"
+          },
+          "sec_port_identity": {
+            "bytes": 42,
+            "address": "0x852a0b"
+          },
+          "sec_hal_get_level": {
+            "bytes": 116,
+            "address": "0x851905"
+          },
+          "sec_hal_resolved_identity": {
+            "bytes": 180,
+            "address": "0x851a01"
+          },
+          "sec_hal_link_context": {
+            "bytes": 8,
+            "address": "0x852e47"
+          },
+          "sec_hal_pair_reply": {
+            "bytes": 92,
+            "address": "0x851b7d"
+          },
+          "sec_hal_gap_set": {
+            "bytes": 112,
+            "address": "0x851ac1"
+          },
+          "sec_hal_bond_set": {
+            "bytes": 76,
+            "address": "0x851b31"
+          },
+          "__aeabi_memclr4": {
+            "bytes": 16,
+            "address": "0x852a79"
+          },
+          "__aeabi_memcpy": {
+            "bytes": 18,
+            "address": "0x852a89"
+          },
+          "event_queue_push": {
+            "bytes": 152,
+            "address": "0x852a9b"
+          },
+          "event_queue_lifecycle": {
+            "bytes": 206,
+            "address": "0x852b63"
+          },
+          "event_queue_pop": {
+            "bytes": 114,
+            "address": "0x852c31"
+          },
+          "event_queue_mark_fault": {
+            "bytes": 36,
+            "address": "0x852ca3"
+          },
+          "event_queue_take_fault": {
+            "bytes": 34,
+            "address": "0x852cc7"
+          },
+          "runtime_queue_wakeup_request": {
+            "bytes": 52,
+            "address": "0x851dc9"
+          },
+          "__aeabi_uidivmod": {
+            "bytes": 32,
+            "address": "0x8514f1"
+          },
+          "__aeabi_uidiv": {
+            "bytes": 24,
+            "address": "0x851511"
+          },
+          "orbit_hid_valid": {
+            "bytes": 356,
+            "address": "0x851529"
+          },
+          "runtime_private_store_port": {
+            "bytes": 60,
+            "address": "0x851d21"
+          }
+        },
+        "required_symbols": {
+          "qring_hid_register": {
+            "bytes": 216,
+            "address": "0x8500ed"
+          },
+          "pwn_uart_write": {
+            "bytes": 100,
+            "address": "0x850ccd"
+          },
+          "pwn_ota_write": {
+            "bytes": 28,
+            "address": "0x850d31"
+          },
+          "qring_command_produce": {
+            "bytes": 122,
+            "address": "0x85206d"
+          },
+          "qring_gap_produce": {
+            "bytes": 100,
+            "address": "0x852111"
+          },
+          "qring_button_produce": {
+            "bytes": 70,
+            "address": "0x852175"
+          },
+          "qring_signal_produce": {
+            "bytes": 64,
+            "address": "0x8521bb"
+          },
+          "qring_keyboard_produce": {
+            "bytes": 114,
+            "address": "0x8521fb"
+          },
+          "qring_runtime_lifecycle_produce": {
+            "bytes": 112,
+            "address": "0x85142d"
+          },
+          "qring_runtime_dispatch_queued": {
+            "bytes": 84,
+            "address": "0x85149d"
+          },
+          "pwn_private_initialize": {
+            "bytes": 76,
+            "address": "0x8517f5"
+          },
+          "pwn_stock17_ram_initialize": {
+            "bytes": 24,
+            "address": "0x851d5d"
+          },
+          "pwn_stock17_app_io": {
+            "bytes": 72,
+            "address": "0x851dfd"
+          },
+          "pwn_stock17_name_get": {
+            "bytes": 52,
+            "address": "0x851e45"
+          },
+          "pwn_stock17_adv_set": {
+            "bytes": 88,
+            "address": "0x851e79"
+          },
+          "pwn_stock17_name_set": {
+            "bytes": 104,
+            "address": "0x851ed1"
+          },
+          "pwnring_stage_level": {
+            "bytes": 120,
+            "address": "0x851bd9"
+          },
+          "pwnring_stage_resolve": {
+            "bytes": 208,
+            "address": "0x851c51"
+          }
+        },
+        "undefined": [],
+        "flash_section_bytes": 12183,
+        "flash_span_bytes": 12183,
+        "bss_bytes": 600
+      },
+      "lto_flags": [
+        "--mllvm=-inline-threshold=0"
+      ]
+    }
+  },
+  "undefined_ports_unchanged": [
+    "runtime_notify",
+    "runtime_ticks",
+    "sec_port_apply_pairable"
+  ],
+  "full_behavior_regressions_run": false,
+  "production_selection_changed": false,
+  "flash_ready": false
+}

@@ -1,0 +1,41 @@
+{
+  "source_sha256": "03f55dfba92d9c785cdaab88832b81ecce88f992aa1be97a56381f3916c45b68",
+  "compiled_elf_sha256": "2dd38bff95cbc0fb147f6a1c81cf1e8b7ad1dff5fec4314c203146a3b781caaf",
+  "cpu_compile_target": "cortex-m0plus",
+  "cases": [
+    {
+      "case": "stock_uart_callback",
+      "initial_slot": "0x82d029",
+      "slot_and_neighbors_preserved": false,
+      "keyboard_disabled": false,
+      "unexpected_calls": [
+        "stock_allocator"
+      ],
+      "passed": false
+    },
+    {
+      "case": "unknown_stock_value",
+      "initial_slot": "0x1234",
+      "slot_and_neighbors_preserved": false,
+      "keyboard_disabled": false,
+      "unexpected_calls": [
+        "stock_allocator"
+      ],
+      "passed": false
+    },
+    {
+      "case": "invalid_tag",
+      "initial_slot": "0xffffffff",
+      "slot_and_neighbors_preserved": false,
+      "keyboard_disabled": false,
+      "unexpected_calls": [
+        "stock_allocator"
+      ],
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "scope": "Actual ARM registration code; allocator/security/service stubs are forbidden to execute. This is not full boot or radio testing.",
+  "r11c_memory_binding_verified": false,
+  "firmware_images_created": false
+}

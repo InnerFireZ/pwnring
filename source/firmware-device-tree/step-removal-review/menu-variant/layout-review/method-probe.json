@@ -1,0 +1,26 @@
+{
+  "attempt": 1,
+  "purpose": "bounded ET_REL existing MEMORY/section-script method probe",
+  "command": [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "-r",
+    "--fatal-warnings",
+    "--orphan-handling=error",
+    "--sort-section=alignment",
+    "-T",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/all-ranges.ld",
+    "-Map=/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/method-probe.map",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/candidate.o",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/menu-variant/layout-review/method-probe.o"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "ld.lld: error: /home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/candidate.o:(.llvm_addrsig) is being placed in '.llvm_addrsig'\n",
+  "inputs": {
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/candidate.o": "bb6a7589389874eca684e035f79edd439e59fa09d9b218235d66b5083410b256",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/all-ranges-bb6a/all-ranges.ld": "1a5caa5df9bfb7cd9fddf7da1c193aa0b456eff00019495881843c80979b9392"
+  },
+  "fake_definitions_used": false,
+  "unresolved_ignore_option_used": false
+}

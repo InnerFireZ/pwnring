@@ -1,0 +1,400 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "febb364dfc030b84e4c14c059126e4254a6e1557274a00860e8c1d8596f5169d",
+  "redirect_source_sha256": "c40a60d0ef69e112b6ad117ffa16e58feb8af3ec8e2797be6bc4956b4b8a9e88",
+  "historical_checkpoint_sha256": "1cad4d536e9a8a6eea646cb575995d2fd47048cd09dabc33fdde2fa8be4e6894",
+  "historical_files_unchanged": true,
+  "source_guards": [
+    {
+      "address": "0x83ae0a",
+      "expected": "f44840797047f249002808707047"
+    },
+    {
+      "address": "0x83ae18",
+      "expected": "f04800787047ef4908737047ed48007b7047"
+    },
+    {
+      "address": "0x83b1dc",
+      "expected": "c0db2000"
+    },
+    {
+      "address": "0x83a840",
+      "expected": "e5e7f0b5"
+    },
+    {
+      "address": "0x83a8ac",
+      "expected": "ffb5"
+    }
+  ],
+  "slot_original_sha256": "39318f536f4bf7082c04983e01656f6ea0cfe0638f02fab20335779d6c57b0d3",
+  "dead_r1_proof": [
+    {
+      "entry": "0x83ae10",
+      "first_instruction": "ldr r1, [pc, #0x3c8]",
+      "incoming_r1_read": false,
+      "flags_modified": false
+    },
+    {
+      "entry": "0x83ae1e",
+      "first_instruction": "ldr r1, [pc, #0x3bc]",
+      "incoming_r1_read": false,
+      "flags_modified": false
+    }
+  ],
+  "planned_redirects": [
+    {
+      "entry": "0x83ae10",
+      "original": "f249",
+      "redirect": "18e5",
+      "destination": "0x83a844",
+      "signed_pc_delta": -1488,
+      "veneer": "0049084701808400",
+      "literal_address": "0x83a848",
+      "fixture_only_target": "0x848001"
+    },
+    {
+      "entry": "0x83ae1e",
+      "original": "ef49",
+      "redirect": "15e5",
+      "destination": "0x83a84c",
+      "signed_pc_delta": -1494,
+      "veneer": "0049084721808400",
+      "literal_address": "0x83a850",
+      "fixture_only_target": "0x848021"
+    }
+  ],
+  "relocations": [
+    {
+      "section": ".rel.redirect0",
+      "offset": 0,
+      "type": 102,
+      "symbol": "trampoline0"
+    },
+    {
+      "section": ".rel.redirect12",
+      "offset": 0,
+      "type": 102,
+      "symbol": "trampoline12"
+    },
+    {
+      "section": ".rel.trampoline0",
+      "offset": 4,
+      "type": 2,
+      "symbol": "UNBOUND_scalar0_mutation"
+    },
+    {
+      "section": ".rel.trampoline12",
+      "offset": 4,
+      "type": 2,
+      "symbol": "UNBOUND_scalar12_mutation"
+    }
+  ],
+  "undefined_providers": [
+    "UNBOUND_scalar0_mutation",
+    "UNBOUND_scalar12_mutation"
+  ],
+  "prototype_object_sha256": "8cd7709c0ba454a09f42750ba3d5c67839766d4325ef6af45e5fd3e314c5840d",
+  "native_pairs": 32,
+  "native_executions": 64,
+  "cases": [
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x0",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x20000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x20000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x20000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x100",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0x20000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0x80000000",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae10",
+      "r0": "0xffffffff",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xa0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x0",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x100",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0x80000000",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "incoming_r1": "0x0",
+      "initial_flags": "0x0",
+      "returned_flags": "0x0",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "incoming_r1": "0x20dbc0",
+      "initial_flags": "0x60000000",
+      "returned_flags": "0x60000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "incoming_r1": "0xffffffff",
+      "initial_flags": "0x90000000",
+      "returned_flags": "0x90000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    },
+    {
+      "entry": "0x83ae1e",
+      "r0": "0xffffffff",
+      "incoming_r1": "0x200000",
+      "initial_flags": "0xf0000000",
+      "returned_flags": "0xf0000000",
+      "outgoing_r1": "0x20dbc0",
+      "all_return_observables_match": true
+    }
+  ],
+  "required_provider_contract": "SingleR0 argument;must ignore incomingR1 and restore outgoingR1=20dbc0,R0/native flags/other registers/LR/SP. AE10 flagsCMP full32 R0,AE1E preserves incoming flags.",
+  "veneer_bytes": 16,
+  "veneer_stack_bytes": 0,
+  "slot_occupied": true,
+  "name_helper_relocated": false,
+  "allocation_performed": false,
+  "mutation_provider_bound": false,
+  "fixture_is_production_provider": false,
+  "firmware_output_created": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

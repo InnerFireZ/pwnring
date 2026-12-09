@@ -1,0 +1,16 @@
+{
+  "installed_at_utc": "2026-11-25T12:45:45.131844+00:00",
+  "phone_serial": "9c8ba04",
+  "package": "com.bako.ringlab",
+  "version": "0.6.2",
+  "version_code": 19,
+  "apk_sha256": "2a43175150ce35f275d699f44915dbde9abef4b31fee040daa6ccba38a24fd8a",
+  "installed_apk_hash_matches": true,
+  "preferences_unchanged": true,
+  "auto_connect": false,
+  "tagline": "YOUR RING. YOUR PAYLOAD.",
+  "default_tab": "HID Scripts",
+  "gestures_removed": true,
+  "reviewed_firmware_releases": 0,
+  "firmware_written": false
+}

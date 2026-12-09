@@ -1,0 +1,36 @@
+{
+  "status": "five-site-display-context-chunk-complete",
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "new_caller_sites": 5,
+  "new_native_cases": 6,
+  "qc_app_descriptor_observed": true,
+  "owned16B_observation_site": "838a1e",
+  "periodic_observation_site_existing": "83b17e",
+  "timer_context_qualified": false,
+  "normal_owner_generation_qualified": false,
+  "arbitration_or_driver_installed": false,
+  "physical_completion_proved": false,
+  "remaining_refs": {
+    "827348": [
+      "82697e"
+    ],
+    "838aca": [
+      "83376a",
+      "8338a0",
+      "8338e8",
+      "83395a",
+      "83b218",
+      "83b4dc",
+      "83b506"
+    ]
+  },
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false,
+  "files": {
+    "check_callers.py": "fcd67ca3a4264b8bb7b71a3b472a61e1624d954bf90cb904331ba4ee4da570f3",
+    "caller-checks.json": "e13016a14d8f31d492a12c9332bc9708b08cdee19560a3f2feada07b4e263073",
+    "five-sites.txt": "88f9d47727167371e3fef2b09c84ad9cde1b896dbf41bfe3b7356f1144d09cdb",
+    "RE-STATE.md": "10a24f5df2b2012a1cadfd29afdcb1c29c6b0584c38f60affdd3efedde93c5e2"
+  }
+}

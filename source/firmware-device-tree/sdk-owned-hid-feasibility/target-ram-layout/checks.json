@@ -1,0 +1,87 @@
+{
+  "images": [
+    {
+      "image": "RT11C_1.00.12_250610.bin",
+      "sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "SystemInit": "0x826664",
+      "call_site": "0x82669e",
+      "setup_bytes": "002208604c494a4808604c494b4808601d21072089020003",
+      "cases": [
+        {
+          "ram_fill": 165,
+          "prior_mask": 0,
+          "args": [
+            28672,
+            29696,
+            0
+          ],
+          "instructions": 12,
+          "metadata_word_stores": 3,
+          "stopped_before_ROM": true
+        },
+        {
+          "ram_fill": 90,
+          "prior_mask": 1,
+          "args": [
+            28672,
+            29696,
+            0
+          ],
+          "instructions": 12,
+          "metadata_word_stores": 3,
+          "stopped_before_ROM": true
+        }
+      ]
+    },
+    {
+      "image": "RT11C_1.00.17_251215.bin",
+      "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "SystemInit": "0x826664",
+      "call_site": "0x82669e",
+      "setup_bytes": "002208604c494a4808604c494b4808601d21072089020003",
+      "cases": [
+        {
+          "ram_fill": 165,
+          "prior_mask": 0,
+          "args": [
+            28672,
+            29696,
+            0
+          ],
+          "instructions": 12,
+          "metadata_word_stores": 3,
+          "stopped_before_ROM": true
+        },
+        {
+          "ram_fill": 90,
+          "prior_mask": 1,
+          "args": [
+            28672,
+            29696,
+            0
+          ],
+          "instructions": 12,
+          "metadata_word_stores": 3,
+          "stopped_before_ROM": true
+        }
+      ]
+    }
+  ],
+  "SDK_symbol_map_sha256": "43d945f520985e00750d4bbbeb645975658941fbc2b47c829b4bb71875e38982",
+  "globals_bytes": 28672,
+  "heap_bytes": 29696,
+  "cache_bytes": 0,
+  "derived_globals_span": [
+    "0x207c00",
+    "0x20ec00"
+  ],
+  "derived_heap_span": [
+    "0x20ec00",
+    "0x216000"
+  ],
+  "span_basis": "Qualified global origin plus original sizes and documented SDK layout; no live heap measurement.",
+  "ROM_body_executed": false,
+  "hardware_or_auth_work": false,
+  "full_boot_or_library_ABI_proved": false,
+  "flash_ready": false
+}

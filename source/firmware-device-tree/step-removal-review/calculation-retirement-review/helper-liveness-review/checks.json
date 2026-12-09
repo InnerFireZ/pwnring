@@ -1,0 +1,271 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "three_helper_spans": [
+    {
+      "entry": "0x83eb20",
+      "end_exclusive": "0x83ebd0",
+      "sha256": "ad0c0147f166dd96d60f44577455fb943af3d7a55e572f124ff1d17bc332e599"
+    },
+    {
+      "entry": "0x83e918",
+      "end_exclusive": "0x83e94c",
+      "sha256": "d1c29c953a84e2fdb57e364d13fc0e7854cbcd0010d7fe7b26e351da885a57bb"
+    },
+    {
+      "entry": "0x83f594",
+      "end_exclusive": "0x83f5a4",
+      "sha256": "00f494c2172895ffd3c6f01ae2a66e4e7a2b0adb570fe52de8b428a998eac3a1"
+    }
+  ],
+  "observed_original_references": {
+    "0x83eb20": {
+      "branches": [
+        [
+          8645404,
+          "ble",
+          8645544
+        ],
+        [
+          8645440,
+          "ble",
+          8645446
+        ],
+        [
+          8645444,
+          "b",
+          8645470
+        ],
+        [
+          8645452,
+          "bge",
+          8645458
+        ],
+        [
+          8645456,
+          "b",
+          8645470
+        ],
+        [
+          8645502,
+          "b",
+          8645534
+        ],
+        [
+          8645532,
+          "b",
+          8645492
+        ],
+        [
+          8645562,
+          "b",
+          8645534
+        ],
+        [
+          8645572,
+          "blt",
+          8645504
+        ],
+        [
+          8646820,
+          "bl",
+          8645408
+        ],
+        [
+          8646866,
+          "bl",
+          8645408
+        ],
+        [
+          8648754,
+          "bl",
+          8645408
+        ]
+      ],
+      "words": [],
+      "adr": [],
+      "literal_loads": [
+        [
+          8645410,
+          8645564
+        ],
+        [
+          8645412,
+          8645568
+        ],
+        [
+          8645416,
+          8645572
+        ],
+        [
+          8645436,
+          8645576
+        ],
+        [
+          8645462,
+          8645580
+        ]
+      ]
+    },
+    "0x83e918": {
+      "branches": [
+        [
+          8644898,
+          "ble",
+          8644904
+        ],
+        [
+          8644908,
+          "bge",
+          8644914
+        ],
+        [
+          8645504,
+          "bl",
+          8644888
+        ],
+        [
+          8645538,
+          "bl",
+          8644888
+        ]
+      ],
+      "words": [],
+      "adr": [],
+      "literal_loads": [
+        [
+          8644894,
+          8644928
+        ],
+        [
+          8644904,
+          8644932
+        ],
+        [
+          8644918,
+          8644936
+        ]
+      ]
+    },
+    "0x83f594": {
+      "branches": [
+        [
+          8597702,
+          "bl",
+          8648084
+        ],
+        [
+          8644890,
+          "bl",
+          8648084
+        ],
+        [
+          8645432,
+          "bl",
+          8648084
+        ],
+        [
+          8648090,
+          "bge",
+          8648094
+        ]
+      ],
+      "words": [],
+      "adr": [],
+      "literal_loads": [
+        [
+          8648084,
+          8648096
+        ]
+      ]
+    }
+  },
+  "literal_word_false_branches": [
+    {
+      "address": "0x83eb1c",
+      "word": "0x20dd44",
+      "pc_loads": [
+        "0x83ea88"
+      ],
+      "apparent_branch_target": "0x83eba8"
+    },
+    {
+      "address": "0x83ebc4",
+      "word": "0x20dbdc",
+      "pc_loads": [
+        "0x83eb28"
+      ],
+      "apparent_branch_target": "0x83eb80"
+    }
+  ],
+  "approved_replacement_refs": [
+    {
+      "address": "0x83f0e8",
+      "replacement_bytes": 48,
+      "helper_references": []
+    },
+    {
+      "address": "0x83f240",
+      "replacement_bytes": 20,
+      "helper_references": []
+    },
+    {
+      "address": "0x83f068",
+      "replacement_bytes": 2,
+      "helper_references": []
+    },
+    {
+      "address": "0x83f8e8",
+      "replacement_bytes": 2,
+      "helper_references": []
+    }
+  ],
+  "incoming_entry_call_sites": {
+    "0x83eb20": [
+      "0x83f0a4",
+      "0x83f0d2",
+      "0x83f832"
+    ],
+    "0x83e918": [
+      "0x83eb80",
+      "0x83eba2"
+    ],
+    "0x83f594": [
+      "0x8330c6",
+      "0x83e91a",
+      "0x83eb38"
+    ]
+  },
+  "retained_witnesses": [
+    {
+      "helper": "0x83eb20",
+      "retained_callsite": "0x83f832",
+      "reason": "Retained driver call outside676andconditional140",
+      "qualified_bytes": 0
+    },
+    {
+      "helper": "0x83e918",
+      "retained_callsite": "0x83eb80/0x83eba2",
+      "reason": "Calls inside retained83eb20 helper",
+      "qualified_bytes": 0
+    },
+    {
+      "helper": "0x83f594",
+      "retained_callsite": "0x8330c6",
+      "reason": "Independent external call outside all accepted retirement ranges",
+      "qualified_bytes": 0
+    }
+  ],
+  "prior676_contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "conditional140_review_sha256": "fc1fffe7597fc969cc99f40dd0ea45c34bb156f4410b19ad29cf01e165e2df76",
+  "qualified_reclaim_bytes": 0,
+  "ewma48byte_prefix_preserved": true,
+  "retirement_contracts_changed": false,
+  "sample_nonexecution_used": false,
+  "whole_program_computed_ingress_proved": false,
+  "source_image_modified": false,
+  "packing_or_native_execution": false,
+  "old9800suite_rerun": false,
+  "canonical195_inputs_unchanged": true,
+  "checker_sha256": "4a090b5aa4debdc4e1834913aafba5ce6fe9dfa9f7de262b1afe215b11d6a1b8",
+  "flash_ready": false
+}

@@ -1,0 +1,29 @@
+{
+  "files": {
+    "predicates.S": "d4b8dd5dae4c4bddab2c4683f752d4dd96773a5633f199945fb3031218bdc7f8",
+    "check_predicates.py": "82d9399398d3984ed7f7eda592ed1f773baaba0ee5ffaa6a7fb32a2d1279406f",
+    "predicate-checks.json": "64de537c46e2f94c7ce79a293078f81443520fc557339502c35b780d324b756a",
+    "check_closure.py": "ab1680b095cd2f9b73e2729a2e9703d6d868284f16b40aece44d364caf0014e2",
+    "closure-checks.json": "728fd0f7981106d5c42ab8b4344dda83088737d6d64bb61c4b266f55665bece9",
+    "data-closure-checkpoint.json": "8dbcf5a2370d86ef163878cde1900a7b65826584654f9930f4071c70aa0f1067",
+    "RE-STATE.md": "312faa1ceb95e470a30e1840f1469489089a17780c42c667d2da9bbfe36fc912"
+  },
+  "tests": {
+    "direct_original_vs_compiled": 560,
+    "actual_driver_frames": 7000,
+    "profile_modes": 5,
+    "original_emitter_entries": 300,
+    "original_pending_stores": 295,
+    "patched_emitter_entries": 0,
+    "patched_pending_stores": 0,
+    "equal_clear_requests": 10,
+    "original_normal_return_cfg_cases": 5,
+    "only_real_external_entries": 2
+  },
+  "potential_four_aligned_bytes": 676,
+  "qualified_reclaim_bytes": 0,
+  "reason_not_qualified": "External ownership of masked step-derived/coefficient fields remains open; root independent workspace-reader check pending.",
+  "canonical_changes": false,
+  "firmware_approval": false,
+  "flash_ready": false
+}

@@ -1,0 +1,51 @@
+{
+  "apk": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/pwnring-stock-code-probe.apk",
+  "sha256": "9f747c1d20a52f46276e07745fc25d3fee2fff0a307accc1604f10d214698c1b",
+  "bytes": 24973,
+  "package": "com.bako.pwnringstockprobe",
+  "trace": "/data/user/0/com.bako.pwnringstockprobe/files/trace.jsonl",
+  "plan_check": "PASS: five exact C0 ranges read twice, 160 packet mutations rejected; repeated stock/literal/current-pointer gates; no write commands",
+  "purpose": "Fixed allowlisted read twice with identity pin stock R11C1.00.12; exact address/length in ProbePlan.java",
+  "installed": false,
+  "version_code": 13,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x81d314",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x81dd18",
+      "bytes": 256,
+      "repeats": 2
+    }
+  ],
+  "read_requests": 10,
+  "expected_operations": 15,
+  "twelfth_snapshot_unchanged": true,
+  "activity_transport_unchanged": true,
+  "allowlist_gate_implementation_unchanged": true,
+  "cccd_restore_unchanged": true,
+  "source_sha256": {
+    "ProbePlan.java": "a5c793896d7ebc13d232df5dc00982d87448a054a4fe141295e42b3ead4a571f",
+    "ProbeActivity.java": "51f9f243bb412dbb991803827bec142a9474867e3cf3a2cf839aeada30d8c614",
+    "AndroidManifest.xml": "9f961dfd2f75bebc77b4885d91869059e299953a728af9d149f30e84e8f8a3d6",
+    "build.py": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c"
+  },
+  "launched": false
+}

@@ -1,0 +1,417 @@
+{
+  "source": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "address_conversion": "file offset = virtual address - 0x825fb0",
+  "tool": "Capstone plus bounded HID short-item parser; no decompiler/device calls",
+  "attributes": [
+    {
+      "index": 0,
+      "address": "0x845b38",
+      "flags": "0x802",
+      "uuid": "2800",
+      "inline_bytes": "1218000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 1,
+      "address": "0x845b54",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "0600000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 2,
+      "address": "0x845b70",
+      "flags": "0x4",
+      "uuid": "2a4e",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 3,
+      "address": "0x845b8c",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "1a00000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 4,
+      "address": "0x845ba8",
+      "flags": "0x4",
+      "uuid": "2a4d",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 5,
+      "address": "0x845bc4",
+      "flags": "0x12",
+      "uuid": "2902",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 6,
+      "address": "0x845be0",
+      "flags": "0x12",
+      "uuid": "2908",
+      "inline_bytes": "0101000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 7,
+      "address": "0x845bfc",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "0e00000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 8,
+      "address": "0x845c18",
+      "flags": "0x4",
+      "uuid": "2a4d",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 9,
+      "address": "0x845c34",
+      "flags": "0x12",
+      "uuid": "2908",
+      "inline_bytes": "0102000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 10,
+      "address": "0x845c50",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "0a00000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 11,
+      "address": "0x845c6c",
+      "flags": "0x4",
+      "uuid": "2a4d",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 12,
+      "address": "0x845c88",
+      "flags": "0x12",
+      "uuid": "2908",
+      "inline_bytes": "0103000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 13,
+      "address": "0x845ca4",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "0200000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 14,
+      "address": "0x845cc0",
+      "flags": "0x4",
+      "uuid": "2a4b",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 15,
+      "address": "0x845cdc",
+      "flags": "0x4",
+      "uuid": "2907",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 16,
+      "address": "0x845cf8",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "1a00000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 17,
+      "address": "0x845d14",
+      "flags": "0x4",
+      "uuid": "2a33",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 18,
+      "address": "0x845d30",
+      "flags": "0x12",
+      "uuid": "2902",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 19,
+      "address": "0x845d4c",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "0200000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 20,
+      "address": "0x845d68",
+      "flags": "0x4",
+      "uuid": "2a4a",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 21,
+      "address": "0x845d84",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "0400000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 22,
+      "address": "0x845da0",
+      "flags": "0x4",
+      "uuid": "2a4c",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 0
+    },
+    {
+      "index": 23,
+      "address": "0x845dbc",
+      "flags": "0x2",
+      "uuid": "2803",
+      "inline_bytes": "1a00000000000000000000000000",
+      "value_length": 1
+    },
+    {
+      "index": 24,
+      "address": "0x845dd8",
+      "flags": "0x4",
+      "uuid": "2a4d",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 3
+    },
+    {
+      "index": 25,
+      "address": "0x845df4",
+      "flags": "0x12",
+      "uuid": "2902",
+      "inline_bytes": "0000000000000000000000000000",
+      "value_length": 2
+    },
+    {
+      "index": 26,
+      "address": "0x845e10",
+      "flags": "0x12",
+      "uuid": "2908",
+      "inline_bytes": "0401000000000000000000000000",
+      "value_length": 2
+    }
+  ],
+  "report_references": [
+    {
+      "descriptor_index": 6,
+      "value_index": 4,
+      "report_id": 1,
+      "report_type": 1
+    },
+    {
+      "descriptor_index": 9,
+      "value_index": 8,
+      "report_id": 1,
+      "report_type": 2
+    },
+    {
+      "descriptor_index": 12,
+      "value_index": 11,
+      "report_id": 1,
+      "report_type": 3
+    },
+    {
+      "descriptor_index": 26,
+      "value_index": 24,
+      "report_id": 4,
+      "report_type": 1
+    }
+  ],
+  "report_maps": [
+    {
+      "address": "0x845a00",
+      "length": 147,
+      "selector": "selector != 2",
+      "sha256": "d38552effc2cff9725cdd631d03cfa2e06cc4a6fdd558a859d60eb1b09247267",
+      "hex": "05010902a10185010901a100050919012905150025019505750181029501750381010501093009311601f826ff0775109502810609381581257f750895018106c0c0050c0901a1018504150025017501951809b509b609b709cd09e2093009e509e709e909ea0a52010a53010a54010a55010a83010a8a010a92010a94010a21020a23020a24020a25020a26020a27028102c0",
+      "pages": [
+        1,
+        9,
+        12
+      ],
+      "fields": [
+        {
+          "offset": 26,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 9,
+          "bits": 5,
+          "flags": 2
+        },
+        {
+          "offset": 32,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 9,
+          "bits": 3,
+          "flags": 1
+        },
+        {
+          "offset": 50,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 1,
+          "bits": 32,
+          "flags": 6
+        },
+        {
+          "offset": 62,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 1,
+          "bits": 8,
+          "flags": 6
+        },
+        {
+          "offset": 144,
+          "report_id": 4,
+          "type": "input",
+          "usage_page": 12,
+          "bits": 24,
+          "flags": 2
+        }
+      ],
+      "reports": [
+        {
+          "report_id": 1,
+          "type": "input",
+          "bits": 48,
+          "bytes_excluding_report_id": 6
+        },
+        {
+          "report_id": 4,
+          "type": "input",
+          "bits": 24,
+          "bytes_excluding_report_id": 3
+        }
+      ]
+    },
+    {
+      "address": "0x845a93",
+      "length": 163,
+      "selector": "selector == 2",
+      "sha256": "8004d54c09f8aade5b3e26001b39aca1b329ae214cf6908f19f45715126c7f7c",
+      "hex": "050d0904a10185010922a10209421500250175019501810209328102950681037508095195018102050126ff0f7510550e6533093036000046b50495018102468a0309318102c0050d0954750895018102c0050c0901a1018504150025017501951809b509b609b709cd09e2093009e509e709e909ea0a52010a53010a54010a55010a83010a8a010a92010a94010a21020a23020a24020a25020a26020a27028102c0",
+      "pages": [
+        1,
+        12,
+        13
+      ],
+      "fields": [
+        {
+          "offset": 22,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 13,
+          "bits": 1,
+          "flags": 2
+        },
+        {
+          "offset": 26,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 13,
+          "bits": 1,
+          "flags": 2
+        },
+        {
+          "offset": 30,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 13,
+          "bits": 6,
+          "flags": 3
+        },
+        {
+          "offset": 38,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 13,
+          "bits": 8,
+          "flags": 2
+        },
+        {
+          "offset": 61,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 1,
+          "bits": 16,
+          "flags": 2
+        },
+        {
+          "offset": 68,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 1,
+          "bits": 16,
+          "flags": 2
+        },
+        {
+          "offset": 79,
+          "report_id": 1,
+          "type": "input",
+          "usage_page": 13,
+          "bits": 8,
+          "flags": 2
+        },
+        {
+          "offset": 160,
+          "report_id": 4,
+          "type": "input",
+          "usage_page": 12,
+          "bits": 24,
+          "flags": 2
+        }
+      ],
+      "reports": [
+        {
+          "report_id": 1,
+          "type": "input",
+          "bits": 56,
+          "bytes_excluding_report_id": 7
+        },
+        {
+          "report_id": 4,
+          "type": "input",
+          "bits": 24,
+          "bytes_excluding_report_id": 3
+        }
+      ]
+    }
+  ],
+  "stock17_existing_keyboard_reuse_qualified": false,
+  "reason": "Neither selected ReportMap contains Keyboard/Keypad Usage Page 0x07.",
+  "stock12_live_report_map_verified": false,
+  "production_changes": false,
+  "flash_ready": false
+}

@@ -1,0 +1,271 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "qualification_scope": "Cold-only extension of approved original mouse/digitizer/consumer service retirement; preserve custom keyboard and adjacent generic sender",
+  "qualified_for_offline_packing_tests": true,
+  "requires_root_review": true,
+  "overwrite_ranges": [
+    {
+      "start": "0x83a7a8",
+      "end_exclusive": "0x83a842",
+      "bytes": 154,
+      "sha256": "7e6722ec44d1d1064fd6aa00f36883952e2ce05136fbfe59bbe03dcc0b3d0b90",
+      "file_offset": "0x147f8"
+    },
+    {
+      "start": "0x83a844",
+      "end_exclusive": "0x83a8ac",
+      "bytes": 104,
+      "sha256": "39318f536f4bf7082c04983e01656f6ea0cfe0638f02fab20335779d6c57b0d3",
+      "file_offset": "0x14894"
+    },
+    {
+      "start": "0x83a8ae",
+      "end_exclusive": "0x83a934",
+      "bytes": 134,
+      "sha256": "981100f6306fd107f123eaf833abed21abf70133385faf819a3749191f11abbe",
+      "file_offset": "0x148fe"
+    }
+  ],
+  "raw_capacity_bytes": 392,
+  "capacity_at_four_byte_alignment": 388,
+  "required_disable_patches": [
+    {
+      "address": "0x83a7a0",
+      "expected": "f0b585b00b466946",
+      "replacement": "042000020a307047"
+    },
+    {
+      "address": "0x83a842",
+      "expected": "f0b5",
+      "replacement": "ade7"
+    },
+    {
+      "address": "0x83a8ac",
+      "expected": "ffb5",
+      "replacement": "7047"
+    }
+  ],
+  "prerequisite_contract_sha256": "f1da2f8127b665902f46bb454106317a9abf2ae3d9c8fbf83a8e217d0a9c2f27",
+  "requires_existing_registration_stub": "83a964:3eb51549->ff207047",
+  "unchanged_neighbor_guards": [
+    {
+      "address": "0x83a79c",
+      "expected": "284670bd"
+    },
+    {
+      "address": "0x83a934",
+      "expected": "ffb583b00f460c9c1d491d4616462346012230311b48cbf7add8012001902b46324639460094039801f0b9fb07b0f0bd"
+    },
+    {
+      "address": "0x83a964",
+      "expected": "3eb51549"
+    },
+    {
+      "address": "0x83a9a8",
+      "expected": "98db20000a040000005a8400bc1e800802331023005e840086852000385b8400"
+    },
+    {
+      "address": "0x845e2c",
+      "expected": "a1a7830043a88300ada88300"
+    }
+  ],
+  "callback_table_preserved": true,
+  "adjacent_generic_sender_preserved": true,
+  "abi_cases": [
+    {
+      "entry": "0x83a7a0",
+      "index": 32767,
+      "retired_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83a7a0",
+      "index": 32767,
+      "retired_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a7a0",
+      "index": 65535,
+      "retired_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83a7a0",
+      "index": 65535,
+      "retired_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a842",
+      "index": 32767,
+      "retired_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83a842",
+      "index": 32767,
+      "retired_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a842",
+      "index": 65535,
+      "retired_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83a842",
+      "index": 65535,
+      "retired_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a8ac",
+      "index": 32767,
+      "retired_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83a8ac",
+      "index": 32767,
+      "retired_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a8ac",
+      "index": 65535,
+      "retired_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x83a8ac",
+      "index": 65535,
+      "retired_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a7a0",
+      "index": 14,
+      "retired_stub": true,
+      "old_attribute_refused": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83a842",
+      "index": 14,
+      "retired_stub": true,
+      "old_attribute_refused": true,
+      "passed": true
+    }
+  ],
+  "cold_poison_cases": [
+    {
+      "fill": "a5",
+      "all_app_globals_identical": true,
+      "registry_prefix_identical": true,
+      "poisoned_callback_touches": 0,
+      "passed": true
+    },
+    {
+      "fill": "5a178ec3",
+      "all_app_globals_identical": true,
+      "registry_prefix_identical": true,
+      "poisoned_callback_touches": 0,
+      "passed": true
+    }
+  ],
+  "callback_reference_closure": {
+    "0x83a7a0": {
+      "branches": [
+        [
+          8628340,
+          "b",
+          8628264
+        ],
+        [
+          8628394,
+          "b",
+          8628264
+        ]
+      ],
+      "words": [
+        [
+          8674860,
+          8628129
+        ]
+      ],
+      "adrs": []
+    },
+    "0x83a842": {
+      "branches": [
+        [
+          8628426,
+          "bhi",
+          8628394
+        ],
+        [
+          8628556,
+          "bhi",
+          8628394
+        ],
+        [
+          8628630,
+          "bhi",
+          8628394
+        ]
+      ],
+      "words": [
+        [
+          8674864,
+          8628291
+        ]
+      ],
+      "adrs": []
+    },
+    "0x83a8ac": {
+      "branches": [
+        [
+          8628648,
+          "blt",
+          8628444
+        ]
+      ],
+      "words": [
+        [
+          8674868,
+          8628397
+        ]
+      ],
+      "adrs": []
+    },
+    "0x83a964": {
+      "branches": [
+        [
+          8575010,
+          "bl",
+          8628580
+        ]
+      ],
+      "words": [],
+      "adrs": []
+    }
+  },
+  "static_limit": "Existing complete aligned address-word/ADR/branch scan on exact original reused; false BL-half/literal ingress classified. Arbitrary computed interior references not globally disproved.",
+  "ordinary_sdk_sources": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile/profile_server.h": "a2f57e102b077807ceccd2df8d6763a334dba0e6273bd0864ef21d40ebac93fb",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap.h": "856080e9ec5cf29e530f555a957cf0fc217840021db188e23a974833a0830260",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/bt_types.h": "5ddd8206ff7ae25a537447370821ceb98af96ca4223b130650a080f738c2d452"
+  },
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/legacy-hid-retirement/callback-reclaim-review/check_callbacks.py": "feb02ff4e300e34df2baee5db5edbe1707d46e18fda4548eca67d3b04c162046",
+    "/home/bako/ring/analysis/r11c-1304-stock/legacy-hid-retirement/check_cold_init.py": "5e8d9dbf86689727bb7f054617a718a8d959c760df920f1b8d63aab99e297b01",
+    "/home/bako/ring/analysis/r11c-1304-stock/legacy-hid-retirement/check_retirement_contract.py": "cae97ee39b83e7db53af9feded6e7d33fa689871876880ef56025225431c7683",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0"
+  },
+  "new_cold_substitutions": "Existing cold fixture boundaries unchanged; no service callbacks installed or executed by cold init",
+  "live_hotpatch_qualified": false,
+  "production_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

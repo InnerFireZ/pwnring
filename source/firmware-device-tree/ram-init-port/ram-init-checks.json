@@ -1,0 +1,520 @@
+{
+  "checked_at_utc": "2026-11-25T14:07:28.044490+00:00",
+  "original": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "original_sha256_before_and_after": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "original_mode": "0o444",
+  "source_sha256": "22051b1b4949812d03338f80abcfa68ac4f5d1f18e66fac392b91021c26c387f",
+  "experiment": "One uint32 dataword changed in Unicorn flash memory only; no modified image file exists",
+  "patch": {
+    "virtual_address": "0x826730",
+    "file_offset": "0x780",
+    "original_value": "0x5814",
+    "proposed_value": "0x64ac",
+    "instructions": [
+      {
+        "address": "0x826466",
+        "bytes": "b249",
+        "instruction": "ldr r1, [pc, #0x2c8]"
+      },
+      {
+        "address": "0x826468",
+        "bytes": "b248",
+        "instruction": "ldr r0, [pc, #0x2c8]"
+      },
+      {
+        "address": "0x82646a",
+        "bytes": "19f453f2",
+        "instruction": "bl #0x3f914"
+      }
+    ]
+  },
+  "layout": {
+    "globals": [
+      "0x207c00",
+      "0x20ec00"
+    ],
+    "stock_bss": [
+      "0x208754",
+      "0x20df68"
+    ],
+    "boot_once": [
+      "0x20df68",
+      "0x20e030"
+    ],
+    "candidate_anchor": "0x20e030",
+    "anchor_fixture_bytes": 8,
+    "candidate_state": "0x20e040",
+    "candidate_state_capacity": 3008,
+    "newly_zeroed_bytes": 3224
+  },
+  "modeled_rom": [
+    "memcpy@0x3f848",
+    "zero@0x3f914",
+    "memcmp@0x3f7a8"
+  ],
+  "modeled_stack": [
+    "server_register@0x83c008 succeeds; actual UART wrapper executes"
+  ],
+  "compiled_runtime_layout": {
+    "object": "analysis/r11c-1304-stock/runtime-port/layout-m0.o",
+    "object_sha256": "39cbf0a8e123b0857e2c8b260e318c39e3e3ee20ada9b15035d3a0ad3613e611",
+    "runtime_state_bytes": 2108,
+    "runtime_anchor_bytes": 8,
+    "runtime_event_bytes": 36,
+    "runtime_state_alignment": 4,
+    "state_end": "0x20e87c",
+    "remaining_before_external_queue_or_ports": 900,
+    "note": "ELF ABI constants verified; runtime code and producer queue are not executed by this fixture"
+  },
+  "checks": [
+    {
+      "fill_sha256": "6922e93e3827642ce4b883c756b31abf80036649d3614bf5fcb3adda43b8ea32",
+      "baseline_tail_uncleared": true,
+      "proposed_tail_zeroed": true,
+      "all_stock_initialized_bytes_equal": true,
+      "private_pattern_bytes": 3024,
+      "state_pattern_bytes": 3008,
+      "overlays": [
+        {
+          "overlay": "0x1",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x2",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x0",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x0",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x3",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0xffffffff",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        }
+      ],
+      "stock_uart_callback_and_neighbors_preserved": true,
+      "global_and_heap_redzones_preserved": true,
+      "proposed_calls": [
+        {
+          "address": "0x826450",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x826470",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x82dc78",
+          "argument": "0x82d065"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x1"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x2"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x3"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0xffffffff"
+        },
+        {
+          "address": "0x82dc78",
+          "argument": "0x82d065"
+        }
+      ],
+      "initialization_events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 25772
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x20df68",
+          "source": "0x847104",
+          "bytes": 200
+        },
+        {
+          "kind": "copy",
+          "destination": "0x20e030",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x20e030",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x208a2f",
+          "source": "0x8462bc",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "fill_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+      "baseline_tail_uncleared": true,
+      "proposed_tail_zeroed": true,
+      "all_stock_initialized_bytes_equal": true,
+      "private_pattern_bytes": 3024,
+      "state_pattern_bytes": 3008,
+      "overlays": [
+        {
+          "overlay": "0x1",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x2",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x0",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x0",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x3",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0xffffffff",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        }
+      ],
+      "stock_uart_callback_and_neighbors_preserved": true,
+      "global_and_heap_redzones_preserved": true,
+      "proposed_calls": [
+        {
+          "address": "0x826450",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x826470",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x82dc78",
+          "argument": "0x82d065"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x1"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x2"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x3"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0xffffffff"
+        },
+        {
+          "address": "0x82dc78",
+          "argument": "0x82d065"
+        }
+      ],
+      "initialization_events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 25772
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x20df68",
+          "source": "0x847104",
+          "bytes": 200
+        },
+        {
+          "kind": "copy",
+          "destination": "0x20e030",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x20e030",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x208a2f",
+          "source": "0x8462bc",
+          "bytes": 8
+        }
+      ]
+    },
+    {
+      "fill_sha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+      "baseline_tail_uncleared": true,
+      "proposed_tail_zeroed": true,
+      "all_stock_initialized_bytes_equal": true,
+      "private_pattern_bytes": 3024,
+      "state_pattern_bytes": 3008,
+      "overlays": [
+        {
+          "overlay": "0x1",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x2",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x0",
+          "copy_or_zero_operations": 4,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x0",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0x3",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        },
+        {
+          "overlay": "0xffffffff",
+          "copy_or_zero_operations": 0,
+          "private_tail_preserved": true
+        }
+      ],
+      "stock_uart_callback_and_neighbors_preserved": true,
+      "global_and_heap_redzones_preserved": true,
+      "proposed_calls": [
+        {
+          "address": "0x826450",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x826470",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x82dc78",
+          "argument": "0x82d065"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x1"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x2"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x0"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0x3"
+        },
+        {
+          "address": "0x8269e4",
+          "argument": "0xffffffff"
+        },
+        {
+          "address": "0x82dc78",
+          "argument": "0x82d065"
+        }
+      ],
+      "initialization_events": [
+        {
+          "kind": "copy",
+          "destination": "0x207c00",
+          "source": "0x8465b0",
+          "bytes": 2224
+        },
+        {
+          "kind": "copy",
+          "destination": "0x2084b0",
+          "source": "0x846e60",
+          "bytes": 676
+        },
+        {
+          "kind": "zero",
+          "destination": "0x208754",
+          "bytes": 25772
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x216000",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x216000",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x20df68",
+          "source": "0x847104",
+          "bytes": 200
+        },
+        {
+          "kind": "copy",
+          "destination": "0x20e030",
+          "source": "0x8471cc",
+          "bytes": 0
+        },
+        {
+          "kind": "zero",
+          "destination": "0x20e030",
+          "bytes": 0
+        },
+        {
+          "kind": "copy",
+          "destination": "0x208a2f",
+          "source": "0x8462bc",
+          "bytes": 8
+        }
+      ]
+    }
+  ],
+  "harness_detected_artificial_heap_overrun_control": true,
+  "all_passed": true,
+  "candidate_ownership_fully_proven": false,
+  "integrated_runtime_abi_tested": false,
+  "irq_or_full_boot_tested": false,
+  "hardware_tested": false,
+  "firmware_images_created": false,
+  "flash_ready": false
+}

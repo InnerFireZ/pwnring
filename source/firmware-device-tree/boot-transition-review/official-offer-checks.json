@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-11-26T06:10:27.500653+00:00",
+  "captured_at_utc": "2026-11-25T11:14:50.731907+00:00",
+  "input_path": "analysis/r11c-1304-stock/official-update-capture.json",
+  "input_sha256": "ca70828567dfd7a79dc07a68bfece0483fe56af3d2f5ef0f1d805a35d4296605",
+  "source_hardware": "RT11C_V1.0",
+  "source_version": "RT11C_1.00.12_250610",
+  "offered_hardware": "RT11C_V1.0",
+  "offered_reference_version": "RT11C_1.00.17_251215",
+  "reference_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "reference_https_bytes_match": true,
+  "established": "Saved vendor startup-update response offered this exact stock17 reference for the stock12/current-hardware request",
+  "not_established": [
+    "Actual installed updater/loader transition for a modified custom image",
+    "Native callback/lifecycle/source-origin correctness",
+    "Working custom firmware or recovery"
+  ],
+  "ring_modified": false,
+  "release_approved": false,
+  "flash_ready": false
+}

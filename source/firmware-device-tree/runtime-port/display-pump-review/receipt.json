@@ -1,0 +1,308 @@
+{
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "reviewed_functions": [
+    {
+      "start": "0x83af72",
+      "end_exclusive": "0x83af84",
+      "bytes": 18,
+      "sha256": "799123af0abbbc334f9d6662011f2609f6e59c7ef72e5880aad8435b0c4bd59f",
+      "calls": [
+        {
+          "address": "0x83af76",
+          "target": "#0x83b3f6"
+        },
+        {
+          "address": "0x83af7e",
+          "target": "#0x83adf6"
+        }
+      ]
+    },
+    {
+      "start": "0x83b3f6",
+      "end_exclusive": "0x83b456",
+      "bytes": 96,
+      "sha256": "8209ea0d532eb2d8234d86df5ed6ef0268fd267fdeef3f4a11f060e80cae1697",
+      "calls": [
+        {
+          "address": "0x83b402",
+          "target": "#0x3f918"
+        },
+        {
+          "address": "0x83b418",
+          "target": "#0x3f848"
+        },
+        {
+          "address": "0x83b41c",
+          "target": "#0x83ae0a"
+        },
+        {
+          "address": "0x83b430",
+          "target": "#0x83b26a"
+        },
+        {
+          "address": "0x83b444",
+          "target": "#0x83b6c2"
+        },
+        {
+          "address": "0x83b44e",
+          "target": "#0x83b39c"
+        }
+      ]
+    },
+    {
+      "start": "0x83b39c",
+      "end_exclusive": "0x83b3f6",
+      "bytes": 90,
+      "sha256": "8ca0d2139a5e1ce00f289f0b97c65a87ef7f1a66e5206ce1af008549068f9c28",
+      "calls": [
+        {
+          "address": "0x83b3aa",
+          "target": "#0x83a37a"
+        },
+        {
+          "address": "0x83b3ce",
+          "target": "#0x83a37a"
+        },
+        {
+          "address": "0x83b3ec",
+          "target": "#0x83a37a"
+        }
+      ]
+    },
+    {
+      "start": "0x83afe6",
+      "end_exclusive": "0x83b184",
+      "bytes": 414,
+      "sha256": "9a84e840a1873b864dbd97280eeabc1c91cf0234d1fd71c88aed2dd649556bdb",
+      "calls": [
+        {
+          "address": "0x83b006",
+          "target": "#0x828cce"
+        },
+        {
+          "address": "0x83b00e",
+          "target": "#0x83afc4"
+        },
+        {
+          "address": "0x83b02e",
+          "target": "#0x8358f6"
+        },
+        {
+          "address": "0x83b040",
+          "target": "#0x83af84"
+        },
+        {
+          "address": "0x83b050",
+          "target": "#0x8358b4"
+        },
+        {
+          "address": "0x83b066",
+          "target": "#0x83af84"
+        },
+        {
+          "address": "0x83b082",
+          "target": "#0x83af84"
+        },
+        {
+          "address": "0x83b092",
+          "target": "#0x835906"
+        },
+        {
+          "address": "0x83b0a0",
+          "target": "#0x83590c"
+        },
+        {
+          "address": "0x83b0b2",
+          "target": "#0x834158"
+        },
+        {
+          "address": "0x83b0ba",
+          "target": "#0x8267cc"
+        },
+        {
+          "address": "0x83b0e6",
+          "target": "#0x82c8c2"
+        },
+        {
+          "address": "0x83b0f0",
+          "target": "#0x829cbc"
+        },
+        {
+          "address": "0x83b152",
+          "target": "#0x83d57e"
+        },
+        {
+          "address": "0x83b174",
+          "target": "#0x83af3a"
+        },
+        {
+          "address": "0x83b17e",
+          "target": "#0x83af72"
+        }
+      ]
+    },
+    {
+      "start": "0x83b6c2",
+      "end_exclusive": "0x83b6d4",
+      "bytes": 18,
+      "sha256": "f2f41fcbd4c491cac596ac7e5a154bf5724e20d71b19726e413c3437dc041bb7",
+      "calls": [
+        {
+          "address": "0x83b6cc",
+          "target": "#0x8279f2"
+        }
+      ]
+    }
+  ],
+  "direct_reference_candidates": [
+    {
+      "address": "0x838a1e",
+      "kind": "bl",
+      "target": "0x83af72",
+      "bytes": "02f0a8fa"
+    },
+    {
+      "address": "0x83af76",
+      "kind": "bl",
+      "target": "0x83b3f6",
+      "bytes": "00f03efa"
+    },
+    {
+      "address": "0x83b17e",
+      "kind": "bl",
+      "target": "0x83af72",
+      "bytes": "fff7f8fe"
+    },
+    {
+      "address": "0x83b444",
+      "kind": "bl",
+      "target": "0x83b6c2",
+      "bytes": "00f03df9"
+    },
+    {
+      "address": "0x83b44e",
+      "kind": "bl",
+      "target": "0x83b39c",
+      "bytes": "fff7a5ff"
+    }
+  ],
+  "pointer_and_uart_literal_candidates": [
+    {
+      "address": "0x8396e0",
+      "word": "0x40012000"
+    },
+    {
+      "address": "0x83a3b4",
+      "word": "0x40012000"
+    },
+    {
+      "address": "0x83b1f8",
+      "word": "0x83afe7"
+    },
+    {
+      "address": "0x83b468",
+      "word": "0x40012000"
+    },
+    {
+      "address": "0x846e58",
+      "word": "0x40012000"
+    }
+  ],
+  "literal_consumers": [
+    {
+      "address": "0x839662",
+      "instruction": "ldr r4, [pc, #0x7c]",
+      "literal_address": "0x8396e0",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x83a17c",
+      "instruction": "ldr r1, [pc, #0x234]",
+      "literal_address": "0x83a3b4",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x83b198",
+      "instruction": "ldr r1, [pc, #0x5c]",
+      "literal_address": "0x83b1f8",
+      "value": "0x83afe7"
+    },
+    {
+      "address": "0x83b384",
+      "instruction": "ldr r4, [pc, #0xe0]",
+      "literal_address": "0x83b468",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x83b44c",
+      "instruction": "ldr r0, [pc, #0x18]",
+      "literal_address": "0x83b468",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x846d8a",
+      "instruction": "ldr r0, [pc, #0xcc]",
+      "literal_address": "0x846e58",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x846db8",
+      "instruction": "ldr r2, [pc, #0x9c]",
+      "literal_address": "0x846e58",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x846de2",
+      "instruction": "ldr r0, [pc, #0x74]",
+      "literal_address": "0x846e58",
+      "value": "0x40012000"
+    },
+    {
+      "address": "0x846e2a",
+      "instruction": "ldr r2, [pc, #0x2c]",
+      "literal_address": "0x846e58",
+      "value": "0x40012000"
+    }
+  ],
+  "aligned_static_scan_is_complete_indirect_reference_proof": false,
+  "known_direct_path": [
+    "83af72",
+    "83b3f6",
+    "83b39c"
+  ],
+  "known_display_entry_direct_callers": [
+    "838a1e",
+    "83b17e"
+  ],
+  "only_known_lower_direct_call": "83b44e ->83b39c",
+  "unclosed_uart0_literal_contexts": [
+    "839662",
+    "83a17c",
+    "83b384",
+    "846d8a",
+    "846db8",
+    "846de2",
+    "846e2a"
+  ],
+  "native_refresh_callback_pointer": "83b1f8 ->83afe7, loaded83b198",
+  "post_send_stub_existing_receipt": "display-transport-port/checkpoint.json records83adf6 bxLR/no frame cache",
+  "packet_bytes": 18,
+  "fifo_capacity_bytes": 16,
+  "poll_mask": "0x20",
+  "controller_interbyte_gap_tolerance_qualified": false,
+  "all_native_writers_and_resource_ownership_qualified": false,
+  "all_producer_contexts_qualified": false,
+  "whole_packet_pump_install_qualified": false,
+  "new_driver_code": false,
+  "new_native_execution_or_device_operations": false,
+  "bounded_scope_functions": 5,
+  "existing_evidence_sha256": {
+    "analysis/r11c-1304-stock/display-transport-port/initial-disassembly.txt": "911e92541cf13202aa3cd8cdd222afab80619988ebb9ae262b84926559e46954",
+    "analysis/r11c-1304-stock/display-transport-port/frame-ownership-disassembly.txt": "4bf88540ba6cfd616f7cb9c0348082514daf21b9accd8a07dab632289bda13b5",
+    "analysis/r11c-1304-stock/display-transport-port/checkpoint.json": "e6af120436daeac81db35538cae9a49e3cdc92d2b5c7a8ddd8077cc14ee953b0",
+    "analysis/r11c-1304-stock/display-transport-port/native-transport-checks.json": "7155b5fc96e897191716a8ab51ad4011b3954870675d77a70b6df07e0e8d463b",
+    "analysis/r11c-1304-stock/display-transport-port/display-contract-review/README.md": "784157a8f95926a47fe41f5d5757cd931587a608d14f3230db683c0f7e2d70a4",
+    "analysis/r11c-1304-stock/display-transport-port/display-contract-review/checks.json": "4d383a3d7371a1af6e416f63342f81de14c537a6c0ab427b6266f9956108eea5"
+  },
+  "flash_ready": false
+}

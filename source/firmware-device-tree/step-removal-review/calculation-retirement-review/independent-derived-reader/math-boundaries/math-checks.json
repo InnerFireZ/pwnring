@@ -1,0 +1,1830 @@
+{
+  "source": "/home/bako/ring/firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "image_base": "0x825fb0",
+  "routines": [
+    {
+      "entry": "0x83df6e",
+      "code_range": [
+        "0x83df2c",
+        "0x83df7e"
+      ],
+      "code_sha256": "93a33f19051149f065e80814162a385a8657abe0573f8f99d51b5d32fc2ba4c2",
+      "instruction_count": 41,
+      "code_bytes": 82,
+      "maximum_stack_bytes": 0,
+      "incoming_argument_registers": [
+        "r0"
+      ],
+      "observed_result_registers": [
+        "r0",
+        "r1"
+      ],
+      "literal_reads": [],
+      "stack_accesses": [],
+      "global_reads": [],
+      "global_writes": [],
+      "calls": [],
+      "local_cfg_edges": {
+        "0x83df2c": [
+          "0x83df2e"
+        ],
+        "0x83df2e": [
+          "0x83df30"
+        ],
+        "0x83df30": [
+          "0x83df38",
+          "0x83df32"
+        ],
+        "0x83df32": [
+          "0x83df34"
+        ],
+        "0x83df34": [
+          "0x83df36"
+        ],
+        "0x83df36": [
+          "0x83df3e",
+          "0x83df38"
+        ],
+        "0x83df38": [
+          "0x83df3a"
+        ],
+        "0x83df3a": [
+          "0x83df44",
+          "0x83df3c"
+        ],
+        "0x83df3c": [
+          "0x83df48"
+        ],
+        "0x83df3e": [
+          "0x83df40"
+        ],
+        "0x83df40": [
+          "0x83df42"
+        ],
+        "0x83df42": [],
+        "0x83df44": [
+          "0x83df46"
+        ],
+        "0x83df46": [
+          "0x83df48"
+        ],
+        "0x83df48": [
+          "0x83df4a"
+        ],
+        "0x83df4a": [
+          "0x83df50",
+          "0x83df4c"
+        ],
+        "0x83df4c": [
+          "0x83df4e"
+        ],
+        "0x83df4e": [
+          "0x83df50"
+        ],
+        "0x83df50": [
+          "0x83df52"
+        ],
+        "0x83df52": [
+          "0x83df58",
+          "0x83df54"
+        ],
+        "0x83df54": [
+          "0x83df56"
+        ],
+        "0x83df56": [
+          "0x83df58"
+        ],
+        "0x83df58": [
+          "0x83df5a"
+        ],
+        "0x83df5a": [
+          "0x83df60",
+          "0x83df5c"
+        ],
+        "0x83df5c": [
+          "0x83df5e"
+        ],
+        "0x83df5e": [
+          "0x83df60"
+        ],
+        "0x83df60": [
+          "0x83df62"
+        ],
+        "0x83df62": [
+          "0x83df64"
+        ],
+        "0x83df64": [
+          "0x83df66"
+        ],
+        "0x83df66": [
+          "0x83df68"
+        ],
+        "0x83df68": [
+          "0x83df6a"
+        ],
+        "0x83df6a": [
+          "0x83df6c"
+        ],
+        "0x83df6c": [],
+        "0x83df6e": [
+          "0x83df70"
+        ],
+        "0x83df70": [
+          "0x83df72"
+        ],
+        "0x83df72": [
+          "0x83df76",
+          "0x83df74"
+        ],
+        "0x83df74": [
+          "0x83df76"
+        ],
+        "0x83df76": [
+          "0x83df78"
+        ],
+        "0x83df78": [
+          "0x83df7a"
+        ],
+        "0x83df7a": [
+          "0x83df7c"
+        ],
+        "0x83df7c": [
+          "0x83df2c"
+        ]
+      },
+      "returns": [
+        "0x83df42",
+        "0x83df6c"
+      ],
+      "instructions": [
+        "0083df2c: 1f22 movs r2, #0x1f",
+        "0083df2e: 030c lsrs r3, r0, #0x10",
+        "0083df30: 02d1 bne #0x83df38",
+        "0083df32: 0f22 movs r2, #0xf",
+        "0083df34: 0004 lsls r0, r0, #0x10",
+        "0083df36: 02d0 beq #0x83df3e",
+        "0083df38: 030e lsrs r3, r0, #0x18",
+        "0083df3a: 03d0 beq #0x83df44",
+        "0083df3c: 04e0 b #0x83df48",
+        "0083df3e: 0020 movs r0, #0",
+        "0083df40: 0146 mov r1, r0",
+        "0083df42: 7047 bx lr",
+        "0083df44: 0002 lsls r0, r0, #8",
+        "0083df46: 083a subs r2, #8",
+        "0083df48: 030f lsrs r3, r0, #0x1c",
+        "0083df4a: 01d1 bne #0x83df50",
+        "0083df4c: 0001 lsls r0, r0, #4",
+        "0083df4e: 121f subs r2, r2, #4",
+        "0083df50: 830f lsrs r3, r0, #0x1e",
+        "0083df52: 01d1 bne #0x83df58",
+        "0083df54: 8000 lsls r0, r0, #2",
+        "0083df56: 921e subs r2, r2, #2",
+        "0083df58: 0028 cmp r0, #0",
+        "0083df5a: 01db blt #0x83df60",
+        "0083df5c: 4000 lsls r0, r0, #1",
+        "0083df5e: 521e subs r2, r2, #1",
+        "0083df60: 1205 lsls r2, r2, #0x14",
+        "0083df62: 5118 adds r1, r2, r1",
+        "0083df64: 4205 lsls r2, r0, #0x15",
+        "0083df66: c012 asrs r0, r0, #0xb",
+        "0083df68: 4118 adds r1, r0, r1",
+        "0083df6a: 1046 mov r0, r2",
+        "0083df6c: 7047 bx lr",
+        "0083df6e: c10f lsrs r1, r0, #0x1f",
+        "0083df70: c907 lsls r1, r1, #0x1f",
+        "0083df72: 00d0 beq #0x83df76",
+        "0083df74: 4042 rsbs r0, r0, #0",
+        "0083df76: 0122 movs r2, #1",
+        "0083df78: 9207 lsls r2, r2, #0x1e",
+        "0083df7a: 1143 orrs r1, r2",
+        "0083df7c: d6e7 b #0x83df2c"
+      ]
+    },
+    {
+      "entry": "0x83df84",
+      "code_range": [
+        "0x83df84",
+        "0x83e1b2"
+      ],
+      "code_sha256": "cdaf30d8c1d9e45fa9129d2360b9ef677c52044ca5e810b035a4d19365bc3d43",
+      "instruction_count": 279,
+      "code_bytes": 558,
+      "maximum_stack_bytes": 56,
+      "incoming_argument_registers": [
+        "r0",
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "observed_result_registers": [
+        "r0",
+        "r1"
+      ],
+      "literal_reads": [
+        {
+          "site": "0x83df86",
+          "address": "0x83e1b4",
+          "value": "0x7ff0000"
+        },
+        {
+          "site": "0x83e178",
+          "address": "0x83e1c0",
+          "value": "0xffe00000"
+        },
+        {
+          "site": "0x83e1ae",
+          "address": "0x83e1c8",
+          "value": "0x7ff80000"
+        },
+        {
+          "site": "0x83e186",
+          "address": "0x83e1c0",
+          "value": "0xffe00000"
+        },
+        {
+          "site": "0x83e1a2",
+          "address": "0x83e1c4",
+          "value": "0x7ff00000"
+        },
+        {
+          "site": "0x83e13c",
+          "address": "0x83e1b8",
+          "value": "0x7fe"
+        },
+        {
+          "site": "0x83e152",
+          "address": "0x83e1bc",
+          "value": "0x7fffffff"
+        }
+      ],
+      "stack_accesses": [
+        {
+          "site": "0x83dfb6",
+          "operation": "str",
+          "offset_from_entry_sp": -44
+        },
+        {
+          "site": "0x83dff6",
+          "operation": "str",
+          "offset_from_entry_sp": -48
+        },
+        {
+          "site": "0x83dffc",
+          "operation": "str",
+          "offset_from_entry_sp": -40
+        },
+        {
+          "site": "0x83e006",
+          "operation": "str",
+          "offset_from_entry_sp": -52
+        },
+        {
+          "site": "0x83e00a",
+          "operation": "str",
+          "offset_from_entry_sp": -36
+        },
+        {
+          "site": "0x83e01c",
+          "operation": "str",
+          "offset_from_entry_sp": -56
+        },
+        {
+          "site": "0x83e024",
+          "operation": "ldr",
+          "offset_from_entry_sp": -56
+        },
+        {
+          "site": "0x83e02a",
+          "operation": "str",
+          "offset_from_entry_sp": -56
+        },
+        {
+          "site": "0x83e036",
+          "operation": "ldr",
+          "offset_from_entry_sp": -48
+        },
+        {
+          "site": "0x83e038",
+          "operation": "ldr",
+          "offset_from_entry_sp": -40
+        },
+        {
+          "site": "0x83e040",
+          "operation": "str",
+          "offset_from_entry_sp": -40
+        },
+        {
+          "site": "0x83e04a",
+          "operation": "str",
+          "offset_from_entry_sp": -56
+        },
+        {
+          "site": "0x83e04c",
+          "operation": "ldr",
+          "offset_from_entry_sp": -48
+        },
+        {
+          "site": "0x83e04e",
+          "operation": "ldr",
+          "offset_from_entry_sp": -52
+        },
+        {
+          "site": "0x83e058",
+          "operation": "str",
+          "offset_from_entry_sp": -32
+        },
+        {
+          "site": "0x83e05e",
+          "operation": "ldr",
+          "offset_from_entry_sp": -36
+        },
+        {
+          "site": "0x83e060",
+          "operation": "str",
+          "offset_from_entry_sp": -36
+        },
+        {
+          "site": "0x83e068",
+          "operation": "str",
+          "offset_from_entry_sp": -24
+        },
+        {
+          "site": "0x83e06c",
+          "operation": "str",
+          "offset_from_entry_sp": -52
+        },
+        {
+          "site": "0x83e06e",
+          "operation": "ldr",
+          "offset_from_entry_sp": -40
+        },
+        {
+          "site": "0x83e076",
+          "operation": "str",
+          "offset_from_entry_sp": -40
+        },
+        {
+          "site": "0x83e07a",
+          "operation": "ldr",
+          "offset_from_entry_sp": -56
+        },
+        {
+          "site": "0x83e07c",
+          "operation": "str",
+          "offset_from_entry_sp": -28
+        },
+        {
+          "site": "0x83e090",
+          "operation": "ldr",
+          "offset_from_entry_sp": -24
+        },
+        {
+          "site": "0x83e09a",
+          "operation": "ldr",
+          "offset_from_entry_sp": -40
+        },
+        {
+          "site": "0x83e0a4",
+          "operation": "ldr",
+          "offset_from_entry_sp": -52
+        },
+        {
+          "site": "0x83e0b0",
+          "operation": "ldr",
+          "offset_from_entry_sp": -28
+        },
+        {
+          "site": "0x83e0ba",
+          "operation": "ldr",
+          "offset_from_entry_sp": -48
+        },
+        {
+          "site": "0x83e0c2",
+          "operation": "ldr",
+          "offset_from_entry_sp": -32
+        },
+        {
+          "site": "0x83e0c4",
+          "operation": "ldr",
+          "offset_from_entry_sp": -36
+        },
+        {
+          "site": "0x83e110",
+          "operation": "ldr",
+          "offset_from_entry_sp": -44
+        },
+        {
+          "site": "0x83e11c",
+          "operation": "ldr",
+          "offset_from_entry_sp": -44
+        },
+        {
+          "site": "0x83e144",
+          "operation": "ldr",
+          "offset_from_entry_sp": -44
+        }
+      ],
+      "global_reads": [],
+      "global_writes": [],
+      "calls": [],
+      "local_cfg_edges": {
+        "0x83df84": [
+          "0x83df86"
+        ],
+        "0x83df86": [
+          "0x83df88"
+        ],
+        "0x83df88": [
+          "0x83df8a"
+        ],
+        "0x83df8a": [
+          "0x83df8c"
+        ],
+        "0x83df8c": [
+          "0x83df8e"
+        ],
+        "0x83df8e": [
+          "0x83df90"
+        ],
+        "0x83df90": [
+          "0x83e08a",
+          "0x83df92"
+        ],
+        "0x83df92": [
+          "0x83df94"
+        ],
+        "0x83df94": [
+          "0x83df96"
+        ],
+        "0x83df96": [
+          "0x83df98"
+        ],
+        "0x83df98": [
+          "0x83df90",
+          "0x83df9a"
+        ],
+        "0x83df9a": [
+          "0x83df9c"
+        ],
+        "0x83df9c": [
+          "0x83df9e"
+        ],
+        "0x83df9e": [
+          "0x83dfa0"
+        ],
+        "0x83dfa0": [
+          "0x83dfa2"
+        ],
+        "0x83dfa2": [
+          "0x83dfa4"
+        ],
+        "0x83dfa4": [
+          "0x83dfa6"
+        ],
+        "0x83dfa6": [
+          "0x83e08c",
+          "0x83dfa8"
+        ],
+        "0x83dfa8": [
+          "0x83dfaa"
+        ],
+        "0x83dfaa": [
+          "0x83dfac"
+        ],
+        "0x83dfac": [
+          "0x83dfa6",
+          "0x83dfae"
+        ],
+        "0x83dfae": [
+          "0x83dfb0"
+        ],
+        "0x83dfb0": [
+          "0x83dfb2"
+        ],
+        "0x83dfb2": [
+          "0x83dfb4"
+        ],
+        "0x83dfb4": [
+          "0x83dfb6"
+        ],
+        "0x83dfb6": [
+          "0x83dfb8"
+        ],
+        "0x83dfb8": [
+          "0x83dfba"
+        ],
+        "0x83dfba": [
+          "0x83dfbc"
+        ],
+        "0x83dfbc": [
+          "0x83dfbe"
+        ],
+        "0x83dfbe": [
+          "0x83dfc0"
+        ],
+        "0x83dfc0": [
+          "0x83dfc2"
+        ],
+        "0x83dfc2": [
+          "0x83dfc4"
+        ],
+        "0x83dfc4": [
+          "0x83dfc6"
+        ],
+        "0x83dfc6": [
+          "0x83dfc8"
+        ],
+        "0x83dfc8": [
+          "0x83dfca"
+        ],
+        "0x83dfca": [
+          "0x83dfcc"
+        ],
+        "0x83dfcc": [
+          "0x83dfce"
+        ],
+        "0x83dfce": [
+          "0x83dfd0"
+        ],
+        "0x83dfd0": [
+          "0x83dfd2"
+        ],
+        "0x83dfd2": [
+          "0x83dfd4"
+        ],
+        "0x83dfd4": [
+          "0x83dfd6"
+        ],
+        "0x83dfd6": [
+          "0x83dfd8"
+        ],
+        "0x83dfd8": [
+          "0x83dfda"
+        ],
+        "0x83dfda": [
+          "0x83dfdc"
+        ],
+        "0x83dfdc": [
+          "0x83dfde"
+        ],
+        "0x83dfde": [
+          "0x83dfe0"
+        ],
+        "0x83dfe0": [
+          "0x83dfe2"
+        ],
+        "0x83dfe2": [
+          "0x83dfe4"
+        ],
+        "0x83dfe4": [
+          "0x83dfe6"
+        ],
+        "0x83dfe6": [
+          "0x83dfe8"
+        ],
+        "0x83dfe8": [
+          "0x83dfea"
+        ],
+        "0x83dfea": [
+          "0x83dfec"
+        ],
+        "0x83dfec": [
+          "0x83dfee"
+        ],
+        "0x83dfee": [
+          "0x83dff0"
+        ],
+        "0x83dff0": [
+          "0x83dff2"
+        ],
+        "0x83dff2": [
+          "0x83dff4"
+        ],
+        "0x83dff4": [
+          "0x83dff6"
+        ],
+        "0x83dff6": [
+          "0x83dff8"
+        ],
+        "0x83dff8": [
+          "0x83dffa"
+        ],
+        "0x83dffa": [
+          "0x83dffc"
+        ],
+        "0x83dffc": [
+          "0x83dffe"
+        ],
+        "0x83dffe": [
+          "0x83e000"
+        ],
+        "0x83e000": [
+          "0x83e002"
+        ],
+        "0x83e002": [
+          "0x83e004"
+        ],
+        "0x83e004": [
+          "0x83e006"
+        ],
+        "0x83e006": [
+          "0x83e008"
+        ],
+        "0x83e008": [
+          "0x83e00a"
+        ],
+        "0x83e00a": [
+          "0x83e00c"
+        ],
+        "0x83e00c": [
+          "0x83e00e"
+        ],
+        "0x83e00e": [
+          "0x83e010"
+        ],
+        "0x83e010": [
+          "0x83e012"
+        ],
+        "0x83e012": [
+          "0x83e014"
+        ],
+        "0x83e014": [
+          "0x83e016"
+        ],
+        "0x83e016": [
+          "0x83e018"
+        ],
+        "0x83e018": [
+          "0x83e01a"
+        ],
+        "0x83e01a": [
+          "0x83e01c"
+        ],
+        "0x83e01c": [
+          "0x83e01e"
+        ],
+        "0x83e01e": [
+          "0x83e020"
+        ],
+        "0x83e020": [
+          "0x83e022"
+        ],
+        "0x83e022": [
+          "0x83e024"
+        ],
+        "0x83e024": [
+          "0x83e026"
+        ],
+        "0x83e026": [
+          "0x83e02c",
+          "0x83e028"
+        ],
+        "0x83e028": [
+          "0x83e02a"
+        ],
+        "0x83e02a": [
+          "0x83e02c"
+        ],
+        "0x83e02c": [
+          "0x83e02e"
+        ],
+        "0x83e02e": [
+          "0x83e030"
+        ],
+        "0x83e030": [
+          "0x83e036",
+          "0x83e032"
+        ],
+        "0x83e032": [
+          "0x83e034"
+        ],
+        "0x83e034": [
+          "0x83e036"
+        ],
+        "0x83e036": [
+          "0x83e038"
+        ],
+        "0x83e038": [
+          "0x83e03a"
+        ],
+        "0x83e03a": [
+          "0x83e03c"
+        ],
+        "0x83e03c": [
+          "0x83e03e"
+        ],
+        "0x83e03e": [
+          "0x83e040"
+        ],
+        "0x83e040": [
+          "0x83e042"
+        ],
+        "0x83e042": [
+          "0x83e044"
+        ],
+        "0x83e044": [
+          "0x83e046"
+        ],
+        "0x83e046": [
+          "0x83e048"
+        ],
+        "0x83e048": [
+          "0x83e04a"
+        ],
+        "0x83e04a": [
+          "0x83e04c"
+        ],
+        "0x83e04c": [
+          "0x83e04e"
+        ],
+        "0x83e04e": [
+          "0x83e050"
+        ],
+        "0x83e050": [
+          "0x83e052"
+        ],
+        "0x83e052": [
+          "0x83e054"
+        ],
+        "0x83e054": [
+          "0x83e056"
+        ],
+        "0x83e056": [
+          "0x83e058"
+        ],
+        "0x83e058": [
+          "0x83e05a"
+        ],
+        "0x83e05a": [
+          "0x83e05c"
+        ],
+        "0x83e05c": [
+          "0x83e05e"
+        ],
+        "0x83e05e": [
+          "0x83e060"
+        ],
+        "0x83e060": [
+          "0x83e062"
+        ],
+        "0x83e062": [
+          "0x83e064"
+        ],
+        "0x83e064": [
+          "0x83e066"
+        ],
+        "0x83e066": [
+          "0x83e068"
+        ],
+        "0x83e068": [
+          "0x83e06a"
+        ],
+        "0x83e06a": [
+          "0x83e06c"
+        ],
+        "0x83e06c": [
+          "0x83e06e"
+        ],
+        "0x83e06e": [
+          "0x83e070"
+        ],
+        "0x83e070": [
+          "0x83e072"
+        ],
+        "0x83e072": [
+          "0x83e074"
+        ],
+        "0x83e074": [
+          "0x83e076"
+        ],
+        "0x83e076": [
+          "0x83e078"
+        ],
+        "0x83e078": [
+          "0x83e07a"
+        ],
+        "0x83e07a": [
+          "0x83e07c"
+        ],
+        "0x83e07c": [
+          "0x83e07e"
+        ],
+        "0x83e07e": [
+          "0x83e080"
+        ],
+        "0x83e080": [
+          "0x83e08e",
+          "0x83e082"
+        ],
+        "0x83e082": [
+          "0x83e084"
+        ],
+        "0x83e084": [
+          "0x83e086"
+        ],
+        "0x83e086": [
+          "0x83e088"
+        ],
+        "0x83e088": [
+          "0x83e090"
+        ],
+        "0x83e08a": [
+          "0x83e172"
+        ],
+        "0x83e08c": [
+          "0x83e16c"
+        ],
+        "0x83e08e": [
+          "0x83e090"
+        ],
+        "0x83e090": [
+          "0x83e092"
+        ],
+        "0x83e092": [
+          "0x83e094"
+        ],
+        "0x83e094": [
+          "0x83e096"
+        ],
+        "0x83e096": [
+          "0x83e098"
+        ],
+        "0x83e098": [
+          "0x83e09a"
+        ],
+        "0x83e09a": [
+          "0x83e09c"
+        ],
+        "0x83e09c": [
+          "0x83e09e"
+        ],
+        "0x83e09e": [
+          "0x83e0a0"
+        ],
+        "0x83e0a0": [
+          "0x83e0a2"
+        ],
+        "0x83e0a2": [
+          "0x83e0a4"
+        ],
+        "0x83e0a4": [
+          "0x83e0a6"
+        ],
+        "0x83e0a6": [
+          "0x83e0a8"
+        ],
+        "0x83e0a8": [
+          "0x83e0aa"
+        ],
+        "0x83e0aa": [
+          "0x83e0ac"
+        ],
+        "0x83e0ac": [
+          "0x83e0ae"
+        ],
+        "0x83e0ae": [
+          "0x83e0b0"
+        ],
+        "0x83e0b0": [
+          "0x83e0b2"
+        ],
+        "0x83e0b2": [
+          "0x83e0b4"
+        ],
+        "0x83e0b4": [
+          "0x83e0b6"
+        ],
+        "0x83e0b6": [
+          "0x83e0b8"
+        ],
+        "0x83e0b8": [
+          "0x83e0ba"
+        ],
+        "0x83e0ba": [
+          "0x83e0bc"
+        ],
+        "0x83e0bc": [
+          "0x83e0be"
+        ],
+        "0x83e0be": [
+          "0x83e0c0"
+        ],
+        "0x83e0c0": [
+          "0x83e0c2"
+        ],
+        "0x83e0c2": [
+          "0x83e0c4"
+        ],
+        "0x83e0c4": [
+          "0x83e0c6"
+        ],
+        "0x83e0c6": [
+          "0x83e0c8"
+        ],
+        "0x83e0c8": [
+          "0x83e0ca"
+        ],
+        "0x83e0ca": [
+          "0x83e0cc"
+        ],
+        "0x83e0cc": [
+          "0x83e0ce"
+        ],
+        "0x83e0ce": [
+          "0x83e0d0"
+        ],
+        "0x83e0d0": [
+          "0x83e0d2"
+        ],
+        "0x83e0d2": [
+          "0x83e0d4"
+        ],
+        "0x83e0d4": [
+          "0x83e0d6"
+        ],
+        "0x83e0d6": [
+          "0x83e0d8"
+        ],
+        "0x83e0d8": [
+          "0x83e0da"
+        ],
+        "0x83e0da": [
+          "0x83e0dc"
+        ],
+        "0x83e0dc": [
+          "0x83e0de"
+        ],
+        "0x83e0de": [
+          "0x83e0e0"
+        ],
+        "0x83e0e0": [
+          "0x83e0e2"
+        ],
+        "0x83e0e2": [
+          "0x83e0e4"
+        ],
+        "0x83e0e4": [
+          "0x83e0e6"
+        ],
+        "0x83e0e6": [
+          "0x83e0ea",
+          "0x83e0e8"
+        ],
+        "0x83e0e8": [
+          "0x83e0ea"
+        ],
+        "0x83e0ea": [
+          "0x83e0ec"
+        ],
+        "0x83e0ec": [
+          "0x83e0ee"
+        ],
+        "0x83e0ee": [
+          "0x83e0f0"
+        ],
+        "0x83e0f0": [
+          "0x83e0fa",
+          "0x83e0f2"
+        ],
+        "0x83e0f2": [
+          "0x83e0f4"
+        ],
+        "0x83e0f4": [
+          "0x83e0f6"
+        ],
+        "0x83e0f6": [
+          "0x83e0f8"
+        ],
+        "0x83e0f8": [
+          "0x83e100"
+        ],
+        "0x83e0fa": [
+          "0x83e0fc"
+        ],
+        "0x83e0fc": [
+          "0x83e0fe"
+        ],
+        "0x83e0fe": [
+          "0x83e100"
+        ],
+        "0x83e100": [
+          "0x83e102"
+        ],
+        "0x83e102": [
+          "0x83e104"
+        ],
+        "0x83e104": [
+          "0x83e106"
+        ],
+        "0x83e106": [
+          "0x83e108"
+        ],
+        "0x83e108": [
+          "0x83e10a"
+        ],
+        "0x83e10a": [
+          "0x83e10c"
+        ],
+        "0x83e10c": [
+          "0x83e10e"
+        ],
+        "0x83e10e": [
+          "0x83e110"
+        ],
+        "0x83e110": [
+          "0x83e112"
+        ],
+        "0x83e112": [
+          "0x83e114"
+        ],
+        "0x83e114": [
+          "0x83e116"
+        ],
+        "0x83e116": [
+          "0x83e118"
+        ],
+        "0x83e118": [
+          "0x83e11a"
+        ],
+        "0x83e11a": [
+          "0x83e11c"
+        ],
+        "0x83e11c": [
+          "0x83e11e"
+        ],
+        "0x83e11e": [
+          "0x83e120"
+        ],
+        "0x83e120": [
+          "0x83e122"
+        ],
+        "0x83e122": [
+          "0x83e124"
+        ],
+        "0x83e124": [
+          "0x83e126"
+        ],
+        "0x83e126": [
+          "0x83e13c",
+          "0x83e128"
+        ],
+        "0x83e128": [
+          "0x83e12a"
+        ],
+        "0x83e12a": [
+          "0x83e12c"
+        ],
+        "0x83e12c": [
+          "0x83e13c",
+          "0x83e12e"
+        ],
+        "0x83e12e": [
+          "0x83e130"
+        ],
+        "0x83e130": [
+          "0x83e132"
+        ],
+        "0x83e132": [
+          "0x83e134"
+        ],
+        "0x83e134": [
+          "0x83e136"
+        ],
+        "0x83e136": [
+          "0x83e13c",
+          "0x83e138"
+        ],
+        "0x83e138": [
+          "0x83e13a"
+        ],
+        "0x83e13a": [
+          "0x83e13c"
+        ],
+        "0x83e13c": [
+          "0x83e13e"
+        ],
+        "0x83e13e": [
+          "0x83e140"
+        ],
+        "0x83e140": [
+          "0x83e168",
+          "0x83e142"
+        ],
+        "0x83e142": [
+          "0x83e144"
+        ],
+        "0x83e144": [
+          "0x83e146"
+        ],
+        "0x83e146": [
+          "0x83e148"
+        ],
+        "0x83e148": [
+          "0x83e14a"
+        ],
+        "0x83e14a": [
+          "0x83e15c",
+          "0x83e14c"
+        ],
+        "0x83e14c": [
+          "0x83e14e"
+        ],
+        "0x83e14e": [
+          "0x83e150"
+        ],
+        "0x83e150": [
+          "0x83e152"
+        ],
+        "0x83e152": [
+          "0x83e154"
+        ],
+        "0x83e154": [
+          "0x83e156"
+        ],
+        "0x83e156": [
+          "0x83e158"
+        ],
+        "0x83e158": [
+          "0x83e15a"
+        ],
+        "0x83e15a": [
+          "0x83e166"
+        ],
+        "0x83e15c": [
+          "0x83e15e"
+        ],
+        "0x83e15e": [
+          "0x83e160"
+        ],
+        "0x83e160": [
+          "0x83e162"
+        ],
+        "0x83e162": [
+          "0x83e164"
+        ],
+        "0x83e164": [
+          "0x83e166"
+        ],
+        "0x83e166": [
+          "0x83e168"
+        ],
+        "0x83e168": [
+          "0x83e16a"
+        ],
+        "0x83e16a": [],
+        "0x83e16c": [
+          "0x83e16e"
+        ],
+        "0x83e16e": [
+          "0x83e170"
+        ],
+        "0x83e170": [
+          "0x83e168"
+        ],
+        "0x83e172": [
+          "0x83e174"
+        ],
+        "0x83e174": [
+          "0x83e176"
+        ],
+        "0x83e176": [
+          "0x83e178"
+        ],
+        "0x83e178": [
+          "0x83e17a"
+        ],
+        "0x83e17a": [
+          "0x83e17c"
+        ],
+        "0x83e17c": [
+          "0x83e17e"
+        ],
+        "0x83e17e": [
+          "0x83e1ac",
+          "0x83e180"
+        ],
+        "0x83e180": [
+          "0x83e182"
+        ],
+        "0x83e182": [
+          "0x83e184"
+        ],
+        "0x83e184": [
+          "0x83e186"
+        ],
+        "0x83e186": [
+          "0x83e188"
+        ],
+        "0x83e188": [
+          "0x83e18a"
+        ],
+        "0x83e18a": [
+          "0x83e18c"
+        ],
+        "0x83e18c": [
+          "0x83e1ac",
+          "0x83e18e"
+        ],
+        "0x83e18e": [
+          "0x83e190"
+        ],
+        "0x83e190": [
+          "0x83e192"
+        ],
+        "0x83e192": [
+          "0x83e194"
+        ],
+        "0x83e194": [
+          "0x83e196"
+        ],
+        "0x83e196": [
+          "0x83e1ac",
+          "0x83e198"
+        ],
+        "0x83e198": [
+          "0x83e19a"
+        ],
+        "0x83e19a": [
+          "0x83e19c"
+        ],
+        "0x83e19c": [
+          "0x83e1ac",
+          "0x83e19e"
+        ],
+        "0x83e19e": [
+          "0x83e1a0"
+        ],
+        "0x83e1a0": [
+          "0x83e1a2"
+        ],
+        "0x83e1a2": [
+          "0x83e1a4"
+        ],
+        "0x83e1a4": [
+          "0x83e1a6"
+        ],
+        "0x83e1a6": [
+          "0x83e1a8"
+        ],
+        "0x83e1a8": [
+          "0x83e1aa"
+        ],
+        "0x83e1aa": [
+          "0x83e168"
+        ],
+        "0x83e1ac": [
+          "0x83e1ae"
+        ],
+        "0x83e1ae": [
+          "0x83e1b0"
+        ],
+        "0x83e1b0": [
+          "0x83e168"
+        ]
+      },
+      "returns": [
+        "0x83e16a"
+      ],
+      "instructions": [
+        "0083df84: f0b5 push {r4, r5, r6, r7, lr}",
+        "0083df86: 8b4c ldr r4, [pc, #0x22c]",
+        "0083df88: 0f09 lsrs r7, r1, #4",
+        "0083df8a: 2546 mov r5, r4",
+        "0083df8c: 89b0 sub sp, #0x24",
+        "0083df8e: bd43 bics r5, r7",
+        "0083df90: 7bd0 beq #0x83e08a",
+        "0083df92: 1d09 lsrs r5, r3, #4",
+        "0083df94: 2646 mov r6, r4",
+        "0083df96: ae43 bics r6, r5",
+        "0083df98: fad0 beq #0x83df90",
+        "0083df9a: 0e46 mov r6, r1",
+        "0083df9c: 5e40 eors r6, r3",
+        "0083df9e: 2740 ands r7, r4",
+        "0083dfa0: f60f lsrs r6, r6, #0x1f",
+        "0083dfa2: 3e43 orrs r6, r7",
+        "0083dfa4: 2540 ands r5, r4",
+        "0083dfa6: 71d0 beq #0x83e08c",
+        "0083dfa8: 2401 lsls r4, r4, #4",
+        "0083dfaa: 2142 tst r1, r4",
+        "0083dfac: fbd0 beq #0x83dfa6",
+        "0083dfae: ff24 movs r4, #0xff",
+        "0083dfb0: ad19 adds r5, r5, r6",
+        "0083dfb2: a404 lsls r4, r4, #0x12",
+        "0083dfb4: 2d1b subs r5, r5, r4",
+        "0083dfb6: 0395 str r5, [sp, #0xc]",
+        "0083dfb8: 0125 movs r5, #1",
+        "0083dfba: 2d05 lsls r5, r5, #0x14",
+        "0083dfbc: db02 lsls r3, r3, #0xb",
+        "0083dfbe: db0a lsrs r3, r3, #0xb",
+        "0083dfc0: c902 lsls r1, r1, #0xb",
+        "0083dfc2: 2b43 orrs r3, r5",
+        "0083dfc4: c90a lsrs r1, r1, #0xb",
+        "0083dfc6: 2943 orrs r1, r5",
+        "0083dfc8: 1e01 lsls r6, r3, #4",
+        "0083dfca: 0901 lsls r1, r1, #4",
+        "0083dfcc: 040f lsrs r4, r0, #0x1c",
+        "0083dfce: 130f lsrs r3, r2, #0x1c",
+        "0083dfd0: 0501 lsls r5, r0, #4",
+        "0083dfd2: 2143 orrs r1, r4",
+        "0083dfd4: 1701 lsls r7, r2, #4",
+        "0083dfd6: 880b lsrs r0, r1, #0xe",
+        "0083dfd8: 8203 lsls r2, r0, #0xe",
+        "0083dfda: 9143 bics r1, r2",
+        "0083dfdc: 2d09 lsrs r5, r5, #4",
+        "0083dfde: 8c46 mov ip, r1",
+        "0083dfe0: a90b lsrs r1, r5, #0xe",
+        "0083dfe2: 1e43 orrs r6, r3",
+        "0083dfe4: 8a03 lsls r2, r1, #0xe",
+        "0083dfe6: 9543 bics r5, r2",
+        "0083dfe8: b30b lsrs r3, r6, #0xe",
+        "0083dfea: 9a03 lsls r2, r3, #0xe",
+        "0083dfec: 9643 bics r6, r2",
+        "0083dfee: 3f09 lsrs r7, r7, #4",
+        "0083dff0: ba0b lsrs r2, r7, #0xe",
+        "0083dff2: 9403 lsls r4, r2, #0xe",
+        "0083dff4: a743 bics r7, r4",
+        "0083dff6: 0296 str r6, [sp, #8]",
+        "0083dff8: 2e46 mov r6, r5",
+        "0083dffa: 7e43 muls r6, r7, r6",
+        "0083dffc: 0497 str r7, [sp, #0x10]",
+        "0083dffe: b646 mov lr, r6",
+        "0083e000: 4e19 adds r6, r1, r5",
+        "0083e002: d719 adds r7, r2, r7",
+        "0083e004: 0c46 mov r4, r1",
+        "0083e006: 0196 str r6, [sp, #4]",
+        "0083e008: 5443 muls r4, r2, r4",
+        "0083e00a: 0597 str r7, [sp, #0x14]",
+        "0083e00c: 7e43 muls r6, r7, r6",
+        "0083e00e: 371b subs r7, r6, r4",
+        "0083e010: 7646 mov r6, lr",
+        "0083e012: bf1b subs r7, r7, r6",
+        "0083e014: 3601 lsls r6, r6, #4",
+        "0083e016: b646 mov lr, r6",
+        "0083e018: be0b lsrs r6, r7, #0xe",
+        "0083e01a: 3619 adds r6, r6, r4",
+        "0083e01c: 0096 str r6, [sp]",
+        "0083e01e: 7646 mov r6, lr",
+        "0083e020: bc04 lsls r4, r7, #0x12",
+        "0083e022: 3719 adds r7, r6, r4",
+        "0083e024: 009c ldr r4, [sp]",
+        "0083e026: 01d3 blo #0x83e02c",
+        "0083e028: 641c adds r4, r4, #1",
+        "0083e02a: 0094 str r4, [sp]",
+        "0083e02c: 6400 lsls r4, r4, #1",
+        "0083e02e: 002f cmp r7, #0",
+        "0083e030: 01d0 beq #0x83e036",
+        "0083e032: 0126 movs r6, #1",
+        "0083e034: 3443 orrs r4, r6",
+        "0083e036: 029e ldr r6, [sp, #8]",
+        "0083e038: 049f ldr r7, [sp, #0x10]",
+        "0083e03a: 7543 muls r5, r6, r5",
+        "0083e03c: 6646 mov r6, ip",
+        "0083e03e: 7e43 muls r6, r7, r6",
+        "0083e040: 0496 str r6, [sp, #0x10]",
+        "0083e042: 7600 lsls r6, r6, #1",
+        "0083e044: 3419 adds r4, r6, r4",
+        "0083e046: 6e00 lsls r6, r5, #1",
+        "0083e048: 3419 adds r4, r6, r4",
+        "0083e04a: 0094 str r4, [sp]",
+        "0083e04c: 029c ldr r4, [sp, #8]",
+        "0083e04e: 019e ldr r6, [sp, #4]",
+        "0083e050: 1c19 adds r4, r3, r4",
+        "0083e052: 6643 muls r6, r4, r6",
+        "0083e054: 751b subs r5, r6, r5",
+        "0083e056: ae46 mov lr, r5",
+        "0083e058: 0694 str r4, [sp, #0x18]",
+        "0083e05a: 6546 mov r5, ip",
+        "0083e05c: 4519 adds r5, r0, r5",
+        "0083e05e: 059c ldr r4, [sp, #0x14]",
+        "0083e060: 0595 str r5, [sp, #0x14]",
+        "0083e062: 6c43 muls r4, r5, r4",
+        "0083e064: 5943 muls r1, r3, r1",
+        "0083e066: 7546 mov r5, lr",
+        "0083e068: 0891 str r1, [sp, #0x20]",
+        "0083e06a: 691a subs r1, r5, r1",
+        "0083e06c: 0191 str r1, [sp, #4]",
+        "0083e06e: 049e ldr r6, [sp, #0x10]",
+        "0083e070: 0146 mov r1, r0",
+        "0083e072: 5143 muls r1, r2, r1",
+        "0083e074: a41b subs r4, r4, r6",
+        "0083e076: 0491 str r1, [sp, #0x10]",
+        "0083e078: 611a subs r1, r4, r1",
+        "0083e07a: 009c ldr r4, [sp]",
+        "0083e07c: 0791 str r1, [sp, #0x1c]",
+        "0083e07e: e106 lsls r1, r4, #0x1b",
+        "0083e080: 05d0 beq #0x83e08e",
+        "0083e082: 6109 lsrs r1, r4, #5",
+        "0083e084: 0122 movs r2, #1",
+        "0083e086: 1143 orrs r1, r2",
+        "0083e088: 02e0 b #0x83e090",
+        "0083e08a: 72e0 b #0x83e172",
+        "0083e08c: 6ee0 b #0x83e16c",
+        "0083e08e: 6109 lsrs r1, r4, #5",
+        "0083e090: 089d ldr r5, [sp, #0x20]",
+        "0083e092: 0027 movs r7, #0",
+        "0083e094: 2c0a lsrs r4, r5, #8",
+        "0083e096: 2d06 lsls r5, r5, #0x18",
+        "0083e098: 6918 adds r1, r5, r1",
+        "0083e09a: 049d ldr r5, [sp, #0x10]",
+        "0083e09c: 7c41 adcs r4, r7",
+        "0083e09e: 2a0a lsrs r2, r5, #8",
+        "0083e0a0: 2d06 lsls r5, r5, #0x18",
+        "0083e0a2: 6918 adds r1, r5, r1",
+        "0083e0a4: 019d ldr r5, [sp, #4]",
+        "0083e0a6: 6241 adcs r2, r4",
+        "0083e0a8: ac0d lsrs r4, r5, #0x16",
+        "0083e0aa: ad02 lsls r5, r5, #0xa",
+        "0083e0ac: 6d18 adds r5, r5, r1",
+        "0083e0ae: 5441 adcs r4, r2",
+        "0083e0b0: 079a ldr r2, [sp, #0x1c]",
+        "0083e0b2: 910d lsrs r1, r2, #0x16",
+        "0083e0b4: 9202 lsls r2, r2, #0xa",
+        "0083e0b6: 5519 adds r5, r2, r5",
+        "0083e0b8: 6141 adcs r1, r4",
+        "0083e0ba: 029a ldr r2, [sp, #8]",
+        "0083e0bc: 6446 mov r4, ip",
+        "0083e0be: 5843 muls r0, r3, r0",
+        "0083e0c0: 5443 muls r4, r2, r4",
+        "0083e0c2: 069b ldr r3, [sp, #0x18]",
+        "0083e0c4: 059a ldr r2, [sp, #0x14]",
+        "0083e0c6: 5a43 muls r2, r3, r2",
+        "0083e0c8: 121a subs r2, r2, r0",
+        "0083e0ca: 131b subs r3, r2, r4",
+        "0083e0cc: 9a0e lsrs r2, r3, #0x1a",
+        "0083e0ce: 9b01 lsls r3, r3, #6",
+        "0083e0d0: 5b18 adds r3, r3, r1",
+        "0083e0d2: 7a41 adcs r2, r7",
+        "0083e0d4: 010b lsrs r1, r0, #0xc",
+        "0083e0d6: 0005 lsls r0, r0, #0x14",
+        "0083e0d8: c318 adds r3, r0, r3",
+        "0083e0da: 5141 adcs r1, r2",
+        "0083e0dc: 220a lsrs r2, r4, #8",
+        "0083e0de: 2006 lsls r0, r4, #0x18",
+        "0083e0e0: 4419 adds r4, r0, r5",
+        "0083e0e2: 5a41 adcs r2, r3",
+        "0083e0e4: 9a42 cmp r2, r3",
+        "0083e0e6: 00d2 bhs #0x83e0ea",
+        "0083e0e8: 491c adds r1, r1, #1",
+        "0083e0ea: 0120 movs r0, #1",
+        "0083e0ec: 4002 lsls r0, r0, #9",
+        "0083e0ee: 8142 cmp r1, r0",
+        "0083e0f0: 03d3 blo #0x83e0fa",
+        "0083e0f2: 1523 movs r3, #0x15",
+        "0083e0f4: 0226 movs r6, #2",
+        "0083e0f6: f643 mvns r6, r6",
+        "0083e0f8: 02e0 b #0x83e100",
+        "0083e0fa: 1423 movs r3, #0x14",
+        "0083e0fc: 0326 movs r6, #3",
+        "0083e0fe: f643 mvns r6, r6",
+        "0083e100: 2020 movs r0, #0x20",
+        "0083e102: c51a subs r5, r0, r3",
+        "0083e104: a940 lsls r1, r5",
+        "0083e106: 1746 mov r7, r2",
+        "0083e108: af40 lsls r7, r5",
+        "0083e10a: da40 lsrs r2, r3",
+        "0083e10c: 0a43 orrs r2, r1",
+        "0083e10e: 2046 mov r0, r4",
+        "0083e110: 0399 ldr r1, [sp, #0xc]",
+        "0083e112: d840 lsrs r0, r3",
+        "0083e114: 0914 asrs r1, r1, #0x10",
+        "0083e116: 7318 adds r3, r6, r1",
+        "0083e118: 1905 lsls r1, r3, #0x14",
+        "0083e11a: 5118 adds r1, r2, r1",
+        "0083e11c: 039a ldr r2, [sp, #0xc]",
+        "0083e11e: 3843 orrs r0, r7",
+        "0083e120: d207 lsls r2, r2, #0x1f",
+        "0083e122: 5140 eors r1, r2",
+        "0083e124: ac40 lsls r4, r5",
+        "0083e126: 09d0 beq #0x83e13c",
+        "0083e128: 0122 movs r2, #1",
+        "0083e12a: 9440 lsls r4, r2",
+        "0083e12c: 06d3 blo #0x83e13c",
+        "0083e12e: 0022 movs r2, #0",
+        "0083e130: 401c adds r0, r0, #1",
+        "0083e132: 5141 adcs r1, r2",
+        "0083e134: 002c cmp r4, #0",
+        "0083e136: 01d1 bne #0x83e13c",
+        "0083e138: 4008 lsrs r0, r0, #1",
+        "0083e13a: 4000 lsls r0, r0, #1",
+        "0083e13c: 1e4a ldr r2, [pc, #0x78]",
+        "0083e13e: 9342 cmp r3, r2",
+        "0083e140: 12d3 blo #0x83e168",
+        "0083e142: 0122 movs r2, #1",
+        "0083e144: 0398 ldr r0, [sp, #0xc]",
+        "0083e146: 9206 lsls r2, r2, #0x1a",
+        "0083e148: 9042 cmp r0, r2",
+        "0083e14a: 07db blt #0x83e15c",
+        "0083e14c: 0520 movs r0, #5",
+        "0083e14e: 4007 lsls r0, r0, #0x1d",
+        "0083e150: 0918 adds r1, r1, r0",
+        "0083e152: 1a48 ldr r0, [pc, #0x68]",
+        "0083e154: 0143 orrs r1, r0",
+        "0083e156: c012 asrs r0, r0, #0xb",
+        "0083e158: 4140 eors r1, r0",
+        "0083e15a: 04e0 b #0x83e166",
+        "0083e15c: 0320 movs r0, #3",
+        "0083e15e: 4007 lsls r0, r0, #0x1d",
+        "0083e160: 0818 adds r0, r1, r0",
+        "0083e162: c10f lsrs r1, r0, #0x1f",
+        "0083e164: c907 lsls r1, r1, #0x1f",
+        "0083e166: 0020 movs r0, #0",
+        "0083e168: 09b0 add sp, #0x24",
+        "0083e16a: f0bd pop {r4, r5, r6, r7, pc}",
+        "0083e16c: 0020 movs r0, #0",
+        "0083e16e: f107 lsls r1, r6, #0x1f",
+        "0083e170: fae7 b #0x83e168",
+        "0083e172: 0518 adds r5, r0, r0",
+        "0083e174: 0c46 mov r4, r1",
+        "0083e176: 4c41 adcs r4, r1",
+        "0083e178: 1148 ldr r0, [pc, #0x44]",
+        "0083e17a: 6d42 rsbs r5, r5, #0",
+        "0083e17c: a041 sbcs r0, r4",
+        "0083e17e: 15d3 blo #0x83e1ac",
+        "0083e180: 9418 adds r4, r2, r2",
+        "0083e182: 1a46 mov r2, r3",
+        "0083e184: 5a41 adcs r2, r3",
+        "0083e186: 0e48 ldr r0, [pc, #0x38]",
+        "0083e188: 6442 rsbs r4, r4, #0",
+        "0083e18a: 9041 sbcs r0, r2",
+        "0083e18c: 0ed3 blo #0x83e1ac",
+        "0083e18e: 0120 movs r0, #1",
+        "0083e190: 4a00 lsls r2, r1, #1",
+        "0083e192: 4005 lsls r0, r0, #0x15",
+        "0083e194: 8242 cmp r2, r0",
+        "0083e196: 09d3 blo #0x83e1ac",
+        "0083e198: 5a00 lsls r2, r3, #1",
+        "0083e19a: 8242 cmp r2, r0",
+        "0083e19c: 06d3 blo #0x83e1ac",
+        "0083e19e: 5940 eors r1, r3",
+        "0083e1a0: c90f lsrs r1, r1, #0x1f",
+        "0083e1a2: 084a ldr r2, [pc, #0x20]",
+        "0083e1a4: c907 lsls r1, r1, #0x1f",
+        "0083e1a6: 0020 movs r0, #0",
+        "0083e1a8: 1143 orrs r1, r2",
+        "0083e1aa: dde7 b #0x83e168",
+        "0083e1ac: 0020 movs r0, #0",
+        "0083e1ae: 0649 ldr r1, [pc, #0x18]",
+        "0083e1b0: dae7 b #0x83e168"
+      ]
+    },
+    {
+      "entry": "0x83de78",
+      "code_range": [
+        "0x83de78",
+        "0x83deda"
+      ],
+      "code_sha256": "0b1cd05ba1bd53cd009e6976769f3d8c5e6a1b542ed7613352b348ed29e193e9",
+      "instruction_count": 49,
+      "code_bytes": 98,
+      "maximum_stack_bytes": 12,
+      "incoming_argument_registers": [
+        "r0",
+        "r1"
+      ],
+      "observed_result_registers": [
+        "r0"
+      ],
+      "literal_reads": [
+        {
+          "site": "0x83de82",
+          "address": "0x83dedc",
+          "value": "0x41e"
+        },
+        {
+          "site": "0x83de84",
+          "address": "0x83dee0",
+          "value": "0x80000000"
+        }
+      ],
+      "stack_accesses": [],
+      "global_reads": [],
+      "global_writes": [],
+      "calls": [],
+      "local_cfg_edges": {
+        "0x83de78": [
+          "0x83de7a"
+        ],
+        "0x83de7a": [
+          "0x83de7c"
+        ],
+        "0x83de7c": [
+          "0x83de7e"
+        ],
+        "0x83de7e": [
+          "0x83de80"
+        ],
+        "0x83de80": [
+          "0x83de82"
+        ],
+        "0x83de82": [
+          "0x83de84"
+        ],
+        "0x83de84": [
+          "0x83de86"
+        ],
+        "0x83de86": [
+          "0x83de88"
+        ],
+        "0x83de88": [
+          "0x83de90",
+          "0x83de8a"
+        ],
+        "0x83de8a": [
+          "0x83de8c"
+        ],
+        "0x83de8c": [
+          "0x83de8e"
+        ],
+        "0x83de8e": [
+          "0x83de9e",
+          "0x83de90"
+        ],
+        "0x83de90": [
+          "0x83de92"
+        ],
+        "0x83de92": [
+          "0x83de94"
+        ],
+        "0x83de94": [
+          "0x83debc",
+          "0x83de96"
+        ],
+        "0x83de96": [
+          "0x83de98"
+        ],
+        "0x83de98": [
+          "0x83de9a"
+        ],
+        "0x83de9a": [
+          "0x83deb4",
+          "0x83de9c"
+        ],
+        "0x83de9c": [],
+        "0x83de9e": [
+          "0x83dea0"
+        ],
+        "0x83dea0": [
+          "0x83dea2"
+        ],
+        "0x83dea2": [
+          "0x83dea8",
+          "0x83dea4"
+        ],
+        "0x83dea4": [
+          "0x83dea6"
+        ],
+        "0x83dea6": [
+          "0x83dea8"
+        ],
+        "0x83dea8": [
+          "0x83deaa"
+        ],
+        "0x83deaa": [
+          "0x83debc",
+          "0x83deac"
+        ],
+        "0x83deac": [
+          "0x83deae"
+        ],
+        "0x83deae": [
+          "0x83deb0"
+        ],
+        "0x83deb0": [
+          "0x83deb2"
+        ],
+        "0x83deb2": [
+          "0x83deb8",
+          "0x83deb4"
+        ],
+        "0x83deb4": [
+          "0x83deb6"
+        ],
+        "0x83deb6": [],
+        "0x83deb8": [
+          "0x83deba"
+        ],
+        "0x83deba": [
+          "0x83deb6",
+          "0x83debc"
+        ],
+        "0x83debc": [
+          "0x83debe"
+        ],
+        "0x83debe": [
+          "0x83dec0"
+        ],
+        "0x83dec0": [
+          "0x83dec6",
+          "0x83dec2"
+        ],
+        "0x83dec2": [
+          "0x83dec4"
+        ],
+        "0x83dec4": [
+          "0x83dec8"
+        ],
+        "0x83dec6": [
+          "0x83dec8"
+        ],
+        "0x83dec8": [
+          "0x83deca"
+        ],
+        "0x83deca": [
+          "0x83decc"
+        ],
+        "0x83decc": [
+          "0x83dece"
+        ],
+        "0x83dece": [
+          "0x83ded0"
+        ],
+        "0x83ded0": [
+          "0x83deb4",
+          "0x83ded2"
+        ],
+        "0x83ded2": [
+          "0x83ded4"
+        ],
+        "0x83ded4": [
+          "0x83ded6"
+        ],
+        "0x83ded6": [
+          "0x83ded8"
+        ],
+        "0x83ded8": []
+      },
+      "returns": [
+        "0x83de9c",
+        "0x83deb6",
+        "0x83ded8"
+      ],
+      "instructions": [
+        "0083de78: 30b5 push {r4, r5, lr}",
+        "0083de7a: 0346 mov r3, r0",
+        "0083de7c: ca02 lsls r2, r1, #0xb",
+        "0083de7e: 400d lsrs r0, r0, #0x15",
+        "0083de80: 1043 orrs r0, r2",
+        "0083de82: 164d ldr r5, [pc, #0x58]",
+        "0083de84: 164c ldr r4, [pc, #0x58]",
+        "0083de86: 0a15 asrs r2, r1, #0x14",
+        "0083de88: 02d0 beq #0x83de90",
+        "0083de8a: 2043 orrs r0, r4",
+        "0083de8c: 002a cmp r2, #0",
+        "0083de8e: 06db blt #0x83de9e",
+        "0083de90: aa1a subs r2, r5, r2",
+        "0083de92: 002a cmp r2, #0",
+        "0083de94: 12dd ble #0x83debc",
+        "0083de96: d040 lsrs r0, r2",
+        "0083de98: ff2a cmp r2, #0xff",
+        "0083de9a: 0bdc bgt #0x83deb4",
+        "0083de9c: 30bd pop {r4, r5, pc}",
+        "0083de9e: 5205 lsls r2, r2, #0x15",
+        "0083dea0: 520d lsrs r2, r2, #0x15",
+        "0083dea2: 01d1 bne #0x83dea8",
+        "0083dea4: 4000 lsls r0, r0, #1",
+        "0083dea6: 4008 lsrs r0, r0, #1",
+        "0083dea8: aa1a subs r2, r5, r2",
+        "0083deaa: 07d4 bmi #0x83debc",
+        "0083deac: d040 lsrs r0, r2",
+        "0083deae: 4042 rsbs r0, r0, #0",
+        "0083deb0: ff2a cmp r2, #0xff",
+        "0083deb2: 01dd ble #0x83deb8",
+        "0083deb4: 0020 movs r0, #0",
+        "0083deb6: 30bd pop {r4, r5, pc}",
+        "0083deb8: 0028 cmp r0, #0",
+        "0083deba: fcdd ble #0x83deb6",
+        "0083debc: 4a00 lsls r2, r1, #1",
+        "0083debe: 002b cmp r3, #0",
+        "0083dec0: 01d0 beq #0x83dec6",
+        "0083dec2: 0120 movs r0, #1",
+        "0083dec4: 00e0 b #0x83dec8",
+        "0083dec6: 0020 movs r0, #0",
+        "0083dec8: 1018 adds r0, r2, r0",
+        "0083deca: 0122 movs r2, #1",
+        "0083decc: 5205 lsls r2, r2, #0x15",
+        "0083dece: d042 cmn r0, r2",
+        "0083ded0: f0d8 bhi #0x83deb4",
+        "0083ded2: c817 asrs r0, r1, #0x1f",
+        "0083ded4: c043 mvns r0, r0",
+        "0083ded6: 6040 eors r0, r4",
+        "0083ded8: 30bd pop {r4, r5, pc}"
+      ]
+    }
+  ],
+  "total_instructions": 369,
+  "shared_local_tail": "83df6e branches to83df2c; included in its CFG",
+  "source_owned_global_accesses": [],
+  "protected_or_rom_bodies_followed": false,
+  "argument_register_dependencies_proved": true,
+  "numeric_bit_exact_semantics_exhaustively_proved": false,
+  "public_abi_reference": "https://github.com/ARM-software/abi-aa/blob/2025Q1/rtabi32/rtabi32.rst",
+  "symbol_names_at_application_addresses_independently_proved": false,
+  "changed_original_refusals": 1,
+  "native_execution": false,
+  "device_actions": 0,
+  "canonical_changes": false,
+  "retirement_approved": false,
+  "flash_ready": false,
+  "checker_sha256": "25fe2de1c4faccfee3caa85da0d1f61798c44c1eae1d08800680ca3803456734"
+}

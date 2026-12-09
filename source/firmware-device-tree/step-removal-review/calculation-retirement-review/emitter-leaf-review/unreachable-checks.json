@@ -1,0 +1,184 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "054655992736b40b7e2ae5245590ab982eb049e958abe7710b569f1e715d8a18",
+  "prior_guard_contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "functions": [
+    {
+      "entry": "0x83f068",
+      "code_end": "0x83f0e0",
+      "code_bytes": 120,
+      "kept_pool": "83f0e0..83f0e8,8B,pinned prior guard"
+    },
+    {
+      "entry": "0x83f8e8",
+      "code_end": "0x83f900",
+      "code_bytes": 24,
+      "owned_pool": "83f900..83f904,4B"
+    }
+  ],
+  "observed_references": {
+    "words": [],
+    "branches": [
+      [
+        "0x83f070",
+        "beq",
+        "0x83f076"
+      ],
+      [
+        "0x83f088",
+        "bhs",
+        "0x83f0bc"
+      ],
+      [
+        "0x83f08c",
+        "beq",
+        "0x83f094"
+      ],
+      [
+        "0x83f096",
+        "beq",
+        "0x83f0de"
+      ],
+      [
+        "0x83f0a2",
+        "blo",
+        "0x83f0de"
+      ],
+      [
+        "0x83f0ba",
+        "b",
+        "0x83f0da"
+      ],
+      [
+        "0x83f0d0",
+        "blo",
+        "0x83f0d8"
+      ],
+      [
+        "0x83f0da",
+        "bl",
+        "0x83f8e8"
+      ],
+      [
+        "0x83f0e0",
+        "blt",
+        "0x83f0b4"
+      ],
+      [
+        "0x83f3a6",
+        "bl",
+        "0x83f068"
+      ]
+    ],
+    "adr": [],
+    "literal_loads": [
+      [
+        "0x83f8e8",
+        "0x83f900"
+      ]
+    ]
+  },
+  "literal_consumers": {
+    "0x83f0e0": [
+      "0x83f06a",
+      "0x83f078",
+      "0x83f07c"
+    ],
+    "0x83f0e4": [
+      "0x83f076"
+    ],
+    "0x83f900": [
+      "0x83f8e8"
+    ]
+  },
+  "data_false_branch": {
+    "address": "0x83f0e0",
+    "word": "0x20dbe8",
+    "decoded_target": "0x83f0b4",
+    "actual_pool": true
+  },
+  "observed_dead_fixed_point": [
+    [
+      "0x83f068",
+      "0x83f0e0"
+    ],
+    [
+      "0x83f8e8",
+      "0x83f904"
+    ]
+  ],
+  "maximal_whole_ranges": [
+    {
+      "start": "0x83f068",
+      "end_exclusive": "0x83f0e0",
+      "bytes": 120,
+      "sha256": "d824d688e42087deb34738d24a5a3a4012a2a7b8c4a4f19ffd7eba5983b06e7e"
+    },
+    {
+      "start": "0x83f8e8",
+      "end_exclusive": "0x83f904",
+      "bytes": 28,
+      "sha256": "9599f0f77430d6785d14604d235dab172dc92ae9fa9ce6581d16b7f1831d555a"
+    }
+  ],
+  "maximal_whole_code_and_owned_pool_bytes": 148,
+  "optional_retained_entry_plan": [
+    {
+      "address": "0x83f068",
+      "expected": "f8b5",
+      "optional_replacement": "7047",
+      "meaning": "BX LR preserves inputR0; not ABI-equivalent to the original variable result; no observed live return consumer after guard retirement",
+      "interior_start": "0x83f06a",
+      "end_exclusive": "0x83f0e0",
+      "raw_bytes": 118,
+      "start4_bytes": 116
+    },
+    {
+      "address": "0x83f8e8",
+      "expected": "0549",
+      "optional_replacement": "7047",
+      "meaning": "BX LR preserves inputR0; not ABI-equivalent to the original variable result; no observed live return consumer after guard retirement",
+      "interior_start": "0x83f8ea",
+      "end_exclusive": "0x83f904",
+      "raw_bytes": 26,
+      "start4_bytes": 24
+    }
+  ],
+  "optional_stub_interior_raw_bytes": 144,
+  "optional_stub_start4_bytes": 140,
+  "neighbor_guards": [
+    {
+      "address": "0x83f064",
+      "expected": "70bd0000"
+    },
+    {
+      "address": "0x83f0e0",
+      "expected": "e8db200098852000"
+    },
+    {
+      "address": "0x83f8e4",
+      "expected": "dcdb2000"
+    },
+    {
+      "address": "0x83f904",
+      "expected": "f3b581b01f4b0093"
+    }
+  ],
+  "required_retained": [
+    "Independent83f8bc/83ebd0,shared driver,all numeric helpers,mixed storage,drains/cadence/totals.",
+    "Emitter83f0e0..83f0e8 literal pool stays pinned; no extra8B counted."
+  ],
+  "preconditions": [
+    "Exact approved48B/20B guard replacements installed before execution; their own ingress/source qualification remains required.",
+    "Root reviews whole-entry reuse versus optional2B BXLR entries; neither option is production approved.",
+    "Actual final linked code must introduce no new entry/interior/pointer/PC-load/ADR references into the selected ranges."
+  ],
+  "sample_nonexecution_used_as_unreachability": false,
+  "static_limit": "Observed whole-image halfword direct branch/ADR/PC-load encodings and all byte-aligned32-bit address words only; arbitrary computed ingress not globally disproved.",
+  "qualified_for_packing": false,
+  "qualified_reclaim_bytes": 0,
+  "root_review_required": true,
+  "canonical_changes": false,
+  "firmware_output_created": false,
+  "flash_ready": false
+}

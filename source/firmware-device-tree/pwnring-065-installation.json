@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-11-25T14:20:34.276420+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.6.5",
+  "version_code": 22,
+  "apk_sha256": "716748769692074e6336a2b1fc27682fb88e6683ef18194a0479157f22ee0cb1",
+  "installed_bytes_match_build": true,
+  "upgrade_install": true,
+  "preferences_before_after_compared": false,
+  "firmware_written": false,
+  "launched": true,
+  "touch_scope": "Only DOWN inside the drawn radius99 circle captures scrolling; capture persists until UP/CANCEL or lifecycle cleanup; outside contacts cannot promote on MOVE.",
+  "touch_boundary_host_test": "passed",
+  "animation_or_upload_trigger_added": false
+}

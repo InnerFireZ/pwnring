@@ -1,0 +1,109 @@
+Printedp8, conditions
+
+2.1 Conditions for Entering DLPS Mode
+
+The system can only enter DLPS mode when the following conditions are met the same time.
+1. Idle task is running, while all the rest tasks are in blocked or suspended status, and no ISR occurs.
+2. All the DLPS Check callback functions return true, which are registered by BT Stack, peripherals and
+   application.
+3. SW timer period or task delay period >= 20ms.
+4. BT is in one of the states below and corresponding parameters meet the requirements.
+   1) Standby State
+   2) BT Advertising State, Advertising Interval*0.625ms >=20ms
+                                                                     ntial
+   3) BT Scan State, (Scan Interval – Scan Window)*0.625ms >= 15ms
+
+                                                              de
+   4) BT connection as Master role, Connection interval * 1.25ms > 12.5ms
+   5) BT connection as Slave role, Connection interval* (1+ Slave latency)*1.25ms > 12.5ms
+
+
+   perform the store flow and enter DLPS mode.
+                                                        nfi
+5. Stack, peripherals, and application shall be checked in idle task. If all entry requests are permitted, system will
+
+
+
+                                                Co
+6. If BT module is allowed to enter into DLPS, while platform not, BT module will enter into low power mode,
+   while platform module keeps active. If BT module is not allowed, System will still keep active state.
+
+
+
+Printedp9–10, entry flow
+
+2.3 DLPS Mode Entry Flow
+
+DLPS mode enter flow is shown below.
+1. If a module needs to be inquired before entering DLPS mode, it should register callback function to DLPS
+   Framework first. When DLPS Framework calls the callback functions, each module will inform DLPS
+
+                                    Copyright Realtek Semiconductor Corporation.
+
+                                                All Rights Reserved.                                               9
+                                                                         RTL8762E Deep Low Power State User Guide
+
+   Framework to or not to enter DLPS based on the return value of callback function. BT module is based on
+   platform module. Only when BT module enter DLPS, will system check if platform module needs to enter into
+   DLPS.
+2. If all conditions are satisfied and DLPS is allowed to be entered, the system first check BT module. If enabled,
+   then store BT status and make BT module enter into sleep mode. Platform module is checked next, only when
+   platform module is allowed to enter into sleep mode, platform status is stored and DLPS state is finally
+   entered.
+   1) Inquire BT module whether DLPS mode is allowed to enter.
+   2) BT module store status and enter DLPS.
+   3) Inquire platform module whether DLPS mode is allowed to enter.
+   4) Platform module store status and enter DLPS.
+   5) Send the command to enter DLPS mode.
+
+
+
+Printedp21–22, check and enter contracts
+
+6.2 dlps_check_cb_reg
+                                                        de
+  Prototype
+                                                  nfi
+                                       Table 6-2 dlps_check_cb_reg
+
+                BOOL dlps_check_cb_reg (DLPSEnterCheckFunc func) ;
+
+  Description
+                                          Co
+                Register inquiry callback function to DLPS Framework, and call this function each time
+                before entering DLPS to decide whether DLPS is allowed to enter. DLPS will be
+                disallowed if any inquiry callback function returns FALSE
+
+  Parameters
+                                   ek
+                DLPSEnterCheckFunc func: Inquiry callback function
+
+
+
+6.3 DLPS_IORegUserDlpsEnterCb
+                             alt
+                      Re          Table 6-3 DLPS_IORegUserDlpsEnterC
+
+  Prototype     __STATIC_INLINE void DLPS_IORegUserDlpsEnterCb(DLPS_IO_EnterDlpsCB func);
+
+  Description   DLPS_IO_EnterDlpsCb will be always registered in application sample project, and the
+                callback function is used to save generic peripheral registers when entering DLPS mode
+                and to store special peripheral settings related to application. App-specific peripherals
+                storage actions need to be encapsulated into function and registered through this API
+
+  Parameters    DLPS_IO_EnterDlpsCB func: App-specific peripheral storage function
+
+
+
+
+                                Copyright Realtek Semiconductor Corporation.
+
+                                            All Rights Reserved.                                                21
+                                                                     RTL8762E Deep Low Power State User Guide
+
+  Note: Don’t do time-costing operation in DLPS enter callback, or DLPS wake up may be disturbed. As
+  OS schedule and interrupt are all turned off, it’s not recommended to use OS API in DLPS enter
+  callback function.
+
+
+

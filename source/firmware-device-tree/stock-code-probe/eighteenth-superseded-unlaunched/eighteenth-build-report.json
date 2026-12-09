@@ -1,0 +1,61 @@
+{
+  "apk": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/pwnring-stock-code-probe.apk",
+  "sha256": "1d43df798c525b2dfb7728b7cb2df86ddc766017e8d111c55d90c56755cde516",
+  "bytes": 24973,
+  "package": "com.bako.pwnringstockprobe",
+  "trace": "/data/user/0/com.bako.pwnringstockprobe/files/trace.jsonl",
+  "plan_check": "PASS: four exact C0 ranges read twice, 128 packet mutations rejected; repeated stock/literal/current-pointer gates; no write commands",
+  "purpose": "Fixed allowlisted read twice with identity pin stock R11C1.00.12; exact address/length in ProbePlan.java",
+  "installed": false,
+  "version_code": 18,
+  "expected_operations": 13,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x813afc",
+      "bytes": 512,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x813afc": "Actual callback registration target of native816434 BL in captured tenth816404 page.512B covers that function and transport actual813b50 submission target from measured811416 plus neighbor813c00, combining two exact current call edges in one code-only region."
+  },
+  "512_byte_budget": {
+    "prior_actual_512_read_durations_ms": [
+      550,
+      552,
+      584,
+      565,
+      531,
+      548
+    ],
+    "per_operation_timeout_ms": 5000,
+    "overall_timeout_ms": 120000
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false,
+  "launched": false,
+  "seventeenth_snapshot_unchanged": true,
+  "cccd_transport_unchanged": true,
+  "source_sha256": {
+    "ProbePlan.java": "4155177dc167f17a7c4f9ea10954e8c754849d00863a7b639c522e1072900fa4",
+    "ProbeActivity.java": "45f4432c366ee7123118edd4bcf3ab4490ef44f8f8fab0952c6fba34b35b3227",
+    "AndroidManifest.xml": "f1425cd2cfcbdeae96362c24c266f9b012feaba8e8c484fd55f799da7a42271f",
+    "build.py": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c"
+  }
+}

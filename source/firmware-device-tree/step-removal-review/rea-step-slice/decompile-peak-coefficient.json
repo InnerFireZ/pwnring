@@ -1,0 +1,334 @@
+{
+  "evidence_id": "ev_1c665f3c27f0b58750eb75e6706f85959d659ce3ff6f14534e9c539af23f2ce9",
+  "evidence_format": 2,
+  "subject": {
+    "identity": {
+      "kind": "file",
+      "sha256": "a24c6f153067ff006af4781bd37ae2a283d60cbe186d39de39547b0dd8ebdaef",
+      "selection": null,
+      "format": "elf",
+      "architecture": "arm"
+    },
+    "name": "original-analysis.elf",
+    "local_path": "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/rea-step-slice/original-analysis.elf"
+  },
+  "provider": {
+    "id": "rea-workflow",
+    "name": "REA composed investigation workflow",
+    "version": "1"
+  },
+  "analysis_profile": {
+    "provider": {
+      "id": "rea-workflow",
+      "name": "REA composed investigation workflow",
+      "version": "1"
+    },
+    "parameters": {
+      "upstream_analysis_profile": {
+        "provider": {
+          "id": "ghidra",
+          "name": "Ghidra",
+          "version": "12.2"
+        },
+        "parameters": {
+          "target_kind": "executable",
+          "target_format": "elf",
+          "architecture": "arm",
+          "available_architectures": [
+            "arm"
+          ],
+          "import_mode": "ephemeral-source-immutable",
+          "producer": {
+            "rea_version": "6.10.1",
+            "sources_sha256": "2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f"
+          },
+          "annotation_policy": "atomic-function-entry-metadata",
+          "loader_relocation_semantics": "volatile-unapplied-relocation-destinations",
+          "no_return_repair": "returning-imports-decoded-return",
+          "process_launch": "inspected-jvm-launch-support",
+          "decompiler_jump_loads": true,
+          "loader": "auto-from-header",
+          "language_id": "auto-from-header",
+          "compiler_spec_id": "auto-default",
+          "analyzer_preset": "ghidra-default",
+          "function_coordinate_context": {
+            "kind": "native-function-coordinate-context-v1",
+            "selected_image": null,
+            "mapping_sha256": "55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198"
+          }
+        },
+        "digest": "67e3bc83b458364f47c21914d4f0910455aae88f169cf3764eab6198aa637fe5"
+      },
+      "source_limitations": "provider-operation-caveats-v1",
+      "workflow_revision": 4
+    },
+    "digest": "8fb594159caa2bd587d734b7e384f14869e093a74f33204f2bdcb35784e6f60f"
+  },
+  "predicate_type": "rea.analysis",
+  "operation": "batch_decompile",
+  "parameters": {
+    "addresses": [
+      "0x83f904",
+      "0x83f42c",
+      "0x83e918",
+      "0x83f594"
+    ]
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "items": [
+      {
+        "address": "0x83f904",
+        "procedure": {
+          "status": "resolved",
+          "address": "0x83f904",
+          "name": "FUN_0083f904"
+        },
+        "status": "ok",
+        "pseudocode": "\nundefined8 FUN_0083f904(undefined1 *param_1,undefined1 *param_2)\n\n{\n  uint uVar1;\n  uint extraout_r1;\n  uint extraout_r1_00;\n  uint uVar2;\n  uint uVar3;\n  uint uVar4;\n  uint uVar5;\n  uint uVar6;\n  \n  uVar1 = (uint)DAT_0020dc0c;\n  FUN_0083d57e(uVar1 + 1,9);\n  FUN_0083d57e(uVar1 + 4,9);\n  *param_1 = 0;\n  uVar3 = 0;\n  *param_2 = 0;\n  uVar1 = (uint)*(ushort *)(extraout_r1 * 2 + 0x20dc0e);\n  uVar2 = extraout_r1;\n  uVar5 = extraout_r1;\n  uVar6 = extraout_r1;\n  while (DAT_0020dc0c != uVar2) {\n    uVar4 = (uint)*(ushort *)(uVar2 * 2 + 0x20dc0e);\n    if (uVar3 <= uVar4) {\n      uVar3 = uVar4;\n      uVar5 = uVar2;\n    }\n    if (uVar4 <= uVar1) {\n      uVar1 = uVar4;\n      uVar6 = uVar2;\n    }\n    uVar2 = uVar2 + 1 & 0xff;\n    if (8 < uVar2) {\n      uVar2 = 0;\n    }\n  }\n  if (uVar5 == extraout_r1_00) {\n    *param_1 = 1;\n  }\n  else {\n    uVar3 = 0;\n    if (uVar6 == extraout_r1_00) {\n      *param_2 = 1;\n      uVar3 = uVar1;\n    }\n  }\n  return CONCAT44(0x20dc08,uVar3);\n}\n\n",
+        "limitations": [
+          "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+          "Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).",
+          "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+          "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+          "Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.",
+          "External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+          "Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+          "Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+        ]
+      },
+      {
+        "address": "0x83f42c",
+        "procedure": {
+          "status": "resolved",
+          "address": "0x83f42c",
+          "name": "FUN_0083f42c"
+        },
+        "status": "ok",
+        "pseudocode": "\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\n\nvoid FUN_0083f42c(int param_1)\n\n{\n  int iVar1;\n  uint uVar2;\n  \n  if (DAT_0020dc68 < 3) {\n    DAT_0020dc68 = DAT_0020dc68 + 1;\n  }\n  _DAT_0020dc70 = _DAT_0020dc70 + (param_1 - (uint)*(ushort *)((uint)DAT_0020dc69 * 2 + 0x20dc74));\n  *(short *)((uint)DAT_0020dc69 * 2 + 0x20dc74) = (short)param_1;\n  DAT_0020dc69 = DAT_0020dc69 + 1;\n  if (2 < DAT_0020dc69) {\n    DAT_0020dc69 = 0;\n  }\n  _DAT_0020dc6c = 0x7fffffff;\n  for (iVar1 = 0; iVar1 < (int)(uint)DAT_0020dc68; iVar1 = iVar1 + 1) {\n    uVar2 = (uint)*(ushort *)(iVar1 * 2 + 0x20dc74);\n    if (uVar2 < _DAT_0020dc6c) {\n      _DAT_0020dc6c = uVar2;\n    }\n  }\n  return;\n}\n\n",
+        "limitations": [
+          "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+          "Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).",
+          "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+          "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+          "Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.",
+          "External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+          "Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+          "Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+        ]
+      },
+      {
+        "address": "0x83e918",
+        "procedure": {
+          "status": "unknown",
+          "error": {
+            "code": "invalid_request",
+            "category": "invalid_input",
+            "message": "No procedure exists at the requested address: 0x83e918; Ghidra image base: 0x820000. Choose an observed analysis address. CLI: rea search <path> . --kind procedures --mode regex --provider ghidra --json; MCP: list_procedures. Inspect the loaded base and source mappings with CLI rea analyze <path> --provider ghidra --json and rea inspect-native-load-image <path> --provider ghidra --json, or MCP binary_overview and inspect_native_load_image. Repeat the original target options. For decompile, select source coordinates explicitly with --file-offset=0x... or MCP procedure file-offset:0x....",
+            "retryable": false,
+            "remediation": {
+              "action": "Use list_procedures or search_procedures to inspect the current Ghidra inventory and choose an observed name or address. An absent entry does not prove the function is absent from the artifact. Code that auto-analysis did not reach, such as a handler entered only through a runtime-filled dispatch table, has no Ghidra function. To analyze it from a known entry address, declare that address as a `function` seed in REA_GHIDRA_SEED_FILE for a new REA process; that session's seed outcome limitation counts created and failed function seeds."
+            },
+            "details": {
+              "operation": "procedure_address",
+              "issues": [
+                {
+                  "path": [
+                    "procedure"
+                  ],
+                  "reason": "invalid_value",
+                  "message": "No procedure exists at the requested address: 0x83e918; Ghidra image base: 0x820000. Choose an observed analysis address. CLI: rea search <path> . --kind procedures --mode regex --provider ghidra --json; MCP: list_procedures. Inspect the loaded base and source mappings with CLI rea analyze <path> --provider ghidra --json and rea inspect-native-load-image <path> --provider ghidra --json, or MCP binary_overview and inspect_native_load_image. Repeat the original target options. For decompile, select source coordinates explicitly with --file-offset=0x... or MCP procedure file-offset:0x....",
+                  "observed": {
+                    "procedure": "0x83e918"
+                  }
+                }
+              ],
+              "related_operations": [
+                "list_procedures",
+                "search_procedures"
+              ],
+              "diagnostics": {
+                "diagnostic_scope": "request",
+                "target_path": "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/rea-step-slice/original-analysis.elf",
+                "target_sha256": "a24c6f153067ff006af4781bd37ae2a283d60cbe186d39de39547b0dd8ebdaef",
+                "transport": "unix-socket",
+                "provider_version": "12.2",
+                "profile_digest": "67e3bc83b458364f47c21914d4f0910455aae88f169cf3764eab6198aa637fe5",
+                "run_id": "016766ce-5de2-4875-bb1c-e5a9e2376076",
+                "runtime_root": "/tmp/rea-ghidra-hnEaQ7",
+                "endpoint_path": "/tmp/rea-ghidra-hnEaQ7/bridge.sock",
+                "project_root": "/tmp/rea-ghidra-hnEaQ7/project",
+                "ghidra_log_path": "/tmp/rea-ghidra-hnEaQ7/ghidra.log",
+                "script_log_path": "/tmp/rea-ghidra-hnEaQ7/script.log",
+                "process_id": 1532207,
+                "configured_jvm_max_heap": "2G",
+                "exit_code": null,
+                "exit_signal": null,
+                "stop_requested": false,
+                "diagnostic_truncated": false,
+                "output_incomplete": false,
+                "failure_output": {
+                  "stdout": {
+                    "text": "",
+                    "bytes": 0,
+                    "retained_bytes": 0
+                  },
+                  "stderr": {
+                    "text": "",
+                    "bytes": 0,
+                    "retained_bytes": 0
+                  },
+                  "complete": true,
+                  "launcher_failures": {
+                    "failures": [],
+                    "truncated": false
+                  },
+                  "observed_oome": []
+                },
+                "failure_cause": {
+                  "name": "GhidraRemoteError",
+                  "message": "No procedure exists at the requested address: 0x83e918; Ghidra image base: 0x820000. Choose an observed analysis address. CLI: rea search <path> . --kind procedures --mode regex --provider ghidra --json; MCP: list_procedures. Inspect the loaded base and source mappings with CLI rea analyze <path> --provider ghidra --json and rea inspect-native-load-image <path> --provider ghidra --json, or MCP binary_overview and inspect_native_load_image. Repeat the original target options. For decompile, select source coordinates explicitly with --file-offset=0x... or MCP procedure file-offset:0x....",
+                  "code": "procedure_not_found"
+                },
+                "failure_kind": "remote",
+                "failure_message": "No procedure exists at the requested address: 0x83e918; Ghidra image base: 0x820000. Choose an observed analysis address. CLI: rea search <path> . --kind procedures --mode regex --provider ghidra --json; MCP: list_procedures. Inspect the loaded base and source mappings with CLI rea analyze <path> --provider ghidra --json and rea inspect-native-load-image <path> --provider ghidra --json, or MCP binary_overview and inspect_native_load_image. Repeat the original target options. For decompile, select source coordinates explicitly with --file-offset=0x... or MCP procedure file-offset:0x....",
+                "remote_code": "procedure_not_found",
+                "remote_message": "No procedure exists at the requested address: 0x83e918; Ghidra image base: 0x820000. Choose an observed analysis address. CLI: rea search <path> . --kind procedures --mode regex --provider ghidra --json; MCP: list_procedures. Inspect the loaded base and source mappings with CLI rea analyze <path> --provider ghidra --json and rea inspect-native-load-image <path> --provider ghidra --json, or MCP binary_overview and inspect_native_load_image. Repeat the original target options. For decompile, select source coordinates explicitly with --file-offset=0x... or MCP procedure file-offset:0x...."
+              }
+            }
+          }
+        },
+        "status": "error",
+        "error": {
+          "code": "invalid_request",
+          "category": "invalid_input",
+          "message": "File offset 0x83e918 has no loaded source mapping for the admitted target file; Ghidra image base: 0x820000. Inspect mappings with rea inspect-native-load-image <path> --provider ghidra --json or MCP inspect_native_load_image.",
+          "retryable": false,
+          "remediation": {
+            "action": "Use inspect_native_load_image to inspect the admitted file's loaded mappings, then select an offset with an observed mapping. A missing mapping does not prove the file contains no relevant data."
+          },
+          "details": {
+            "operation": "procedure_pseudo_code",
+            "issues": [
+              {
+                "path": [
+                  "procedure"
+                ],
+                "reason": "invalid_value",
+                "message": "File offset 0x83e918 has no loaded source mapping for the admitted target file; Ghidra image base: 0x820000. Inspect mappings with rea inspect-native-load-image <path> --provider ghidra --json or MCP inspect_native_load_image.",
+                "observed": {
+                  "procedure": "0x83e918"
+                }
+              }
+            ],
+            "related_operations": [
+              "inspect_native_load_image"
+            ],
+            "diagnostics": {
+              "diagnostic_scope": "request",
+              "target_path": "/home/bako/ring/analysis/r11c-1304-stock/step-removal-review/rea-step-slice/original-analysis.elf",
+              "target_sha256": "a24c6f153067ff006af4781bd37ae2a283d60cbe186d39de39547b0dd8ebdaef",
+              "transport": "unix-socket",
+              "provider_version": "12.2",
+              "profile_digest": "67e3bc83b458364f47c21914d4f0910455aae88f169cf3764eab6198aa637fe5",
+              "run_id": "016766ce-5de2-4875-bb1c-e5a9e2376076",
+              "runtime_root": "/tmp/rea-ghidra-hnEaQ7",
+              "endpoint_path": "/tmp/rea-ghidra-hnEaQ7/bridge.sock",
+              "project_root": "/tmp/rea-ghidra-hnEaQ7/project",
+              "ghidra_log_path": "/tmp/rea-ghidra-hnEaQ7/ghidra.log",
+              "script_log_path": "/tmp/rea-ghidra-hnEaQ7/script.log",
+              "process_id": 1532207,
+              "configured_jvm_max_heap": "2G",
+              "exit_code": null,
+              "exit_signal": null,
+              "stop_requested": false,
+              "diagnostic_truncated": false,
+              "output_incomplete": false,
+              "failure_output": {
+                "stdout": {
+                  "text": "",
+                  "bytes": 0,
+                  "retained_bytes": 0
+                },
+                "stderr": {
+                  "text": "",
+                  "bytes": 0,
+                  "retained_bytes": 0
+                },
+                "complete": true,
+                "launcher_failures": {
+                  "failures": [],
+                  "truncated": false
+                },
+                "observed_oome": []
+              },
+              "failure_cause": {
+                "name": "GhidraRemoteError",
+                "message": "File offset 0x83e918 has no loaded source mapping for the admitted target file; Ghidra image base: 0x820000. Inspect mappings with rea inspect-native-load-image <path> --provider ghidra --json or MCP inspect_native_load_image.",
+                "code": "file_offset_unmapped"
+              },
+              "failure_kind": "remote",
+              "failure_message": "File offset 0x83e918 has no loaded source mapping for the admitted target file; Ghidra image base: 0x820000. Inspect mappings with rea inspect-native-load-image <path> --provider ghidra --json or MCP inspect_native_load_image.",
+              "remote_code": "file_offset_unmapped",
+              "remote_message": "File offset 0x83e918 has no loaded source mapping for the admitted target file; Ghidra image base: 0x820000. Inspect mappings with rea inspect-native-load-image <path> --provider ghidra --json or MCP inspect_native_load_image."
+            }
+          }
+        }
+      },
+      {
+        "address": "0x83f594",
+        "procedure": {
+          "status": "resolved",
+          "address": "0x83f594",
+          "name": "FUN_0083f594"
+        },
+        "status": "ok",
+        "pseudocode": "\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\n\nint FUN_0083f594(void)\n\n{\n  int iVar1;\n  \n  iVar1 = _DAT_0020dc28;\n  if (_DAT_0020dc28 < 0) {\n    iVar1 = -_DAT_0020dc28;\n  }\n  return iVar1;\n}\n\n",
+        "limitations": [
+          "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+          "Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).",
+          "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+          "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+          "Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.",
+          "External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+          "Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+          "Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+        ]
+      }
+    ],
+    "total": 4,
+    "succeeded": 3,
+    "failed": 1
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Derived by an REA composed workflow.",
+    "Ghidra (ghidra 12.2) address_name, procedure_address, procedure_pseudo_code: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+    "Ghidra (ghidra 12.2) address_name, procedure_address, procedure_pseudo_code: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+    "Ghidra (ghidra 12.2) address_name, procedure_address, procedure_pseudo_code: Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).",
+    "Ghidra (ghidra 12.2) address_name, procedure_address, procedure_pseudo_code: Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.",
+    "Ghidra (ghidra 12.2) address_name, procedure_address, procedure_pseudo_code: Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+    "Ghidra (ghidra 12.2) address_name, procedure_address, procedure_pseudo_code: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+    "Ghidra (ghidra 12.2) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.",
+    "Ghidra (ghidra 12.2) procedure_pseudo_code: External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+    "Ghidra (ghidra 12.2) procedure_pseudo_code: Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "address",
+      "address": "0x83f904"
+    },
+    {
+      "kind": "address",
+      "address": "0x83f42c"
+    },
+    {
+      "kind": "address",
+      "address": "0x83f594"
+    }
+  ],
+  "evidence_links": []
+}

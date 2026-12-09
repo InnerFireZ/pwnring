@@ -1,0 +1,57 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "command": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-std=c11",
+    "-fsyntax-only",
+    "-Werror",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/display-contract-review/uart_layout.c"
+  ],
+  "cases": [
+    {
+      "case": "fifo_empty_without_shift_empty",
+      "returned": true,
+      "fifo_bytes": "55aa030100064f4f07320315000000000000",
+      "status_reads": 3,
+      "final_status": "0x20",
+      "no_rx_or_controller_ack_access": true,
+      "passed": true
+    },
+    {
+      "case": "shift_empty_without_fifo_flag",
+      "returned": false,
+      "fifo_bytes": "55aa030100064f4f07320315000000000000",
+      "status_reads": 166,
+      "final_status": "0x40",
+      "no_rx_or_controller_ack_access": true,
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/display-contract-review/check_contract.py": "8c0d142a4b22a8b0b1791762b586047dbca94a69a758e5f35f9bcaa93e067b41",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/display-contract-review/uart_layout.c": "2adb22f8af8e9e8e2065edd46eea60d234f1865e121b58ec1c5ad993ffa8a000",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "/home/bako/ring/analysis/r11c-1304-stock/platform-port/check_stock_ports.py": "5564ed8ee8d7f878b8a64ede7c45b99da39cae2f1fe5d53b6adc487d0bfc66de",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/rtl876x.h": "176be5f523c9d0f08e3bc7282a744ce4d5587e6be04ad01cff55193376a7b077",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_uart.h": "03e684bf131b4d96b7d11ee48eb4f153e3bde07cf8cf9eb1218ffcd2ed6d74e4",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/peripheral/rtl876x_uart.c": "de57209c9a37db76a0f6c5b9d84b7d3326b028983d5a5d6b94f85c3d59fc9d28",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/io_sample/UART/GDMA/io_uart.c": "878d2904dfaccabe92ed30b165740ebe49e9897ef61803f612dc10ec4cee5d2b",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_nonradio.c": "1837e47a29b92a9a4db01148c40bbbd19a44c7027cdd25d848bf9c3d4cf37bf5"
+  },
+  "substitutions": [
+    "existing ROM zero/copy helpers",
+    "brightness timer",
+    "modeled UART LSR status and captured FIFO writes"
+  ],
+  "strongest_return_contract": "local FIFO submission/drain; no shift-empty or controller ACK",
+  "bounded_native_progress": false,
+  "physical_completion_proved": false,
+  "stock_display_exclusive_ownership_proved": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

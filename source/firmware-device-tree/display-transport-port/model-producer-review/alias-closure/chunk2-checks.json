@@ -1,0 +1,470 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "five_units": [
+    {
+      "start": "0x83091e",
+      "end_exclusive": "0x830920",
+      "role": "no-op pointer consumer",
+      "sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8"
+    },
+    {
+      "start": "0x828bfe",
+      "end_exclusive": "0x828c12",
+      "role": "timer registration",
+      "sha256": "5a4719d638e22c1b07765645e0db01e5c73e8ab60d4b9ce8c91db1494c06faa2"
+    },
+    {
+      "start": "0x8289b6",
+      "end_exclusive": "0x8289fa",
+      "role": "initial numeric estimator",
+      "sha256": "3351445c8312df376347dc36d4534c55a899ebf222e1b004843c9b42c2b4aa17"
+    },
+    {
+      "start": "0x8289fa",
+      "end_exclusive": "0x828b56",
+      "role": "ordinary periodic numeric estimator",
+      "sha256": "fd763f95bc5bebc06cf6e3e5d11e786fee1f986c04aecfc050d5011a32db261d"
+    },
+    {
+      "start": "0x8288a8",
+      "end_exclusive": "0x8288b2",
+      "role": "startup read site",
+      "sha256": "a5582161371ba6a5b50bfb76b09938c58aed15848aa376e39583818b90ea70fa"
+    }
+  ],
+  "native_cases": [
+    {
+      "unit": "83091e actual BXLR",
+      "args_unchanged": true,
+      "no_state_access": true,
+      "events": [],
+      "passed": true
+    },
+    {
+      "unit": "828bfe timer registration",
+      "callback_body_not_run": true,
+      "events": [
+        {
+          "kind": "timer_registration_boundary",
+          "args": [
+            2136736,
+            8554935,
+            400,
+            0
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": "initial estimator",
+      "charging_bit": 0,
+      "old": 50,
+      "prediction": 50,
+      "stored": 50,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x8289c0",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "store",
+          "pc": "0x8289e6",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 50
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    },
+    {
+      "unit": "initial estimator",
+      "charging_bit": 1,
+      "old": 50,
+      "prediction": 10,
+      "stored": 55,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x8289c0",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x829244"
+        },
+        {
+          "kind": "store",
+          "pc": "0x8289f4",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 10
+        },
+        {
+          "kind": "store",
+          "pc": "0x8289f0",
+          "address": "0x209ab3",
+          "size": 1,
+          "value": 1
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    },
+    {
+      "unit": "periodic estimator",
+      "charging_bit": 0,
+      "old": 50,
+      "prediction": 40,
+      "stored": 50,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a04",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b00",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 49
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x82c7c2",
+          "arg0": 12
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b44",
+          "address": "0x209a9d",
+          "size": 1,
+          "value": 49
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x827128",
+          "arg0": 2
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    },
+    {
+      "unit": "periodic estimator",
+      "charging_bit": 0,
+      "old": 40,
+      "prediction": 80,
+      "stored": 40,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a04",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b44",
+          "address": "0x209a9d",
+          "size": 1,
+          "value": 40
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x827128",
+          "arg0": 2
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    },
+    {
+      "unit": "periodic estimator",
+      "charging_bit": 0,
+      "old": 10,
+      "prediction": 80,
+      "stored": 10,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a04",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b30",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 11
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x82c7c2",
+          "arg0": 12
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b44",
+          "address": "0x209a9d",
+          "size": 1,
+          "value": 11
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x827128",
+          "arg0": 2
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    },
+    {
+      "unit": "periodic estimator",
+      "charging_bit": 1,
+      "old": 50,
+      "prediction": 60,
+      "stored": 50,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a04",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x83df7e"
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x83d9d0"
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x83dee4"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a34",
+          "address": "0x209a9e",
+          "size": 2,
+          "value": 300
+        },
+        {
+          "kind": "store",
+          "pc": "0x828aaa",
+          "address": "0x209ab3",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b44",
+          "address": "0x209a9d",
+          "size": 1,
+          "value": 50
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x827128",
+          "arg0": 2
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    },
+    {
+      "unit": "periodic estimator",
+      "charging_bit": 1,
+      "old": 70,
+      "prediction": 60,
+      "stored": 70,
+      "events": [
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82890e"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a04",
+          "address": "0x209aa6",
+          "size": 2,
+          "value": 3000
+        },
+        {
+          "kind": "opaque_numeric_query",
+          "pc": "0x82894c"
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a84",
+          "address": "0x209ab2",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a8e",
+          "address": "0x209ab0",
+          "size": 1,
+          "value": 71
+        },
+        {
+          "kind": "store",
+          "pc": "0x828a9c",
+          "address": "0x209ab2",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x82c7c2",
+          "arg0": 12
+        },
+        {
+          "kind": "store",
+          "pc": "0x828aaa",
+          "address": "0x209ab3",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "kind": "store",
+          "pc": "0x828b44",
+          "address": "0x209a9d",
+          "size": 1,
+          "value": 71
+        },
+        {
+          "kind": "opaque_notification",
+          "pc": "0x827128",
+          "arg0": 2
+        }
+      ],
+      "charging_flag_preserved": true,
+      "passed": true
+    }
+  ],
+  "native_case_count": 9,
+  "fifth_site_static_only": true,
+  "references": {
+    "0x83091e": {
+      "branches": [
+        "0x828b46"
+      ],
+      "words": []
+    },
+    "0x828bfe": {
+      "branches": [
+        "0x829308"
+      ],
+      "words": []
+    },
+    "0x8289b6": {
+      "branches": [],
+      "words": [
+        "0x828d1c"
+      ]
+    },
+    "0x8289fa": {
+      "branches": [
+        "0x8271e6"
+      ],
+      "words": []
+    }
+  },
+  "newly_classified_charging_base_loads": [
+    "0x8288a8",
+    "0x8289bc",
+    "0x828a00",
+    "0x828a1c",
+    "0x828a30",
+    "0x828a64",
+    "0x828bfe"
+  ],
+  "remaining_observed_charging_base_loads": [],
+  "structure_pointer_escape83091e_resolved": "Actual2-byte BXLR preserves args, touches no state, invokes no callbacks",
+  "finite_literal_family_direct_flag_writers": [
+    "828cec bit0 RMW",
+    "828bf6 memclr209aa4/16"
+  ],
+  "config_aliases_deferred": true,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/check_chunk2.py": "f34b678558b9761f668271cb853bd4a1382b17aa05da5ac708ee954358fc0796",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/chunk1-checks.json": "5622467801cc1f946be47298388897bea8a9335cff20e31935ea3c575a2c0bac",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/producer-checks.json": "7f3e2a868221ad5234d2a42fd960bbeef19f31118dc52b6a8317ac78817617b3"
+  },
+  "substitutions": [
+    "82890e raw measurement,82894c numeric conversion,829244/829312 readiness queries modeled without bodies",
+    "Floating helper returns at83df7e/83d9d0/83dee4 controlled for one accumulator path; implementations not followed",
+    "829c90 timer registration and82c7c2/827128 notifications record args and return",
+    "Power-query/action boundaries827db8/82759e fail closed and are never entered"
+  ],
+  "all_global_writers_proved": false,
+  "hooks_installed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,33 @@
+{
+  "production_object_sha256": "1ee39f552c8450a41168f4e8e7481bff8cd82935538a3d99fe137024d3b5c09b",
+  "production_source_receipt_mismatches": [
+    "analysis/r11c-1304-stock/runtime-port/hid_runtime.c",
+    "analysis/r11c-1304-stock/runtime-port/runtime_test.c",
+    "analysis/r11c-1304-stock/runtime-port/stock17_services_check.py"
+  ],
+  "patch_checks": {
+    "sites": 9,
+    "decoded_calls": 7,
+    "bl_boundaries": 18,
+    "rejected": 12
+  },
+  "assembly_checks": {
+    "temporary_fixtures": 4,
+    "rejected": 33
+  },
+  "release_checks": {
+    "coherent_temporary_fixture": true,
+    "rejected": 15
+  },
+  "owned_source_sha256": {
+    "analysis/r11c-1304-stock/image-layout/reviewed_patches.py": "6511b90c2049257380d9aba9b30a2ab2ec66e1c3438007f5039798b7ee0808a7",
+    "analysis/r11c-1304-stock/image-layout/check_reviewed_patches.py": "d85f78fd9cae265059262f43323a7f3241d65b12d0a12a27fe4e77654564d092",
+    "analysis/r11c-1304-stock/image-layout/check_assembly.py": "cbbc3df695c61448d5d7e1556dfd568fa71836a00ab0f9acb9bddf08660ddf4f",
+    "analysis/r11c-1304-stock/image-layout/release-integration/verify_release.py": "a13a61ccaa297d472ea3f428533fff0f9907704a157ba5f1675fc82fa19805d9",
+    "analysis/r11c-1304-stock/image-layout/release-integration/check_verify_release.py": "63944555a93c7d16ba4b35c4e7752d9ef5a4609b1569dbd17c7bb216d54fc042",
+    "analysis/r11c-1304-stock/image-layout/release-integration/INTEGRATION-GAPS.md": "6c4f71503636da04d3898cf909586407f23a919135c16f7bba43e4f069d4c7f2"
+  },
+  "complete_activation_manifest": false,
+  "install_approved": false,
+  "flash_ready": false
+}

@@ -1,0 +1,7 @@
+{
+  "original_sha256": "9284ffc86c1ad0e94b44093d0546a6feb99ec2ae4468f7f5e607bd6f700c3d5b",
+  "variant_sha256": "c574d0d4981559709019e610bc98da4cdf1fbb7c2dc00bc25b683857bba676ce",
+  "old": "if(action==PLACEMENT_SHOW){work->frame[2]=0;work->frame[3]=6;work->frame[4]=work->frame[5]=0x4f;work->frame[6]=7;}",
+  "new": "if(action==PLACEMENT_SHOW){work->frame[0]=3;work->frame[2]=0;work->frame[3]=6;work->frame[4]=work->frame[5]=0x4f;work->frame[6]=7;work->frame[7]=0x32;for(unsigned i=10;i<16;i++)work->frame[i]=0;}",
+  "only_show_template_changed": true
+}

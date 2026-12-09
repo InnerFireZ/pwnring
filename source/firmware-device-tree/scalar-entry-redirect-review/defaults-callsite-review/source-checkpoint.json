@@ -1,0 +1,18 @@
+{
+  "files": {
+    "check_callsite.py": "a7b230e4f38934dd248e4b3b20ba51d9f682ecacf65c87f0a606ca849ae32e5a",
+    "checks.json": "5f2345e2c6fa273fd72d194bcf450bdefe0266ee66de471b061a23f763698522",
+    "commands.json": "fbc2cdf92f36ca3c299d4f3cfce321ff0814cb587d043ad2fddd761f0daf9825",
+    "RE-STATE.md": "5343cf6828b04989ee603829c2fe83c6b05f3ddd232c916ee9dfc8d6a8ef7b31"
+  },
+  "paired_cases": 8,
+  "native_comparison_executions": 16,
+  "only_caller_instruction": "8272b0,4-byteBL",
+  "stopped_before": "8272b4",
+  "frozen_prototypes_unchanged": true,
+  "production_state_unbound": true,
+  "callsite_installed": false,
+  "allocation": false,
+  "firmware_or_packing_changed": false,
+  "flash_ready": false
+}

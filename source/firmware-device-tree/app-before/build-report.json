@@ -1,0 +1,31 @@
+{
+  "apk": "/home/bako/ring/android/dist/orbit-ring.apk",
+  "bytes": 78291,
+  "sha256": "b934a9fbe8aca7aa54436145a1266049c5ad95d57d1827cd4156deb7fb1dff7c",
+  "package": "com.bako.ringlab",
+  "min_sdk": 26,
+  "target_sdk": 35,
+  "signature_verified": true,
+  "protocol_self_test": "passed",
+  "tap_controller_self_test": "passed",
+  "notification_window_self_test": "passed",
+  "installed": false,
+  "source_sha256": {
+    "src/com/bako/ringlab/AutoConnectReceiver.java": "d81a9e08a7d34afd97a1b2e4f69461425320b91089f155f720d5f65079eb088b",
+    "src/com/bako/ringlab/HidScript.java": "ecbb5d762fc4a36c454e25996ff1d4d34bfad8d90ae98c51b840b38c7afd2a54",
+    "src/com/bako/ringlab/HidTransfer.java": "4c50279ae5e7d5eaca206055e96949b0cff86dfdcf55da7fd37d787876574454",
+    "src/com/bako/ringlab/MainActivity.java": "e404c3407aeb6ddc394383ec1c1a1939252f1627c87c6853f0c79b9138d38370",
+    "src/com/bako/ringlab/NotificationBridge.java": "941a6ab34fec544c741fb809512e7967665c0f6a0f3904912cbb59c6614a90b1",
+    "src/com/bako/ringlab/NotificationWindow.java": "022afae8af19cc1756bcaae014ce9d1ca825c2f378755a60bd3715742171fe9b",
+    "src/com/bako/ringlab/Protocol.java": "e64908ce32b61f6552e29a1b02e47466d07be9a90f5748aab6f53ada1c8671b9",
+    "src/com/bako/ringlab/RingPreview.java": "89b40b19e271d95fb0dd09005ef8797dc585ef2b0a03b85971db0779955fd2b8",
+    "src/com/bako/ringlab/RingService.java": "23bffe8710e5c2f1231d439a051ed9a061c6071c215dcbe9ab70e6326c9cdecd",
+    "src/com/bako/ringlab/TapController.java": "71012332dd0ac78a6d26d7795732e87cc61936e4031561eed8b877ac458f51af",
+    "build/generated/com/bako/ringlab/R.java": "a294ef8e24bedc3a0228dee3ae997ae69efbe4f46f3fd013097b88b4ef5b0a2f",
+    "AndroidManifest.xml": "e48f7ddcec7abd609a6b034bd7a8daaeb4c16c6cd5820171d28ed666fff728ea",
+    "res/drawable/ic_ring.xml": "bdba093513b817c2b7c33da1aad83d805d697c97af8df21725b28e8640ecefa2",
+    "res/values/styles.xml": "69cc4d1f8e3886fbd5856ccc85a84520f8cc6609ca9ed8bf50fb20e4a800d50f"
+  },
+  "hid_compiler_self_test": "passed",
+  "hid_transfer_self_test": "passed"
+}

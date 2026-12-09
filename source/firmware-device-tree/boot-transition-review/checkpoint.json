@@ -1,0 +1,35 @@
+{
+  "status": "source-audit-complete-transition-unqualified",
+  "new_evidence": [
+    "Both exact originals match actual supplied vendor M0+ header layout",
+    "Both declared ROM UUIDs match supplied rom_uuid.h",
+    "Both SDK version/commit/customer records match supplied SDK 1.4.1 build 0 / 0x1201a39e / sdk#####",
+    "Saved vendor startup offer matches current hardware/source12 and exact original stock17 bytes; no new device/network action",
+    "Same unique 60-byte stock12/17 application finalizer passes six ordinary-transfer cases; checks phase and byte count, not whole-image validation",
+    "Static activation helpers request same-offset persistent saves of164B(stock12) versus100B(stock17); field compatibility unqualified",
+    "Four ordinary loaders/default callers request164/100 bytes, same magic-only check and no valid-record conversion in these bodies; compatible field meanings remain unproved"
+  ],
+  "verification": "Vendor header compile and 2 original metadata pins / 5 rejects (existing); saved official offer byte check; 6 isolated original application-finalizer cases (new)",
+  "remaining_gap": [
+    "Installed stock12 complete whole-image validation/commit/reset contract",
+    "Current R11C active/temp map and bank/copy path including companion-image requirements",
+    "Retained boot environment compatibility with stock17-derived application and persistent configuration"
+  ],
+  "canonical_packing_changes": false,
+  "device_calls": 0,
+  "firmware_artifacts_written": 0,
+  "flash_ready": false,
+  "files": {
+    "vendor_layout_check.c": "e939b82c22820842adf1b0ec3d1947298d772787e935781a9a9646694a796059",
+    "check_vendor_metadata.py": "9b2897d37b71ad466b51ee3ec9df81129ea415d3ddb9162bff3d940aa00bd88d",
+    "vendor-metadata-checks.json": "bdac8e1da0503edaee88eec149aafe22211fd1c963a3152f7f7ef0fa6ff0e9ac",
+    "REVIEW.md": "338093de596b7755fcf6fc3f4b7df49b227725eb624fad1d637a10f9d8bdd1c0",
+    "official-offer-checks.json": "90be8610a3671a20d32b66227c32c4d266fd375a0929719691bdef843d3b103f",
+    "check_app_finalize.py": "c80bc2a3915b7d664b90069e654c42313d17fdc50386baf53f9c9b55fa4b7c67",
+    "app-finalize-checks.json": "5a9a4c092bfa32a8dcd1a8e6e851d44fd0d313207790908dfdc097175f21caa3",
+    "activation-save-observations.json": "31b7e7ffbbb4f737afc050117b00bc6c6c2e160653ba7e5f3912f3dffcaf897c",
+    "settings-compatibility/check_settings.py": "0ae9592045a03242e04421f743a696013f7ef5c5ec2c227cfd73c2016efdeca8",
+    "settings-compatibility/checks.json": "9b067f1b4159c7e14e45a09c114a4a9db03a60050a6913b59b3df101616aae61",
+    "settings-compatibility/README.md": "8fc3d5dd5359b3b0c6cb03d25252330c60450e9f1b050791fd29e799170a44a9"
+  }
+}

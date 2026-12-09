@@ -1,0 +1,18 @@
+{
+  "status": "Read-only review paused for urgent Android correction; facts below still require independent artifact checks",
+  "flash_ready": false,
+  "observations": [
+    "Selected stock17 source object binds four original-entry ABIs without activating hooks.",
+    "Existing selected partial ledger11095/11828 leaves733 nominal bytes, not full link proof.",
+    "Runtime2108 plus queue600 leaves300/3008 private bytes before other port storage.",
+    "Platform flash-budget.json is an explicitly unlinked legacy estimate.",
+    "Private RAM ownership, source chronology/IRQ/task ordering, final stack/veneers and independent recovery remain release gates.",
+    "Runtime owner reports WIP removal of798-byte review scaffolding and new address-free wrappers; do not treat WIP as qualified bindings."
+  ],
+  "remaining": [
+    "ELF/source-hash checks",
+    "Stack/veneer budget",
+    "Patch/updater/recovery reachability",
+    "Package/version pins"
+  ]
+}

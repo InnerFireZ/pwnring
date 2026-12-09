@@ -1,0 +1,395 @@
+{
+  "checked_at_utc": "2026-11-25T14:12:35.977157+00:00",
+  "checks": [
+    {
+      "name": "ProtocolTest",
+      "language": "Java",
+      "passed": true,
+      "output": "Protocol checks passed: captured packet, checksums, marquee, glyphs and bounds."
+    },
+    {
+      "name": "TapControllerTest",
+      "language": "Java",
+      "passed": true,
+      "output": "TapController checks passed: idle32/62 persistence, active74 cold restart guards, exact Off and recovery, reversed ACK/reply, atomic verification, timeouts, stale callbacks and durable reconnect recovery."
+    },
+    {
+      "name": "NotificationWindowTest",
+      "language": "Java",
+      "passed": true,
+      "output": "Notification window checks passed: five-minute cutoff, new keys only, removal, restart, monotonic time and persisted expiry."
+    },
+    {
+      "name": "HidScriptTest",
+      "language": "Java",
+      "passed": true,
+      "output": "HID compiler: golden key reports, all printable US ASCII, profiles, limits, malformed input and URL template PASS"
+    },
+    {
+      "name": "HidTransferTest",
+      "language": "Java",
+      "passed": true,
+      "output": "HidTransfer PASS: 16-bit tokens, exact chunks, owner gates, app+ATT ACK order, no auto-enter/resume, timeout/stale/error/revocation handling and token exhaustion"
+    },
+    {
+      "name": "FirmwareImageTest",
+      "language": "Java",
+      "passed": true,
+      "output": "FirmwareImage PASS: wrapper/hardware/version/bounds/CRC checks, immutable bytes, retired-image rejection and empty release allowlist"
+    },
+    {
+      "name": "FirmwareTransferTest",
+      "language": "Java",
+      "passed": true,
+      "output": "FirmwareTransfer PASS: empty release gate, preflight/no writes, exact framing/blocks, serialized local+device acknowledgments, stale/error/timeout/disconnect handling and post-reboot identity verification"
+    },
+    {
+      "name": "FirmwareCatalogTest",
+      "language": "Java",
+      "passed": true,
+      "output": "FirmwareCatalog PASS: automatic exact-HW mapping, immutable two-target metadata, pinned bundled references, corrupt/mixed-base/unknown rejection and old-hardware offline-only gate"
+    },
+    {
+      "name": "script_executor",
+      "language": "C",
+      "passed": true,
+      "output": "HID core PASS: Java profiles through512characters, validation, key releases, cancellation, reconnect, timing, LEDs; state=1600 bytes"
+    },
+    {
+      "name": "script_upload",
+      "language": "C",
+      "passed": true,
+      "output": "HID upload PASS: max profile, ownership, CRC framing, order, duplicate chunks, commit and no automatic execution"
+    },
+    {
+      "name": "runtime_model",
+      "language": "C",
+      "passed": true,
+      "output": "HID runtime PASS: 2064-byte state; serialized events, claims, exact upload, neutral/physical one-shot, single handoff, disconnect/auth/transport failures, legacy text, fail-closed OOM, authenticated degraded recovery and unconditional hold escape"
+    },
+    {
+      "name": "legacy_security_model",
+      "language": "C",
+      "passed": true,
+      "output": "Security policy PASS; state=40 bytes; hardware ports remain unimplemented"
+    },
+    {
+      "name": "legacy_security_ports_model",
+      "language": "C",
+      "passed": true,
+      "output": "Security ports PASS with mocked verified APIs; no device access"
+    },
+    {
+      "name": "legacy_device_ports_model",
+      "language": "C",
+      "passed": true,
+      "output": "Device ports PASS: names, six-digit passkey pages, blank-digit LEDs, owner/mode guards and malformed frames"
+    },
+    {
+      "name": "rtc_clock",
+      "language": "C",
+      "passed": true,
+      "output": "RTC clock PASS: both frequencies, fractional carry, raw/time wrap and long gaps"
+    },
+    {
+      "name": "memory_helpers",
+      "language": "C",
+      "passed": true,
+      "output": "Runtime memory helpers PASS; division thunk checked against stock ARM ABI separately"
+    },
+    {
+      "name": "corrected_pairing_activation",
+      "language": "C",
+      "passed": true,
+      "output": "PASS: delayed/synchronous activation, close-before-open, cancellation, expiry, stale callbacks, failures, timeout and wrap; state=20 bytes"
+    },
+    {
+      "name": "corrected_pairing_policy",
+      "language": "C",
+      "passed": true,
+      "output": "PASS: policy waits for completed activation; startup gate, explicit auth, owner claim/reconnect, timeout, failed auth and status-preserving expiry; state=68 bytes"
+    },
+    {
+      "name": "corrected_pairing_ports_model",
+      "language": "C",
+      "passed": true,
+      "output": "PASS: actual port configuration disables automatic security on boot/open/close; no boot apply; errors propagate; activation remains pending"
+    },
+    {
+      "name": "no_display_pairing_activation",
+      "language": "C",
+      "passed": true,
+      "output": "PASS: delayed/synchronous activation, close-before-open, cancellation, expiry, stale callbacks, failures, timeout and wrap; state=20 bytes"
+    },
+    {
+      "name": "no_display_pairing_policy",
+      "language": "C",
+      "passed": true,
+      "output": "No-display policy PASS: encrypted4/5/7/8, physical identity/generation claim, Android-initiated Just Works, known-peer-only explicit encryption, stale/failure/expiry checks, no display or forced disconnect; state=84 bytes"
+    },
+    {
+      "name": "no_display_pairing_ports",
+      "language": "C",
+      "passed": true,
+      "output": "No-display ports PASS: stock IO3/bonding1, no added MITM/SC/OOB/fixed passkey/automatic requests, Just Works-only acceptance, explicit unbound completion and no display API"
+    },
+    {
+      "name": "no_display_keyboard_attributes",
+      "language": "C",
+      "passed": true,
+      "output": "No-display keyboard attributes PASS: SDK encryption-only0x80/8/0x88, zero MITM, unchanged map/descriptors/properties, no new read-only writes"
+    },
+    {
+      "name": "r11c_hal_enum_staging",
+      "language": "C",
+      "passed": true,
+      "output": "HAL buffer staging PASS: 44 cases; 1/4-byte enum writes, alignment, canaries, failed queries, invalid values and immutable failed outputs"
+    },
+    {
+      "name": "prepare.py",
+      "language": "ARM-emulation",
+      "passed": true,
+      "result": {
+        "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+        "analysis_elf_sha256": "a6b38199b95d6800f94335cf580e21a3b81970cb47dcf56fe62aef433211acea",
+        "ram_initialization": [
+          {
+            "kind": "copy",
+            "destination": 2128896,
+            "source": 8676784,
+            "bytes": 2224
+          },
+          {
+            "kind": "copy",
+            "destination": 2131120,
+            "source": 8679008,
+            "bytes": 676
+          },
+          {
+            "kind": "zero",
+            "destination": 2131796,
+            "bytes": 22548
+          },
+          {
+            "kind": "copy",
+            "destination": 2187264,
+            "source": 8679884,
+            "bytes": 0
+          },
+          {
+            "kind": "copy",
+            "destination": 2187264,
+            "source": 8679884,
+            "bytes": 0
+          },
+          {
+            "kind": "zero",
+            "destination": 2187264,
+            "bytes": 0
+          },
+          {
+            "kind": "copy",
+            "destination": 2154344,
+            "source": 8679684,
+            "bytes": 200
+          },
+          {
+            "kind": "copy",
+            "destination": 2154544,
+            "source": 8679884,
+            "bytes": 0
+          },
+          {
+            "kind": "zero",
+            "destination": 2154544,
+            "bytes": 0
+          },
+          {
+            "kind": "copy",
+            "destination": 2132527,
+            "source": 8676028,
+            "bytes": 8
+          },
+          {
+            "kind": "modeled_server_registration"
+          }
+        ],
+        "boot_once_address": "0x20df68",
+        "boot_once_bytes": 200,
+        "tests": "PASS: compiled stock RAM initialization, initialized copies, BSS, overlay loading/idempotence, invalid overlay, redzones and corrupt-base rejection",
+        "modeled_rom": [
+          "memcpy@0x3f848",
+          "zero@0x3f914",
+          "memcmp@0x3f7a8"
+        ],
+        "modeled_stack": [
+          "server_register@0x83c008 succeeds; radio not executed"
+        ],
+        "stock_uart_registration": {
+          "wrapper": "0x82dc78",
+          "callback_slot": "0x209c10",
+          "initialized_value": "0x82d065",
+          "neighbors_preserved": true
+        },
+        "full_boot_emulated": false,
+        "hardware_tested": false,
+        "firmware_images_created": false,
+        "flash_ready": false
+      }
+    },
+    {
+      "name": "test_compiled_registration.py",
+      "language": "ARM-emulation",
+      "passed": true,
+      "result": {
+        "source_sha256": "86a2951aadc1a7b4f8d4ab5eea81503e00753788e27ae327d5a2f9bce7006f6d",
+        "compiled_elf_sha256": "597606c2f06d869272c0e718b3aac81ba71e9a4702fb096e4debc428425a2e37",
+        "cpu_compile_target": "cortex-m0plus",
+        "instruction_audit": {
+          "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n",
+          "instructions_checked": 74,
+          "ranges": [
+            {
+              "start": "0x848d48",
+              "end_exclusive": "0x848d68"
+            },
+            {
+              "start": "0x848d6c",
+              "end_exclusive": "0x848de0"
+            },
+            {
+              "start": "0x848e04",
+              "end_exclusive": "0x848e06"
+            },
+            {
+              "start": "0x848e06",
+              "end_exclusive": "0x848e0a"
+            }
+          ],
+          "external_direct_calls": []
+        },
+        "cases": [
+          {
+            "case": "stock_uart_callback",
+            "initial_slot": "0x82d029",
+            "slot_and_neighbors_preserved": true,
+            "keyboard_disabled": true,
+            "unexpected_calls": [],
+            "passed": true
+          },
+          {
+            "case": "r11c_callback_value_fixture",
+            "initial_slot": "0x82d065",
+            "slot_and_neighbors_preserved": true,
+            "keyboard_disabled": true,
+            "unexpected_calls": [],
+            "passed": true
+          },
+          {
+            "case": "unknown_stock_value",
+            "initial_slot": "0x1234",
+            "slot_and_neighbors_preserved": true,
+            "keyboard_disabled": true,
+            "unexpected_calls": [],
+            "passed": true
+          },
+          {
+            "case": "invalid_tag",
+            "initial_slot": "0xffffffff",
+            "slot_and_neighbors_preserved": true,
+            "keyboard_disabled": true,
+            "unexpected_calls": [],
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "scope": "Actual ARM registration code; allocator/security/service stubs are forbidden to execute. This is not full boot or radio testing.",
+        "r11c_memory_binding_verified": false,
+        "firmware_images_created": false
+      }
+    }
+  ],
+  "sources_sha256": {
+    "firmware/mods/hid_runtime_test.c": "492ed7a2e8c5c3caa8a691cceeaddc9c3b556bea9b96908478969248d1c4c030",
+    "firmware/mods/keyboard_timer.c": "31664d60173ff3e14e2131f25b4da8f9a5c8ffba9b0469b203ef6e451c68e213",
+    "firmware/mods/keyboard_adapter.c": "f92b77cd611ed25782255d9ee949e026021b7bf3e8d37245deb2d614b17d73b6",
+    "firmware/mods/ring_control.c": "8ecd3889e827916701766c4b04fde6bf920d4b86fc616bb4f0d9ab272decf0bc",
+    "firmware/mods/hid_libc.c": "e70d0228768bfb9827f05a23ab47b1a764caf5b2b20c9b477fe852e8851c4e34",
+    "firmware/mods/security_ports_test.c": "6a4c8042ee5e823a42468cbe7de617e5972d73b7d0df5b55bc1f16845ff1f2ba",
+    "firmware/mods/text_handler.c": "de761e8479523cb2269b99df09ffdf7db79117eaaf596c42624f040d87b71014",
+    "firmware/mods/hid_device.c": "d42d8640d8b96ba266074f60df4078004d3097023b26f00cbf12548b801f53e0",
+    "firmware/mods/hid_device_test.c": "37c942f09aa4966be36666562f0703878a76ef489c40c0340e8f618a791d1382",
+    "firmware/mods/security_policy_test.c": "f7e8aa78eaae109e0b6b3214e8f9b1a466894f757b23907a25f63bc4f978c6e8",
+    "firmware/mods/hid_upload.c": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+    "firmware/mods/hid_core_test.c": "a142bf33fde0045b4eb52fc1c8128274656d74d59fc937d42781154e78d9f4e3",
+    "firmware/mods/security_policy.c": "14446ba54886ed72ac9c79294f037c3307215f0b02b0d98feb3d2f6116c08f57",
+    "firmware/mods/hid_runtime.c": "86a2951aadc1a7b4f8d4ab5eea81503e00753788e27ae327d5a2f9bce7006f6d",
+    "firmware/mods/hid_core.c": "bbbde9eb02f950f7603319d4e4a81ed80921dded06a4efa2961cb48f66410272",
+    "firmware/mods/hid_clock_test.c": "e5ce0524d9a96bdc2613bb47216f7fe4cb65c17c254ff74650d6af9bb0fced5a",
+    "firmware/mods/hid_libc_test.c": "85c72b5cb12a54485b7b5e01dd4c43f7cad579135fc977db97000cdc00a7ae3f",
+    "firmware/mods/hid_upload_test.c": "a2fa06f4a34fcd0b226c7ecb6c22f4afff72b4177985468fb4325db33b394f77",
+    "firmware/mods/security_ports.c": "9186cd20074d0e84a75b7290460a6edf4b1397b8247a8fe4c6b25a44ebc776b2",
+    "firmware/mods/hid_upload.h": "ed453af2798145bb27528ba8f88c2f37db196e157c41a5ef21c7904a81fa850e",
+    "firmware/mods/hid_runtime.h": "4c5d196c078afe32b2f89a1395d68b6a14f5d203b979eb2e8b417bb8896efe50",
+    "firmware/mods/security_policy.h": "5077086fb1749558ec1c1290022bc527f38d8668da07705e1f8bbb85d662fb27",
+    "firmware/mods/security_ports.h": "9002fb122c883b25c50aa74ab7f2b5eef63d2b1ec6ec89c2005316c385d3e8c4",
+    "firmware/mods/hid_core.h": "d9f739ab7617e1ebdae792b95be123f9e53682ddc343b726c4ffcc445a0af6ba",
+    "firmware/mods/keyboard_assets.h": "a76dc64218430b54986c15efe8b9411514c62524393a389f9d217bde1bb6471a",
+    "firmware/mods/hid_clock.h": "969d69eaeb9e21a255b346b50a191b3fe68cbb1644e094324ed979ae0c0fe2d5",
+    "firmware/mods/keyboard_adapter.h": "96cfc9cb27c218c695216a2c6a7fe10d35160e5b04f0eeb3adfda5047abee17c",
+    "analysis/hid-project/next-ring-1.02.03/security_ports_test.c": "d58c6c8115e0de02a51fffba21e6141cfb99e48f9a79c0c9a2994b289e442edf",
+    "analysis/hid-project/next-ring-1.02.03/security_policy_test.c": "e8d3ab93c520f5c90b17ba6086344e9bd3abd63909a8f7358953e1e5635f5ced",
+    "analysis/hid-project/next-ring-1.02.03/security_policy.c": "84f85144dc2e73b252306af9c5631537ca128c98a634023d10878f513cf5a252",
+    "analysis/hid-project/next-ring-1.02.03/pairing_activation.c": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+    "analysis/hid-project/next-ring-1.02.03/pairing_activation_test.c": "b6c553b15077d5e486ac88be790b1d5489e7de156db49c498b8424430e1c8bdb",
+    "analysis/hid-project/next-ring-1.02.03/security_ports.c": "d958306944692245b1329fb03d1d4695ceae78fb5234c78b3bcfa4c9b0df116c",
+    "analysis/hid-project/next-ring-1.02.03/security_policy.h": "41cb0204ecfb19da0bfb7c1669a6fea61472fcb4c437bd8b34f025df8de40f59",
+    "analysis/hid-project/next-ring-1.02.03/security_ports.h": "9002fb122c883b25c50aa74ab7f2b5eef63d2b1ec6ec89c2005316c385d3e8c4",
+    "analysis/hid-project/next-ring-1.02.03/pairing_activation.h": "8942222db985f0f99ae65830ce642232ad56d6f1e4a13a714fc235a0923fe639",
+    "analysis/r11c-1304-stock/no-display-security/security_ports_test.c": "53d54e24383d289c37347f56cfe5f8011a5c1d5408c285082a9af4e6648c81d7",
+    "analysis/r11c-1304-stock/no-display-security/keyboard_attributes_test.c": "5dd61a3f554fcf8a325a789e09e24fea1dc28ab9403f9859b1b07c67a32d9c86",
+    "analysis/r11c-1304-stock/no-display-security/security_policy_test.c": "d6de01a3705e9232ff8b425c409732cce2e031d713faf9791acaefd613c0beb2",
+    "analysis/r11c-1304-stock/no-display-security/security_policy.c": "405857d8b2a48b32dfd0a58e23b843ae9082bd62f3e02a8237f2943b4c84092e",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation.c": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+    "analysis/r11c-1304-stock/no-display-security/keyboard_attributes.c": "538a887bfd11c3e55e4a66b98941514b23d22088fe61a1a22f54df4ea104d68e",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation_test.c": "b6c553b15077d5e486ac88be790b1d5489e7de156db49c498b8424430e1c8bdb",
+    "analysis/r11c-1304-stock/no-display-security/security_ports.c": "bda1f834caf3840a625cbaadc83edb3091ee532dc500f840f9f62d458b970cf7",
+    "analysis/r11c-1304-stock/no-display-security/security_policy.h": "72612e2224a08f47766cdb5636f90f0d25999e788bee94d93c35bfb5a52d01b5",
+    "analysis/r11c-1304-stock/no-display-security/security_ports.h": "088e1ee27f1ae88d004251829acf1f0fe25ea01a483724ae5cb0e242cecc2658",
+    "analysis/r11c-1304-stock/no-display-security/pairing_activation.h": "8942222db985f0f99ae65830ce642232ad56d6f1e4a13a714fc235a0923fe639",
+    "analysis/r11c-1304-stock/no-display-security/keyboard_attributes.h": "a5f9d70d0ea49b51f0f862acaa7b5429e990f0b3cb3f82e59a05df7e3b780c2d",
+    "analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage_test.c": "3f4d4d778495ef327f941e20b57fc756bc84879c7f57a5e2a73bb0f2deb29aa0",
+    "analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.c": "e8cedc0c0516ffa713d74b04137c609b30c362e6002d06f6c263f45197792de8",
+    "analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.h": "11b1284398c290b2e93ec404714e8875a470c94458d7ba987cb4a60a5e8891e8",
+    "android/src/com/bako/ringlab/Protocol.java": "1cf12445c83e001f165e5662bc6ca80175e3f28e38839f5b82f2d91408568d4f",
+    "android/tests/legacy/TapController.java": "71012332dd0ac78a6d26d7795732e87cc61936e4031561eed8b877ac458f51af",
+    "android/src/com/bako/ringlab/NotificationWindow.java": "022afae8af19cc1756bcaae014ce9d1ca825c2f378755a60bd3715742171fe9b",
+    "android/src/com/bako/ringlab/HidScript.java": "17194d5654f2bf19760fc9b25e22ade17853d60c3bad949aba7ea6a57ff266e7",
+    "android/src/com/bako/ringlab/HidTransfer.java": "af8a740290f2096803a72c2320169105349d5cccc85b64258853a40ccfcb722c",
+    "android/src/com/bako/ringlab/FirmwareImage.java": "32378e6cf8a83c081e1e48e80b33bbcf59ecb05315cfd399ec6cb2d9df2acbbd",
+    "android/src/com/bako/ringlab/FirmwareTransfer.java": "5f43121e3192dc2815026f4db1211b179c7e5234e0772ed6124a9099e707cb84",
+    "android/src/com/bako/ringlab/FirmwareCatalog.java": "21b14af356a0a750a38f54687db5db1b61a7d43068c56270dacdb425a26481b9",
+    "android/tests/ProtocolTest.java": "4289d83719ded022c995e17caef40bdfd2aa62475db7150cc0446ced304b2bd8",
+    "android/tests/TapControllerTest.java": "ef35696eaf8f3d4ed1ed84fffc4af621788c608e805cd2b54ef5d82c891ffe9c",
+    "android/tests/NotificationWindowTest.java": "4f86ba614965a817e6ff2099dd0f1670beebb0599ddae3b622b7d1717df89f06",
+    "android/tests/HidScriptTest.java": "00101fb89f31595aee8f38def69af54331b142b39e97e6394a32cab88d7cbbe4",
+    "android/tests/HidTransferTest.java": "bc319648ed9a99a40c6b5634ef4a152f702bfa3174610a103d677b0ed8da5608",
+    "android/tests/FirmwareImageTest.java": "1abdea46dd45484ca1ca8a2c4b3ae4a606d1359ac3d109a8c99f57a7ab193fc5",
+    "android/tests/FirmwareTransferTest.java": "fab1e6121f8a7b07b2dd52cf6072879872059d40e3284ce47bf3c07a3b15cad3",
+    "android/tests/FirmwareCatalogTest.java": "2619930e82b4fc42c648927d4bba21d3d07392e7ec4caa5bf7769554b4d6c1b8",
+    "analysis/r11c-1304-stock/prepare.py": "90f404afe86d73db56bc7851a9fe738133ac9147db232fcd8c15701ef6e7389a",
+    "analysis/r11c-1304-stock/check_components.py": "aea424fb470ee86c2aece8331d204c5566dd017071ecb8450f6432072859f041",
+    "analysis/r11c-1304-stock/test_compiled_registration.py": "bf79bfbd080464112cec2533619acb97210d9f575fbd19a7489f7081d59148bf",
+    "android/assets/firmware/reference/REFERENCE_ONLY_RT11C_1.00.17_251215.bin": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+    "android/assets/firmware/reference/REFERENCE_ONLY_RT11CR_1.00.09_260424.bin": "3f27c47d5ab829ad768e4f4dcfb2aa5153f36dcbb1e3defd721520920ce5a3fb"
+  },
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "all_passed": true,
+  "scope": "Portable/model components and bounded ARM regressions; R11C ROM bindings, full boot, radio, display, charging and recovery are not validated.",
+  "firmware_images_created": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

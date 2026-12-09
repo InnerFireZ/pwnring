@@ -1,0 +1,15 @@
+{
+  "payload_vectors_passed": 12,
+  "java_api_cases_passed": 9,
+  "source_sha256": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/placement.c": "9284ffc86c1ad0e94b44093d0546a6feb99ec2ae4468f7f5e607bd6f700c3d5b",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/placement.h": "4f3b6d29fc51874f84a459f32a4af3f0942b96b70677a97b1addc062ddd83f4d",
+    "/home/bako/ring/android/src/com/bako/ringlab/HidTransfer.java": "409af6f903992d3c72f13d0e17a66556880c7096aada01e03d253f48f7781066",
+    "/home/bako/ring/android/src/com/bako/ringlab/HidScript.java": "17194d5654f2bf19760fc9b25e22ade17853d60c3bad949aba7ea6a57ff266e7",
+    "/home/bako/ring/analysis/r11c-1304-stock/placement-integration/wire-vectors.json": "75a404328ae8c96ecb671990bd653ac5fffd52a0908f745db729e787f28389bf",
+    "/home/bako/ring/analysis/r11c-1304-stock/placement-integration/check_wire.py": "f6776543940b0e0854c7da16f0b67b3267b9d7fc419472e5654914959541277a"
+  },
+  "scope": "Java encoding/C payload only; source authority and physical completion unproved",
+  "device_calls": 0,
+  "flash_ready": false
+}

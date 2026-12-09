@@ -1,0 +1,84 @@
+{
+  "checked_utc": "2026-11-26T13:12:06.208706+00:00",
+  "goal_complete": false,
+  "flash_ready": false,
+  "classification": "no progress toward remaining firmware implementation; existing blockers independently revalidated",
+  "consecutive_impasse_audits_since_last_progress": 3,
+  "previous_goal_turn_classification": "no progress: public vendor search found no qualifying target contract",
+  "all_workers_terminal": true,
+  "reviewers": [
+    "runtime_firmware",
+    "display_transport",
+    "android_setup_ui"
+  ],
+  "firmware_source_changed_this_audit": false,
+  "device_observation": "adb devices -l returned no connected devices; no install attempted",
+  "requirements": [
+    {
+      "requirement": "Complete current-ring command/event activation",
+      "status": "incomplete",
+      "missing": "Qualified target callback origin, lifetime, dispatch ordering and native activation; restricted auth/lifecycle workflow remains held."
+    },
+    {
+      "requirement": "Authoritative normal display model",
+      "status": "incomplete",
+      "missing": "Display owner/source generations, coherent queued/periodic render capture, charging invalidation and downstream orientation coverage."
+    },
+    {
+      "requirement": "Bounded exclusive whole-packet submission",
+      "status": "incomplete",
+      "missing": "All-writer UART/IRQ/DMA/DLPS ownership and legal atomic admission/context contract."
+    },
+    {
+      "requirement": "Native queue replay after busy configuration update",
+      "status": "incomplete",
+      "missing": "Qualified last-commit to qc_app handoff with legal caller context, semaphore readiness/lifetime, failure retention/retry and stale-intent policy."
+    },
+    {
+      "requirement": "Exact final executable fits and preserves guards",
+      "status": "unproved",
+      "evidence": "Current sections fit provisionally with24 append bytes; two genuine missing backend bodies remain.472 relocation references classified, not a successful final link."
+    },
+    {
+      "requirement": "Stock12 to complete custom image boot/update compatibility",
+      "status": "unproved",
+      "missing": "Target-specific complete validation/commit/map/retained boot and persistent configuration contract."
+    },
+    {
+      "requirement": "Android setup and delivery implementation",
+      "status": "implemented source/build; release inputs missing",
+      "evidence": "Worker confirms actual selection/preflight/confirmation/transfer/readback wired and matching0.7.10 build; allowlist empty."
+    },
+    {
+      "requirement": "Final approved OTA asset and available flashing",
+      "status": "incomplete",
+      "missing": "A complete qualified image and exact reviewed release tuple; no guard bypass permitted."
+    }
+  ],
+  "impasse": "Current evidence does not support completing/qualifying missing target contracts. New hypothetical fixtures or generic SDK examples do not establish them. Need target-specific authoritative implementation/contracts or a permitted external evidence change.",
+  "pins": {
+    "config-binding-integration/configuration-bound-candidate.o": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+    "config-binding-integration/root-review.json": "c000d1179e34fccd3b130de2b7a7a3afdb76aa6d4ac57e9dbd31258a65ff5485",
+    "config-binding-integration/relocation-feasibility/checks.json": "5188ca7e3714196e9aa9cdcaabb623b5623d388ec51fc59077299d0be5b42f26",
+    "display-transport-port/model-producer-review/ui-queue-cfg-coupling/checkpoint.json": "3bd2d41a520f308715ee43423d2937f442f04f0d25e7cd00f61596db82ca6d9f",
+    "runtime-port/uart-source-contract-review/README.md": "c0f42b9256550a23fc489730b4e9565e75ba9b2d9c5c1d61acff56201bf048b6",
+    "runtime-port/placement-binding/integration/placement_bridge.h": "9e48e8ef10a2945c3b74fdd835a984b1d0fef734addd2d36fcaab73af778d242",
+    "runtime-port/display-pump-review/fail-closed-owner.md": "b9994c65afd7bd15ed951509fb1710f679d373c47db21ad66168aaf8123e9d64",
+    "boot-transition-review/REVIEW.md": "338093de596b7755fcf6fc3f4b7df49b227725eb624fad1d637a10f9d8bdd1c0",
+    "../../android/src/com/bako/ringlab/FirmwareImage.java": "2eedf022a7b4f5bc3fc77e884ebd912c2ed1fd6d1ce90858887e642c8cdba80e"
+  },
+  "revalidation": {
+    "all_evidence_pins_unchanged": true,
+    "checked_pins": 9,
+    "all_workers_terminal": true,
+    "public_vendor_search": "public-contract-search.json",
+    "new_qualifying_contract_found": false,
+    "two_missing_backend_ports_still_undefined": true,
+    "combined_executable_absent": true,
+    "Android_release_allowlist_still_empty": true
+  },
+  "blocked_audit_passed": true,
+  "resume_condition": "New authoritative current-ring implementation/contracts that close callback origin/lifetime, display ownership/replay/transport and complete boot/update requirements, or another permitted evidence source. Reconnecting the phone alone does not resolve these contracts. Preserve earlier auth/lifecycle/live-ROM workflow restriction.",
+  "superseded_by_user_scope_change": true,
+  "scope_change": "Automatic ring placement SHOW/lift RESTORE withdrawn; custom HID keyboard and scripts remain essential. Preserve this as historical full-placement audit, not the fresh resumed-run counter."
+}

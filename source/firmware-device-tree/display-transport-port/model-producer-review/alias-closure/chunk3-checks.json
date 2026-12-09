@@ -1,0 +1,596 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "five_functions": [
+    {
+      "start": "0x83ae10",
+      "end_exclusive": "0x83ae18",
+      "role": "configuration byte0 setter",
+      "sha256": "6c04e6fd70da1d901c0111f7e7800b3f5aec0ec2e51444edc85d40bb408fd93b",
+      "references": {
+        "branches": [
+          "0x83ae9a"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x83ae1e",
+      "end_exclusive": "0x83ae24",
+      "role": "configuration byte12 setter",
+      "sha256": "115db5690cf6a60c10503b29098f67526bc350e476eb9acb20b12b7dce4fbf57",
+      "references": {
+        "branches": [
+          "0x82c074"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x83ae5c",
+      "end_exclusive": "0x83ae62",
+      "role": "brightness getter",
+      "sha256": "c476db28fe4cf40a77fcc3c86b59ef87d5aa05c2dedebb4315cbbc01e86aa637",
+      "references": {
+        "branches": [],
+        "words": []
+      }
+    },
+    {
+      "start": "0x83ae62",
+      "end_exclusive": "0x83ae8e",
+      "role": "time-window predicate",
+      "sha256": "63cad2f44eadbe70d4fadee9ded5dfd69411af937ccf830fc5088148c2e05a18",
+      "references": {
+        "branches": [
+          "0x83b51e"
+        ],
+        "words": []
+      }
+    },
+    {
+      "start": "0x83aeda",
+      "end_exclusive": "0x83af3a",
+      "role": "configuration serializer",
+      "sha256": "8e23a9eddaadb18789d3fb2c8c551fb8f0016d8c2769e9b456560f7384db0b6c",
+      "references": {
+        "branches": [
+          "0x82acba"
+        ],
+        "words": []
+      }
+    }
+  ],
+  "native_case_count": 20,
+  "cases": [
+    {
+      "role": "scalar setter",
+      "entry": "0x83ae10",
+      "value": 0,
+      "events": [
+        {
+          "pc": "0x83ae14",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 0
+        }
+      ],
+      "native_r0": 0,
+      "nzcv": "0x60000000",
+      "passed": true
+    },
+    {
+      "role": "scalar setter",
+      "entry": "0x83ae10",
+      "value": 1,
+      "events": [
+        {
+          "pc": "0x83ae14",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 1
+        }
+      ],
+      "native_r0": 1,
+      "nzcv": "0x20000000",
+      "passed": true
+    },
+    {
+      "role": "scalar setter",
+      "entry": "0x83ae10",
+      "value": 2,
+      "events": [
+        {
+          "pc": "0x83ae14",
+          "address": "0x20dbc0",
+          "size": 1,
+          "value": 2
+        }
+      ],
+      "native_r0": 2,
+      "nzcv": "0x20000000",
+      "passed": true
+    },
+    {
+      "role": "scalar setter",
+      "entry": "0x83ae1e",
+      "value": 0,
+      "events": [
+        {
+          "pc": "0x83ae20",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 0
+        }
+      ],
+      "native_r0": 0,
+      "nzcv": "0x90000000",
+      "passed": true
+    },
+    {
+      "role": "scalar setter",
+      "entry": "0x83ae1e",
+      "value": 1,
+      "events": [
+        {
+          "pc": "0x83ae20",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 1
+        }
+      ],
+      "native_r0": 1,
+      "nzcv": "0x90000000",
+      "passed": true
+    },
+    {
+      "role": "scalar setter",
+      "entry": "0x83ae1e",
+      "value": 2,
+      "events": [
+        {
+          "pc": "0x83ae20",
+          "address": "0x20dbcc",
+          "size": 1,
+          "value": 2
+        }
+      ],
+      "native_r0": 2,
+      "nzcv": "0x90000000",
+      "passed": true
+    },
+    {
+      "role": "raw brightness getter",
+      "stored": 0,
+      "result": 0,
+      "passed": true
+    },
+    {
+      "role": "raw brightness getter",
+      "stored": 5,
+      "result": 5,
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 0,
+      "start": 480,
+      "end": 1200,
+      "minute": 600,
+      "result": 0,
+      "events": [],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 479,
+      "result": 1,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 479
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 480,
+      "result": 0,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 480
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 1200,
+      "result": 0,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 1200
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 480,
+      "end": 1200,
+      "minute": 1201,
+      "result": 1,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 1201
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 1200,
+      "end": 480,
+      "minute": 60,
+      "result": 0,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 60
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 1200,
+      "end": 480,
+      "minute": 900,
+      "result": 1,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 900
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "read-only time predicate",
+      "enabled": 1,
+      "start": 1200,
+      "end": 480,
+      "minute": 1320,
+      "result": 0,
+      "events": [
+        {
+          "boundary": "8285d6 minute query",
+          "modeled_return": 1320
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "caller-output serializer",
+      "input_config": "0102020315000000615e84000001e001b004",
+      "output": "a7a7010102050108001400a7a7a7a7a7",
+      "events": [
+        {
+          "pc": "0x83aee8",
+          "address": "0x202402",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83aef6",
+          "address": "0x202403",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af00",
+          "address": "0x202404",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83af04",
+          "address": "0x202405",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "pc": "0x83af0e",
+          "address": "0x202406",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af18",
+          "address": "0x202407",
+          "size": 1,
+          "value": 8
+        },
+        {
+          "pc": "0x83af22",
+          "address": "0x202408",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af2c",
+          "address": "0x202409",
+          "size": 1,
+          "value": 20
+        },
+        {
+          "pc": "0x83af36",
+          "address": "0x20240a",
+          "size": 1,
+          "value": 0
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    },
+    {
+      "role": "caller-output serializer",
+      "input_config": "0002000315010000615e8400000000009f05",
+      "output": "a7a702020105020000173ba7a7a7a7a7",
+      "events": [
+        {
+          "pc": "0x83aee8",
+          "address": "0x202402",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83aef6",
+          "address": "0x202403",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83af00",
+          "address": "0x202404",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af04",
+          "address": "0x202405",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "pc": "0x83af0e",
+          "address": "0x202406",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83af18",
+          "address": "0x202407",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af22",
+          "address": "0x202408",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af2c",
+          "address": "0x202409",
+          "size": 1,
+          "value": 23
+        },
+        {
+          "pc": "0x83af36",
+          "address": "0x20240a",
+          "size": 1,
+          "value": 59
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    },
+    {
+      "role": "caller-output serializer",
+      "input_config": "0202050315020000615e8400000228053c00",
+      "output": "a7a7020205050216000100a7a7a7a7a7",
+      "events": [
+        {
+          "pc": "0x83aee8",
+          "address": "0x202402",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83aef6",
+          "address": "0x202403",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83af00",
+          "address": "0x202404",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "pc": "0x83af04",
+          "address": "0x202405",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "pc": "0x83af0e",
+          "address": "0x202406",
+          "size": 1,
+          "value": 2
+        },
+        {
+          "pc": "0x83af18",
+          "address": "0x202407",
+          "size": 1,
+          "value": 22
+        },
+        {
+          "pc": "0x83af22",
+          "address": "0x202408",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af2c",
+          "address": "0x202409",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af36",
+          "address": "0x20240a",
+          "size": 1,
+          "value": 0
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    },
+    {
+      "role": "caller-output serializer",
+      "input_config": "0102010315000000615e8400000100000000",
+      "output": "a7a7010101050100000000a7a7a7a7a7",
+      "events": [
+        {
+          "pc": "0x83aee8",
+          "address": "0x202402",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83aef6",
+          "address": "0x202403",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af00",
+          "address": "0x202404",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af04",
+          "address": "0x202405",
+          "size": 1,
+          "value": 5
+        },
+        {
+          "pc": "0x83af0e",
+          "address": "0x202406",
+          "size": 1,
+          "value": 1
+        },
+        {
+          "pc": "0x83af18",
+          "address": "0x202407",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af22",
+          "address": "0x202408",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af2c",
+          "address": "0x202409",
+          "size": 1,
+          "value": 0
+        },
+        {
+          "pc": "0x83af36",
+          "address": "0x20240a",
+          "size": 1,
+          "value": 0
+        }
+      ],
+      "source_config_unchanged": true,
+      "passed": true
+    }
+  ],
+  "reused_setter_references": {
+    "0x83ae2a": {
+      "branches": [
+        "0x83aea0",
+        "0x83b2b0"
+      ],
+      "words": []
+    },
+    "0x83adf8": {
+      "branches": [
+        "0x83aeb0",
+        "0x83b2b6"
+      ],
+      "words": []
+    },
+    "0x83ae8e": {
+      "branches": [
+        "0x82acac"
+      ],
+      "words": []
+    }
+  },
+  "remaining_config_alias_loads": [
+    "83ae0a",
+    "83ae18",
+    "83ae24",
+    "83b1a2"
+  ],
+  "global_stores": [
+    {
+      "pc": "83ae14",
+      "address": "20dbc0"
+    },
+    {
+      "pc": "83ae20",
+      "address": "20dbcc"
+    }
+  ],
+  "serializer_destination": "caller-provided R0 bytes2..10; no fixed global target",
+  "schedule_predicate_mutates_config": false,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/check_chunk3.py": "bbccb428be0c475b577ffa31b69b2f2cf7a3e02fc2f1f13710e30af06d882572",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/alias-closure/chunk2-checks.json": "2c0033dab3183d551d6ac355f8a49ae3bdbfebadb3e007e5d5744b5ccc2758f7",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/writer-closure-review/writer-checks.json": "9907594d6028efade19d3431872f79bb74be5fa9b76307dd44db981ed37d4786",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/resource-gate-review/resource-checks.json": "fe3d8b0d492df2798bc629971b76e81a03fcd97aa903aacbbca7b5223a871596"
+  },
+  "substitutions": [
+    "8285d6 returns controlled valid minutes; body not followed",
+    "Known pure divide helper83d57e executes; no ROM or peripheral implementation"
+  ],
+  "hooks_installed": false,
+  "all_producer_synchronization_proved": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

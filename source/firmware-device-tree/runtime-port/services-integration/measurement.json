@@ -1,0 +1,352 @@
+{
+  "baseline_sha256": "f31fd26f287a46fb3880c325a5d6a38df57924e3b80bfcf9cad16d07f1f52437",
+  "object_sha256": "1ee39f552c8450a41168f4e8e7481bff8cd82935538a3d99fe137024d3b5c09b",
+  "raw_flash_bytes": 12179,
+  "code_bytes": 11912,
+  "extra_flash_bytes": 24,
+  "roots": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize"
+  ],
+  "link_command": [
+    "/home/bako/ring/analysis/hid-project/tools/lld/usr/lib/llvm-21/bin/ld.lld",
+    "-r",
+    "--gc-sections",
+    "--undefined=qring_hid_register",
+    "--undefined=pwn_uart_write",
+    "--undefined=pwn_ota_write",
+    "--undefined=qring_command_produce",
+    "--undefined=qring_gap_produce",
+    "--undefined=qring_button_produce",
+    "--undefined=qring_signal_produce",
+    "--undefined=qring_keyboard_produce",
+    "--undefined=qring_runtime_lifecycle_produce",
+    "--undefined=qring_runtime_dispatch_queued",
+    "--undefined=pwn_private_initialize",
+    "--undefined=pwn_stock17_ram_initialize",
+    "--undefined=pwn_stock17_app_io",
+    "--undefined=pwn_stock17_name_get",
+    "--undefined=pwn_stock17_adv_set",
+    "--undefined=pwn_stock17_name_set",
+    "--undefined=pwn_stock17_services_initialize",
+    "-T",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/component.ld",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/hid_runtime.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/keyboard_adapter.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/device.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/hid_upload.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/pairing_activation.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/security_policy.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/security_ports.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/keyboard_attributes.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/hid_libc.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/event-queue-m0.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/runtime_bridge.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-division.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-hid-core.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-nonradio.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/irq_m0.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/private_store.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-security.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/buffer_stage.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-transport.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-brightness.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-link.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-gatt.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-gatt-register.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-boot.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-timer.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-clock.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-app-io.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-name.o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/build/stock17-services.o",
+    "-o",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/services-integration/component.o"
+  ],
+  "standalone_proof": {
+    "original_stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+    "cases": [
+      {
+        "private_state": "ready",
+        "custom_registration_accepted": true,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0x13572468",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "private_state": "ready",
+        "custom_registration_accepted": false,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0xffffffff",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "private_state": "unready",
+        "custom_registration_accepted": true,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0x0",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "private_state": "foreign",
+        "custom_registration_accepted": true,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0x81234567",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "private_state": "ready",
+        "custom_registration_accepted": true,
+        "stock_service_failure": true,
+        "preserved_native_r0": "0x24681357",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "case": "actual_patched_caller_then_original_continuations_scheduler",
+        "passed": true
+      }
+    ],
+    "required_hook": {
+      "call_site": "0x8269ac",
+      "original_bytes": "06f022ff",
+      "original_target": "0x82d7f4",
+      "replacement": "pwn_stock17_services_initialize"
+    },
+    "required_capacity_patch": {
+      "address": "0x82d7f6",
+      "original_bytes": "0520",
+      "replacement_bytes": "0620"
+    },
+    "original_init_executed_first": true,
+    "original_init_native_ids_and_general_callback_preserved": true,
+    "return_callee_saved_sp_and_redzones_preserved": true,
+    "actual_final_private_registration_executed": false,
+    "phase": "Cold boot once, after original services and before826946/826970/scheduler131c2",
+    "substitutions": [
+      "Existing native service registration/helper bodies and their result/IDs",
+      "FINAL-only unresolved clock ticks0 before scheduler start",
+      "FINAL-only local cached security setter status0 and custom GATT resource acceptance; no async activation",
+      "Standalone-only private registration return"
+    ],
+    "repeat_whole_native_initialization_supported": false,
+    "controller_completion_or_clock_contract_qualified": false,
+    "hardware_tested": false,
+    "flash_ready": false
+  },
+  "focused_final_proof": {
+    "original_stock17_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+    "cases": [
+      {
+        "private_state": "ready",
+        "custom_registration_accepted": true,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0x13572468",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": true,
+        "passed": true
+      },
+      {
+        "private_state": "ready",
+        "custom_registration_accepted": false,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0xffffffff",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": true,
+        "passed": true
+      },
+      {
+        "private_state": "unready",
+        "custom_registration_accepted": true,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0x0",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "private_state": "foreign",
+        "custom_registration_accepted": true,
+        "stock_service_failure": false,
+        "preserved_native_r0": "0x81234567",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": false,
+        "passed": true
+      },
+      {
+        "private_state": "ready",
+        "custom_registration_accepted": true,
+        "stock_service_failure": true,
+        "preserved_native_r0": "0x24681357",
+        "actual_native_order": [
+          "0x83bfee",
+          "0x82dc78",
+          "0x82db62",
+          "0x82da50",
+          "0x82de96",
+          "0x83a964",
+          "0x83c060",
+          "0x83c12c",
+          "0x83ad52",
+          "0x82e048"
+        ],
+        "repeated_private_registration_does_not_mutate_or_retry": true,
+        "passed": true
+      },
+      {
+        "case": "actual_patched_caller_then_original_continuations_scheduler",
+        "passed": true
+      }
+    ],
+    "required_hook": {
+      "call_site": "0x8269ac",
+      "original_bytes": "06f022ff",
+      "original_target": "0x82d7f4",
+      "replacement": "pwn_stock17_services_initialize"
+    },
+    "required_capacity_patch": {
+      "address": "0x82d7f6",
+      "original_bytes": "0520",
+      "replacement_bytes": "0620"
+    },
+    "original_init_executed_first": true,
+    "original_init_native_ids_and_general_callback_preserved": true,
+    "return_callee_saved_sp_and_redzones_preserved": true,
+    "actual_final_private_registration_executed": true,
+    "phase": "Cold boot once, after original services and before826946/826970/scheduler131c2",
+    "substitutions": [
+      "Existing native service registration/helper bodies and their result/IDs",
+      "FINAL-only unresolved clock ticks0 before scheduler start",
+      "FINAL-only local cached security setter status0 and custom GATT resource acceptance; no async activation",
+      "Standalone-only private registration return"
+    ],
+    "repeat_whole_native_initialization_supported": false,
+    "controller_completion_or_clock_contract_qualified": false,
+    "hardware_tested": false,
+    "flash_ready": false
+  },
+  "flash_ready": false
+}

@@ -1,0 +1,75 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "compile_guards": [
+    "PWNRING_SELECT_STOCK17_MENU_ABI",
+    "PWNRING_NO_HEART_MENU"
+  ],
+  "unselected_compile_rejections": 3,
+  "arm": {
+    "heart_identity_proof": {
+      "receipt_sha256": "fb33cef9fda4e29817d35f70d8ae2d2eb795579e35dfe82f7948b104813c552f",
+      "checker_sha256": "8f74d65568d9ef8423b36362672bf8d71f7e344e02a140ad1d3caec1c841c924",
+      "phone_source_sha256": "63445797f4b5ba437ec120ceaa1c0996fc02167cd203014eb56bebeec6b88002",
+      "apk_sha256": "7199703c7c857b849675272fb8dca7ecfbe0b5b19d7f4650f64536d69ac902a1",
+      "native_cases": 8
+    },
+    "functions": {
+      "pwn_stock17_menu_next": {
+        "bytes": 12,
+        "code": "401cc0b2032800d105207047",
+        "instructions": [
+          "adds r0, r0, #1",
+          "uxtb r0, r0",
+          "cmp r0, #3",
+          "bne #0xa",
+          "movs r0, #5",
+          "bx lr"
+        ]
+      },
+      "pwn_stock17_menu_restore": {
+        "bytes": 14,
+        "code": "6879032801d10520687100287047",
+        "instructions": [
+          "ldrb r0, [r5, #5]",
+          "cmp r0, #3",
+          "bne #0xa",
+          "movs r0, #5",
+          "strb r0, [r5, #5]",
+          "cmp r0, #0",
+          "bx lr"
+        ]
+      }
+    },
+    "native_caller_checks": {
+      "original_candidate_comparisons": 1044,
+      "cycle": [
+        1,
+        2,
+        5,
+        1,
+        2,
+        5,
+        1
+      ],
+      "page12_tap_preserved": true,
+      "stale_current3_and_saved3_or4_handled": true,
+      "callee_saved_sp_redzones_preserved": true
+    },
+    "code_bytes": 26,
+    "cantunwind_bytes": 16,
+    "writable_allocated_bytes": 0,
+    "undefined_symbols": [],
+    "executable_relocations": false,
+    "object_sha256": "c0b5fc6cf4a9d9ff28ac4f1093a3a059d8f6f5b7592c485d9cb3c48bcd85f5fb"
+  },
+  "source_sha256": {
+    "stock17_menu.c": "1e7a12c9a7c90777349db5cce2e1c8a962c7b785846ed68b6a40fa5382de6d81",
+    "check_menu.py": "087f8a825edb43b864c0d8bc68c832a5c1bd6fd8090ce8bb1bff01d7e3d6b657"
+  },
+  "menu_fixture_sha256": "a5c5398212f2bacf3117d14ad53e600cd89561c1998dabdaa4ba77952451adb1",
+  "heart_page_identity_qualified": true,
+  "production_adopted": false,
+  "new_ram_bytes": 0,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

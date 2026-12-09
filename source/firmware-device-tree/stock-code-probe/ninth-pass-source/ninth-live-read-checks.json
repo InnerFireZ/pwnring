@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-11-25T15:09:44.905152+00:00",
+  "operation_count": 13,
+  "all_operations_successful": true,
+  "identity_verified": true,
+  "uart_restore_acknowledged": true,
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+      "repeats_match": true
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x816094",
+      "bytes": 192,
+      "sha256": "4625d05ceb614be64d9832441dd99dcfb13f1eb2dcf8d8d96dde858e7fd5137c",
+      "repeats_match": true
+    }
+  ],
+  "firmware_written": false
+}

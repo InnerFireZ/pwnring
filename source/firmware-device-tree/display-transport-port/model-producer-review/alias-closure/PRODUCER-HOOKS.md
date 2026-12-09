@@ -1,0 +1,42 @@
+# Consolidated ordinary display producer/transaction contract
+
+All named charging/configuration PC-load aliases in this review are now classified locally against current stock17 SHA256 `2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2`. This supplies a finite source-backed mutation/handoff list for implementing **new source-owned generations**; finding an original firmware generation is unnecessary. The table is a semantic hook contract for review, not an approved patch plan or installed synchronized observer. No counter/RAM allocation, queue/prefix change, driver, canonical edit or device operation occurred. `flash_ready=false`.
+
+The final four functions are complete6-byte read-only getters: `83ae0a` reads orientation `20dbc5`; `83ae18` reads configuration byte0 `20dbc0`; `83ae24` reads byte12 `20dbcc`; `83b1a2` reads current page `20dbc1`. Each returns an unsigned raw byte. They need no mutation hook. The fifth permitted function, already-used formatter `83af3a..83af6c`, reads glyph pointer `20dbc8` and writes only its caller-provided frame offsets2..6 for valid disjoint frame buffers. It is an observation/rendering boundary, not a direct global configuration producer. No new upstream body is expanded.
+
+## One producer/transaction table
+
+| Producer or handoff | Source operation / exact sites | Required source-generation transaction |
+| --- | --- | --- |
+| Menu page selection | Current-page stores `83b210/228/238/240/266`; converge at `83b212`, publish at `83b218` | Cover the accepted selection/session mutation and retain its token through publication. A later global page/generation lookup cannot reconstruct the producer token. |
+| Measurement cancellation independent of page | Menu active clear `83b1ba`; control clear `83af98`; stop active/mode clears `83afd8/da` | Invalidate the cancelled session even if current page is unchanged or no frame follows. Do not treat every unchanged zero store as a new owner automatically. |
+| Periodic measurement start/stop | Active stores `83b04e/05e/086`; latched-page stores `83b044/074/088` | Associate a new/ended measurement session with its page. Preserve same-owner refreshes: elapsed/phase/value fields `20dbb4/7/8` are data, not owner transitions. |
+| Charging bit setter | `828cec` changes only `209aa4.bit0`, then notification at `828cf0` | Preserve the exact bit RMW and other bits; protect flag mutation and generation publication together. Notification is after this store, but is not an ownership token. |
+| Silent charging-state clear | `828bf6 -> __aeabi_memclr(209aa4,16)` | Begin invalidation before the clear and commit after preserving the full16-byte clear. Include this path regardless of cold-only classification; it may invalidate a prior session even when bit0 was already zero. |
+| Scalar configuration setters | `83ae14 ->20dbc0`; `83ae20 ->20dbcc` | Preserve raw-byte stores, including the silent byte12 mutation. Advance configuration revision according to reviewed changed-value/session policy; no notification is supplied by either function. |
+| Orientation / glyph configuration | `83adfc ->20dbc5`, `83ae00 ->20dbc8`; notification `83ae04` | One coherent begin/write/commit spanning both stores; standalone commit may precede notification. Do not let a renderer accept a partially updated configuration. |
+| Brightness configuration | `83ae4e/52/58 ->20dbc2/3/4` | One coherent transaction spanning all three stores; commit after `83ae58`. A revision only at the last store misses the previously proved split-read interval. |
+| Bulk configuration application | Setter calls `83ae9a/aea0/aeb0`; final direct schedule stores `83aec0/aeca/aed6` | Outer transaction begins before the first setter and commits only after `83aed6`. Nested setters must not expose a stable outer revision. **The orientation notification occurs before final schedule writes and cannot represent bulk commit.** |
+| Cold display configuration | Existing stores `83b2a4/a8/ac`, plus cold calls to brightness/orientation | Order source-owned state initialization with cold initialization and provider readiness. Do not fabricate an authoritative frame from defaults. Cold default page is1 in the approved source patch,3 in the pinned original. |
+| Native pending-record move / replace | Copy at `838ae4`; head stores `838ae8/aea/aec`; same-cause0f stores `838b14/16` | Move/replace the matching private source token atomically with its logical record, including coalescing without another wakeup. Keep the native two6-byte records unchanged. |
+| APP pending-record consumption | Existing `838a58` copy12/clear12/dispatch | Take and clear matching parallel metadata in the same protected handoff; carry the captured token with the copied record into rendering. Two32-bit owner stamps alone cost at least8 bytes; configuration validity/synchronization may need more. Nothing is allocated. |
+| Normal-frame observation | `838a1e` queued / `83b17e` periodic pass16 stack bytes to `83af72` | Copy before stack lifetime ends. Accept only a still-current owner/session token and coherent configuration revision; same-owner refresh may update the restoration cache without cancelling a lease. Include downstream orientation configuration in that validation. |
+| Time-dependent policy | Read-only `83ae62`, observed direct caller `83b51e` | Do not increment configuration revision merely for querying time. If the predicate controls effective ownership/visibility, bind the evaluated policy to the source transition/token. Time can change its result without any stored-config write. |
+
+This table separates source operations from their eventual physical effect. `83af72` submission is neither an authoritative owner token nor display completion. No blanket APP-message invalidation or notification12 proxy is justified: numeric estimator updates also notify12, while silent setter/clear paths need not notify at all.
+
+## Remaining ordinary implementation gap
+
+The named finite literal-family producer classification is complete, including `83091e` as an actual no-op. There is no remaining unidentified setter among the requested aliases. Caller-provided serializer/formatter outputs retain their normal valid-buffer/disjointness contracts; they are not presumed to be arbitrary global writers. The scoped result does not claim that unrelated opaque implementations cannot access globals.
+
+The remaining work is a concrete synchronization and token-propagation implementation, not another missing-original-counter search:
+
+- Define and verify the shared short mutation/commit protocol for both APP and timer producers, including nested bulk configuration. No atomicity or interrupt/context assumption follows from these native stores or from SDK timer priorities alone. No critical region across opaque notification/time/OS calls is approved here.
+- Carry producer-owned tokens through each queue copy/coalesce and consumer snapshot. The actual menu/publisher2→5→2 fixture proves that page plus native queue bytes can return to identical values without preserving the original session. Protect the monotonic generation against wrap/reuse; a late query is not provenance.
+- Resolve effective time-policy use at the exact ordinary call boundary `83b51e` only if that policy must be part of normal-model authority. This caller is not expanded in the present five-function budget. Upstream references `82c074/82acac/82acba` remain unexpanded boundaries, not a reason to enter restricted native scope; callee-level mutation adapters can preserve their operations without inventing caller identity.
+
+All source hooks, new private state, integration/fit and actual ownership synchronization still require review/implementation. The independent bounded whole-frame submission, UART/pad/IRQ/DMA ownership and physical-completion requirements remain separate gates; this result does not install those backends or close them.
+
+## Final focused evidence
+
+`check_chunk4.py` passes15 new native cases: three values per raw getter and numeric formatting of0/123/12345. All check source configuration unchanged and native saved-register/stack/redzone preservation; formatter writes remain within the caller's digit region. The known pure divide helper executes. No opaque, OS, ROM-body or peripheral boundary is entered. `chunk4-checks.json` pins all five functions and previous receipts; `chunk4-functions.txt` records their instruction listings. Previous suites are not rerun. Historical chunk1–3 files/checkpoints remain unchanged.

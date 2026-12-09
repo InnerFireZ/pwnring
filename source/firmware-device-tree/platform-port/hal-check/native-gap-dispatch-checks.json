@@ -1,0 +1,185 @@
+{
+  "checks": [
+    {
+      "name": "startup",
+      "ready": 0,
+      "queue_create_result": 0,
+      "registration_result": 0,
+      "api_result": 0,
+      "actions": [
+        "ready_check"
+      ],
+      "queue_creation_result_not_checked": false,
+      "passed": true
+    },
+    {
+      "name": "startup",
+      "ready": 1,
+      "queue_create_result": 0,
+      "registration_result": 0,
+      "api_result": 0,
+      "actions": [
+        "ready_check",
+        "create_internal_pointer_queue",
+        "register_callback815a4d"
+      ],
+      "queue_creation_result_not_checked": true,
+      "passed": true
+    },
+    {
+      "name": "startup",
+      "ready": 1,
+      "queue_create_result": 0,
+      "registration_result": 1,
+      "api_result": 1,
+      "actions": [
+        "ready_check",
+        "create_internal_pointer_queue",
+        "register_callback815a4d"
+      ],
+      "queue_creation_result_not_checked": true,
+      "passed": true
+    },
+    {
+      "name": "startup",
+      "ready": 1,
+      "queue_create_result": 1,
+      "registration_result": 0,
+      "api_result": 0,
+      "actions": [
+        "ready_check",
+        "create_internal_pointer_queue",
+        "register_callback815a4d"
+      ],
+      "queue_creation_result_not_checked": true,
+      "passed": true
+    },
+    {
+      "name": "startup",
+      "ready": 1,
+      "queue_create_result": 1,
+      "registration_result": 1,
+      "api_result": 1,
+      "actions": [
+        "ready_check",
+        "create_internal_pointer_queue",
+        "register_callback815a4d"
+      ],
+      "queue_creation_result_not_checked": true,
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 2,
+      "source_received": 1,
+      "extension_present": 0,
+      "extension_consumed": 0,
+      "actions": [],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 3,
+      "source_received": 1,
+      "extension_present": 0,
+      "extension_consumed": 0,
+      "actions": [],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 1,
+      "source_received": 0,
+      "extension_present": 0,
+      "extension_consumed": 0,
+      "actions": [
+        "receive_pointer"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 1,
+      "source_received": 1,
+      "extension_present": 0,
+      "extension_consumed": 0,
+      "actions": [
+        "receive_pointer",
+        "common_handler",
+        "second_handler"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 1,
+      "source_received": 1,
+      "extension_present": 0,
+      "extension_consumed": 0,
+      "actions": [
+        "receive_pointer",
+        "common_handler",
+        "second_handler",
+        "release_source_buffer"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 1,
+      "source_received": 1,
+      "extension_present": 1,
+      "extension_consumed": 1,
+      "actions": [
+        "receive_pointer",
+        "extension_callback"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 1,
+      "source_received": 1,
+      "extension_present": 1,
+      "extension_consumed": 1,
+      "actions": [
+        "receive_pointer",
+        "extension_callback",
+        "release_source_buffer"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dispatch",
+      "event": 1,
+      "source_received": 1,
+      "extension_present": 1,
+      "extension_consumed": 0,
+      "actions": [
+        "receive_pointer",
+        "extension_callback",
+        "common_handler",
+        "second_handler",
+        "release_source_buffer"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "startup": "816404 registers actual callback815a4d. Internal4-byte queue handle207730; event handle207734; optional extension callback20772c. All are stock-owned.",
+  "ownership": "815db0 handles event1, pops one source pointer, allows the extension callback to consume it/control release; otherwise calls815b6a then81f298 synchronously and releases through810e48 only when requested.",
+  "completion_limit": "Startup ignores queue-create result and returns the registration function result. A true API result is not proof of source queue allocation or fresh ready/authentication completion.",
+  "substitutions": [
+    "ready_check810ed0",
+    "queue_create12de0",
+    "register813afc",
+    "receive12f32",
+    "extension202100",
+    "handlers815b6a/81f298",
+    "release810e48"
+  ],
+  "global_producer_thread_proven": false,
+  "source_instance_freshness_proven": false,
+  "hardware_bindings_enabled": false,
+  "flash_ready": false
+}

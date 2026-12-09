@@ -1,0 +1,17 @@
+{
+  "status": "named_alias_families_locally_classified_source_transaction_hooks_specified",
+  "native_cases": 15,
+  "files": {
+    "check_chunk4.py": "b1e9a2d4dcb8602c508442580a3c44ededf384dbf3483ecdd21f7bab9afc507b",
+    "chunk4-checks.json": "ce44aa39d53ab5fff0476328ad90e52d13dae8008ff67ccfa590af7acafff43b",
+    "chunk4-functions.txt": "5dd14dd3b8b12f64aaf8f2c097c1f3dbcc258f9538e07459935708f433ba0e13",
+    "PRODUCER-HOOKS.md": "5bc5fea04a644e1923399ab609149e14c2318958e457f6f10a93156ec04d0d1b"
+  },
+  "remaining_named_aliases": [],
+  "source_generation_implementation": false,
+  "producer_synchronization_proved": false,
+  "time_policy_caller": "83b51e not expanded",
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

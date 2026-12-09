@@ -1,0 +1,51 @@
+{
+  "status": "Not flash ready; independent review, no firmware or approval produced",
+  "reviewed_snapshot": "artifact-checks.json records exact receipt/object/source hashes and check time",
+  "prioritized_gates": [
+    {
+      "priority": 1,
+      "gate": "Preserve a real updater and independently usable recovery route",
+      "observed": "Original stock17/stock12/old09 packages are pinned and read-only. Source-level allocation-failure and owner-independent UART/OTA fallback tests pass in the runtime owner's fixture; actual stock UART/OTA ports remain undefined. The owner has no hardware programmer.",
+      "missing": "No full patched boot/updater reachability or independent physical restoration is proven. Downloaded stock12 matches the reported version but is not a full device flash backup.",
+      "cheapest_meaningful_verification": "Before a production image, enumerate all planned replacement sites and updater entry routes; verify passthrough under absent allocation, registration failure, no owner, disconnect and custom-runtime fault. Keep physical recovery explicitly blocked until a separately demonstrated route exists. A partial-object or downloaded-file check cannot satisfy this gate."
+    },
+    {
+      "priority": 2,
+      "gate": "Bind source chronology, APP queue delivery and startup without inventing epochs",
+      "observed": "Native B0 boundary81622c copies an ephemeral8-byte message; actual APP-task dispatch/startup chains now have bounded evidence. The original message contains no source-instance epoch. Source constructor order and all contexts remain unqualified.",
+      "missing": "Fresh-origin qualification across disconnect/reused connection IDs, safe activation before legacy traffic, full source callback/dispatch chain and lost-wakeup/overflow delivery.",
+      "cheapest_meaningful_verification": "Finish the already scoped callback815a4c and dispatch815b6a/81f298 evidence; establish FIFO/source identity and constructor ordering before wiring the existing queue. Replay stale auth-before/after reconnect, producer races, overflow and wake failure against the actual bound path. Reading the latest epoch in a late callback is insufficient."
+    },
+    {
+      "priority": 3,
+      "gate": "Assign private RAM and initialization with full ownership and stack accounting",
+      "observed": "Independent RAM self-test passes3 dirty fills, original-prefix equality, BootOnce/Scene overlays, UART callback preservation and heap redzones after an in-emulator-only BSS dataword expansion. Current state2108 +16-byte prefix +600-byte queue totals2724 of3024 candidate bytes, leaving300. The private provider remains undefined.",
+      "missing": "Dynamic/indirect stock RAM ownership, actual zero-init/boot hook, queue placement and lifetime, non-ISR/IRQ/NMI producers, final task/interrupt stack high-water.",
+      "cheapest_meaningful_verification": "Use one explicit final linker/RAM map and bound cold-start provider; assert every private/queue range stays below20ec00 and outside all stock-owned regions/BootOnce. Re-run initialization with real queue/private objects and all stock callback registrations. Compile stack-usage data and bound actual call/IRQ nesting; existing SP/redzone checks do not establish total stack headroom."
+    },
+    {
+      "priority": 4,
+      "gate": "Close the complete flash/link and patch-ownership budget",
+      "observed": "Preferred production ET_REL is10569 flash bytes +600 NOBITS RAM,25 undefined dependencies and1259 nominal flash bytes left. Older11095-byte selected review comparison includes798-byte review scaffolding. Platform9498-byte estimate is explicitly legacy/unlinked. No complete relocated image exists.",
+      "missing": "All25 bindings, final alignment/branch veneers, absolute relocation resolution, final flash/RAM addresses and stack fit.",
+      "cheapest_meaningful_verification": "After bindings exist, link every production root once at its actual placement, reject unresolved symbols, inspect allocated sections/relocations/veneers and Cortex-M0+ instructions, then verify flash end<=84a000 and wrapper limit147536 bytes. Compare whole-image bytes against pinned stock with an exact patch allowlist. Physical producers may replace only83b4f8/83b4dc; shared83b1a8/838aca and82ced8 fallback entries must remain original to prevent recursion and programmatic triggers. Preserve stock callback words209c10,20de14,207768 and mode207455 unless an independently reviewed registration chain explicitly owns the write."
+    },
+    {
+      "priority": 5,
+      "gate": "Qualify target, package, controller security and hardware behavior",
+      "observed": "Actual ring reportsRT11C_V1.0/stock12; hooks are pinned to downloaded stock17, reserved custom versionRT11C_1.04.01_251215. Actual device evidence consists of stock identity/normal behavior and fixed read-only code probes. Query/reply ABIs, modeled success and partial emulation are not encrypted-owner or OTA/hardware completion evidence.",
+      "missing": "Complete-image boot/charging/button/display restoration, live controller pairing/encryption/ownership, HID registration/release/cancel and OTA/readback recovery validation for the new build.",
+      "cheapest_meaningful_verification": "Reject mixed model/version/stock hashes before packaging; independently verify wrapper lengths/checksum and hardware/version fields plus exact final image SHA. Run complete boot/fault/stock-passthrough fixtures before any controlled hardware step, then require the user's normal display/button/charging baseline and confirmed post-update identity rather than transfer ACK alone. OldRT11CR remains offline-only:664-byte tail/656 aligned-state capacity cannot hold2108-byte state; new20e040 lies inside old BSS. No header conversion or address transplant is valid."
+    }
+  ],
+  "evidence_limits": {
+    "ram_emulation_substitutions": ["ROM memcpy/zero/memcmp", "Successful server_register only; actual UART wrapper executes"],
+    "selected_abi_substitutions": ["Peripheral transmission", "ROM helpers/logging", "Downstream button/GAP/timer actions"],
+    "actual_m0_plumbing": "PRIMASK and compiled queue/private code execute in28 bounded calls; interrupt delivery/task ownership remain unproven",
+    "actual_device": "Stock identity/normal baseline and bounded read-only code probes, not custom firmware behavior",
+    "stale_or_unjustified_claims": "No checked receipt claims flash readiness. Old platform/selected comparison figures must not be substituted for the preferred production partial. Runtime receipt had a temporary remaining_ports reporting bug, corrected to25 before this review snapshot."
+  },
+  "firmware_images_created": false,
+  "hardware_actions_performed": false,
+  "flash_ready": false
+}

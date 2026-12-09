@@ -1,0 +1,17 @@
+ld.lld: error: undefined symbol: runtime_ticks
+>>> referenced by stock17_name.c
+>>>               /tmp/r11c-final-link-bp5q7gfu/runtime.o:(qring_hid_register)
+>>> referenced by stock17_name.c
+>>>               /tmp/r11c-final-link-bp5q7gfu/runtime.o:(qring_runtime_dispatch)
+>>> referenced by stock17_name.c
+>>>               /tmp/r11c-final-link-bp5q7gfu/runtime.o:(now_ms)
+
+ld.lld: error: undefined symbol: runtime_notify
+>>> referenced by stock17_name.c
+>>>               /tmp/r11c-final-link-bp5q7gfu/runtime.o:(qring_runtime_dispatch)
+>>> referenced by stock17_name.c
+>>>               /tmp/r11c-final-link-bp5q7gfu/runtime.o:(publish)
+
+ld.lld: error: undefined symbol: sec_port_apply_pairable
+>>> referenced by stock17_name.c
+>>>               /tmp/r11c-final-link-bp5q7gfu/runtime.o:(sec_pairing_ports.ports)

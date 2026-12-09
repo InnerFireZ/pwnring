@@ -1,0 +1,46 @@
+{
+  "device": "R11C_1304",
+  "firmware": "RT11C_1.00.12_250610",
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeat_match": true,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e"
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeat_match": true,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4"
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeat_match": true,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4"
+    },
+    {
+      "address": "0x81baa8",
+      "bytes": 256,
+      "repeat_match": true,
+      "sha256": "f8541b1baae6823da53177c10b2d5440c24192e395bb72c1ae4765f6cdab3aef"
+    },
+    {
+      "address": "0x80e768",
+      "bytes": 48,
+      "repeat_match": true,
+      "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e"
+    },
+    {
+      "address": "0x816350",
+      "bytes": 256,
+      "repeat_match": true,
+      "sha256": "d97b3680977718de3360023603aa7459cd001c24f9f2cd0b9cae3e620e2ea2e1"
+    }
+  ],
+  "uart_cccd_restoration_acknowledged": true,
+  "pairing_commands": 0,
+  "ota_commands": 0,
+  "firmware_written": false
+}

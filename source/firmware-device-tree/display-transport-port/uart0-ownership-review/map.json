@@ -1,0 +1,297 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "functions": [
+    {
+      "start": "0x839660",
+      "end_exclusive": "0x8396b8",
+      "role": "UART clock selector",
+      "bytes": 88,
+      "sha256": "bd014c510d78c44a249896accff7e8a20f91cab1cfe09435d4a4df8ca9e764ba",
+      "calls": [],
+      "references": {
+        "words": [],
+        "direct_branches": []
+      }
+    },
+    {
+      "start": "0x83a17c",
+      "end_exclusive": "0x83a19e",
+      "role": "UART deinitializer",
+      "bytes": 34,
+      "sha256": "a37bb29863e62c9bcbe6117a88d8fd2a184cb2ee3b4c2484d464ed4fe31d5266",
+      "calls": [
+        {
+          "address": "0x83a198",
+          "target": "#0x8393d8"
+        }
+      ],
+      "references": {
+        "words": [],
+        "direct_branches": []
+      }
+    },
+    {
+      "start": "0x83b32a",
+      "end_exclusive": "0x83b39c",
+      "role": "display UART initializer",
+      "bytes": 114,
+      "sha256": "c5acdf0d3dbd9521ad22be56801598cd7a79568589452c68afff28b5671e20bb",
+      "calls": [
+        {
+          "address": "0x83b33c",
+          "target": "#0x838e60"
+        },
+        {
+          "address": "0x83b34c",
+          "target": "#0x838e60"
+        },
+        {
+          "address": "0x83b354",
+          "target": "#0x838e42"
+        },
+        {
+          "address": "0x83b35c",
+          "target": "#0x838e42"
+        },
+        {
+          "address": "0x83b366",
+          "target": "#0x8393d8"
+        },
+        {
+          "address": "0x83b36c",
+          "target": "#0x83a264"
+        },
+        {
+          "address": "0x83b38a",
+          "target": "#0x83a19e"
+        },
+        {
+          "address": "0x83b394",
+          "target": "#0x83a2a2"
+        }
+      ],
+      "references": {
+        "words": [
+          "0x845e6c"
+        ],
+        "direct_branches": [
+          "0x83b2be"
+        ]
+      }
+    },
+    {
+      "start": "0x846d78",
+      "end_exclusive": "0x846dce",
+      "role": "UART0 DLPS register save",
+      "bytes": 86,
+      "sha256": "7311c0b6d28fa973e329d5e31862fed4c203119065a781a42eac43a2dd9fbe9a",
+      "calls": [],
+      "references": {
+        "words": [],
+        "direct_branches": [
+          "0x8468b2"
+        ]
+      }
+    },
+    {
+      "start": "0x846dce",
+      "end_exclusive": "0x846e3e",
+      "role": "UART0 DLPS register restore",
+      "bytes": 112,
+      "sha256": "2e2c2bdb81869a3e0d8d29cdaa18915aa52647f9ad010eeaaa346bbc7ecb00fc",
+      "calls": [],
+      "references": {
+        "words": [],
+        "direct_branches": [
+          "0x84696c"
+        ]
+      }
+    }
+  ],
+  "uart0_literal_words": [
+    "0x8396e0",
+    "0x83a3b4",
+    "0x83b468",
+    "0x846e58"
+  ],
+  "literal_consumers": [
+    [
+      "0x839662",
+      "0x8396e0"
+    ],
+    [
+      "0x83a17c",
+      "0x83a3b4"
+    ],
+    [
+      "0x83b384",
+      "0x83b468"
+    ],
+    [
+      "0x83b44c",
+      "0x83b468"
+    ],
+    [
+      "0x846d8a",
+      "0x846e58"
+    ],
+    [
+      "0x846db8",
+      "0x846e58"
+    ],
+    [
+      "0x846de2",
+      "0x846e58"
+    ],
+    [
+      "0x846e2a",
+      "0x846e58"
+    ]
+  ],
+  "uart_vector_slots": {
+    "27": "0x838b4d",
+    "28": "0x838b4d"
+  },
+  "vector_installer_witness_reused": true,
+  "preexisting_nondefault_vector_preserved": true,
+  "dlps_cases": [
+    {
+      "entry": "0x846d78",
+      "writes": [
+        {
+          "address": "0x40000218",
+          "bytes": 4,
+          "value": "0x1"
+        },
+        {
+          "address": "0x40000234",
+          "bytes": 4,
+          "value": "0x3"
+        },
+        {
+          "address": "0x4001200c",
+          "bytes": 4,
+          "value": "0xf0e0d8c"
+        },
+        {
+          "address": "0x4001200c",
+          "bytes": 4,
+          "value": "0xf0e0d0c"
+        }
+      ],
+      "tx_fifo_written": false,
+      "passed": true
+    },
+    {
+      "entry": "0x846dce",
+      "writes": [
+        {
+          "address": "0x40000218",
+          "bytes": 4,
+          "value": "0x1"
+        },
+        {
+          "address": "0x40000234",
+          "bytes": 4,
+          "value": "0x3"
+        },
+        {
+          "address": "0x4001200c",
+          "bytes": 4,
+          "value": "0xf0e0d8c"
+        },
+        {
+          "address": "0x40012000",
+          "bytes": 4,
+          "value": "0x3020100"
+        },
+        {
+          "address": "0x40012004",
+          "bytes": 4,
+          "value": "0x7060504"
+        },
+        {
+          "address": "0x4001200c",
+          "bytes": 4,
+          "value": "0xf0e0d0c"
+        },
+        {
+          "address": "0x40012008",
+          "bytes": 4,
+          "value": "0x709"
+        },
+        {
+          "address": "0x4001200c",
+          "bytes": 4,
+          "value": "0x13121110"
+        },
+        {
+          "address": "0x40012010",
+          "bytes": 4,
+          "value": "0x17161514"
+        },
+        {
+          "address": "0x4001201c",
+          "bytes": 4,
+          "value": "0x1b1a1918"
+        },
+        {
+          "address": "0x40012020",
+          "bytes": 4,
+          "value": "0x1f1e1d1c"
+        },
+        {
+          "address": "0x40012004",
+          "bytes": 4,
+          "value": "0xb0a0908"
+        },
+        {
+          "address": "0x40012040",
+          "bytes": 4,
+          "value": "0x23222120"
+        },
+        {
+          "address": "0x40012048",
+          "bytes": 4,
+          "value": "0x27262524"
+        },
+        {
+          "address": "0x40012028",
+          "bytes": 4,
+          "value": "0x2b2a2928"
+        },
+        {
+          "address": "0x40012050",
+          "bytes": 4,
+          "value": "0x2f2e2d2c"
+        }
+      ],
+      "tx_fifo_written": false,
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/uart0-ownership-review/check_map.py": "dd63d81803c6a0fb024816f264278950f238fb0e5c59edf3c2bb1b0ad7b920f5",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "/home/bako/ring/analysis/r11c-1304-stock/button-input-port/irq-vector-checks.json": "165cfb1e84b3defc00c051c70ecfc0becfa46ae0f58fde84d708212592666959",
+    "/home/bako/ring/analysis/r11c-1304-stock/button-input-port/check_irq_vector.py": "ad286dcb18c901f4ec0b82621a72e766c4bd0654e080f691403861bfa16ed6e9",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/rtl876x.h": "176be5f523c9d0f08e3bc7282a744ce4d5587e6be04ad01cff55193376a7b077",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_uart.h": "03e684bf131b4d96b7d11ee48eb4f153e3bde07cf8cf9eb1218ffcd2ed6d74e4",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/peripheral/rtl876x_io_dlps.c": "3bef08e96d3079e236e7ddb6883a8f177f7c721af0f9cfdb12ea22cbc42b274e"
+  },
+  "next_application_targets": [
+    "83a19e UART_Init",
+    "83a264 UART_StructInit",
+    "83a2a2 UART_INTConfig"
+  ],
+  "all_writer_ownership_proved": false,
+  "tx_interrupt_owner_proved": false,
+  "existing_whole_frame_queue_found": false,
+  "static_limit": "Exact-base literal/PC-load/direct-reference inventory only; computed peripheral aliases, indirect callers and opaque external IRQ owners are not disproved.",
+  "substitutions": [
+    "Flat peripheral register model for DLPS save/restore; no real DLAB banking or IRQ delivery"
+  ],
+  "device_calls": 0,
+  "production_changes": false,
+  "flash_ready": false
+}

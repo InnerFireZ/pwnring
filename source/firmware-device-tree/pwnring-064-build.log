@@ -1,0 +1,80 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/home/bako/ring/android/.tools/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/home/bako/ring/android/.tools/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Protocol checks passed: captured packet, checksums, marquee, glyphs and bounds.
+TapController checks passed: idle32/62 persistence, active74 cold restart guards, exact Off and recovery, reversed ACK/reply, atomic verification, timeouts, stale callbacks and durable reconnect recovery.
+Notification window checks passed: five-minute cutoff, new keys only, removal, restart, monotonic time and persisted expiry.
+HID compiler: golden key reports, all printable US ASCII, profiles, limits, malformed input and URL template PASS
+HidTransfer PASS: 16-bit tokens, exact chunks, owner gates, app+ATT ACK order, no auto-enter/resume, timeout/stale/error/revocation handling and token exhaustion
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+FirmwareImage PASS: wrapper/hardware/version/bounds/CRC checks, immutable bytes, retired-image rejection and empty release allowlist
+FirmwareTransfer PASS: empty release gate, preflight/no writes, exact framing/blocks, serialized local+device acknowledgments, stale/error/timeout/disconnect handling and post-reboot identity verification
+FirmwareCatalog PASS: automatic exact-HW mapping, immutable two-target metadata, pinned bundled references, corrupt/mixed-base/unknown rejection and old-hardware offline-only gate
+{
+  "apk": "/home/bako/ring/android/dist/orbit-ring.apk",
+  "bytes": 291674,
+  "sha256": "eed77cdfd6ad20ce48056248df0bf9909a60b3734c2ca0be0d2163de4eabb4e4",
+  "package": "com.bako.ringlab",
+  "min_sdk": 26,
+  "target_sdk": 35,
+  "signature_verified": true,
+  "protocol_self_test": "passed",
+  "tap_controller_self_test": "passed",
+  "notification_window_self_test": "passed",
+  "installed": false,
+  "source_sha256": {
+    "src/com/bako/ringlab/AutoConnectReceiver.java": "d81a9e08a7d34afd97a1b2e4f69461425320b91089f155f720d5f65079eb088b",
+    "src/com/bako/ringlab/FirmwareActivity.java": "e709cc35317d4a8c22e7ea5478c9b6fcb190bbedc0954f25cf827d8afedd4661",
+    "src/com/bako/ringlab/FirmwareCatalog.java": "21b14af356a0a750a38f54687db5db1b61a7d43068c56270dacdb425a26481b9",
+    "src/com/bako/ringlab/FirmwareImage.java": "32378e6cf8a83c081e1e48e80b33bbcf59ecb05315cfd399ec6cb2d9df2acbbd",
+    "src/com/bako/ringlab/FirmwareTransfer.java": "5f43121e3192dc2815026f4db1211b179c7e5234e0772ed6124a9099e707cb84",
+    "src/com/bako/ringlab/HidScript.java": "17194d5654f2bf19760fc9b25e22ade17853d60c3bad949aba7ea6a57ff266e7",
+    "src/com/bako/ringlab/HidTransfer.java": "af8a740290f2096803a72c2320169105349d5cccc85b64258853a40ccfcb722c",
+    "src/com/bako/ringlab/MainActivity.java": "36915de7787c02352a2242d52790a33fb7559321ca4a262a950f2aba4d02e1b8",
+    "src/com/bako/ringlab/NotificationBridge.java": "941a6ab34fec544c741fb809512e7967665c0f6a0f3904912cbb59c6614a90b1",
+    "src/com/bako/ringlab/NotificationWindow.java": "022afae8af19cc1756bcaae014ce9d1ca825c2f378755a60bd3715742171fe9b",
+    "src/com/bako/ringlab/Protocol.java": "1cf12445c83e001f165e5662bc6ca80175e3f28e38839f5b82f2d91408568d4f",
+    "src/com/bako/ringlab/RingPreview.java": "cdf983efa60d17b004997e7ecac97dde82a16dd82d29d164ba69e5c97dd364c3",
+    "src/com/bako/ringlab/RingService.java": "8af28d65177368c49ee6af7df3d8c851e069391db0b417fe5aa390a8bc18bc73",
+    "build/generated/com/bako/ringlab/R.java": "09bc5b53dfedb48f3b2ad1fd954a26e050d9ad4ba721006a79d8f75ce7b86466",
+    "AndroidManifest.xml": "0e255021ec61e28a3109ebe5031f7b8a8c004eda73c4d1ecb6d078479bb82f79",
+    "res/drawable/ic_launcher_foreground.xml": "31fd4b7ac118fc302878b70d25ff81bbc9e9da933ff9ac9bb2a7822d2fa08810",
+    "res/drawable/ic_ring.xml": "f70b2f4798983b4c6ec3ad0a9fe7c7128941b82d7909061a5aa7b0493bb6a205",
+    "res/mipmap-anydpi-v26/ic_launcher.xml": "67ddaf85dd7e5504f7fa73677171ff14b5c40d8e11e7d56bef254077370558a5",
+    "res/values/styles.xml": "f44a3ffb2b9a33ef0efe43e8150249d318d9438f030c278b2accd3c7097449f6"
+  },
+  "hid_compiler_self_test": "passed",
+  "hid_transfer_self_test": "passed",
+  "firmware_image_self_test": "passed",
+  "firmware_transfer_self_test": "passed",
+  "motion_controller_packaged": false,
+  "firmware_catalog_self_test": "passed",
+  "bundled_reference_assets": {
+    "assets/firmware/reference/REFERENCE_ONLY_RT11CR_1.00.09_260424.bin": "3f27c47d5ab829ad768e4f4dcfb2aa5153f36dcbb1e3defd721520920ce5a3fb",
+    "assets/firmware/reference/REFERENCE_ONLY_RT11C_1.00.17_251215.bin": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2"
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "scope": "Existing code captures and three primary SDK images only. RAM captures excluded. No helper plan, app, controller, or firmware image changed.",
+  "current_exact_call": {
+    "source": "stock-code-probe/fifth-00816350.sample",
+    "source_sha256": "d97b3680977718de3360023603aa7459cd001c24f9f2cd0b9cae3e620e2ea2e1",
+    "caller": "0x8163fa",
+    "target": "0x816154",
+    "meaning": "Current state-bit initializer calls this exact target with r0=0.",
+    "instructions": [
+      "008163ec: 10b5     push {r4, lr}",
+      "008163ee: 0448     ldr r0, [pc, #0x10]",
+      "008163f0: 0122     movs r2, #1",
+      "008163f2: 0178     ldrb r1, [r0]",
+      "008163f4: 1143     orrs r1, r2",
+      "008163f6: 0170     strb r1, [r0]",
+      "008163f8: 0020     movs r0, #0",
+      "008163fa: fff7abfe bl #0x816154",
+      "008163fe: 10bd     pop {r4, pc}",
+      "00816400: 5c77     strb r4, [r3, #0x1d]",
+      "00816402: 2000     movs r0, r4"
+    ]
+  },
+  "old_code_files_scanned": [
+    {
+      "name": "000000-128.bin",
+      "bytes": 128,
+      "sha256": "3e2c7dc0434702259898422f3e971d55d54cb8e699cfda147e40f1fb62ea05d9"
+    },
+    {
+      "name": "000280-128.bin",
+      "bytes": 128,
+      "sha256": "f868b6d505df62a073bbd02bbbc8cac9f1c58b6468b541b7932452d74836228a"
+    },
+    {
+      "name": "003a38-432.bin",
+      "bytes": 432,
+      "sha256": "23932f67021c0cd8d2c18484b1cf6561132cbf8ecd0fcc74203eb3932da0e74e"
+    },
+    {
+      "name": "0040ea-256.bin",
+      "bytes": 256,
+      "sha256": "61d56e7388ad0e05b9d5a6aab4a1263fc11863f02c4502ef15131147af03fbc3"
+    },
+    {
+      "name": "004940-256.bin",
+      "bytes": 256,
+      "sha256": "58984c701359f0f04635d18a2c95ac88658534aca17ddd7b6480e833c1117bcd"
+    },
+    {
+      "name": "004a40-232.bin",
+      "bytes": 232,
+      "sha256": "acaa23ced8d0c7754237c73e1dd66277154b3361663093237c53a30e93f22288"
+    },
+    {
+      "name": "004b3c-152.bin",
+      "bytes": 152,
+      "sha256": "ebdd392369d5954f4d732fc2f83b5fd85411808626f48e570ad5a3d5a2a5b17e"
+    },
+    {
+      "name": "004bd4-256.bin",
+      "bytes": 256,
+      "sha256": "77ec363004531293696c351be037d17f8e837fcbdeefaf49337189eb5948ae5d"
+    },
+    {
+      "name": "004d40-246.bin",
+      "bytes": 246,
+      "sha256": "391c1d6f9cb9a354f97ff3162e7ae6e325645027a4db8d28521e36f3218d65ac"
+    },
+    {
+      "name": "004e36-200.bin",
+      "bytes": 200,
+      "sha256": "120c4463f69da467aa3e6509c9a6dcd1976f0b67b353d1779d4e7ecde0d5dbd4"
+    },
+    {
+      "name": "004efe-256.bin",
+      "bytes": 256,
+      "sha256": "7d1daf1846961ba7954f6874a54077058f3ef774cc4e2e7fa60db3961435bb71"
+    },
+    {
+      "name": "00529e-128.bin",
+      "bytes": 128,
+      "sha256": "46576ce3b994ae21d48dd1a6aed9c206aa1652c3e9c97631f1412b496a48d60c"
+    },
+    {
+      "name": "00537c-64.bin",
+      "bytes": 64,
+      "sha256": "9ca73097bbb88b5497b767611d0c666572f906794d55d16bba7c21c003abd034"
+    },
+    {
+      "name": "008a5c-134.bin",
+      "bytes": 134,
+      "sha256": "8c7f3c002e72a358d96e59991e6869624ec9f0d9609ce8688484e40ec185d01a"
+    },
+    {
+      "name": "008b7a-26.bin",
+      "bytes": 26,
+      "sha256": "db1b40d5ea38ffa6baef0e9e6a20d8619ae92f269893aa1392b6121e6f4dcd07"
+    },
+    {
+      "name": "008b94-96.bin",
+      "bytes": 96,
+      "sha256": "1f18ab61f4d865600f2ed351c92e8e3d2260e11d683337a65afdd7639313de93"
+    },
+    {
+      "name": "008bf4-24.bin",
+      "bytes": 24,
+      "sha256": "9831669ce09c8bb5dbb2b897f11a0552e9f6f0593a0ba0e1d11f1c0cae9fd492"
+    },
+    {
+      "name": "008cbc-36.bin",
+      "bytes": 36,
+      "sha256": "d8a2590b6d7b618fee63ed0774463f36917b539e5e1267b14a6c1a35eabf1520"
+    },
+    {
+      "name": "009cfa-256.bin",
+      "bytes": 256,
+      "sha256": "a8cc735bcfd4325472aa2f1a18440bc5a6569f1f51ee69518079ab82a4a400fa"
+    },
+    {
+      "name": "00a070-28.bin",
+      "bytes": 28,
+      "sha256": "695eb5aeccf5ca5825ef8aee84ffc5747d763708ded63f7c6caea0a609bfe779"
+    },
+    {
+      "name": "00b9b2-256.bin",
+      "bytes": 256,
+      "sha256": "62d7cfe6d95ea3abded180f81c2408f0b2dc6fa48221abf966dce6b2a0a29f3f"
+    },
+    {
+      "name": "0113a2-304.bin",
+      "bytes": 304,
+      "sha256": "ea99f0ae63f275f792cee04cdcdde7077af75c0b86415cf5d991e7a1afffb568"
+    },
+    {
+      "name": "0114d2-256.bin",
+      "bytes": 256,
+      "sha256": "df90e13066280aab6d4d42383ee08e9e26a7a31a7a0ee1475e729b8c29c68cde"
+    },
+    {
+      "name": "0115d4-36.bin",
+      "bytes": 36,
+      "sha256": "821d96ce2b40db9a1352e861862bc2bcc17a7c3ab11d0984922c206bd3553b29"
+    },
+    {
+      "name": "0129fc-256.bin",
+      "bytes": 256,
+      "sha256": "009139e23d856ad4c1a344ca81623c369359219eac8a566a9bd48983a742fec4"
+    },
+    {
+      "name": "012afc-256.bin",
+      "bytes": 256,
+      "sha256": "1b218696d05300547d630269c3687979f0058c766fba8d091b01b108a922cb89"
+    },
+    {
+      "name": "012c30-512.bin",
+      "bytes": 512,
+      "sha256": "75dd5488bc19ff57a7d49c3ebf80e78abd6b4ba4d5aa086756ccc89da6961239"
+    },
+    {
+      "name": "013ebe-384.bin",
+      "bytes": 384,
+      "sha256": "baeb66a6ce64ce002217bd321deecad828ce1367b535984d8f268d13d936851e"
+    },
+    {
+      "name": "03ed1a-128.bin",
+      "bytes": 128,
+      "sha256": "0d666c683a6773642b53fd3bdf4849c02177c29df2068b7bc571f81e41462631"
+    },
+    {
+      "name": "803000-64.bin",
+      "bytes": 64,
+      "sha256": "f6e6a14b402f7ccf8ad7079a1bbfdda197db1982d5b5871e3d73dba6e61b9d9c"
+    },
+    {
+      "name": "803400-512.bin",
+      "bytes": 512,
+      "sha256": "0e886ebcce4197e00b14f37be0b0d0ea92e7a7f81ddaeecd15bd499ea97f5d3d"
+    },
+    {
+      "name": "8036f2-206.bin",
+      "bytes": 206,
+      "sha256": "2e6f9612b92f09480fbd8660e777a988f881892526b772f9bc330c7ce275290f"
+    },
+    {
+      "name": "809404-256.bin",
+      "bytes": 256,
+      "sha256": "78c08a233e529efe4ce419d249d4b3781c88a34ed91449d000deb3666afafa19"
+    },
+    {
+      "name": "80e768-48.bin",
+      "bytes": 48,
+      "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e"
+    },
+    {
+      "name": "81b8a8-512.bin",
+      "bytes": 512,
+      "sha256": "f2f5e373a174101baf98fad656bc957d10ea78b3d0f73314c11b2419d0479d17"
+    },
+    {
+      "name": "81baa4-88.bin",
+      "bytes": 88,
+      "sha256": "6c31ba98327ef441d6d0620c2224907ca88ee61e74e2b1344ebefed5524747e6"
+    },
+    {
+      "name": "81baf8-160.bin",
+      "bytes": 160,
+      "sha256": "ac64afc27fc29977e91f0b817b0c969a05918063b8326483a9cf83d55d855cbc"
+    },
+    {
+      "name": "81bb9a-2.bin",
+      "bytes": 2,
+      "sha256": "d0fa7c875f177f3acccfa8a1d762f71d1e3163a1535a741d20a4e4ab7fc9f310"
+    },
+    {
+      "name": "81bbd4-4.bin",
+      "bytes": 4,
+      "sha256": "8d115f4b252771c230a7ce3d244eff2ac31933c7f9dfd227cdef0a91381548fa"
+    },
+    {
+      "name": "81bc34-24.bin",
+      "bytes": 24,
+      "sha256": "bc3b3d856829c6f5b991c4bf0e4ce064becb26ee333ad217912178f015aaf7a3"
+    },
+    {
+      "name": "81bd06-14.bin",
+      "bytes": 14,
+      "sha256": "1389cd4ee8760e4c74c2666486b67fafb8d13bd33443dc9fc3bfe028943043fe"
+    },
+    {
+      "name": "81c1ae-10.bin",
+      "bytes": 10,
+      "sha256": "81865cba85fe7d85437cffe62f48ed07e03b94a2b8439ad896c9554ffcf3e42e"
+    },
+    {
+      "name": "81c224-80.bin",
+      "bytes": 80,
+      "sha256": "7a0814f1ed1a8432b78140adf73eb9312855ef133339e941acb4b8518eec9baf"
+    },
+    {
+      "name": "81d934-128.bin",
+      "bytes": 128,
+      "sha256": "e50c9eb0405cd4191104480252d1589f061e7d016f909029ce534f5782b1b416"
+    },
+    {
+      "name": "81ecd0-104.bin",
+      "bytes": 104,
+      "sha256": "9e42ea2b2013932ba78d34b816e72cb505cc1bda2989b50f23eef5bb30c0d928"
+    },
+    {
+      "name": "81ee5c-128.bin",
+      "bytes": 128,
+      "sha256": "c0b7504a02b09970efce473003807258619df3a29cb12e9263a672928a73bf02"
+    },
+    {
+      "name": "8200a4-160.bin",
+      "bytes": 160,
+      "sha256": "65d45135e415af8ff048b816514211eb36fced7a1dff154ce1b56cf0b891d089"
+    }
+  ],
+  "old_ram_files_excluded": 17,
+  "old_mode_callback_literal_hits": [],
+  "sdk_images": [
+    {
+      "image": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_0_0/upperstack_MP_000_1.0.62.1_40f69977-8b5292b80c7be2c6bf7216a3a1e54091.bin",
+      "bytes": 134940,
+      "sha256": "9302151c9c90eb6865fe91ba91f0b318ed6128e20f1b6f26c62e62e41b660f48",
+      "sdk_va_bias_hypothesis": "0x80de00",
+      "unique_initializer_offset": "0xab84",
+      "initializer_call_target_sdk_only": "0x81863c",
+      "b0_callback_offset": "0xa9a4",
+      "b0_callback_va_sdk_only": "0x8187a4",
+      "literal_hits": {
+        "0x207454": [
+          "0xa270",
+          "0xa360",
+          "0xa728",
+          "0x171f4",
+          "0x17204",
+          "0x176a8",
+          "0x196fc",
+          "0x19848"
+        ],
+        "0x207455": [],
+        "0x20775c": [],
+        "0x207768": []
+      },
+      "binding_evidence": false
+    },
+    {
+      "image": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_1_0/upperstack_MP_100_1.0.62.0_6d5c8250-332fbb9f407fe3bd68c2c6fa7c424e22.bin",
+      "bytes": 150460,
+      "sha256": "21ee6537f695de4f1a0f76fe2716c73faaffabfa7edcec6b6b58368554cb2f1e",
+      "sdk_va_bias_hypothesis": "0x80de00",
+      "unique_initializer_offset": "0xba48",
+      "initializer_call_target_sdk_only": "0x8193e0",
+      "b0_callback_offset": "0xb748",
+      "b0_callback_va_sdk_only": "0x819548",
+      "literal_hits": {
+        "0x207454": [],
+        "0x207455": [],
+        "0x20775c": [],
+        "0x207768": []
+      },
+      "binding_evidence": false
+    },
+    {
+      "image": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/bin/upperstack_img/upperstack_a_0/upperstack_MP_a00_1.0.62.1_95cd8f89-98d07078f56b502fe719c8a1e158ffc4.bin",
+      "bytes": 93884,
+      "sha256": "593c1672c3094c018bc353f6a2cb2f8a7ca9cfa8d71b622043513751bbdbed41",
+      "sdk_va_bias_hypothesis": "0x80de00",
+      "unique_initializer_offset": "0x6f74",
+      "initializer_call_target_sdk_only": "0x814ad4",
+      "b0_callback_offset": "0x6e10",
+      "b0_callback_va_sdk_only": "0x814c10",
+      "literal_hits": {
+        "0x207454": [
+          "0x6788",
+          "0x6bc0",
+          "0x105e0",
+          "0x105f0",
+          "0x10a94",
+          "0x124ac",
+          "0x125d8"
+        ],
+        "0x207455": [],
+        "0x20775c": [
+          "0xf040",
+          "0xf2b8",
+          "0xf414",
+          "0xf518",
+          "0xf88c",
+          "0xfa34"
+        ],
+        "0x207768": [
+          "0x6710",
+          "0x6a98",
+          "0x11c20",
+          "0x12144"
+        ]
+      },
+      "binding_evidence": false
+    }
+  ],
+  "lead": {
+    "evidence": "All three SDK variants have one matching state-bit initializer sequence. Each calls a state constructor in the same local module as its B0-capable emitter. In a_0 the verified SDK-only chain is 814d70 ->814ad4 ->814b40 ->814bac, with B0 BLX at814c12.",
+    "current_anchor": "Exact current BL8163fa->816154 is independently captured; reading that target follows an actual current call edge rather than a guessed SDK address.",
+    "layout_warning": "SDK a_0 mode byte is207457 and callback word207788; current measured locations are207455 and207768. No fixed VA offset or SDK instruction body may be adopted as current proof.",
+    "justified_fresh_code_ranges": [
+      {
+        "address": "0x816154",
+        "bytes": 256
+      },
+      {
+        "address": "0x816254",
+        "bytes": 256
+      }
+    ],
+    "why_two_ranges": "A contiguous512-byte neighborhood anchored at the exact current state-update target can expose the state constructor, its real emitter BL, the nearby emitter body and literal pool. SDK layout predicts proximity only; the second range provides bounded headroom for layout differences.",
+    "producer_identified_on_current_target": false,
+    "epoch_ordering_proven": false,
+    "stop_condition": "No further offline branches or hardware reads in this chunk; preserve all bindings as unbound."
+  },
+  "hardware_bindings_enabled": false,
+  "flash_ready": false,
+  "primary_gap_library_objects": [
+    {
+      "name": "gap_config.o",
+      "sha256": "1cfc6fcd9cfb518d242555d7696bbbc3a6219a1fc0e288e25524691e8c05a212",
+      "function_count": 16,
+      "producer_implementation_found": false
+    },
+    {
+      "name": "gap_lib.o",
+      "sha256": "9f1c797a5106cce591cb9408c55222961d892db45cbcd3ded890639c14a7c778",
+      "function_count": 2,
+      "producer_implementation_found": false
+    },
+    {
+      "name": "gap_lib_patch.o",
+      "sha256": "1fd0e828c39f1816054e04fc1a1f37c0f7d2eacd63e2fe01a4ae346623609535",
+      "function_count": 0,
+      "producer_implementation_found": false
+    },
+    {
+      "name": "gap_lib_system_call.o",
+      "sha256": "1eb6a463dfae9e477031ab93e0fe08e6a31ddda59194b43b9ce4137f3cee37c5",
+      "function_count": 182,
+      "producer_implementation_found": false
+    }
+  ],
+  "primary_gap_library_limit": "GAP library objects contain configuration and public SystemCall wrappers, plus vendor-event extension glue. gap_lib_handle_btif_msg routes only vendor response0x0e/event0x0f; it is not the GAP-state B0 producer.",
+  "check_source_sha256": "dd49413a49c53e2aed10bc8fbee708e61fbe7a34beecbd707c52e0f6586ca660"
+}

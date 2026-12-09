@@ -1,0 +1,58 @@
+{
+  "checked_at_utc": "2026-11-26T04:55:29.083780+00:00",
+  "scope": "Supplied ordinary GATT SDK headers/reference source and saved UART blockers only",
+  "preferred_object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "prepare_sha256": "f0a1879e683ab46930947dbad6f6d956c2574151efa3a10584baec46946769fc",
+  "input_sha256": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile/profile_server.h": "a2f57e102b077807ceccd2df8d6763a334dba0e6273bd0864ef21d40ebac93fb",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/ble/profile/server/simple_ble_service.c": "794c3405071589edd9d489c8e8c2b5592e1b15ec2abda0f45348caa4e937e8f6",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/ble_peripheral/app_task.c": "0acc0872738cdd4d2afc1f248e7365a21c641545645ecc2497859c0a3094ad44",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/ble_peripheral/peripheral_app.c": "75242750a2c9da9ca0e8a989bc81e87a6f049f6f23a635d4e91344c705370b5b",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.c": "a70e1121f280c8566373743472fd67370fb40c40b2ef329b3ad30c6239d93192",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/notify_binding.c": "de33729602eb3fe513e57240c0f013113b77823f16f25f432baf1221e3f9d71d",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/RE-STATE.md": "9951859903be39db4446604ca616cbe59cbedc770150d49ced3a83dda49d6163",
+    "/home/bako/ring/analysis/r11c-1304-stock/notify-query-review/REVIEW.md": "23fc912a5e2870705cdb2bf6267b5e8cb62bfc63760ed490d0d513ace631fc90",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/release-integration/activation-installation-audit.json": "b61cb39233938c4ee55cf8c38e58b2ea681d695e943451262ab3cdf3963a5e0c"
+  },
+  "line_anchors": {
+    "profile_server.h": [
+      "98..105 general-server events",
+      "161 post-write callback",
+      "172 seven-argument write callback",
+      "175 four-argument CCCD callback",
+      "190 callback table",
+      "281 service-add callback ownership",
+      "334 general-server callback registration",
+      "400..432 write-buffer ownership"
+    ],
+    "simple_ble_service.c": [
+      "329 synchronous service application write callback",
+      "440 synchronous service application CCCD callback",
+      "463..475 service-specific registration and callback pointer"
+    ],
+    "app_task.c": [
+      "72..95 sample APP loop only"
+    ],
+    "hid_runtime.c": [
+      "261 nine-argument supplied-origin runtime write entry"
+    ],
+    "notify_binding.c": [
+      "18 explicit-origin observer"
+    ]
+  },
+  "native_write_argument_count": 7,
+  "runtime_write_argument_count": 9,
+  "native_cccd_argument_count": 4,
+  "runtime_observer_argument_count": 5,
+  "direct_callback_assignment_valid": false,
+  "supplied_sdk_service_callback_abi_known": true,
+  "current_target_callback_origin_and_serialization_qualified": false,
+  "global_server_callback_alone_supplies_uart_ingress": false,
+  "concrete_implementation_installed": false,
+  "canonical_object_changed": false,
+  "prepare_changed": false,
+  "tests_repeated": false,
+  "device_or_native_operations": false,
+  "authentication_or_lifecycle_workflow_resumed": false,
+  "flash_ready": false
+}

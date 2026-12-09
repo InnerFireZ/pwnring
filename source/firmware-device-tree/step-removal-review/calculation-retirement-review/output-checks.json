@@ -1,0 +1,199 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "038a7c18cdb32932fb9360ca2dbea95168391a84e6c9f5b326ac73c6a8b859f3",
+  "source_pins": {
+    "0x83f574": "0249002248894a817047",
+    "0x83f584": "0249002208890a817047",
+    "0x831aaa": "4f490c31ca691018c86170474c490c314a69101848617047",
+    "0x831c3e": "374840697047",
+    "0x831c44": "10b535486421c0690bf097fcc9e5",
+    "0x830bd0": "0e20205ea189401a2189",
+    "0x82afa0": "06f04dfe064606f04dfe0546",
+    "0x82afc4": "300c6946c871300a08724e72280c8872280ac8720d73"
+  },
+  "independent_reader_receipt_sha256": "a67c28478c54a189e2c10c2edb99ac0cdcb42527a342867795311b3bfc0cd589",
+  "initializer_receipt_sha256": "85adfc4cb422c7cab33ce493fd8341d33b2d37233af1380ec9c5ecce3872c1ca",
+  "named_phone_evidence_sha256": "6f236cd87b48ff2f06db1cff67141a037389a34874fbfc365a135131933b3281",
+  "actual_drain_cases": [
+    {
+      "calorie_delta": 0,
+      "distance_delta": 0,
+      "actual_drain_and_totals": true,
+      "saved_registers_sp_guards": true
+    },
+    {
+      "calorie_delta": 1,
+      "distance_delta": 99,
+      "actual_drain_and_totals": true,
+      "saved_registers_sp_guards": true
+    },
+    {
+      "calorie_delta": 65535,
+      "distance_delta": 65535,
+      "actual_drain_and_totals": true,
+      "saved_registers_sp_guards": true
+    },
+    {
+      "calorie_delta": 1234,
+      "distance_delta": 5678,
+      "actual_drain_and_totals": true,
+      "saved_registers_sp_guards": true
+    }
+  ],
+  "actual_caller_cases": [
+    {
+      "profile_mode": 0,
+      "opaque_helper_return": "0x0",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 0,
+      "opaque_helper_return": "0x5",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 0,
+      "opaque_helper_return": "0x12345678",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 0,
+      "opaque_helper_return": "0xffffffff",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 4,
+      "opaque_helper_return": "0x0",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 4,
+      "opaque_helper_return": "0x5",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 4,
+      "opaque_helper_return": "0x12345678",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 4,
+      "opaque_helper_return": "0xffffffff",
+      "actual_full_return": "0x7b",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 5,
+      "opaque_helper_return": "0x0",
+      "actual_full_return": "0xfff0",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 5,
+      "opaque_helper_return": "0x5",
+      "actual_full_return": "0xfff5",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 5,
+      "opaque_helper_return": "0x12345678",
+      "actual_full_return": "0x12355668",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 5,
+      "opaque_helper_return": "0xffffffff",
+      "actual_full_return": "0xffef",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 6,
+      "opaque_helper_return": "0x0",
+      "actual_full_return": "0xfff0",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 6,
+      "opaque_helper_return": "0x5",
+      "actual_full_return": "0xfff5",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 6,
+      "opaque_helper_return": "0x12345678",
+      "actual_full_return": "0x12355668",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    },
+    {
+      "profile_mode": 6,
+      "opaque_helper_return": "0xffffffff",
+      "actual_full_return": "0xffef",
+      "caller_r0_before_next_call": 70,
+      "caller_r1_before_next_call": 7,
+      "full_return_dead": true
+    }
+  ],
+  "f8bc_observed_direct_callers": [
+    "0x830bcc"
+  ],
+  "f8bc_pointer_words": [],
+  "f8bc_preserved": true,
+  "f8bc_full_return_dead_at_only_observed_caller": true,
+  "independent_producer_callers": [
+    "0x830d12"
+  ],
+  "cadence_cfg_instructions": 168,
+  "both_drains_dominate_independent_production": true,
+  "calorie_total": "20dbe4 ->83f584 ->831ab6 ->20bb24 ->831c3e -> frame7..9",
+  "distance_total": "20dbe6 ->83f574 ->831aaa ->20bb2c ->831c44 unsigned divide100 -> frame10..12",
+  "independent_contributions_preserved": "Retain83f8bc,83ebd0 and all math helpers, independent caller830b60 and cadence830c20; do not clear or fix totals/coefficient bytes.",
+  "substitutions": [
+    "All RAM/inputs synthetic",
+    "83ebd0 returns selected values only in caller-liveness cases; independent math qualification remains separate",
+    "Actual current native unsigned divider executes in total getter cases",
+    "Cadence CFG models ordinary BL return only; no callee/fault behavior is changed or qualified"
+  ],
+  "math_cfg_receipt_sha256": "aa933509d8ff773544626e78221034b04c4c7a87a736684a5bf3bbaaa43f8dbb",
+  "hidden_coefficient_read_gap_closed": true,
+  "requires_independent_root_contract_review": true,
+  "qualified_reclaim_bytes": 0,
+  "canonical_changes": false,
+  "flash_ready": false
+}

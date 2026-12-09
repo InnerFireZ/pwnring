@@ -1,0 +1,170 @@
+{
+  "old_target_offline_only": true,
+  "original_sha256_before_and_after": "3f27c47d5ab829ad768e4f4dcfb2aa5153f36dcbb1e3defd721520920ce5a3fb",
+  "original_mode": "0o444",
+  "source_sha256": "a3a403de2fff9517e6e251d0fe6f7ea980b514dcaf9a5a1bf697f4538c99d709",
+  "actual_init_events": [
+    {
+      "kind": "copy",
+      "destination": 2128896,
+      "source": 8683192,
+      "bytes": 2224
+    },
+    {
+      "kind": "copy",
+      "destination": 2131120,
+      "source": 8685416,
+      "bytes": 1304
+    },
+    {
+      "kind": "zero",
+      "destination": 2132424,
+      "bytes": 24280
+    },
+    {
+      "kind": "copy",
+      "destination": 2187264,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2187264,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2187264,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2156704,
+      "source": 8686720,
+      "bytes": 200
+    },
+    {
+      "kind": "copy",
+      "destination": 2156904,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2156904,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2133155,
+      "source": 8682024,
+      "bytes": 8
+    },
+    {
+      "kind": "copy",
+      "destination": 2156704,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2156704,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2156704,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2133155,
+      "source": 8682008,
+      "bytes": 8
+    },
+    {
+      "kind": "copy",
+      "destination": 2156704,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2156704,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2156704,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2133155,
+      "source": 8682016,
+      "bytes": 8
+    },
+    {
+      "kind": "copy",
+      "destination": 2156704,
+      "source": 8686720,
+      "bytes": 200
+    },
+    {
+      "kind": "copy",
+      "destination": 2156904,
+      "source": 8686920,
+      "bytes": 0
+    },
+    {
+      "kind": "zero",
+      "destination": 2156904,
+      "bytes": 0
+    },
+    {
+      "kind": "copy",
+      "destination": 2133155,
+      "source": 8682024,
+      "bytes": 8
+    }
+  ],
+  "observed_ram_layout_arguments": [
+    28672,
+    29696,
+    0
+  ],
+  "global_start": "0x207c00",
+  "global_end": "0x20ec00",
+  "stock_bss": [
+    "0x2089c8",
+    "0x20e8a0"
+  ],
+  "boot_once": [
+    "0x20e8a0",
+    "0x20e968"
+  ],
+  "unused_global_tail_bytes": 664,
+  "hypothetical_aligned_state_after_eight_byte_anchor": "0x20e970",
+  "maximum_state_bytes": 656,
+  "legacy_runtime_bytes": 2056,
+  "legacy_runtime_fits": false,
+  "current_runtime_state_bytes": 2108,
+  "current_runtime_object_sha256": "39cbf0a8e123b0857e2c8b260e318c39e3e3ee20ada9b15035d3a0ad3613e611",
+  "current_runtime_fits": false,
+  "new_r11c_state_address_20e040_is_inside_old_bss": true,
+  "stock_owned_callback_slot_do_not_use": "0x209e84",
+  "heap_or_separately_reviewed_layout_required": true,
+  "callback_slot_provenance": "Parent stock-registration evidence; registration is not executed in this optional old map",
+  "modeled_rom": [
+    "memcpy@0x3f848",
+    "zero@0x3f914",
+    "memcmp@0x3f7a8"
+  ],
+  "ram_layout_api_executed": false,
+  "hardware_tested": false,
+  "firmware_images_created": false,
+  "flash_ready": false
+}

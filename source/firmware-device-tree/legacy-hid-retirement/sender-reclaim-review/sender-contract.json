@@ -1,0 +1,1324 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "qualification_scope": "Cold-only original retired mouse/digitizer/consumer senders; preserve shared/custom keyboard send and all non-report actions",
+  "qualified_for_offline_packing_tests": true,
+  "requires_root_review": true,
+  "overwrite_ranges": [
+    {
+      "start": "0x829cee",
+      "end_exclusive": "0x829d22",
+      "bytes": 52,
+      "file_offset": "0x3d3e",
+      "sha256": "540ded185ecddc78aeb946279895e894ce877d0a9cd90cc7eb3e051dd135e33c"
+    },
+    {
+      "start": "0x829d24",
+      "end_exclusive": "0x829d4c",
+      "bytes": 40,
+      "file_offset": "0x3d74",
+      "sha256": "45ce4874fc94198dbce4ac52742bbae9b24c29939f05051feff74d7c10841002"
+    },
+    {
+      "start": "0x829d4e",
+      "end_exclusive": "0x829d9a",
+      "bytes": 76,
+      "file_offset": "0x3d9e",
+      "sha256": "c23e37201a1e91f13fca95dc3012a82ad1ae30a8244e356faeff556a5bda9d3a"
+    },
+    {
+      "start": "0x829d9c",
+      "end_exclusive": "0x829dc4",
+      "bytes": 40,
+      "file_offset": "0x3dec",
+      "sha256": "1b406ca35afbda415cb678565e5e838ddaede804e15f297aa51884e5e2d4628e"
+    },
+    {
+      "start": "0x829dc8",
+      "end_exclusive": "0x829dfc",
+      "bytes": 52,
+      "file_offset": "0x3e18",
+      "sha256": "71d58ab05d45b8728aa573f54bd5bc15ad086dc59d3f1bab4c53ade17c8a465d"
+    }
+  ],
+  "raw_capacity_bytes": 260,
+  "capacity_if_each_start_aligned4": 256,
+  "capacity_at_four_byte_alignment": 252,
+  "required_disable_patches": [
+    {
+      "address": "0x829cec",
+      "expected": "1fb5",
+      "replacement": "7047",
+      "return_abi": "preserve incoming R0",
+      "nzcv": "caller-clobbered; not guaranteed"
+    },
+    {
+      "address": "0x829d22",
+      "expected": "1fb5",
+      "replacement": "7047",
+      "return_abi": "preserve incoming R0",
+      "nzcv": "caller-clobbered; not guaranteed"
+    },
+    {
+      "address": "0x829d4c",
+      "expected": "1fb5",
+      "replacement": "7047",
+      "return_abi": "preserve incoming R0",
+      "nzcv": "caller-clobbered; not guaranteed"
+    },
+    {
+      "address": "0x829d9a",
+      "expected": "0eb5",
+      "replacement": "7047",
+      "return_abi": "preserve incoming R0",
+      "nzcv": "caller-clobbered; not guaranteed"
+    },
+    {
+      "address": "0x829dc4",
+      "expected": "0eb50c48",
+      "replacement": "00207047",
+      "return_abi": "R0=0",
+      "nzcv": "caller-clobbered; not guaranteed"
+    }
+  ],
+  "prerequisite_contract_sha256": "f1da2f8127b665902f46bb454106317a9abf2ae3d9c8fbf83a8e217d0a9c2f27",
+  "requires_existing_registration_stub": "83a964:3eb51549->ff207047",
+  "requires_legacy_service_id255_and_cold_subscription_flags_zero": true,
+  "unchanged_neighbor_guards": [
+    {
+      "address": "0x829ce8",
+      "expected": "70477047"
+    },
+    {
+      "address": "0x829dfc",
+      "expected": "bf48017a49084900"
+    },
+    {
+      "address": "0x83a934",
+      "expected": "ffb583b00f460c9c1d491d4616462346012230311b48cbf7add8012001902b46324639460094039801f0b9fb07b0f0bd"
+    },
+    {
+      "address": "0x83c0d2",
+      "expected": "70b586b014460d460b9a0a99019101464c4804ae00930292039623462a46c01d"
+    }
+  ],
+  "shared_sender_and_adjacent_generic_preserved": true,
+  "reference_closure": {
+    "branch_encodings": [
+      [
+        8559860,
+        "beq",
+        8559904
+      ],
+      [
+        8559914,
+        "beq",
+        8559946
+      ],
+      [
+        8559956,
+        "beq",
+        8560024
+      ],
+      [
+        8559960,
+        "beq",
+        8559966
+      ],
+      [
+        8559964,
+        "b",
+        8559968
+      ],
+      [
+        8559990,
+        "beq",
+        8559994
+      ],
+      [
+        8560034,
+        "beq",
+        8560066
+      ],
+      [
+        8560076,
+        "beq",
+        8560106
+      ],
+      [
+        8560108,
+        "blt",
+        8559908
+      ],
+      [
+        8560120,
+        "blt",
+        8559922
+      ],
+      [
+        8619434,
+        "bl",
+        8560026
+      ],
+      [
+        8619438,
+        "bl",
+        8560068
+      ],
+      [
+        8619472,
+        "bl",
+        8559852
+      ],
+      [
+        8619476,
+        "bl",
+        8559906
+      ],
+      [
+        8619492,
+        "bl",
+        8559948
+      ],
+      [
+        8619502,
+        "bl",
+        8559948
+      ],
+      [
+        8619566,
+        "bl",
+        8560026
+      ],
+      [
+        8619570,
+        "bl",
+        8560068
+      ],
+      [
+        8619652,
+        "bl",
+        8559852
+      ],
+      [
+        8619676,
+        "bl",
+        8559948
+      ],
+      [
+        8619944,
+        "bl",
+        8560026
+      ],
+      [
+        8619948,
+        "bl",
+        8560068
+      ]
+    ],
+    "address_words_at_any_byte_alignment": [],
+    "adr_encodings": [],
+    "pool_literal_consumers": [
+      [
+        8559854,
+        8560108
+      ],
+      [
+        8559888,
+        8560112
+      ],
+      [
+        8559890,
+        8560116
+      ],
+      [
+        8559908,
+        8560108
+      ],
+      [
+        8559930,
+        8560112
+      ],
+      [
+        8559932,
+        8560116
+      ],
+      [
+        8559950,
+        8560108
+      ],
+      [
+        8560008,
+        8560112
+      ],
+      [
+        8560010,
+        8560116
+      ],
+      [
+        8560028,
+        8560120
+      ],
+      [
+        8560050,
+        8560112
+      ],
+      [
+        8560052,
+        8560116
+      ],
+      [
+        8560070,
+        8560120
+      ],
+      [
+        8560090,
+        8560112
+      ],
+      [
+        8560092,
+        8560116
+      ]
+    ]
+  },
+  "external_entry_call_snippets": [
+    {
+      "call": "0x8385aa",
+      "target": "0x829d9a",
+      "bytes": "f1f7f6fbf1f709fc10bde648",
+      "post": [
+        "bl #0x829dc4"
+      ]
+    },
+    {
+      "call": "0x8385ae",
+      "target": "0x829dc4",
+      "bytes": "f1f709fc10bde64801210c30",
+      "post": [
+        "pop {r4, pc}",
+        "ldr r0, [pc, #0x398]"
+      ]
+    },
+    {
+      "call": "0x8385d0",
+      "target": "0x829cec",
+      "bytes": "f1f78cfbf1f7a5fb10bd0124",
+      "post": [
+        "bl #0x829d22"
+      ]
+    },
+    {
+      "call": "0x8385d4",
+      "target": "0x829d22",
+      "bytes": "f1f7a5fb10bd0124e4022246",
+      "post": [
+        "pop {r4, pc}",
+        "movs r4, #1"
+      ]
+    },
+    {
+      "call": "0x8385e4",
+      "target": "0x829d4c",
+      "bytes": "f1f7b2fb224611460020f1f7",
+      "post": [
+        "mov r2, r4",
+        "mov r1, r2"
+      ]
+    },
+    {
+      "call": "0x8385ee",
+      "target": "0x829d4c",
+      "bytes": "f1f7adfb10bd0120f1f755fc",
+      "post": [
+        "pop {r4, pc}",
+        "movs r0, #1"
+      ]
+    },
+    {
+      "call": "0x83862e",
+      "target": "0x829d9a",
+      "bytes": "f1f7b4fbf1f7c7fb10bdfcf7",
+      "post": [
+        "bl #0x829dc4"
+      ]
+    },
+    {
+      "call": "0x838632",
+      "target": "0x829dc4",
+      "bytes": "f1f7c7fb10bdfcf7bdf810bd",
+      "post": [
+        "pop {r4, pc}",
+        "bl #0x8347b6"
+      ]
+    },
+    {
+      "call": "0x838684",
+      "target": "0x829cec",
+      "bytes": "f1f732fb0ae0062148433469",
+      "post": [
+        "b #0x8386a0",
+        "movs r1, #6"
+      ]
+    },
+    {
+      "call": "0x83869c",
+      "target": "0x829d4c",
+      "bytes": "f1f756fb002131706878401e",
+      "post": [
+        "movs r1, #0",
+        "strb r1, [r6]"
+      ]
+    },
+    {
+      "call": "0x8387a8",
+      "target": "0x829d9a",
+      "bytes": "f1f7f7faf1f70afb10bdfcf7",
+      "post": [
+        "bl #0x829dc4"
+      ]
+    },
+    {
+      "call": "0x8387ac",
+      "target": "0x829dc4",
+      "bytes": "f1f70afb10bdfcf700f810bd",
+      "post": [
+        "pop {r4, pc}",
+        "bl #0x8347b6"
+      ]
+    }
+  ],
+  "abi_executions": [
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829cec",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d22",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d4c",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x1",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x12345678",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x80000000",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x0",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829d9a",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0xf0000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x40000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x0",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x70000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x40000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x1",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x70000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x40000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x12345678",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x70000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x40000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0x80000000",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x70000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0x0",
+      "returned_nzcv": "0x40000000",
+      "retained_stub": true,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x60000000",
+      "retained_stub": false,
+      "passed": true
+    },
+    {
+      "entry": "0x829dc4",
+      "incoming_r0": "0xffffffff",
+      "returned_r0": "0x0",
+      "initial_nzcv": "0xf0000000",
+      "returned_nzcv": "0x70000000",
+      "retained_stub": true,
+      "passed": true
+    }
+  ],
+  "abi_comparison_pairs": 50,
+  "negative_stub_controls": 5,
+  "new_poisoned_cold_cases": [
+    {
+      "fill": "a5",
+      "app_globals_registry_order_and_heap_redzones_preserved": true,
+      "legacy_id255_flags_zero": true,
+      "poison_reads_or_execution": 0,
+      "sender_entries_exercised": 5,
+      "passed": true
+    },
+    {
+      "fill": "5a178ec3",
+      "app_globals_registry_order_and_heap_redzones_preserved": true,
+      "legacy_id255_flags_zero": true,
+      "poison_reads_or_execution": 0,
+      "sender_entries_exercised": 5,
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "analysis/r11c-1304-stock/legacy-hid-retirement/sender-reclaim-review/check_senders.py": "299b2ddfddfe07969f3fdcceb7207524326b8c878add7cb30dca9e0991469682",
+    "analysis/r11c-1304-stock/legacy-hid-retirement/check_cold_init.py": "5e8d9dbf86689727bb7f054617a718a8d959c760df920f1b8d63aab99e297b01",
+    "analysis/r11c-1304-stock/gesture-reclaim-review/reclaim-checks.json": "e8e6034a7c7d00d8d714eec1471d43c9cce418741ae762302a73421982dfca62",
+    "analysis/r11c-1304-stock/legacy-hid-retirement/retirement-contract.json": "f1da2f8127b665902f46bb454106317a9abf2ae3d9c8fbf83a8e217d0a9c2f27"
+  },
+  "reused_cold_fixture_boundaries": "Existing pinned public registration/capacity fixture with unchanged copy/clear/allocator/builtin/feature/auxiliary/final-subhelper substitutes; no new ROM analysis or captures",
+  "static_limit": "Observed byte-aligned pointer words and halfword branch/ADR/PC-load encodings closed; arbitrary computed interior references not globally disproved. Condition flags are caller-clobbered.",
+  "live_hotpatch_qualified": false,
+  "hardware_tested": false,
+  "canonical_changes": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

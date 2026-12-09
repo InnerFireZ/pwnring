@@ -1,0 +1,37 @@
+/* Exact stock17 append/disabled-trajectory space; retain every production section. */
+ENTRY(pwn_stock17_ram_initialize)
+MEMORY {
+  RECLAIM_A (rx) : ORIGIN = 0x83864a, LENGTH = 0x74
+  RECLAIM_B (rx) : ORIGIN = 0x8386c0, LENGTH = 0x94
+  RECLAIM_C (rx) : ORIGIN = 0x845454, LENGTH = 0x22c
+  APPEND (rx) : ORIGIN = 0x8471cc, LENGTH = 0x2e34
+  PRIVATE (rw) : ORIGIN = 0x20e030, LENGTH = 0xbd0
+}
+PHDRS { reclaim_a PT_LOAD FLAGS(5); reclaim_b PT_LOAD FLAGS(5); reclaim_c PT_LOAD FLAGS(5); flash PT_LOAD FLAGS(5); ram PT_LOAD FLAGS(6); }
+SECTIONS {
+  .reclaim_a : {
+    *(.text.exit_mode)
+  } > RECLAIM_A :reclaim_a
+  .reclaim_b : {
+    *(.text.orbit_device_execution_indicator) *(.text.runtime_display)
+    *(.text.runtime_brightness_on) *(.text.runtime_brightness_off)
+  } > RECLAIM_B :reclaim_b
+  .reclaim_c : {
+    *(.text.orbit_hid_valid) *(.text.orbit_hid_sent) *(.text.orbit_hid_start)
+    *(.text.orbit_hid_enter) *(.text.orbit_hid_arm) *(.text.orbit_device_indicator)
+  } > RECLAIM_C :reclaim_c
+  .text : { *(.text*) } > APPEND :flash
+  .rodata : { *(.rodata*) } > APPEND :flash
+  .bss.pwn_event_queue 0x20e87c (NOLOAD) : { *(.bss.pwn_event_queue) } > PRIVATE :ram
+  .forbidden (NOLOAD) : { *(.data*) *(.sdata*) *(.bss*) *(COMMON) } > PRIVATE :ram
+  .ARM.attributes 0 : { *(.ARM.attributes) } :NONE
+  .comment 0 : { *(.comment) } :NONE
+  .symtab 0 : { *(.symtab) } :NONE
+  .strtab 0 : { *(.strtab) } :NONE
+  .shstrtab 0 : { *(.shstrtab) } :NONE
+  /DISCARD/ : { *(.note.GNU-stack) }
+}
+ASSERT(SIZEOF(.forbidden) == 0, "Unreviewed writable storage")
+ASSERT(SIZEOF(.bss.pwn_event_queue) == 600, "Wrong queue allocation")
+ASSERT(runtime_event_queue_storage == 0x20e87c, "Wrong queue address")
+ASSERT(ADDR(.rodata) + SIZEOF(.rodata) <= 0x84a000, "Current-ring flash overflow")

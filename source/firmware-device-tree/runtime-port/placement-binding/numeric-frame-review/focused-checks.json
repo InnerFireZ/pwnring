@@ -1,0 +1,24 @@
+{
+  "host_sanitizers": "Numeric frame parity PASS:14425 checks; actual device.c capture;577 payload/restore pairs",
+  "compiled_m0_checks": 14425,
+  "payload_restore_pairs": 577,
+  "actual_device_source_sha256": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+  "captured_display_is_fixture_only": true,
+  "physical_submission_or_completion_claimed": false,
+  "callee_saved_sp_and_redzone_preserved": true,
+  "standard_library_boundaries": [
+    "0x5020",
+    "0x5040",
+    "0x5060",
+    "0x5080",
+    "0x50a0"
+  ],
+  "source_sha256": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/placement.c": "c574d0d4981559709019e610bc98da4cdf1fbb7c2dc00bc25b683857bba676ce",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/numeric_frame_test.c": "51e04d6bd55a2ac9ca113fb87c55a4d95cd196b4724b54efed1f5b14c5fd4abf",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/device.c": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/placement.h": "4f3b6d29fc51874f84a459f32a4af3f0942b96b70677a97b1addc062ddd83f4d",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.h": "c576896ad06c3f02bc89fbd3949a9ae04f7e4219ce63b61d2bd5a20f35a8e81b",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/platform.h": "1b13b868843bf2c12fc27db8179e5620a6389e297f561538d306ac6dfaf921d1"
+  }
+}

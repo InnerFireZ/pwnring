@@ -1,0 +1,42 @@
+{
+  "status": "ordinary-display-assessment-complete-awaiting-placement-candidate-fit",
+  "source_submit_only": true,
+  "physical_completion_proved": false,
+  "native_display_ownership_proved": false,
+  "bounded_submit_replacement_qualified": false,
+  "missing_contract": [
+    "Arbitration/invalidation for all native and custom UART display writers",
+    "Current normal-model restoration path",
+    "Owned full-frame asynchronous queue/resources and partial-frame resynchronization policy",
+    "Display-controller apply acknowledgment or physical confirmation"
+  ],
+  "tests": [
+    {
+      "case": "fifo_empty_without_shift_empty",
+      "returned": true,
+      "fifo_bytes": "55aa030100064f4f07320315000000000000",
+      "status_reads": 3,
+      "final_status": "0x20",
+      "no_rx_or_controller_ack_access": true,
+      "passed": true
+    },
+    {
+      "case": "shift_empty_without_fifo_flag",
+      "returned": false,
+      "fifo_bytes": "55aa030100064f4f07320315000000000000",
+      "status_reads": 166,
+      "final_status": "0x40",
+      "no_rx_or_controller_ack_access": true,
+      "passed": true
+    }
+  ],
+  "files": {
+    "README.md": "784157a8f95926a47fe41f5d5757cd931587a608d14f3230db683c0f7e2d70a4",
+    "check_contract.py": "8c0d142a4b22a8b0b1791762b586047dbca94a69a758e5f35f9bcaa93e067b41",
+    "uart_layout.c": "2adb22f8af8e9e8e2065edd46eea60d234f1865e121b58ec1c5ad993ffa8a000",
+    "checks.json": "4d383a3d7371a1af6e416f63342f81de14c537a6c0ab427b6266f9956108eea5"
+  },
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

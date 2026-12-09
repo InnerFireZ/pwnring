@@ -1,0 +1,116 @@
+SHA256 c2baacc91c0d10cbaf6e301954a4c050aac1506abfa4e3a898ecdf8bd9909738
+0081f398: 3d29     cmp r1, #0x3d
+0081f39a: 32d0     beq #0x81f402
+0081f39c: 3e29     cmp r1, #0x3e
+0081f39e: 30d0     beq #0x81f402
+0081f3a0: 4029     cmp r1, #0x40
+0081f3a2: 5dd1     bne #0x81f460
+0081f3a4: 34e0     b #0x81f410
+0081f3a6: 7729     cmp r1, #0x77
+0081f3a8: 3ed0     beq #0x81f428
+0081f3aa: 15dc     bgt #0x81f3d8
+0081f3ac: 4c29     cmp r1, #0x4c
+0081f3ae: 2fd0     beq #0x81f410
+0081f3b0: 09dc     bgt #0x81f3c6
+0081f3b2: 4429     cmp r1, #0x44
+0081f3b4: 2cd0     beq #0x81f410
+0081f3b6: 4629     cmp r1, #0x46
+0081f3b8: 2ad0     beq #0x81f410
+0081f3ba: 4829     cmp r1, #0x48
+0081f3bc: 25d0     beq #0x81f40a
+0081f3be: 4a29     cmp r1, #0x4a
+0081f3c0: 4ed1     bne #0x81f460
+0081f3c2: 1ee0     b #0x81f402
+0081f3c4: 20e0     b #0x81f408
+0081f3c6: 4d29     cmp r1, #0x4d
+0081f3c8: 2ad0     beq #0x81f420
+0081f3ca: 4e29     cmp r1, #0x4e
+0081f3cc: 24d0     beq #0x81f418
+0081f3ce: 5c29     cmp r1, #0x5c
+0081f3d0: 17d0     beq #0x81f402
+0081f3d2: 5e29     cmp r1, #0x5e
+0081f3d4: 44d1     bne #0x81f460
+0081f3d6: 27e0     b #0x81f428
+0081f3d8: 8429     cmp r1, #0x84
+0081f3da: 2dd0     beq #0x81f438
+0081f3dc: 08dc     bgt #0x81f3f0
+0081f3de: 7f29     cmp r1, #0x7f
+0081f3e0: 13d0     beq #0x81f40a
+0081f3e2: 8129     cmp r1, #0x81
+0081f3e4: 0dd0     beq #0x81f402
+0081f3e6: 8229     cmp r1, #0x82
+0081f3e8: 1ed0     beq #0x81f428
+0081f3ea: 8329     cmp r1, #0x83
+0081f3ec: 38d1     bne #0x81f460
+0081f3ee: 2be0     b #0x81f448
+0081f3f0: 8529     cmp r1, #0x85
+0081f3f2: 21d0     beq #0x81f438
+0081f3f4: 8729     cmp r1, #0x87
+0081f3f6: 1fd0     beq #0x81f438
+0081f3f8: 9229     cmp r1, #0x92
+0081f3fa: 25d0     beq #0x81f448
+0081f3fc: 9429     cmp r1, #0x94
+0081f3fe: 2fd1     bne #0x81f460
+0081f400: 22e0     b #0x81f448
+0081f402: 2046     mov r0, r4
+0081f404: fff726fb bl #0x81ea54
+0081f408: 2ae0     b #0x81f460
+0081f40a: 2046     mov r0, r4
+0081f40c: fff722fb bl #0x81ea54
+0081f410: 2046     mov r0, r4
+0081f412: 00f04dfc bl #0x81fcb0
+0081f416: 23e0     b #0x81f460
+0081f418: 2046     mov r0, r4
+0081f41a: fdf77bff bl #0x81d314
+0081f41e: 1fe0     b #0x81f460
+0081f420: 2046     mov r0, r4
+0081f422: 00f0abff bl #0x82037c
+0081f426: 1be0     b #0x81f460
+0081f428: 2046     mov r0, r4
+0081f42a: 00f0f7f9 bl #0x81f81c
+0081f42e: 17e0     b #0x81f460
+0081f430: 2046     mov r0, r4
+0081f432: f5f715f8 bl #0x814460
+0081f436: f7e7     b #0x81f428
+0081f438: 2046     mov r0, r4
+0081f43a: fef76dfc bl #0x81dd18
+0081f43e: 0fe0     b #0x81f460
+0081f440: 2046     mov r0, r4
+0081f442: 00f0ebf9 bl #0x81f81c
+0081f446: f7e7     b #0x81f438
+0081f448: 2046     mov r0, r4
+0081f44a: 01f0dbfc bl #0x820e04
+0081f44e: 02e0     b #0x81f456
+0081f450: 2046     mov r0, r4
+0081f452: f5f705f8 bl #0x814460
+0081f456: 0546     mov r5, r0
+0081f458: 02e0     b #0x81f460
+0081f45a: 2046     mov r0, r4
+0081f45c: fff75cf9 bl #0x81e718
+0081f460: 2846     mov r0, r5
+0081f462: 70bd     pop {r4, r5, r6, pc}
+0081f464: 0e01     lsls r6, r1, #4
+0081f466: 0000     movs r0, r0
+0081f468: 30b5     push {r4, r5, lr}
+0081f46a: a9b0     sub sp, #0xa4
+0081f46c: 0400     movs r4, r0
+0081f46e: 08d0     beq #0x81f482
+0081f470: 2046     mov r0, r4
+0081f472: 0830     adds r0, #8
+0081f474: 6178     ldrb r1, [r4, #1]
+0081f476: 0546     mov r5, r0
+0081f478: f6f736f8 bl #0x8154e8
+0081f47c: 0028     cmp r0, #0
+0081f47e: 03d0     beq #0x81f488
+0081f480: 13e0     b #0x81f4aa
+0081f482: 0020     movs r0, #0
+0081f484: 29b0     add sp, #0xa4
+0081f486: 30bd     pop {r4, r5, pc}
+0081f488: e07b     ldrb r0, [r4, #0xf]
+0081f48a: c107     lsls r1, r0, #0x1f
+0081f48c: 0dd0     beq #0x81f4aa
+0081f48e: 0121     movs r1, #1
+0081f490: 2170     strb r1, [r4]
+0081f492: 6288     ldrh r2, [r4, #2]
+0081f494: 0a43     orrs r2, r1
+0081f496: 6280     strh r2, [r4, #2]

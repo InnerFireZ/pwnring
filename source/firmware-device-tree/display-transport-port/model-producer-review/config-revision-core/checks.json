@@ -1,0 +1,1297 @@
+{
+  "state_bytes": 8,
+  "private_writer_bytes": 8,
+  "private_read_bytes": 4,
+  "host_sanitizers": "PASS 191 host assertions, prior PRIMASK0/1, early intent and preemptions",
+  "m0": {
+    "calls": 205,
+    "state_accesses": 711,
+    "max_core_masked_instructions": 33,
+    "delivered_preemptions": 2,
+    "early_intent_requires_fresh_read": true,
+    "precommit_data_counterexample": {
+      "early": [
+        2,
+        1
+      ],
+      "committed": [
+        2,
+        2
+      ],
+      "same_reserved_future_after_commit": true
+    },
+    "rows": [
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0000000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "0000000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "0100000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0200000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000003000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000002000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000002000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0200000002000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000006000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000006000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000006000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000006000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000002000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0200000002000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000000000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 2,
+        "state": "0200000000000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 1,
+        "state": "0200000000000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 0,
+        "state": "0200000000000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0300000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0300000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0400000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0400000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0400000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 0,
+        "state": "0400000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0500000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0500000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0500000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 5,
+        "state": "0500000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 1,
+        "state": "0500000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "0000000001000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0000000001000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000003000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000007000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000f000f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000001f001f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000003f003f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000007f007f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff00ff00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff01ff01",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff03ff03",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff07ff07",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff0fff0f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff1fff1f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff3fff3f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff7fff7f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ffffffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000003000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000005000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001000700",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000009000f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001000f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000011001f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001001f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000021003f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001003f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000041007f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001007f00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000008100ff00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff00",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000101ff01",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff01",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000102ff03",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff03",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000104ff07",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff07",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000108ff0f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff0f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000110ff1f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff1f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000120ff3f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff3f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000140ff7f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff7f",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000180ffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0000000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "0000000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0200000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000003000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000002000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000002000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0200000002000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000006000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000006000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000006000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0200000006000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000002000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0200000002000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000000000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 2,
+        "state": "0200000000000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 1,
+        "state": "0200000000000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 0,
+        "state": "0200000000000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0300000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0300000000000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0400000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "0400000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0400000000000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 0,
+        "state": "0400000000000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0500000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0500000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0500000000000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 5,
+        "state": "0500000000000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 1,
+        "state": "0500000000000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "ffffffff00000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "0000000001000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0000000001000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000003000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000007000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000f000f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000001f001f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000003f003f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000007f007f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff00ff00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff01ff01",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff03ff03",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff07ff07",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff0fff0f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff1fff1f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff3fff3f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ff7fff7f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "02000000ffffffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "ffffffffffffffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000003000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001000300",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000005000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001000700",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000009000f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001000f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000011001f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001001f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000021003f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001003f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000041007f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000001007f00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000008100ff00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff00",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000101ff01",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff01",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000102ff03",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff03",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000104ff07",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff07",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000108ff0f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff0f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000110ff1f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff1f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000120ff3f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff3f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000140ff7f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ff7f",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "020000000180ffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "020000000100ffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 0,
+        "state": "ffffffff0100ffff",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0200000001000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0200000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 1,
+        "state": "0200000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_valid",
+        "result": 0,
+        "state": "0200000000000100",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0300000003000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0300000001000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_begin",
+        "result": 1,
+        "state": "0300000001000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 0,
+        "state": "0300000001000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_write_commit",
+        "result": 1,
+        "state": "0300000000000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 3,
+        "state": "0300000000000300",
+        "prior_primask": 0
+      },
+      {
+        "api": "pwn_cfg_boot_init",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      },
+      {
+        "api": "pwn_cfg_read_begin",
+        "result": 1,
+        "state": "0100000000000000",
+        "prior_primask": 1
+      }
+    ]
+  },
+  "object_audit": {
+    "flash_bytes": 292,
+    "instructions": 117,
+    "undefined": [],
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754"
+  },
+  "isolated_link_bytes": 252,
+  "object_sha256": "411e2576a319cfe58b6ab56101edefbc5bac0085dbaf4510efdff1aaf222c7b9",
+  "diagnostic_elf_sha256": "042186de883286454c104674e1d570c1ee9c5f406d865bff4622fa9560253567",
+  "future_token_as_read_type_compile_rejected": true,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision.c": "211c87822fce7d1a4d5076bea274e02602018552d9ba94af47ee75e1262c1354",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision.h": "e306d643a77de7c706a0447d0a2ec60dbdf3e2e49f62860e91130f725bbf721f",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/config_revision_test.c": "9a09f8b826bb4f53e03270db8c5c0faaa22b374ef6ca9b6b4877ead20624092b",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/model-producer-review/config-revision-core/check_revision.py": "68ecdb770939323980cd069b029d51aa92c6c28d79505c20b474760580e3feef",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/notify-binding/check_notify_binding.py": "1c11d0c012655bfffe1cfdfa15ccdf823b34df80c0b067888125b3922d246026"
+  },
+  "flags": [
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-jump-tables",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-fno-stack-protector",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "source_generation_hook_installed": false,
+  "canonical_allocation": false,
+  "normal_model_provided": false,
+  "submission_backend_provided": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

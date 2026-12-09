@@ -1,0 +1,1031 @@
+{
+  "production_input_sha256": "3ee3eac0227f2b80092a03fe22efd8b15b0e7ca7746504fe2ecdd2a3b6d515b3",
+  "source_units": 27,
+  "source_manifest": {
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.c": {
+      "sha256": "74d8f07421bbee93876560f0609921e4f9174b6acc08d193ace0ec6d702dd24f",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/hid_runtime.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.h": {
+      "sha256": "11b2e45d473780fbd14d53c84b511456c00f93937f5ae320b389e00203b1b77f",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/hid_runtime.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/platform.h": {
+      "sha256": "1b13b868843bf2c12fc27db8179e5620a6389e297f561538d306ac6dfaf921d1",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/platform.h"
+    },
+    "/home/bako/ring/firmware/mods/hid_core.h": {
+      "sha256": "d9f739ab7617e1ebdae792b95be123f9e53682ddc343b726c4ffcc445a0af6ba",
+      "copy": "full-lto/source/repo/firmware/mods/hid_core.h"
+    },
+    "/home/bako/ring/firmware/mods/hid_upload.h": {
+      "sha256": "ed453af2798145bb27528ba8f88c2f37db196e157c41a5ef21c7904a81fa850e",
+      "copy": "full-lto/source/repo/firmware/mods/hid_upload.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.h": {
+      "sha256": "5ca094f08df2ad05ab628f0f8ba33f0fc513d190041816f9cdb2d08c16b96637",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_policy.h": {
+      "sha256": "72612e2224a08f47766cdb5636f90f0d25999e788bee94d93c35bfb5a52d01b5",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/security_policy.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/pairing_activation.h": {
+      "sha256": "8942222db985f0f99ae65830ce642232ad56d6f1e4a13a714fc235a0923fe639",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/pairing_activation.h"
+    },
+    "/home/bako/ring/firmware/mods/hid_clock.h": {
+      "sha256": "969d69eaeb9e21a255b346b50a191b3fe68cbb1644e094324ed979ae0c0fe2d5",
+      "copy": "full-lto/source/repo/firmware/mods/hid_clock.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c": {
+      "sha256": "a68d51d709e714e6a6f5d8ef21237ac7b83ef48c998e6cb84253bd76bc71e5b8",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/keyboard_adapter.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.h": {
+      "sha256": "a5f9d70d0ea49b51f0f862acaa7b5429e990f0b3cb3f82e59a05df7e3b780c2d",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.h"
+    },
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile/gatt.h": {
+      "sha256": "16844743ec682d2595104a7c0a429c73f04a29388445873098a72e741e3a1cf1",
+      "copy": "full-lto/source/sdk-profile/gatt.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/device.c": {
+      "sha256": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/device.c"
+    },
+    "/home/bako/ring/firmware/mods/hid_upload.c": {
+      "sha256": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+      "copy": "full-lto/source/repo/firmware/mods/hid_upload.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/pairing_activation.c": {
+      "sha256": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/pairing_activation.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_policy.c": {
+      "sha256": "405857d8b2a48b32dfd0a58e23b843ae9082bd62f3e02a8237f2943b4c84092e",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/security_policy.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_ports.c": {
+      "sha256": "bda1f834caf3840a625cbaadc83edb3091ee532dc500f840f9f62d458b970cf7",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/security_ports.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/security_ports.h": {
+      "sha256": "088e1ee27f1ae88d004251829acf1f0fe25ea01a483724ae5cb0e242cecc2658",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/security_ports.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.c": {
+      "sha256": "538a887bfd11c3e55e4a66b98941514b23d22088fe61a1a22f54df4ea104d68e",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/no-display-security/keyboard_attributes.c"
+    },
+    "/home/bako/ring/firmware/mods/hid_libc.c": {
+      "sha256": "e70d0228768bfb9827f05a23ab47b1a764caf5b2b20c9b477fe852e8851c4e34",
+      "copy": "full-lto/source/repo/firmware/mods/hid_libc.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/event_queue.c": {
+      "sha256": "6d501e2978011a5fa2e6907d52e1f973fd3ef8e07f06cba54eaf8d3f0768f42a",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/event_queue.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/event_queue.h": {
+      "sha256": "e2cdb3a2a39bdf4c772d0a0fefe12d8084c197c965eb54fa9482aa9d86d71782",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/event_queue.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/runtime_bridge.c": {
+      "sha256": "b732867e4c9d2cf988ade570771e9b203c146453e8dab2a592bd0530afbc546b",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/runtime_bridge.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/runtime_bridge.h": {
+      "sha256": "afafa97c50f395c01d0abf7a8888fce2ca8137e48bcef166c2cca6405238fd9d",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/runtime_bridge.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_division.c": {
+      "sha256": "a81b8cbdabb9bcb8bd015c7c8e37f5eef60187cb67be2f4fde03722b6ee27f49",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_division.c"
+    },
+    "/home/bako/ring/firmware/mods/hid_core.c": {
+      "sha256": "81bee035832b4a70bc9982d272dd3375bc2367a2793aeee8021f13b55f8f6bd0",
+      "copy": "full-lto/source/repo/firmware/mods/hid_core.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_crc.h": {
+      "sha256": "4a69b42ac2b4280bf6b00a4b30f4e4f6056c92a54dfa879b39e243c1d85346e9",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_crc.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_nonradio.c": {
+      "sha256": "1837e47a29b92a9a4db01148c40bbbd19a44c7027cdd25d848bf9c3d4cf37bf5",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_nonradio.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/irq_m0.c": {
+      "sha256": "f811c3b8a07a7c874f5e59e7fb9eb1bdd68324dcc065436133236a29df228e9c",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/irq_m0.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/private_store.c": {
+      "sha256": "1b6f0bbe135814fc70678afba685c2e3a4fc1ca346ef301d5b5381979bc9678f",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/private_store.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/private_store.h": {
+      "sha256": "e156224cf06343f18ffa8d8f71cd70eee86d82e810f463cde6ff0d241c019a8f",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/private_store.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_security.c": {
+      "sha256": "10b7f4975b3baacc3da0509ee1ed6e546a4939ef2b62830a900a76435eaf092c",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_security.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.h": {
+      "sha256": "11b1284398c290b2e93ec404714e8875a470c94458d7ba987cb4a60a5e8891e8",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.h"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.c": {
+      "sha256": "e8cedc0c0516ffa713d74b04137c609b30c362e6002d06f6c263f45197792de8",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/platform-port/hal-check/buffer_stage.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_transport.c": {
+      "sha256": "8e1ac11ace164e65c157f6cd775dd47529df2b0334140415095aaa47fafad17a",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_transport.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_brightness.c": {
+      "sha256": "f80b8f8279aad04d565afb719df11a1b77c53a3c70c21b69df445c1634e8c673",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_brightness.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_link.c": {
+      "sha256": "a54e746d39127c1e1446fa2710d45c295b6639ddbd55d339da7fee996a3fdd9d",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_link.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_gatt.c": {
+      "sha256": "de273d4cc088d9e4aad766142508755a59e28b5e72cbb2468c8c0bcfb3347c9a",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_gatt.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_gatt_register.c": {
+      "sha256": "feaba4e10efdc2dca1d7e8dbc3cfe7942b8696ce64d0c4b30f076383a3298686",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_gatt_register.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_boot.c": {
+      "sha256": "56ce2838bee61853f7270f54b780615015667b13a780023195c2bffe49cd7328",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_boot.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_timer.c": {
+      "sha256": "7b89bad461d65ce3fb9db1ebaee2fc27f99d1219515d4331f695886488032b61",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_timer.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_clock.c": {
+      "sha256": "ca7eb0c1ee902d3372529d5bf463569333fb6b3d14a561f215ed3e0745410d29",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_clock.c"
+    },
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_app_io.c": {
+      "sha256": "d49935197d0f47117fb4bc63d1ba3ecf204e956d65dc47032e60c1a5ab0e762a",
+      "copy": "full-lto/source/repo/analysis/r11c-1304-stock/runtime-port/stock17_app_io.c"
+    }
+  },
+  "compiler_version": "Debian clang version 21.1.8 (13)",
+  "linker_version": "Debian LLD 21.1.8 (compatible with GNU linkers)",
+  "abi_options": [
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-mfloat-abi=soft",
+    "-mfpu=none",
+    "-std=c11",
+    "-Oz",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-fno-jump-tables",
+    "-fno-unwind-tables",
+    "-fno-asynchronous-unwind-tables",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "roots_preserved": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io"
+  ],
+  "results": {
+    "no-lto": {
+      "partial": {
+        "sha256": "3ee3eac0227f2b80092a03fe22efd8b15b0e7ca7746504fe2ecdd2a3b6d515b3",
+        "type": "ET_REL",
+        "flash_section_bytes": 12025,
+        "flash_span_bytes": null,
+        "bss_bytes": 600,
+        "defined_functions": {
+          "sum": 20,
+          "enqueue": 22,
+          "invalidate_epoch": 196,
+          "exit_mode": 144,
+          "now_ms": 76,
+          "peer_matches": 100,
+          "timer_tick": 20,
+          "status_ack": 228,
+          "publish": 18,
+          "cccd": 56,
+          "write_value": 112,
+          "read_value": 76,
+          "submit": 132,
+          "sync_window": 104,
+          "context_matches": 46,
+          "known_peer": 88,
+          "close_window": 46,
+          "equal7": 32,
+          "peer": 56,
+          "copy7": 16,
+          "configure_pairable": 176,
+          "wake": 46,
+          "zero_bytes": 30,
+          "query_level": 12,
+          "raw_context": 136,
+          "query_resolve": 12,
+          "qring_hid_register": 200,
+          "pwn_uart_write": 96,
+          "pwn_ota_write": 22,
+          "qring_command_produce": 122,
+          "qring_gap_produce": 100,
+          "qring_button_produce": 70,
+          "qring_signal_produce": 64,
+          "qring_keyboard_produce": 114,
+          "qring_runtime_lifecycle_produce": 112,
+          "qring_runtime_dispatch_queued": 80,
+          "pwn_private_initialize": 80,
+          "pwn_stock17_ram_initialize": 24,
+          "pwn_stock17_app_io": 72,
+          "orbit_runtime_state": 36,
+          "runtime_anchor_port": 40,
+          "orbit_keyboard_state": 40,
+          "orbit_runtime_owner": 80,
+          "runtime_current_epoch": 16,
+          "runtime_link": 12,
+          "runtime_connection": 12,
+          "sec_role": 70,
+          "orbit_runtime_active": 48,
+          "orbit_keyboard_authorized": 112,
+          "orbit_keyboard_register": 172,
+          "runtime_frequency": 32,
+          "runtime_malloc": 88,
+          "runtime_irq_lock": 8,
+          "runtime_irq_unlock": 6,
+          "runtime_free": 68,
+          "sec_init": 42,
+          "__aeabi_memclr4": 16,
+          "runtime_enqueue_event": 20,
+          "runtime_mark_queue_fault": 16,
+          "qring_runtime_dispatch": 2348,
+          "runtime_timer_start": 84,
+          "runtime_take_queue_fault": 16,
+          "sec_pairing_applied": 42,
+          "sec_stack_ready": 10,
+          "runtime_stock_gap": 64,
+          "sec_connect": 118,
+          "orbit_keyboard_event": 94,
+          "sec_tick": 62,
+          "sec_gap": 450,
+          "sec_port_pair_reply": 32,
+          "runtime_stock_single": 12,
+          "runtime_stock_hold": 12,
+          "orbit_hid_connected": 44,
+          "runtime_disconnect": 16,
+          "orbit_hid_poll": 164,
+          "orbit_keyboard_send": 118,
+          "orbit_hid_sent": 68,
+          "orbit_hid_arm": 48,
+          "orbit_hid_led": 136,
+          "__aeabi_uidiv": 24,
+          "orbit_device_execution_indicator": 100,
+          "sec_confirm_owner_physical": 124,
+          "sec_disconnect": 30,
+          "orbit_hid_start": 68,
+          "sec_request_owner_claim": 98,
+          "sec_open_physical_window": 76,
+          "orbit_hid_enter": 52,
+          "orbit_hid_name": 24,
+          "orbit_device_name": 66,
+          "runtime_brightness_on": 12,
+          "runtime_brightness_off": 12,
+          "runtime_display": 24,
+          "orbit_hid_cancel": 44,
+          "orbit_device_indicator": 10,
+          "orbit_upload_command": 308,
+          "orbit_keyboard_disconnected": 34,
+          "sec_pairing_ports": 8,
+          "pair_request": 46,
+          "orbit_hid_exit": 20,
+          "orbit_device_restore_name": 8,
+          "sec_port_link_context": 26,
+          "runtime_stock_uart": 28,
+          "runtime_stock_ota": 28,
+          "sec_level": 46,
+          "runtime_server_register": 20,
+          "runtime_server_send": 20,
+          "orbit_hid_load": 80,
+          "pair_init": 16,
+          "pair_is_open": 32,
+          "pair_complete": 124,
+          "pair_tick": 62,
+          "sec_port_boot_config": 10,
+          "sec_port_authenticate": 28,
+          "sec_port_identity": 42,
+          "sec_port_level": 24,
+          "sec_hal_get_level": 28,
+          "sec_hal_resolved_identity": 180,
+          "sec_hal_link_context": 8,
+          "sec_hal_gap_set": 112,
+          "sec_hal_bond_set": 76,
+          "sec_hal_pair_reply": 92,
+          "__aeabi_memcpy": 18,
+          "event_queue_push": 170,
+          "runtime_queue_wakeup_request": 52,
+          "event_queue_lifecycle": 230,
+          "event_queue_pop": 122,
+          "event_queue_epoch": 22,
+          "event_queue_mark_fault": 40,
+          "event_queue_take_fault": 34,
+          "__aeabi_uidivmod": 32,
+          "orbit_hid_valid": 352,
+          "runtime_private_store_port": 60,
+          "pwnring_stage_level": 120,
+          "pwnring_stage_resolve": 208
+        },
+        "undefined": [
+          "runtime_name_apply",
+          "runtime_name_restore",
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "root_symbols": {
+          "qring_hid_register": {
+            "address": "0x1",
+            "bytes": 200
+          },
+          "pwn_uart_write": {
+            "address": "0x1",
+            "bytes": 96
+          },
+          "pwn_ota_write": {
+            "address": "0x1",
+            "bytes": 22
+          },
+          "qring_command_produce": {
+            "address": "0x1",
+            "bytes": 122
+          },
+          "qring_gap_produce": {
+            "address": "0x1",
+            "bytes": 100
+          },
+          "qring_button_produce": {
+            "address": "0x1",
+            "bytes": 70
+          },
+          "qring_signal_produce": {
+            "address": "0x1",
+            "bytes": 64
+          },
+          "qring_keyboard_produce": {
+            "address": "0x1",
+            "bytes": 114
+          },
+          "qring_runtime_lifecycle_produce": {
+            "address": "0x1",
+            "bytes": 112
+          },
+          "qring_runtime_dispatch_queued": {
+            "address": "0x1",
+            "bytes": 80
+          },
+          "pwn_private_initialize": {
+            "address": "0x1",
+            "bytes": 80
+          },
+          "pwn_stock17_ram_initialize": {
+            "address": "0x1",
+            "bytes": 24
+          },
+          "pwn_stock17_app_io": {
+            "address": "0x1",
+            "bytes": 72
+          }
+        },
+        "all_production_roots_retained": true,
+        "arm_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "final": {
+        "sha256": "635b261b720e9b906f6c7b0471e27d0b30a4c2890fade40f3e72d0fa5fe27aed",
+        "type": "ET_EXEC",
+        "flash_section_bytes": 12025,
+        "flash_span_bytes": 12027,
+        "bss_bytes": 600,
+        "defined_functions": {
+          "sum": 20,
+          "enqueue": 22,
+          "invalidate_epoch": 196,
+          "exit_mode": 144,
+          "now_ms": 76,
+          "peer_matches": 100,
+          "timer_tick": 20,
+          "status_ack": 228,
+          "publish": 18,
+          "cccd": 56,
+          "write_value": 112,
+          "read_value": 76,
+          "submit": 132,
+          "sync_window": 104,
+          "context_matches": 46,
+          "known_peer": 88,
+          "close_window": 46,
+          "equal7": 32,
+          "peer": 56,
+          "copy7": 16,
+          "configure_pairable": 176,
+          "wake": 46,
+          "zero_bytes": 30,
+          "query_level": 12,
+          "raw_context": 136,
+          "query_resolve": 12,
+          "qring_hid_register": 200,
+          "pwn_uart_write": 96,
+          "pwn_ota_write": 22,
+          "qring_command_produce": 122,
+          "qring_gap_produce": 100,
+          "qring_button_produce": 70,
+          "qring_signal_produce": 64,
+          "qring_keyboard_produce": 114,
+          "qring_runtime_lifecycle_produce": 112,
+          "qring_runtime_dispatch_queued": 80,
+          "pwn_private_initialize": 80,
+          "pwn_stock17_ram_initialize": 24,
+          "pwn_stock17_app_io": 72,
+          "orbit_runtime_state": 36,
+          "runtime_anchor_port": 40,
+          "orbit_keyboard_state": 40,
+          "orbit_runtime_owner": 80,
+          "runtime_current_epoch": 16,
+          "runtime_link": 12,
+          "runtime_connection": 12,
+          "sec_role": 70,
+          "orbit_runtime_active": 48,
+          "orbit_keyboard_authorized": 112,
+          "orbit_keyboard_register": 172,
+          "runtime_frequency": 32,
+          "runtime_malloc": 88,
+          "runtime_irq_lock": 8,
+          "runtime_irq_unlock": 6,
+          "runtime_free": 68,
+          "sec_init": 42,
+          "__aeabi_memclr4": 16,
+          "runtime_enqueue_event": 20,
+          "runtime_mark_queue_fault": 16,
+          "qring_runtime_dispatch": 2348,
+          "runtime_timer_start": 84,
+          "runtime_take_queue_fault": 16,
+          "sec_pairing_applied": 42,
+          "sec_stack_ready": 10,
+          "runtime_stock_gap": 64,
+          "sec_connect": 118,
+          "orbit_keyboard_event": 94,
+          "sec_tick": 62,
+          "sec_gap": 450,
+          "sec_port_pair_reply": 32,
+          "runtime_stock_single": 12,
+          "runtime_stock_hold": 12,
+          "orbit_hid_connected": 44,
+          "runtime_disconnect": 16,
+          "orbit_hid_poll": 164,
+          "orbit_keyboard_send": 118,
+          "orbit_hid_sent": 68,
+          "orbit_hid_arm": 48,
+          "orbit_hid_led": 136,
+          "__aeabi_uidiv": 24,
+          "orbit_device_execution_indicator": 100,
+          "sec_confirm_owner_physical": 124,
+          "sec_disconnect": 30,
+          "orbit_hid_start": 68,
+          "sec_request_owner_claim": 98,
+          "sec_open_physical_window": 76,
+          "orbit_hid_enter": 52,
+          "orbit_hid_name": 24,
+          "orbit_device_name": 66,
+          "runtime_brightness_on": 12,
+          "runtime_brightness_off": 12,
+          "runtime_display": 24,
+          "orbit_hid_cancel": 44,
+          "orbit_device_indicator": 10,
+          "orbit_upload_command": 308,
+          "orbit_keyboard_disconnected": 34,
+          "sec_pairing_ports": 8,
+          "pair_request": 46,
+          "orbit_hid_exit": 20,
+          "orbit_device_restore_name": 8,
+          "sec_port_link_context": 26,
+          "runtime_stock_uart": 28,
+          "runtime_stock_ota": 28,
+          "sec_level": 46,
+          "runtime_server_register": 20,
+          "runtime_server_send": 20,
+          "orbit_hid_load": 80,
+          "pair_init": 16,
+          "pair_is_open": 32,
+          "pair_complete": 124,
+          "pair_tick": 62,
+          "sec_port_boot_config": 10,
+          "sec_port_authenticate": 28,
+          "sec_port_identity": 42,
+          "sec_port_level": 24,
+          "sec_hal_get_level": 28,
+          "sec_hal_resolved_identity": 180,
+          "sec_hal_link_context": 8,
+          "sec_hal_gap_set": 112,
+          "sec_hal_bond_set": 76,
+          "sec_hal_pair_reply": 92,
+          "__aeabi_memcpy": 18,
+          "event_queue_push": 170,
+          "runtime_queue_wakeup_request": 52,
+          "event_queue_lifecycle": 230,
+          "event_queue_pop": 122,
+          "event_queue_epoch": 22,
+          "event_queue_mark_fault": 40,
+          "event_queue_take_fault": 34,
+          "__aeabi_uidivmod": 32,
+          "orbit_hid_valid": 352,
+          "runtime_private_store_port": 60,
+          "pwnring_stage_level": 120,
+          "pwnring_stage_resolve": 208
+        },
+        "undefined": [],
+        "root_symbols": {
+          "qring_hid_register": {
+            "address": "0x850115",
+            "bytes": 200
+          },
+          "pwn_uart_write": {
+            "address": "0x850c5d",
+            "bytes": 96
+          },
+          "pwn_ota_write": {
+            "address": "0x852055",
+            "bytes": 22
+          },
+          "qring_command_produce": {
+            "address": "0x851da5",
+            "bytes": 122
+          },
+          "qring_gap_produce": {
+            "address": "0x851e49",
+            "bytes": 100
+          },
+          "qring_button_produce": {
+            "address": "0x851ead",
+            "bytes": 70
+          },
+          "qring_signal_produce": {
+            "address": "0x851ef3",
+            "bytes": 64
+          },
+          "qring_keyboard_produce": {
+            "address": "0x851f33",
+            "bytes": 114
+          },
+          "qring_runtime_lifecycle_produce": {
+            "address": "0x851169",
+            "bytes": 112
+          },
+          "qring_runtime_dispatch_queued": {
+            "address": "0x8511d9",
+            "bytes": 80
+          },
+          "pwn_private_initialize": {
+            "address": "0x851699",
+            "bytes": 80
+          },
+          "pwn_stock17_ram_initialize": {
+            "address": "0x851c75",
+            "bytes": 24
+          },
+          "pwn_stock17_app_io": {
+            "address": "0x851d35",
+            "bytes": 72
+          }
+        },
+        "all_production_roots_retained": true,
+        "benign_getter_cases_passed": 6
+      },
+      "log": ""
+    },
+    "full-lto": {
+      "partial": {
+        "sha256": "d255c2a72bda7cdb1e89a5311555bd0690c5e1a9cb66ce0be593bd98ede34d7a",
+        "type": "ET_REL",
+        "flash_section_bytes": 11899,
+        "flash_span_bytes": null,
+        "bss_bytes": 600,
+        "defined_functions": {
+          "sum": 20,
+          "enqueue": 22,
+          "invalidate_epoch": 192,
+          "exit_mode": 136,
+          "now_ms": 76,
+          "peer_matches": 128,
+          "timer_tick": 36,
+          "status_ack": 220,
+          "publish": 18,
+          "cccd": 88,
+          "write_value": 140,
+          "read_value": 76,
+          "submit": 132,
+          "sync_window": 112,
+          "context_matches": 46,
+          "known_peer": 88,
+          "close_window": 40,
+          "equal7": 36,
+          "peer": 56,
+          "copy7": 16,
+          "raw_context": 136,
+          "configure_pairable": 204,
+          "wake": 48,
+          "zero_bytes": 32,
+          "query_level": 12,
+          "query_resolve": 12,
+          "qring_hid_register": 236,
+          "pwn_uart_write": 100,
+          "pwn_ota_write": 28,
+          "qring_command_produce": 122,
+          "qring_gap_produce": 100,
+          "qring_button_produce": 70,
+          "qring_signal_produce": 64,
+          "qring_keyboard_produce": 114,
+          "qring_runtime_lifecycle_produce": 112,
+          "qring_runtime_dispatch_queued": 84,
+          "pwn_private_initialize": 76,
+          "pwn_stock17_ram_initialize": 24,
+          "pwn_stock17_app_io": 72,
+          "orbit_runtime_state": 36,
+          "orbit_keyboard_state": 40,
+          "orbit_runtime_owner": 100,
+          "orbit_runtime_active": 48,
+          "orbit_keyboard_authorized": 124,
+          "qring_runtime_dispatch": 2440,
+          "runtime_anchor_port": 40,
+          "sec_role": 70,
+          "runtime_malloc": 88,
+          "runtime_free": 68,
+          "sec_init": 38,
+          "orbit_keyboard_register": 176,
+          "runtime_take_queue_fault": 16,
+          "sec_pairing_applied": 36,
+          "runtime_stock_gap": 64,
+          "sec_connect": 120,
+          "sec_disconnect": 30,
+          "sec_gap": 450,
+          "sec_port_pair_reply": 32,
+          "orbit_keyboard_event": 100,
+          "sec_tick": 64,
+          "runtime_enqueue_event": 20,
+          "runtime_mark_queue_fault": 16,
+          "orbit_hid_connected": 44,
+          "orbit_keyboard_disconnected": 34,
+          "runtime_timer_start": 84,
+          "pair_request": 46,
+          "orbit_hid_exit": 20,
+          "orbit_device_indicator": 10,
+          "sec_port_link_context": 26,
+          "sec_request_owner_claim": 98,
+          "orbit_upload_command": 308,
+          "orbit_hid_enter": 52,
+          "orbit_device_name": 70,
+          "orbit_hid_cancel": 44,
+          "sec_level": 46,
+          "orbit_hid_poll": 164,
+          "orbit_keyboard_send": 116,
+          "orbit_hid_sent": 68,
+          "orbit_hid_arm": 48,
+          "orbit_hid_led": 136,
+          "orbit_device_execution_indicator": 104,
+          "sec_open_physical_window": 76,
+          "orbit_hid_start": 68,
+          "sec_confirm_owner_physical": 124,
+          "orbit_hid_load": 80,
+          "pair_init": 16,
+          "pair_is_open": 32,
+          "pair_complete": 124,
+          "pair_tick": 62,
+          "sec_port_boot_config": 10,
+          "sec_port_level": 24,
+          "sec_port_identity": 42,
+          "sec_hal_get_level": 28,
+          "sec_hal_resolved_identity": 180,
+          "sec_hal_pair_reply": 92,
+          "sec_hal_gap_set": 112,
+          "sec_hal_bond_set": 76,
+          "__aeabi_memclr4": 16,
+          "__aeabi_memcpy": 18,
+          "event_queue_push": 152,
+          "event_queue_lifecycle": 206,
+          "event_queue_pop": 114,
+          "event_queue_mark_fault": 36,
+          "event_queue_take_fault": 34,
+          "runtime_queue_wakeup_request": 52,
+          "__aeabi_uidivmod": 32,
+          "__aeabi_uidiv": 24,
+          "orbit_hid_valid": 356,
+          "runtime_private_store_port": 60,
+          "pwnring_stage_level": 120,
+          "pwnring_stage_resolve": 208
+        },
+        "undefined": [
+          "runtime_name_apply",
+          "runtime_name_restore",
+          "runtime_notify",
+          "runtime_ticks",
+          "sec_port_apply_pairable"
+        ],
+        "root_symbols": {
+          "qring_hid_register": {
+            "address": "0x1",
+            "bytes": 236
+          },
+          "pwn_uart_write": {
+            "address": "0x1",
+            "bytes": 100
+          },
+          "pwn_ota_write": {
+            "address": "0x1",
+            "bytes": 28
+          },
+          "qring_command_produce": {
+            "address": "0x1",
+            "bytes": 122
+          },
+          "qring_gap_produce": {
+            "address": "0x1",
+            "bytes": 100
+          },
+          "qring_button_produce": {
+            "address": "0x1",
+            "bytes": 70
+          },
+          "qring_signal_produce": {
+            "address": "0x1",
+            "bytes": 64
+          },
+          "qring_keyboard_produce": {
+            "address": "0x1",
+            "bytes": 114
+          },
+          "qring_runtime_lifecycle_produce": {
+            "address": "0x1",
+            "bytes": 112
+          },
+          "qring_runtime_dispatch_queued": {
+            "address": "0x1",
+            "bytes": 84
+          },
+          "pwn_private_initialize": {
+            "address": "0x1",
+            "bytes": 76
+          },
+          "pwn_stock17_ram_initialize": {
+            "address": "0x1",
+            "bytes": 24
+          },
+          "pwn_stock17_app_io": {
+            "address": "0x1",
+            "bytes": 72
+          }
+        },
+        "all_production_roots_retained": true,
+        "arm_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Needed\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754\n"
+      },
+      "final": {
+        "sha256": "ed784ed3d895cdd3528d6c29b01df0db88cdfd6897f2ce1f4ff04ba6a76025ef",
+        "type": "ET_EXEC",
+        "flash_section_bytes": 11899,
+        "flash_span_bytes": 11899,
+        "bss_bytes": 600,
+        "defined_functions": {
+          "sum": 20,
+          "enqueue": 22,
+          "invalidate_epoch": 192,
+          "exit_mode": 136,
+          "now_ms": 76,
+          "peer_matches": 128,
+          "timer_tick": 36,
+          "status_ack": 220,
+          "publish": 18,
+          "cccd": 88,
+          "write_value": 140,
+          "read_value": 76,
+          "submit": 132,
+          "sync_window": 112,
+          "context_matches": 46,
+          "known_peer": 88,
+          "close_window": 40,
+          "equal7": 36,
+          "peer": 56,
+          "copy7": 16,
+          "raw_context": 136,
+          "configure_pairable": 204,
+          "wake": 48,
+          "zero_bytes": 32,
+          "query_level": 12,
+          "query_resolve": 12,
+          "qring_hid_register": 236,
+          "pwn_uart_write": 100,
+          "pwn_ota_write": 28,
+          "qring_command_produce": 122,
+          "qring_gap_produce": 100,
+          "qring_button_produce": 70,
+          "qring_signal_produce": 64,
+          "qring_keyboard_produce": 114,
+          "qring_runtime_lifecycle_produce": 112,
+          "qring_runtime_dispatch_queued": 84,
+          "pwn_private_initialize": 76,
+          "pwn_stock17_ram_initialize": 24,
+          "pwn_stock17_app_io": 72,
+          "orbit_runtime_state": 36,
+          "orbit_keyboard_state": 40,
+          "orbit_runtime_owner": 100,
+          "orbit_runtime_active": 48,
+          "orbit_keyboard_authorized": 124,
+          "qring_runtime_dispatch": 2440,
+          "runtime_anchor_port": 40,
+          "sec_role": 70,
+          "runtime_malloc": 88,
+          "runtime_free": 68,
+          "sec_init": 38,
+          "orbit_keyboard_register": 176,
+          "runtime_take_queue_fault": 16,
+          "sec_pairing_applied": 36,
+          "runtime_stock_gap": 64,
+          "sec_connect": 120,
+          "sec_disconnect": 30,
+          "sec_gap": 450,
+          "sec_port_pair_reply": 32,
+          "orbit_keyboard_event": 100,
+          "sec_tick": 64,
+          "runtime_enqueue_event": 20,
+          "runtime_mark_queue_fault": 16,
+          "orbit_hid_connected": 44,
+          "orbit_keyboard_disconnected": 34,
+          "runtime_timer_start": 84,
+          "pair_request": 46,
+          "orbit_hid_exit": 20,
+          "orbit_device_indicator": 10,
+          "sec_port_link_context": 26,
+          "sec_request_owner_claim": 98,
+          "orbit_upload_command": 308,
+          "orbit_hid_enter": 52,
+          "orbit_device_name": 70,
+          "orbit_hid_cancel": 44,
+          "sec_level": 46,
+          "orbit_hid_poll": 164,
+          "orbit_keyboard_send": 116,
+          "orbit_hid_sent": 68,
+          "orbit_hid_arm": 48,
+          "orbit_hid_led": 136,
+          "orbit_device_execution_indicator": 104,
+          "sec_open_physical_window": 76,
+          "orbit_hid_start": 68,
+          "sec_confirm_owner_physical": 124,
+          "orbit_hid_load": 80,
+          "pair_init": 16,
+          "pair_is_open": 32,
+          "pair_complete": 124,
+          "pair_tick": 62,
+          "sec_port_boot_config": 10,
+          "sec_port_level": 24,
+          "sec_port_identity": 42,
+          "sec_hal_get_level": 28,
+          "sec_hal_resolved_identity": 180,
+          "sec_hal_pair_reply": 92,
+          "sec_hal_gap_set": 112,
+          "sec_hal_bond_set": 76,
+          "__aeabi_memclr4": 16,
+          "__aeabi_memcpy": 18,
+          "event_queue_push": 152,
+          "event_queue_lifecycle": 206,
+          "event_queue_pop": 114,
+          "event_queue_mark_fault": 36,
+          "event_queue_take_fault": 34,
+          "runtime_queue_wakeup_request": 52,
+          "__aeabi_uidivmod": 32,
+          "__aeabi_uidiv": 24,
+          "orbit_hid_valid": 356,
+          "runtime_private_store_port": 60,
+          "pwnring_stage_level": 120,
+          "pwnring_stage_resolve": 208
+        },
+        "undefined": [],
+        "root_symbols": {
+          "qring_hid_register": {
+            "address": "0x850135",
+            "bytes": 236
+          },
+          "pwn_uart_write": {
+            "address": "0x850e71",
+            "bytes": 100
+          },
+          "pwn_ota_write": {
+            "address": "0x850ed5",
+            "bytes": 28
+          },
+          "qring_command_produce": {
+            "address": "0x8520ed",
+            "bytes": 122
+          },
+          "qring_gap_produce": {
+            "address": "0x852191",
+            "bytes": 100
+          },
+          "qring_button_produce": {
+            "address": "0x8521f5",
+            "bytes": 70
+          },
+          "qring_signal_produce": {
+            "address": "0x85223b",
+            "bytes": 64
+          },
+          "qring_keyboard_produce": {
+            "address": "0x85227b",
+            "bytes": 114
+          },
+          "qring_runtime_lifecycle_produce": {
+            "address": "0x8515d1",
+            "bytes": 112
+          },
+          "qring_runtime_dispatch_queued": {
+            "address": "0x851641",
+            "bytes": 84
+          },
+          "pwn_private_initialize": {
+            "address": "0x851ac1",
+            "bytes": 76
+          },
+          "pwn_stock17_ram_initialize": {
+            "address": "0x851fdd",
+            "bytes": 24
+          },
+          "pwn_stock17_app_io": {
+            "address": "0x85207d",
+            "bytes": 72
+          }
+        },
+        "all_production_roots_retained": true,
+        "benign_getter_cases_passed": 0,
+        "smoke_limit": "Non-root getters were inlined/eliminated by LTO; full root-level regressions required before selection"
+      },
+      "log": ""
+    }
+  },
+  "partial_function_symbols_removed_by_lto": [
+    "event_queue_epoch",
+    "orbit_device_restore_name",
+    "orbit_hid_name",
+    "runtime_brightness_off",
+    "runtime_brightness_on",
+    "runtime_connection",
+    "runtime_current_epoch",
+    "runtime_disconnect",
+    "runtime_display",
+    "runtime_frequency",
+    "runtime_irq_lock",
+    "runtime_irq_unlock",
+    "runtime_link",
+    "runtime_server_register",
+    "runtime_server_send",
+    "runtime_stock_hold",
+    "runtime_stock_ota",
+    "runtime_stock_single",
+    "runtime_stock_uart",
+    "sec_hal_link_context",
+    "sec_pairing_ports",
+    "sec_port_authenticate",
+    "sec_stack_ready"
+  ],
+  "partial_function_symbols_added_by_lto": [],
+  "partial_section_saving_bytes": 126,
+  "final_span_saving_bytes": 128,
+  "unresolved_symbols_unchanged": [
+    "runtime_name_apply",
+    "runtime_name_restore",
+    "runtime_notify",
+    "runtime_ticks",
+    "sec_port_apply_pairable"
+  ],
+  "all_production_guard_defines_unchanged": true,
+  "all_production_roots_preserved": true,
+  "full_regressions_run": false,
+  "production_selection_changed": false,
+  "runtime_sources_changed": false,
+  "flash_ready": false
+}

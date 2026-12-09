@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-11-25T13:01:57.464531+00:00",
+  "all_current_app_sources_compiled": true,
+  "resources_and_assets_linked": true,
+  "actual_service_method_checks": "Service policy PASS: 183 checks; legacy preference preservation, button modes, rejected-firmware pairing without Android calls, encrypted-owner matrix and exact identity/connection/status guards.",
+  "source_sha256": {
+    "android/src/com/bako/ringlab/AutoConnectReceiver.java": "d81a9e08a7d34afd97a1b2e4f69461425320b91089f155f720d5f65079eb088b",
+    "android/src/com/bako/ringlab/FirmwareActivity.java": "e709cc35317d4a8c22e7ea5478c9b6fcb190bbedc0954f25cf827d8afedd4661",
+    "android/src/com/bako/ringlab/FirmwareCatalog.java": "21b14af356a0a750a38f54687db5db1b61a7d43068c56270dacdb425a26481b9",
+    "android/src/com/bako/ringlab/FirmwareImage.java": "32378e6cf8a83c081e1e48e80b33bbcf59ecb05315cfd399ec6cb2d9df2acbbd",
+    "android/src/com/bako/ringlab/FirmwareTransfer.java": "5f43121e3192dc2815026f4db1211b179c7e5234e0772ed6124a9099e707cb84",
+    "android/src/com/bako/ringlab/HidScript.java": "17194d5654f2bf19760fc9b25e22ade17853d60c3bad949aba7ea6a57ff266e7",
+    "android/src/com/bako/ringlab/HidTransfer.java": "af8a740290f2096803a72c2320169105349d5cccc85b64258853a40ccfcb722c",
+    "android/src/com/bako/ringlab/MainActivity.java": "36915de7787c02352a2242d52790a33fb7559321ca4a262a950f2aba4d02e1b8",
+    "android/src/com/bako/ringlab/NotificationBridge.java": "941a6ab34fec544c741fb809512e7967665c0f6a0f3904912cbb59c6614a90b1",
+    "android/src/com/bako/ringlab/NotificationWindow.java": "022afae8af19cc1756bcaae014ce9d1ca825c2f378755a60bd3715742171fe9b",
+    "android/src/com/bako/ringlab/Protocol.java": "1cf12445c83e001f165e5662bc6ca80175e3f28e38839f5b82f2d91408568d4f",
+    "android/src/com/bako/ringlab/RingPreview.java": "1f0a0018a51b92f94a8d829229819518c56117a02c46e4f7ff937f44a4bcb823",
+    "android/src/com/bako/ringlab/RingService.java": "8af28d65177368c49ee6af7df3d8c851e069391db0b417fe5aa390a8bc18bc73",
+    "android/AndroidManifest.xml": "ae678130e348d8e41dbd0ab94e2cf8691d913936f9ba237d0134dd6f29ee3ca4",
+    "analysis/r11c-1304-stock/ServicePolicyCheck.java": "770afd49870aeeee6d1d164903e2df49682f4cf5393c25b883e12616ac78d21b"
+  },
+  "identity_gate_before_subscribe": true,
+  "exact_future_firmware_pairing_guard": true,
+  "release_ack_and_timeout_preserved": true,
+  "hid_enter_ack_handoff_preserved": true,
+  "catalog_reference_candidate_separation_preserved": true,
+  "android_framework_calls": false,
+  "radio_or_phone_access": false,
+  "installed_or_firmware_writes": false,
+  "limitations": "Host Android stubs and reflected service/HID state; not hardware pairing, controller encryption, GATT or firmware validation."
+}

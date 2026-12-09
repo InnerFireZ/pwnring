@@ -1,0 +1,425 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "display": [
+    {
+      "rotated": 0,
+      "running": 0,
+      "color": 0,
+      "wire": "55aa03000000000000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 0,
+      "running": 0,
+      "color": 1,
+      "wire": "55aa03010000000000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 0,
+      "running": 0,
+      "color": 2,
+      "wire": "55aa03020000000000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 0,
+      "running": 1,
+      "color": 0,
+      "wire": "55aa030000064f4f07320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 0,
+      "running": 1,
+      "color": 1,
+      "wire": "55aa030100064f4f07320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 0,
+      "running": 1,
+      "color": 2,
+      "wire": "55aa030200064f4f07320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 1,
+      "running": 0,
+      "color": 0,
+      "wire": "55aa03000000000000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 1,
+      "running": 0,
+      "color": 1,
+      "wire": "55aa03010000000000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 1,
+      "running": 0,
+      "color": 2,
+      "wire": "55aa03020000000000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 1,
+      "running": 1,
+      "color": 0,
+      "wire": "55aa03003879793000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 1,
+      "running": 1,
+      "color": 1,
+      "wire": "55aa03013879793000320315000000000000",
+      "passed": true
+    },
+    {
+      "rotated": 1,
+      "running": 1,
+      "color": 2,
+      "wire": "55aa03023879793000320315000000000000",
+      "passed": true
+    }
+  ],
+  "io": [
+    {
+      "type": 0,
+      "route": "0x82ced8",
+      "message_preserved": true,
+      "passed": true
+    },
+    {
+      "type": 14,
+      "route": "0x82d1f6",
+      "message_preserved": true,
+      "passed": true
+    },
+    {
+      "type": 17,
+      "route": null,
+      "message_preserved": false,
+      "passed": true
+    },
+    {
+      "type": 25,
+      "route": "0x129ee",
+      "message_preserved": false,
+      "passed": true
+    },
+    {
+      "type": 32766,
+      "route": null,
+      "message_preserved": false,
+      "passed": true
+    }
+  ],
+  "gap": [
+    {
+      "subtype": 0,
+      "calls": [],
+      "passed": true
+    },
+    {
+      "subtype": 1,
+      "calls": [
+        {
+          "target": "0x82cdc0",
+          "arguments": [
+            100992003,
+            1541,
+            1
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 2,
+      "calls": [
+        {
+          "target": "0x82cc4e",
+          "arguments": [
+            3,
+            4,
+            1541
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 3,
+      "calls": [
+        {
+          "target": "0x82cb66",
+          "arguments": [
+            3,
+            4,
+            1541
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 4,
+      "calls": [
+        {
+          "target": "0x82cbea",
+          "arguments": [
+            3,
+            1541,
+            3
+          ]
+        },
+        {
+          "target": "0x83c414",
+          "arguments": [
+            629,
+            2109420,
+            3
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 5,
+      "calls": [
+        {
+          "target": "0x82cab2",
+          "arguments": [
+            3,
+            4,
+            1541
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 6,
+      "calls": [
+        {
+          "target": "0x83c660",
+          "arguments": [
+            3,
+            2109420,
+            1
+          ]
+        },
+        {
+          "target": "0x83c6be",
+          "arguments": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 7,
+      "calls": [
+        {
+          "target": "0x83c676",
+          "arguments": [
+            3,
+            888888,
+            1
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 8,
+      "calls": [],
+      "passed": true
+    },
+    {
+      "subtype": 9,
+      "calls": [],
+      "passed": true
+    },
+    {
+      "subtype": 10,
+      "calls": [
+        {
+          "target": "0x83c6a8",
+          "arguments": [
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "subtype": 11,
+      "calls": [],
+      "passed": true
+    },
+    {
+      "subtype": 12,
+      "calls": [],
+      "passed": true
+    }
+  ],
+  "physical_button": [
+    {
+      "case": "short_next",
+      "calls": [
+        {
+          "site": "0x83b4f8",
+          "target": "0x83b1a8",
+          "arguments": [
+            17,
+            0,
+            0
+          ]
+        }
+      ],
+      "timer_calls": [],
+      "passed": true
+    },
+    {
+      "case": "short_wake",
+      "calls": [
+        {
+          "site": "0x83b4f8",
+          "target": "0x83b1a8",
+          "arguments": [
+            15,
+            0,
+            0
+          ]
+        }
+      ],
+      "timer_calls": [],
+      "passed": true
+    },
+    {
+      "case": "hold_first",
+      "calls": [
+        {
+          "site": "0x83b4dc",
+          "target": "0x838aca",
+          "arguments": [
+            18,
+            0,
+            0
+          ]
+        }
+      ],
+      "timer_calls": [
+        [
+          2153428,
+          8631451,
+          250,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "hold_later",
+      "calls": [
+        {
+          "site": "0x83b4dc",
+          "target": "0x838aca",
+          "arguments": [
+            19,
+            0,
+            0
+          ]
+        }
+      ],
+      "timer_calls": [
+        [
+          2153428,
+          8631451,
+          250,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "hold_between",
+      "calls": [],
+      "timer_calls": [
+        [
+          2153428,
+          8631451,
+          250,
+          0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "release_other",
+      "calls": [
+        {
+          "site": "0x83b506",
+          "target": "0x838aca",
+          "arguments": [
+            17,
+            0,
+            0
+          ]
+        }
+      ],
+      "timer_calls": [],
+      "passed": true
+    },
+    {
+      "case": "release_after_hold",
+      "calls": [],
+      "timer_calls": [],
+      "passed": true
+    }
+  ],
+  "confirmation_wrappers": [
+    {
+      "entry": "0x83c6a8",
+      "selector": "0x3606",
+      "cause": 1,
+      "status_propagated": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83c6a8",
+      "selector": "0x3606",
+      "cause": 2,
+      "status_propagated": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83c6be",
+      "selector": "0x3607",
+      "cause": 1,
+      "status_propagated": true,
+      "passed": true
+    },
+    {
+      "entry": "0x83c6be",
+      "selector": "0x3607",
+      "cause": 2,
+      "status_propagated": true,
+      "passed": true
+    }
+  ],
+  "limits": "Actual stock wrappers/switch/glyph transform execute. ROM copies/clear/logging and peripheral/action callees are substituted. No radio, silicon rendering, GAP completion, full boot or recovery test.",
+  "firmware_image_created": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-11-26T05:33:56.402991+00:00",
+  "scope": "Three existing ordinary source facts only; no new driver or native execution",
+  "facts": [
+    "runtime_display lacks APP-ready/context/sole-owner guards",
+    "qualified OSms begins after scheduler/APP readiness, no pre-APP substitute supplied",
+    "all-writer/context/quarantine ownership not established by saved common-entry/reference evidence"
+  ],
+  "healthy_design_avoids_deliberate_app_tick_tail_gap": true,
+  "all_native_fail_closed_owner_install_qualified": false,
+  "missing_fact": "All current native TX producer context/readiness and sole-arbiter ownership, including any early/alternate IRQ owner",
+  "timeout_or_loop_budget_invented": false,
+  "partial_packet_retry_or_recovery_claimed": false,
+  "physical_restore_proven": false,
+  "source_sha256": {
+    "analysis/r11c-1304-stock/runtime-port/stock17_nonradio.c": "1837e47a29b92a9a4db01148c40bbbd19a44c7027cdd25d848bf9c3d4cf37bf5",
+    "analysis/r11c-1304-stock/runtime-port/stock17_clock.c": "5b8a569a4e247bf36f5f08f4b1b4bd628c0499ec949314f2f43ccaa01920ce81",
+    "analysis/r11c-1304-stock/runtime-port/UPTIME-BINDINGS.md": "cdbc5c9af9f1dbf2931bb24b80573b250b0303336f95917fa3ca9285cff103f4",
+    "analysis/r11c-1304-stock/runtime-port/hid_runtime.c": "a70e1121f280c8566373743472fd67370fb40c40b2ef329b3ad30c6239d93192",
+    "analysis/r11c-1304-stock/runtime-port/display-pump-review/receipt.json": "a7708ac7592aa5bd922c0f547429c6761f7c3ad4032bd0e3bf4e6a1b74ca523e",
+    "analysis/r11c-1304-stock/runtime-port/display-pump-review/five-functions.txt": "903f9912d9cece2cd5cf6fc4105140f47026dd7dd60e1af087627e989992f48b"
+  },
+  "preferred_object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "canonical_changed": false,
+  "tests_repeated": false,
+  "device_or_rom_or_auth_lifecycle_work": false,
+  "flash_ready": false
+}

@@ -1,0 +1,24 @@
+{
+  "documented_live_per_connection_cccd_getter_found": false,
+  "related_bond_storage_getter": {
+    "signature": "bool le_get_cccd_data(T_LE_KEY_ENTRY *p_entry, T_LE_CCCD *p_data);",
+    "file": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap_storage_le.h",
+    "line": 558,
+    "live_connection_freshness_qualified": false
+  },
+  "current_native_query_address_or_abi_qualified": false,
+  "measured_send_boundary_cccd_enforcement": false,
+  "existing_owner_epoch_live_connection_subscription_buffer_acceptance_guards_preserved": true,
+  "source_sha256": {
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile/profile_server.h": "a2f57e102b077807ceccd2df8d6763a334dba0e6273bd0864ef21d40ebac93fb",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile/gatt.h": "16844743ec682d2595104a7c0a429c73f04a29388445873098a72e741e3a1cf1",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/gap/gap_storage_le.h": "8d7a3fede8123f3fb6edff687994618d46d5c84160164d821e298fea41e932e6",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/native-submit-checks.json": "f67cbf316af40b31d93e5eb99bdb0e310c0729646b9dd9f36518f60e942da601",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/notify-queue-checks.json": "766e57fe83cccc37e7bc704279cb6fe71ec6fe730a602ef9e9d2d1a52fcd3677",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/GATT-SEND.md": "7e5e27d6923f4c4b00bcd05ca640be24f592ce74b26e4d1c29c247cc3eb1137b",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/stock17_gatt.c": "de273d4cc088d9e4aad766142508755a59e28b5e72cbb2468c8c0bcfb3347c9a"
+  },
+  "new_device_or_rom_work": false,
+  "production_modified": false,
+  "flash_ready": false
+}

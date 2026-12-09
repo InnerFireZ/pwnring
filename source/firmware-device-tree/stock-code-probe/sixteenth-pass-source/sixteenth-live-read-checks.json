@@ -1,0 +1,57 @@
+{
+  "trace_sha256": "db2aa8e289b2154c4f4bfaa7235aa10c9f561b727bf8723e311439bdd7e8eab8",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "operation_count": 19,
+  "all_operations_successful": true,
+  "original_uart_cccd": "0100",
+  "uart_restore_acknowledged": true,
+  "uart_restore_independently_read_back": false,
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+      "repeats_match": true
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+      "repeats_match": true
+    },
+    {
+      "address": "0x81f884",
+      "bytes": 256,
+      "sha256": "706582c4060349645f2548502a03a5c8ed9bfe1c4246cd704d1a09352052721f",
+      "repeats_match": true
+    },
+    {
+      "address": "0x81f984",
+      "bytes": 256,
+      "sha256": "f050376ac328b3f8231a64fea456d0d781a3b626c39afe95043ecad81b8b10f3",
+      "repeats_match": true
+    },
+    {
+      "address": "0x821518",
+      "bytes": 100,
+      "sha256": "c868adba3d9cec5ca7ef988044d608b4bae559518111c9f7aca5b8a4f44f7180",
+      "repeats_match": true
+    },
+    {
+      "address": "0x82167c",
+      "bytes": 44,
+      "sha256": "8a73753b3df5c8dc1bc0a825491c3cf98d56e8c57081c904dc06a7b3563583a9",
+      "repeats_match": true
+    }
+  ],
+  "firmware_written": false,
+  "flash_ready": false
+}

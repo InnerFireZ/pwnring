@@ -1,0 +1,22 @@
+{
+  "files": {
+    "scalar12.S": "afd8e02643a39ad907e6835495bee754520ba1bdf63c8b120a28750f7b367352",
+    "check_scalar12.py": "4c37e160aa65d41a141b03726b5d57ae14fbecb599cdcde735c86dd1853a2a92",
+    "checks.json": "3b0a2f9b6aa7aecd29105c1f016897c6016594bddb7a67a7858f63c2f965fa75",
+    "commands.json": "4dc8c4eb89b6683dd042eb3a44e95bc2930c52cf4600f560f7ac8336a92e3059",
+    "build/scalar12.o": "b6331a31f5c281676ef12f29ce53aa8f0419a92d7f7ef5e138c864f44b2dcb20",
+    "build/scalar12-and-core.o": "0c7ad35ff0a83e179edf9d032700c67027081e7786964e93092519279ed80f53",
+    "RE-STATE.md": "a2b001d2b36ec06ac3a1a1bc014865b434367f517cde7d8a51d5fbe7a221a9f7"
+  },
+  "wrapper_bytes": 80,
+  "veneer_bytes": 8,
+  "entry_bytes": 2,
+  "core_bytes": 252,
+  "diagnostic_total_bytes": 342,
+  "max_stack_bytes": 72,
+  "production_state_unbound": true,
+  "allocation_performed": false,
+  "previous_104_byte_prototype_unchanged": true,
+  "canonical_changes": false,
+  "flash_ready": false
+}

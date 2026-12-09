@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "scope": "Fixed original stock17 step-calculation retirement proposal; offline packing only after independent root approval.",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "required_retained_prefixes": [
+    {
+      "address": "0x83f0e8",
+      "expected": "f8b54f4c0546206c0f46c100081a6900691840180a21fef748fa410020644018c117890f08188010a842204601dc5830",
+      "replacement": "f8b50a4c0546206c0f46c100081a6900691840180a21fef748fa41002064052f01db0120f8bd0020f8bdc046e8db2000",
+      "bytes": 48
+    },
+    {
+      "address": "0x83f240",
+      "expected": "f0b50c46064637215e48090185b08e4202da0020",
+      "replacement": "dc229200904203db052901db0120704700207047",
+      "bytes": 20
+    }
+  ],
+  "potential_overwrite_ranges": [
+    {
+      "start": "0x83f118",
+      "end_exclusive": "0x83f240",
+      "bytes": 296,
+      "sha256": "322a5f670b2cba90395e6740c84294ad7559742d2e57064c2aab24b4d6894490"
+    },
+    {
+      "start": "0x83f254",
+      "end_exclusive": "0x83f3d0",
+      "bytes": 380,
+      "sha256": "d682c1c91db2353fee26d23148c1282eac45f9b6222ef22f4fb60e3f622aea48"
+    }
+  ],
+  "potential_raw_and_four_aligned_bytes": 676,
+  "source_guards": [
+    {
+      "address": "0x83f0e0",
+      "expected": "e8db200098852000"
+    },
+    {
+      "address": "0x83f3d0",
+      "expected": "0a49ca78521cd3b2"
+    },
+    {
+      "address": "0x83f734",
+      "expected": "fff784fd0028284605d0fff7"
+    },
+    {
+      "address": "0x83f7a4",
+      "expected": "fff7a0fc002805d0a06bf0607582"
+    },
+    {
+      "address": "0x83f594",
+      "expected": "0248006c002800da40427047"
+    },
+    {
+      "address": "0x83f8bc",
+      "expected": "10b505498979042905d9fff783f903490a898018088110bd"
+    }
+  ],
+  "proof_receipts": {
+    "predicates.S": "d4b8dd5dae4c4bddab2c4683f752d4dd96773a5633f199945fb3031218bdc7f8",
+    "predicate-checks.json": "3959a2034ffaa8f3eb82d7d9258153395619953baec1d6072195347c3c8afbe4",
+    "closure-checks.json": "f18bd1db5e5c7abb319a5762882ace1293f2f4f7ebba6dc136f4ffde7cec2f6a",
+    "output-checks.json": "8f36bd5e1fc035924610da1320947dab1c976987d4240b38586392e95ba3b49a",
+    "data-closure-checkpoint.json": "2b73b4e8facdc5775eac38177be003b8e9bd7bf650d324f407944b440fd4eeb1",
+    "../rea-step-slice/initializer-checks.json": "85adfc4cb422c7cab33ce493fd8341d33b2d37233af1380ec9c5ecce3872c1ca",
+    "../rea-step-slice/coefficient-scale-checks.json": "a6ea844f1162ad7ff589fa46623a124c2bae1ea411efbe6be8061b4ea6026ded",
+    "../rea-step-slice/calibration-math-checks.json": "94e299814c8980c024ccd383f499ddb8f6176581ec54e18111fe705e2d70ef45",
+    "independent-derived-reader/reader-checks.json": "a67c28478c54a189e2c10c2edb99ac0cdcb42527a342867795311b3bfc0cd589",
+    "independent-derived-reader/math-boundaries/math-checks.json": "aa933509d8ff773544626e78221034b04c4c7a87a736684a5bf3bbaaa43f8dbb"
+  },
+  "intended_omissions": [
+    "Dedicated step acceptance/filter computation and pending-step emissions.",
+    "Only step-weighted calorie/distance contributions; independent mixed-accumulator contributions remain."
+  ],
+  "required_retained_behavior": [
+    "Exact DC28 smoothing and original driver Boolean guards/continuations.",
+    "Activity,threshold,vector,min-window,peak/shared reset behavior and original saved-register/SP ABI.",
+    "Independent F8bc/EBd0/all numeric helpers,profile inputs,mixed accumulators,total drains/cadence/response paths.",
+    "All other source and RAM ownership unchanged; no whole shared-driver/bus deletion."
+  ],
+  "remaining_local_proof_gate": null,
+  "production_preconditions": [
+    "Independent root review of exact original/prefix/range/reader evidence.",
+    "Complete intended step-menu retirement separately reviewed.",
+    "Actual final placement and all unchanged native/release gates; raw sum is not fit proof."
+  ],
+  "static_limit": "Observed instruction/ADR/PC-load/full-byte-word references; arbitrary computed references not globally disproved",
+  "substitutions": [
+    "all RAM and profile/input vectors synthetic",
+    "integer magnitude square root modeled; native division,multiply,and all calibration/independent numeric helpers execute",
+    "ROM clear boundary models only existing348-byte zero semantics; no ROM bytes executed"
+  ],
+  "root_approval_required": true,
+  "qualified_for_packing": false,
+  "qualified_reclaim_bytes": 0,
+  "canonical_changes": false,
+  "firmware_created": false,
+  "hardware_tested": false,
+  "flash_ready": false,
+  "independent_cadence_ordering_proved": true,
+  "local_data_return_closure_complete_for_root_review": true,
+  "cold_initialization_only": true,
+  "whole_image_fit_proved": false,
+  "ram_reclaimed_bytes": 0
+}

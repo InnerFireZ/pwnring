@@ -1,0 +1,5446 @@
+{
+  "object": "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/integration/size-review/remove_redundant_getter/build/placement-staged-candidate.o",
+  "object_sha256": "168ef091815255d3b28852a0164c2871ef51b621633127465a63c35ce2772f0d",
+  "roots": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_release",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "runtime_notify",
+    "pwn_uart_notify_observe",
+    "pwn_stock17_menu_next",
+    "pwn_stock17_menu_restore",
+    "pwn_stock17_heart_request_gate"
+  ],
+  "staging_exports": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "method": "section relocation closure from required entries only; no extra data roots needed",
+  "relocation_types": {
+    "10": 431,
+    "2": 28
+  },
+  "functions": [
+    {
+      "name": "qring_runtime_dispatch",
+      "size": 2400,
+      "section": ".text.qring_runtime_dispatch",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch"
+      ]
+    },
+    {
+      "name": "sec_gap",
+      "size": 450,
+      "section": ".text.sec_gap",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_gap"
+      ]
+    },
+    {
+      "name": "orbit_hid_valid",
+      "size": 352,
+      "section": ".text.orbit_hid_valid",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_upload_command",
+        ".text.orbit_hid_load",
+        ".text.orbit_hid_valid"
+      ]
+    },
+    {
+      "name": "orbit_upload_command",
+      "size": 300,
+      "section": ".text.orbit_upload_command",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_upload_command"
+      ]
+    },
+    {
+      "name": "produce",
+      "size": 252,
+      "section": ".text.produce",
+      "reached": true,
+      "root": "pwn_stock17_button_short",
+      "path": [
+        ".text.pwn_stock17_button_short",
+        ".text.produce"
+      ]
+    },
+    {
+      "name": "event_queue_lifecycle",
+      "size": 230,
+      "section": ".text.event_queue_lifecycle",
+      "reached": true,
+      "root": "qring_runtime_lifecycle_produce",
+      "path": [
+        ".text.qring_runtime_lifecycle_produce",
+        ".text.event_queue_lifecycle"
+      ]
+    },
+    {
+      "name": "pwn_placement_command",
+      "size": 216,
+      "section": ".text.pwn_placement_command",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.pwn_placement_command"
+      ]
+    },
+    {
+      "name": "pwnring_stage_resolve",
+      "size": 208,
+      "section": ".text.pwnring_stage_resolve",
+      "reached": true,
+      "root": "pwnring_stage_resolve",
+      "path": [
+        ".text.pwnring_stage_resolve"
+      ]
+    },
+    {
+      "name": "status_ack",
+      "size": 208,
+      "section": ".text.status_ack",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.status_ack"
+      ]
+    },
+    {
+      "name": "pwn_uart_notify_try",
+      "size": 182,
+      "section": ".text.pwn_uart_notify_try",
+      "reached": true,
+      "root": "runtime_notify",
+      "path": [
+        ".text.runtime_notify",
+        ".text.pwn_uart_notify_try"
+      ]
+    },
+    {
+      "name": "sec_hal_resolved_identity",
+      "size": 180,
+      "section": ".text.sec_hal_resolved_identity",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.known_peer",
+        ".text.sec_port_identity",
+        ".text.sec_hal_resolved_identity"
+      ]
+    },
+    {
+      "name": "configure_pairable",
+      "size": 176,
+      "section": ".text.configure_pairable",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.sec_init",
+        ".text.sec_port_boot_config",
+        ".text.configure_pairable"
+      ]
+    },
+    {
+      "name": "invalidate_epoch",
+      "size": 172,
+      "section": ".text.invalidate_epoch",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.invalidate_epoch"
+      ]
+    },
+    {
+      "name": "event_queue_push",
+      "size": 170,
+      "section": ".text.event_queue_push",
+      "reached": true,
+      "root": "qring_command_produce",
+      "path": [
+        ".text.qring_command_produce",
+        ".text.enqueue",
+        ".text.runtime_enqueue_event",
+        ".text.event_queue_push"
+      ]
+    },
+    {
+      "name": "orbit_keyboard_register",
+      "size": 164,
+      "section": ".text.orbit_keyboard_register",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register"
+      ]
+    },
+    {
+      "name": "orbit_hid_poll",
+      "size": 160,
+      "section": ".text.orbit_hid_poll",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_poll"
+      ]
+    },
+    {
+      "name": "qring_hid_register",
+      "size": 152,
+      "section": ".text.qring_hid_register",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register"
+      ]
+    },
+    {
+      "name": "submit",
+      "size": 142,
+      "section": ".text.submit",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.submit"
+      ]
+    },
+    {
+      "name": "orbit_hid_led",
+      "size": 136,
+      "section": ".text.orbit_hid_led",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_led"
+      ]
+    },
+    {
+      "name": "raw_context",
+      "size": 136,
+      "section": ".text.raw_context",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.write_value",
+        ".text.sec_port_link_context",
+        ".text.sec_hal_link_context",
+        ".text.raw_context"
+      ]
+    },
+    {
+      "name": "pwn_uart_notify_observe",
+      "size": 134,
+      "section": ".text.pwn_uart_notify_observe",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe"
+      ]
+    },
+    {
+      "name": "pwn_stock17_button_gpio",
+      "size": 132,
+      "section": ".text.pwn_stock17_button_gpio",
+      "reached": true,
+      "root": "pwn_stock17_button_gpio",
+      "path": [
+        ".text.pwn_stock17_button_gpio"
+      ]
+    },
+    {
+      "name": "pwn_stock17_button_timer",
+      "size": 132,
+      "section": ".text.pwn_stock17_button_timer",
+      "reached": true,
+      "root": "pwn_stock17_button_timer",
+      "path": [
+        ".text.pwn_stock17_button_timer"
+      ]
+    },
+    {
+      "name": "runtime_name_apply",
+      "size": 132,
+      "section": ".text.runtime_name_apply",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_device_name",
+        ".text.runtime_name_apply"
+      ]
+    },
+    {
+      "name": "submit",
+      "size": 132,
+      "section": ".text.submit",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.submit"
+      ]
+    },
+    {
+      "name": "pair_complete",
+      "size": 124,
+      "section": ".text.pair_complete",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_pairing_applied",
+        ".text.pair_complete"
+      ]
+    },
+    {
+      "name": "pwn_placement_prepare",
+      "size": 124,
+      "section": ".text.pwn_placement_prepare",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.submit",
+        ".text.pwn_placement_prepare"
+      ]
+    },
+    {
+      "name": "sec_confirm_owner_physical",
+      "size": 124,
+      "section": ".text.sec_confirm_owner_physical",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_confirm_owner_physical"
+      ]
+    },
+    {
+      "name": "event_queue_pop",
+      "size": 122,
+      "section": ".text.event_queue_pop",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.event_queue_pop"
+      ]
+    },
+    {
+      "name": "qring_command_produce",
+      "size": 122,
+      "section": ".text.qring_command_produce",
+      "reached": true,
+      "root": "qring_command_produce",
+      "path": [
+        ".text.qring_command_produce"
+      ]
+    },
+    {
+      "name": "pwnring_stage_level",
+      "size": 120,
+      "section": ".text.pwnring_stage_level",
+      "reached": true,
+      "root": "pwnring_stage_level",
+      "path": [
+        ".text.pwnring_stage_level"
+      ]
+    },
+    {
+      "name": "exit_mode",
+      "size": 118,
+      "section": ".text.exit_mode",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode"
+      ]
+    },
+    {
+      "name": "orbit_keyboard_send",
+      "size": 118,
+      "section": ".text.orbit_keyboard_send",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_keyboard_send"
+      ]
+    },
+    {
+      "name": "sec_connect",
+      "size": 118,
+      "section": ".text.sec_connect",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect"
+      ]
+    },
+    {
+      "name": "qring_keyboard_produce",
+      "size": 114,
+      "section": ".text.qring_keyboard_produce",
+      "reached": true,
+      "root": "qring_keyboard_produce",
+      "path": [
+        ".text.qring_keyboard_produce"
+      ]
+    },
+    {
+      "name": "qring_runtime_lifecycle_produce",
+      "size": 112,
+      "section": ".text.qring_runtime_lifecycle_produce",
+      "reached": true,
+      "root": "qring_runtime_lifecycle_produce",
+      "path": [
+        ".text.qring_runtime_lifecycle_produce"
+      ]
+    },
+    {
+      "name": "sec_hal_gap_set",
+      "size": 112,
+      "section": ".text.sec_hal_gap_set",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.sec_init",
+        ".text.sec_port_boot_config",
+        ".text.configure_pairable",
+        ".text.sec_hal_gap_set"
+      ]
+    },
+    {
+      "name": "write_value",
+      "size": 112,
+      "section": ".text.write_value",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.write_value"
+      ]
+    },
+    {
+      "name": "pwn_stock17_name_set",
+      "size": 104,
+      "section": ".text.pwn_stock17_name_set",
+      "reached": true,
+      "root": "pwn_stock17_name_set",
+      "path": [
+        ".text.pwn_stock17_name_set"
+      ]
+    },
+    {
+      "name": "sync_window",
+      "size": 104,
+      "section": ".text.sync_window",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.sync_window"
+      ]
+    },
+    {
+      "name": "pwn_placement_submitted",
+      "size": 102,
+      "section": ".text.pwn_placement_submitted",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.submit",
+        ".text.pwn_placement_submitted"
+      ]
+    },
+    {
+      "name": "orbit_device_execution_indicator",
+      "size": 100,
+      "section": ".text.orbit_device_execution_indicator",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_device_execution_indicator"
+      ]
+    },
+    {
+      "name": "orbit_keyboard_authorized",
+      "size": 100,
+      "section": ".text.orbit_keyboard_authorized",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_keyboard_authorized"
+      ]
+    },
+    {
+      "name": "peer_matches",
+      "size": 100,
+      "section": ".text.peer_matches",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.peer_matches"
+      ]
+    },
+    {
+      "name": "qring_gap_produce",
+      "size": 100,
+      "section": ".text.qring_gap_produce",
+      "reached": true,
+      "root": "qring_gap_produce",
+      "path": [
+        ".text.qring_gap_produce"
+      ]
+    },
+    {
+      "name": "pwn_placement_request",
+      "size": 98,
+      "section": ".text.pwn_placement_request",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request"
+      ]
+    },
+    {
+      "name": "sec_request_owner_claim",
+      "size": 98,
+      "section": ".text.sec_request_owner_claim",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_request_owner_claim"
+      ]
+    },
+    {
+      "name": "pwn_uart_write",
+      "size": 96,
+      "section": ".text.pwn_uart_write",
+      "reached": true,
+      "root": "pwn_uart_write",
+      "path": [
+        ".text.pwn_uart_write"
+      ]
+    },
+    {
+      "name": "model",
+      "size": 94,
+      "section": ".text.model",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.model"
+      ]
+    },
+    {
+      "name": "orbit_keyboard_event",
+      "size": 94,
+      "section": ".text.orbit_keyboard_event",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_keyboard_event"
+      ]
+    },
+    {
+      "name": "sec_hal_pair_reply",
+      "size": 92,
+      "section": ".text.sec_hal_pair_reply",
+      "reached": true,
+      "root": "pwn_stock17_app_io",
+      "path": [
+        ".text.pwn_stock17_app_io",
+        ".text.sec_port_pair_reply",
+        ".text.sec_hal_pair_reply"
+      ]
+    },
+    {
+      "name": "known_peer",
+      "size": 88,
+      "section": ".text.known_peer",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.known_peer"
+      ]
+    },
+    {
+      "name": "pwn_stock17_adv_set",
+      "size": 88,
+      "section": ".text.pwn_stock17_adv_set",
+      "reached": true,
+      "root": "pwn_stock17_adv_set",
+      "path": [
+        ".text.pwn_stock17_adv_set"
+      ]
+    },
+    {
+      "name": "runtime_malloc",
+      "size": 88,
+      "section": ".text.runtime_malloc",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_malloc"
+      ]
+    },
+    {
+      "name": "pwn_placement_poll",
+      "size": 86,
+      "section": ".text.pwn_placement_poll",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_poll"
+      ]
+    },
+    {
+      "name": "runtime_timer_start",
+      "size": 84,
+      "section": ".text.runtime_timer_start",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_timer_start"
+      ]
+    },
+    {
+      "name": "pwn_private_initialize",
+      "size": 80,
+      "section": ".text.pwn_private_initialize",
+      "reached": true,
+      "root": "pwn_private_initialize",
+      "path": [
+        ".text.pwn_private_initialize"
+      ]
+    },
+    {
+      "name": "qring_runtime_dispatch_queued",
+      "size": 80,
+      "section": ".text.qring_runtime_dispatch_queued",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued"
+      ]
+    },
+    {
+      "name": "clock_ready",
+      "size": 76,
+      "section": ".text.clock_ready",
+      "reached": true,
+      "root": "pwn_stock17_button_gpio",
+      "path": [
+        ".text.pwn_stock17_button_gpio",
+        ".text.clock_ready"
+      ]
+    },
+    {
+      "name": "read_value",
+      "size": 76,
+      "section": ".text.read_value",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.read_value"
+      ]
+    },
+    {
+      "name": "sec_hal_bond_set",
+      "size": 76,
+      "section": ".text.sec_hal_bond_set",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.sec_init",
+        ".text.sec_port_boot_config",
+        ".text.configure_pairable",
+        ".text.sec_hal_bond_set"
+      ]
+    },
+    {
+      "name": "sec_open_physical_window",
+      "size": 76,
+      "section": ".text.sec_open_physical_window",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_open_physical_window"
+      ]
+    },
+    {
+      "name": "pwn_stock17_app_io",
+      "size": 72,
+      "section": ".text.pwn_stock17_app_io",
+      "reached": true,
+      "root": "pwn_stock17_app_io",
+      "path": [
+        ".text.pwn_stock17_app_io"
+      ]
+    },
+    {
+      "name": "orbit_hid_load",
+      "size": 70,
+      "section": ".text.orbit_hid_load",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_upload_command",
+        ".text.orbit_hid_load"
+      ]
+    },
+    {
+      "name": "pwn_uart_notify_update",
+      "size": 70,
+      "section": ".text.pwn_uart_notify_update",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe",
+        ".text.pwn_uart_notify_update"
+      ]
+    },
+    {
+      "name": "qring_button_produce",
+      "size": 70,
+      "section": ".text.qring_button_produce",
+      "reached": true,
+      "root": "qring_button_produce",
+      "path": [
+        ".text.qring_button_produce"
+      ]
+    },
+    {
+      "name": "sec_role",
+      "size": 70,
+      "section": ".text.sec_role",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_runtime_owner",
+        ".text.sec_role"
+      ]
+    },
+    {
+      "name": "orbit_runtime_owner",
+      "size": 68,
+      "section": ".text.orbit_runtime_owner",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_runtime_owner"
+      ]
+    },
+    {
+      "name": "runtime_free",
+      "size": 68,
+      "section": ".text.runtime_free",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_free"
+      ]
+    },
+    {
+      "name": "synchronize",
+      "size": 68,
+      "section": ".text.synchronize",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.pwn_placement_command",
+        ".text.synchronize"
+      ]
+    },
+    {
+      "name": "name_length",
+      "size": 66,
+      "section": ".text.name_length",
+      "reached": true,
+      "root": "pwn_stock17_name_set",
+      "path": [
+        ".text.pwn_stock17_name_set",
+        ".text.name_length"
+      ]
+    },
+    {
+      "name": "orbit_device_name",
+      "size": 66,
+      "section": ".text.orbit_device_name",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_device_name"
+      ]
+    },
+    {
+      "name": "qring_signal_produce",
+      "size": 64,
+      "section": ".text.qring_signal_produce",
+      "reached": true,
+      "root": "qring_signal_produce",
+      "path": [
+        ".text.qring_signal_produce"
+      ]
+    },
+    {
+      "name": "runtime_stock_gap",
+      "size": 64,
+      "section": ".text.runtime_stock_gap",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_stock_gap"
+      ]
+    },
+    {
+      "name": "pair_tick",
+      "size": 62,
+      "section": ".text.pair_tick",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_tick",
+        ".text.pair_tick"
+      ]
+    },
+    {
+      "name": "sec_tick",
+      "size": 62,
+      "section": ".text.sec_tick",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_tick"
+      ]
+    },
+    {
+      "name": "runtime_name_restore",
+      "size": 60,
+      "section": ".text.runtime_name_restore",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode",
+        ".text.orbit_device_restore_name",
+        ".text.runtime_name_restore"
+      ]
+    },
+    {
+      "name": "runtime_private_store_port",
+      "size": 60,
+      "section": ".text.runtime_private_store_port",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_anchor_port",
+        ".text.runtime_private_store_port"
+      ]
+    },
+    {
+      "name": "busy",
+      "size": 56,
+      "section": ".text.busy",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.busy"
+      ]
+    },
+    {
+      "name": "cccd",
+      "size": 56,
+      "section": ".text.cccd",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.cccd"
+      ]
+    },
+    {
+      "name": "orbit_hid_sent",
+      "size": 56,
+      "section": ".text.orbit_hid_sent",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_sent"
+      ]
+    },
+    {
+      "name": "peer",
+      "size": 56,
+      "section": ".text.peer",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_request_owner_claim",
+        ".text.peer"
+      ]
+    },
+    {
+      "name": "pwn_placement_normal",
+      "size": 56,
+      "section": ".text.pwn_placement_normal",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_invalidate",
+        ".text.invalidate",
+        ".text.pwn_placement_normal"
+      ]
+    },
+    {
+      "name": "orbit_hid_start",
+      "size": 54,
+      "section": ".text.orbit_hid_start",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_start"
+      ]
+    },
+    {
+      "name": "pwn_uart_notify_ready",
+      "size": 54,
+      "section": ".text.pwn_uart_notify_ready",
+      "reached": true,
+      "root": "runtime_notify",
+      "path": [
+        ".text.runtime_notify",
+        ".text.pwn_uart_notify_try",
+        ".text.pwn_uart_notify_ready"
+      ]
+    },
+    {
+      "name": "pwn_stock17_name_get",
+      "size": 52,
+      "section": ".text.pwn_stock17_name_get",
+      "reached": true,
+      "root": "pwn_stock17_name_get",
+      "path": [
+        ".text.pwn_stock17_name_get"
+      ]
+    },
+    {
+      "name": "runtime_queue_wakeup_request",
+      "size": 52,
+      "section": ".text.runtime_queue_wakeup_request",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.runtime_queue_wakeup_request"
+      ]
+    },
+    {
+      "name": "close_window",
+      "size": 46,
+      "section": ".text.close_window",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_disconnect",
+        ".text.close_window"
+      ]
+    },
+    {
+      "name": "context_matches",
+      "size": 46,
+      "section": ".text.context_matches",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.context_matches"
+      ]
+    },
+    {
+      "name": "orbit_hid_enter",
+      "size": 46,
+      "section": ".text.orbit_hid_enter",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_enter"
+      ]
+    },
+    {
+      "name": "pair_request",
+      "size": 46,
+      "section": ".text.pair_request",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode",
+        ".text.pair_request"
+      ]
+    },
+    {
+      "name": "sec_level",
+      "size": 46,
+      "section": ".text.sec_level",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.status_ack",
+        ".text.sec_level"
+      ]
+    },
+    {
+      "name": "wake",
+      "size": 46,
+      "section": ".text.wake",
+      "reached": true,
+      "root": "qring_runtime_lifecycle_produce",
+      "path": [
+        ".text.qring_runtime_lifecycle_produce",
+        ".text.event_queue_lifecycle",
+        ".text.wake"
+      ]
+    },
+    {
+      "name": "orbit_runtime_active",
+      "size": 44,
+      "section": ".text.orbit_runtime_active",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_runtime_active"
+      ]
+    },
+    {
+      "name": "pwn_uart_notify_state_port",
+      "size": 44,
+      "section": ".text.pwn_uart_notify_state_port",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe",
+        ".text.pwn_uart_notify_state_port"
+      ]
+    },
+    {
+      "name": "sec_init",
+      "size": 42,
+      "section": ".text.sec_init",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.sec_init"
+      ]
+    },
+    {
+      "name": "sec_pairing_applied",
+      "size": 42,
+      "section": ".text.sec_pairing_applied",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_pairing_applied"
+      ]
+    },
+    {
+      "name": "sec_port_identity",
+      "size": 42,
+      "section": ".text.sec_port_identity",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.known_peer",
+        ".text.sec_port_identity"
+      ]
+    },
+    {
+      "name": "event_queue_mark_fault",
+      "size": 40,
+      "section": ".text.event_queue_mark_fault",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.runtime_mark_queue_fault",
+        ".text.event_queue_mark_fault"
+      ]
+    },
+    {
+      "name": "pwn_stock17_button_release",
+      "size": 40,
+      "section": ".text.pwn_stock17_button_release",
+      "reached": true,
+      "root": "pwn_stock17_button_release",
+      "path": [
+        ".text.pwn_stock17_button_release"
+      ]
+    },
+    {
+      "name": "runtime_anchor_port",
+      "size": 40,
+      "section": ".text.runtime_anchor_port",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_anchor_port"
+      ]
+    },
+    {
+      "name": "source_epoch",
+      "size": 40,
+      "section": ".text.source_epoch",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_invalidate",
+        ".text.invalidate",
+        ".text.pwn_placement_normal",
+        ".text.source_epoch"
+      ]
+    },
+    {
+      "name": "orbit_hid_arm",
+      "size": 38,
+      "section": ".text.orbit_hid_arm",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_arm"
+      ]
+    },
+    {
+      "name": "pwn_stock17_button_hold",
+      "size": 38,
+      "section": ".text.pwn_stock17_button_hold",
+      "reached": true,
+      "root": "pwn_stock17_button_hold",
+      "path": [
+        ".text.pwn_stock17_button_hold"
+      ]
+    },
+    {
+      "name": "orbit_runtime_state",
+      "size": 36,
+      "section": ".text.orbit_runtime_state",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_runtime_state"
+      ]
+    },
+    {
+      "name": "storage",
+      "size": 36,
+      "section": ".text.storage",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_invalidate",
+        ".text.storage"
+      ]
+    },
+    {
+      "name": "event_queue_take_fault",
+      "size": 34,
+      "section": ".text.event_queue_take_fault",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_take_queue_fault",
+        ".text.event_queue_take_fault"
+      ]
+    },
+    {
+      "name": "orbit_keyboard_disconnected",
+      "size": 34,
+      "section": ".text.orbit_keyboard_disconnected",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.invalidate_epoch",
+        ".text.orbit_keyboard_disconnected"
+      ]
+    },
+    {
+      "name": "__aeabi_uidivmod",
+      "size": 32,
+      "section": ".text.__aeabi_uidivmod",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_led",
+        ".text.__aeabi_uidivmod"
+      ]
+    },
+    {
+      "name": "copy_name",
+      "size": 32,
+      "section": ".text.copy_name",
+      "reached": true,
+      "root": "pwn_stock17_name_set",
+      "path": [
+        ".text.pwn_stock17_name_set",
+        ".text.copy_name"
+      ]
+    },
+    {
+      "name": "equal7",
+      "size": 32,
+      "section": ".text.equal7",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_request_owner_claim",
+        ".text.equal7"
+      ]
+    },
+    {
+      "name": "orbit_keyboard_state",
+      "size": 32,
+      "section": ".text.orbit_keyboard_state",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.orbit_keyboard_state"
+      ]
+    },
+    {
+      "name": "pair_is_open",
+      "size": 32,
+      "section": ".text.pair_is_open",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_request_owner_claim",
+        ".text.pair_is_open"
+      ]
+    },
+    {
+      "name": "pwn_stock17_heart_request_gate",
+      "size": 32,
+      "section": ".text.pwn_stock17_heart_request_gate",
+      "reached": true,
+      "root": "pwn_stock17_heart_request_gate",
+      "path": [
+        ".text.pwn_stock17_heart_request_gate"
+      ]
+    },
+    {
+      "name": "sec_port_pair_reply",
+      "size": 32,
+      "section": ".text.sec_port_pair_reply",
+      "reached": true,
+      "root": "pwn_stock17_app_io",
+      "path": [
+        ".text.pwn_stock17_app_io",
+        ".text.sec_port_pair_reply"
+      ]
+    },
+    {
+      "name": "pwn_stock17_button_short",
+      "size": 30,
+      "section": ".text.pwn_stock17_button_short",
+      "reached": true,
+      "root": "pwn_stock17_button_short",
+      "path": [
+        ".text.pwn_stock17_button_short"
+      ]
+    },
+    {
+      "name": "sec_disconnect",
+      "size": 30,
+      "section": ".text.sec_disconnect",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_disconnect"
+      ]
+    },
+    {
+      "name": "zero_bytes",
+      "size": 30,
+      "section": ".text.zero_bytes",
+      "reached": true,
+      "root": "pwn_private_initialize",
+      "path": [
+        ".text.pwn_private_initialize",
+        ".text.zero_bytes"
+      ]
+    },
+    {
+      "name": "close_lease",
+      "size": 28,
+      "section": ".text.close_lease",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_request",
+        ".text.pwn_placement_command",
+        ".text.close_lease"
+      ]
+    },
+    {
+      "name": "runtime_stock_ota",
+      "size": 28,
+      "section": ".text.runtime_stock_ota",
+      "reached": true,
+      "root": "pwn_ota_write",
+      "path": [
+        ".text.pwn_ota_write",
+        ".text.runtime_stock_ota"
+      ]
+    },
+    {
+      "name": "runtime_stock_uart",
+      "size": 28,
+      "section": ".text.runtime_stock_uart",
+      "reached": true,
+      "root": "pwn_uart_write",
+      "path": [
+        ".text.pwn_uart_write",
+        ".text.runtime_stock_uart"
+      ]
+    },
+    {
+      "name": "sec_hal_get_level",
+      "size": 28,
+      "section": ".text.sec_hal_get_level",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_gap",
+        ".text.sec_port_level",
+        ".text.sec_hal_get_level"
+      ]
+    },
+    {
+      "name": "sec_port_apply_pairable",
+      "size": 28,
+      "section": ".text.sec_port_apply_pairable",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode",
+        ".text.sec_pairing_ports",
+        ".rodata.sec_pairing_ports.ports",
+        ".text.sec_port_apply_pairable"
+      ]
+    },
+    {
+      "name": "sec_port_authenticate",
+      "size": 28,
+      "section": ".text.sec_port_authenticate",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.sec_port_authenticate"
+      ]
+    },
+    {
+      "name": "sec_port_link_context",
+      "size": 26,
+      "section": ".text.sec_port_link_context",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.write_value",
+        ".text.sec_port_link_context"
+      ]
+    },
+    {
+      "name": "__aeabi_uidiv",
+      "size": 24,
+      "section": ".text.__aeabi_uidiv",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.__aeabi_uidiv"
+      ]
+    },
+    {
+      "name": "pwn_stock17_ram_initialize",
+      "size": 24,
+      "section": ".text.pwn_stock17_ram_initialize",
+      "reached": true,
+      "root": "pwn_stock17_ram_initialize",
+      "path": [
+        ".text.pwn_stock17_ram_initialize"
+      ]
+    },
+    {
+      "name": "pwn_stock17_services_initialize",
+      "size": 24,
+      "section": ".text.pwn_stock17_services_initialize",
+      "reached": true,
+      "root": "pwn_stock17_services_initialize",
+      "path": [
+        ".text.pwn_stock17_services_initialize"
+      ]
+    },
+    {
+      "name": "runtime_display",
+      "size": 24,
+      "section": ".text.runtime_display",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_display"
+      ]
+    },
+    {
+      "name": "sec_port_level",
+      "size": 24,
+      "section": ".text.sec_port_level",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_gap",
+        ".text.sec_port_level"
+      ]
+    },
+    {
+      "name": "enqueue",
+      "size": 22,
+      "section": ".text.enqueue",
+      "reached": true,
+      "root": "qring_command_produce",
+      "path": [
+        ".text.qring_command_produce",
+        ".text.enqueue"
+      ]
+    },
+    {
+      "name": "event_queue_epoch",
+      "size": 22,
+      "section": ".text.event_queue_epoch",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_current_epoch",
+        ".text.event_queue_epoch"
+      ]
+    },
+    {
+      "name": "orbit_hid_cancel",
+      "size": 22,
+      "section": ".text.orbit_hid_cancel",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_cancel"
+      ]
+    },
+    {
+      "name": "pwn_ota_write",
+      "size": 22,
+      "section": ".text.pwn_ota_write",
+      "reached": true,
+      "root": "pwn_ota_write",
+      "path": [
+        ".text.pwn_ota_write"
+      ]
+    },
+    {
+      "name": "orbit_hid_name",
+      "size": 20,
+      "section": ".text.orbit_hid_name",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_name"
+      ]
+    },
+    {
+      "name": "runtime_enqueue_event",
+      "size": 20,
+      "section": ".text.runtime_enqueue_event",
+      "reached": true,
+      "root": "qring_command_produce",
+      "path": [
+        ".text.qring_command_produce",
+        ".text.enqueue",
+        ".text.runtime_enqueue_event"
+      ]
+    },
+    {
+      "name": "runtime_server_register",
+      "size": 20,
+      "section": ".text.runtime_server_register",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.runtime_server_register"
+      ]
+    },
+    {
+      "name": "runtime_server_send",
+      "size": 20,
+      "section": ".text.runtime_server_send",
+      "reached": true,
+      "root": "runtime_notify",
+      "path": [
+        ".text.runtime_notify",
+        ".text.pwn_uart_notify_try",
+        ".text.runtime_server_send"
+      ]
+    },
+    {
+      "name": "sum",
+      "size": 20,
+      "section": ".text.sum",
+      "reached": true,
+      "root": "pwn_uart_write",
+      "path": [
+        ".text.pwn_uart_write",
+        ".text.sum"
+      ]
+    },
+    {
+      "name": "timer_tick",
+      "size": 20,
+      "section": ".text.timer_tick",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.timer_tick"
+      ]
+    },
+    {
+      "name": "__aeabi_memcpy",
+      "size": 18,
+      "section": ".text.__aeabi_memcpy",
+      "reached": true,
+      "root": "pwnring_stage_resolve",
+      "path": [
+        ".text.pwnring_stage_resolve",
+        ".text.__aeabi_memcpy"
+      ]
+    },
+    {
+      "name": "invalidate",
+      "size": 18,
+      "section": ".text.invalidate",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_invalidate",
+        ".text.invalidate"
+      ]
+    },
+    {
+      "name": "now_ms",
+      "size": 18,
+      "section": ".text.now_ms",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.now_ms"
+      ]
+    },
+    {
+      "name": "orbit_hid_connected",
+      "size": 18,
+      "section": ".text.orbit_hid_connected",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_hid_connected"
+      ]
+    },
+    {
+      "name": "publish",
+      "size": 18,
+      "section": ".text.publish",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.publish"
+      ]
+    },
+    {
+      "name": "__aeabi_memclr",
+      "size": 16,
+      "section": ".text.__aeabi_memclr4",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.__aeabi_memclr4"
+      ]
+    },
+    {
+      "name": "__aeabi_memclr4",
+      "size": 16,
+      "section": ".text.__aeabi_memclr4",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.__aeabi_memclr4"
+      ]
+    },
+    {
+      "name": "copy7",
+      "size": 16,
+      "section": ".text.copy7",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_request_owner_claim",
+        ".text.copy7"
+      ]
+    },
+    {
+      "name": "pair_init",
+      "size": 16,
+      "section": ".text.pair_init",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.sec_init",
+        ".text.pair_init"
+      ]
+    },
+    {
+      "name": "pwn_placement_invalidate",
+      "size": 16,
+      "section": ".text.pwn_placement_invalidate",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_invalidate"
+      ]
+    },
+    {
+      "name": "pwn_placement_preempt",
+      "size": 16,
+      "section": ".text.pwn_placement_preempt",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.pwn_placement_preempt"
+      ]
+    },
+    {
+      "name": "runtime_current_epoch",
+      "size": 16,
+      "section": ".text.runtime_current_epoch",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_current_epoch"
+      ]
+    },
+    {
+      "name": "runtime_disconnect",
+      "size": 16,
+      "section": ".text.runtime_disconnect",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_disconnect"
+      ]
+    },
+    {
+      "name": "runtime_mark_queue_fault",
+      "size": 16,
+      "section": ".text.runtime_mark_queue_fault",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.runtime_mark_queue_fault"
+      ]
+    },
+    {
+      "name": "runtime_take_queue_fault",
+      "size": 16,
+      "section": ".text.runtime_take_queue_fault",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_take_queue_fault"
+      ]
+    },
+    {
+      "name": "orbit_hid_exit",
+      "size": 14,
+      "section": ".text.orbit_hid_exit",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode",
+        ".text.orbit_hid_exit"
+      ]
+    },
+    {
+      "name": "pwn_stock17_menu_restore",
+      "size": 14,
+      "section": ".text.pwn_stock17_menu_restore",
+      "reached": true,
+      "root": "pwn_stock17_menu_restore",
+      "path": [
+        ".text.pwn_stock17_menu_restore"
+      ]
+    },
+    {
+      "name": "pwn_stock17_menu_next",
+      "size": 12,
+      "section": ".text.pwn_stock17_menu_next",
+      "reached": true,
+      "root": "pwn_stock17_menu_next",
+      "path": [
+        ".text.pwn_stock17_menu_next"
+      ]
+    },
+    {
+      "name": "pwn_stock17_uart_service",
+      "size": 12,
+      "section": ".text.pwn_stock17_uart_service",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe",
+        ".text.pwn_stock17_uart_service"
+      ]
+    },
+    {
+      "name": "query_level",
+      "size": 12,
+      "section": ".text.query_level",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_gap",
+        ".text.sec_port_level",
+        ".text.sec_hal_get_level",
+        ".text.query_level"
+      ]
+    },
+    {
+      "name": "query_resolve",
+      "size": 12,
+      "section": ".text.query_resolve",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_connect",
+        ".text.known_peer",
+        ".text.sec_port_identity",
+        ".text.sec_hal_resolved_identity",
+        ".text.query_resolve"
+      ]
+    },
+    {
+      "name": "runtime_brightness_off",
+      "size": 12,
+      "section": ".text.runtime_brightness_off",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_brightness_off"
+      ]
+    },
+    {
+      "name": "runtime_brightness_on",
+      "size": 12,
+      "section": ".text.runtime_brightness_on",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.runtime_brightness_on"
+      ]
+    },
+    {
+      "name": "runtime_connection",
+      "size": 12,
+      "section": ".text.runtime_connection",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe",
+        ".text.runtime_connection"
+      ]
+    },
+    {
+      "name": "runtime_link",
+      "size": 12,
+      "section": ".text.runtime_link",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe",
+        ".text.runtime_link"
+      ]
+    },
+    {
+      "name": "runtime_stock_hold",
+      "size": 12,
+      "section": ".text.runtime_stock_hold",
+      "reached": true,
+      "root": "pwn_stock17_button_hold",
+      "path": [
+        ".text.pwn_stock17_button_hold",
+        ".text.runtime_stock_hold"
+      ]
+    },
+    {
+      "name": "runtime_stock_single",
+      "size": 12,
+      "section": ".text.runtime_stock_single",
+      "reached": true,
+      "root": "pwn_stock17_button_short",
+      "path": [
+        ".text.pwn_stock17_button_short",
+        ".text.runtime_stock_single"
+      ]
+    },
+    {
+      "name": "runtime_ticks",
+      "size": 12,
+      "section": ".text.runtime_ticks",
+      "reached": true,
+      "root": "pwn_stock17_button_gpio",
+      "path": [
+        ".text.pwn_stock17_button_gpio",
+        ".text.runtime_ticks"
+      ]
+    },
+    {
+      "name": "orbit_device_indicator",
+      "size": 10,
+      "section": ".text.orbit_device_indicator",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.orbit_device_indicator"
+      ]
+    },
+    {
+      "name": "pwn_uart_notify_thread_context",
+      "size": 10,
+      "section": ".text.pwn_uart_notify_thread_context",
+      "reached": true,
+      "root": "pwn_uart_notify_observe",
+      "path": [
+        ".text.pwn_uart_notify_observe",
+        ".text.pwn_uart_notify_thread_context"
+      ]
+    },
+    {
+      "name": "sec_port_boot_config",
+      "size": 10,
+      "section": ".text.sec_port_boot_config",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.sec_init",
+        ".text.sec_port_boot_config"
+      ]
+    },
+    {
+      "name": "sec_stack_ready",
+      "size": 10,
+      "section": ".text.sec_stack_ready",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.sec_stack_ready"
+      ]
+    },
+    {
+      "name": "orbit_device_restore_name",
+      "size": 8,
+      "section": ".text.orbit_device_restore_name",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode",
+        ".text.orbit_device_restore_name"
+      ]
+    },
+    {
+      "name": "runtime_irq_lock",
+      "size": 8,
+      "section": ".text.runtime_irq_lock",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_irq_lock"
+      ]
+    },
+    {
+      "name": "runtime_notify",
+      "size": 8,
+      "section": ".text.runtime_notify",
+      "reached": true,
+      "root": "runtime_notify",
+      "path": [
+        ".text.runtime_notify"
+      ]
+    },
+    {
+      "name": "sec_hal_link_context",
+      "size": 8,
+      "section": ".text.sec_hal_link_context",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.orbit_keyboard_register",
+        ".text.write_value",
+        ".text.sec_port_link_context",
+        ".text.sec_hal_link_context"
+      ]
+    },
+    {
+      "name": "sec_pairing_ports",
+      "size": 8,
+      "section": ".text.sec_pairing_ports",
+      "reached": true,
+      "root": "qring_runtime_dispatch_queued",
+      "path": [
+        ".text.qring_runtime_dispatch_queued",
+        ".text.qring_runtime_dispatch",
+        ".text.exit_mode",
+        ".text.sec_pairing_ports"
+      ]
+    },
+    {
+      "name": "runtime_frequency",
+      "size": 6,
+      "section": ".text.runtime_frequency",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_frequency"
+      ]
+    },
+    {
+      "name": "runtime_irq_unlock",
+      "size": 6,
+      "section": ".text.runtime_irq_unlock",
+      "reached": true,
+      "root": "qring_hid_register",
+      "path": [
+        ".text.qring_hid_register",
+        ".text.runtime_irq_unlock"
+      ]
+    }
+  ],
+  "allocated_data_sections": [
+    {
+      "name": ".rodata.cst16",
+      "size": 16,
+      "reached": true
+    },
+    {
+      "name": ".rodata.glyph.table",
+      "size": 43,
+      "reached": true
+    },
+    {
+      "name": ".rodata.orbit_keyboard_register.offsets",
+      "size": 7,
+      "reached": true
+    },
+    {
+      "name": ".rodata.read_value.neutral",
+      "size": 8,
+      "reached": true
+    },
+    {
+      "name": ".rodata.sec_pairing_ports.ports",
+      "size": 8,
+      "reached": true
+    },
+    {
+      "name": ".rodata.pwn_keyboard_map",
+      "size": 45,
+      "reached": true
+    },
+    {
+      "name": ".rodata.pwn_keyboard_schema",
+      "size": 77,
+      "reached": true
+    },
+    {
+      "name": ".bss.pwn_event_queue",
+      "size": 600,
+      "reached": true
+    },
+    {
+      "name": ".rodata.str1.1",
+      "size": 11,
+      "reached": true
+    },
+    {
+      "name": ".rodata..L__const.raw_context.stage",
+      "size": 20,
+      "reached": true
+    },
+    {
+      "name": ".rodata..L__const.pwnring_stage_level.stage",
+      "size": 12,
+      "reached": true
+    },
+    {
+      "name": ".rodata..L__const.pwnring_stage_resolve.stage",
+      "size": 20,
+      "reached": true
+    }
+  ],
+  "edges": [
+    {
+      "source": ".text.orbit_runtime_state",
+      "target": ".text.runtime_anchor_port",
+      "symbol": "runtime_anchor_port",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_state",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_runtime_owner",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_runtime_owner",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 24,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_runtime_owner",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_runtime_owner",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 40,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_runtime_owner",
+      "target": ".text.sec_role",
+      "symbol": "sec_role",
+      "offset": 54,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_runtime_active",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_authorized",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_authorized",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_authorized",
+      "target": ".text.sec_role",
+      "symbol": "sec_role",
+      "offset": 66,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_anchor_port",
+      "symbol": "runtime_anchor_port",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.orbit_keyboard_register",
+      "symbol": "orbit_keyboard_register",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_frequency",
+      "symbol": "runtime_frequency",
+      "offset": 52,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_malloc",
+      "symbol": "runtime_malloc",
+      "offset": 62,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr",
+      "offset": 74,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 78,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 94,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_free",
+      "symbol": "runtime_free",
+      "offset": 100,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 114,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 126,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_hid_register",
+      "target": ".text.sec_init",
+      "symbol": "sec_init",
+      "offset": 136,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_command_produce",
+      "target": ".text.sum",
+      "symbol": "sum",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_command_produce",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr4",
+      "offset": 50,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_command_produce",
+      "target": ".text.enqueue",
+      "symbol": "enqueue",
+      "offset": 110,
+      "type": 10
+    },
+    {
+      "source": ".text.enqueue",
+      "target": ".text.runtime_enqueue_event",
+      "symbol": "runtime_enqueue_event",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.enqueue",
+      "target": ".text.runtime_mark_queue_fault",
+      "symbol": "runtime_mark_queue_fault",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_gap_produce",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr4",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_gap_produce",
+      "target": ".text.enqueue",
+      "symbol": "enqueue",
+      "offset": 88,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_button_produce",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr4",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_button_produce",
+      "target": ".text.enqueue",
+      "symbol": "enqueue",
+      "offset": 62,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_signal_produce",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr4",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_signal_produce",
+      "target": ".text.enqueue",
+      "symbol": "enqueue",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_keyboard_produce",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr4",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_keyboard_produce",
+      "target": ".text.enqueue",
+      "symbol": "enqueue",
+      "offset": 106,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.invalidate_epoch",
+      "symbol": "invalidate_epoch",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_ticks",
+      "symbol": "runtime_ticks",
+      "offset": 52,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_timer_start",
+      "symbol": "runtime_timer_start",
+      "offset": 78,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_take_queue_fault",
+      "symbol": "runtime_take_queue_fault",
+      "offset": 106,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 120,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.now_ms",
+      "symbol": "now_ms",
+      "offset": 146,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_pairing_applied",
+      "symbol": "sec_pairing_applied",
+      "offset": 160,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_stack_ready",
+      "symbol": "sec_stack_ready",
+      "offset": 180,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 204,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_take_queue_fault",
+      "symbol": "runtime_take_queue_fault",
+      "offset": 240,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 250,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.now_ms",
+      "symbol": "now_ms",
+      "offset": 278,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.peer_matches",
+      "symbol": "peer_matches",
+      "offset": 346,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_stock_gap",
+      "symbol": "runtime_stock_gap",
+      "offset": 358,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.peer_matches",
+      "symbol": "peer_matches",
+      "offset": 366,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_connect",
+      "symbol": "sec_connect",
+      "offset": 384,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.peer_matches",
+      "symbol": "peer_matches",
+      "offset": 398,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.peer_matches",
+      "symbol": "peer_matches",
+      "offset": 430,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_keyboard_event",
+      "symbol": "orbit_keyboard_event",
+      "offset": 454,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.peer_matches",
+      "symbol": "peer_matches",
+      "offset": 468,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sum",
+      "symbol": "sum",
+      "offset": 518,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.now_ms",
+      "symbol": "now_ms",
+      "offset": 544,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_tick",
+      "symbol": "sec_tick",
+      "offset": 556,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_tick",
+      "symbol": "sec_tick",
+      "offset": 630,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 660,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 668,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 676,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_keyboard_authorized",
+      "symbol": "orbit_keyboard_authorized",
+      "offset": 682,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_connected",
+      "symbol": "orbit_hid_connected",
+      "offset": 710,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 730,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 734,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_disconnect",
+      "symbol": "runtime_disconnect",
+      "offset": 738,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_poll",
+      "symbol": "orbit_hid_poll",
+      "offset": 752,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_keyboard_send",
+      "symbol": "orbit_keyboard_send",
+      "offset": 762,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_sent",
+      "symbol": "orbit_hid_sent",
+      "offset": 776,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_arm",
+      "symbol": "orbit_hid_arm",
+      "offset": 814,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_led",
+      "symbol": "orbit_hid_led",
+      "offset": 878,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.peer_matches",
+      "symbol": "peer_matches",
+      "offset": 920,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_gap",
+      "symbol": "sec_gap",
+      "offset": 940,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_port_pair_reply",
+      "symbol": "sec_port_pair_reply",
+      "offset": 964,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_stock_single",
+      "symbol": "runtime_stock_single",
+      "offset": 982,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_stock_gap",
+      "symbol": "runtime_stock_gap",
+      "offset": 990,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.timer_tick",
+      "symbol": "timer_tick",
+      "offset": 996,
+      "type": 2
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.__aeabi_uidiv",
+      "symbol": "__aeabi_uidiv",
+      "offset": 1014,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_device_execution_indicator",
+      "symbol": "orbit_device_execution_indicator",
+      "offset": 1044,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.pwn_placement_preempt",
+      "symbol": "pwn_placement_preempt",
+      "offset": 1066,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_arm",
+      "symbol": "orbit_hid_arm",
+      "offset": 1170,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_stock_hold",
+      "symbol": "runtime_stock_hold",
+      "offset": 1198,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 1232,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 1240,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_disconnect",
+      "symbol": "runtime_disconnect",
+      "offset": 1244,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_confirm_owner_physical",
+      "symbol": "sec_confirm_owner_physical",
+      "offset": 1294,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.status_ack",
+      "symbol": "status_ack",
+      "offset": 1322,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 1328,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_owner",
+      "symbol": "orbit_runtime_owner",
+      "offset": 1332,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_active",
+      "symbol": "orbit_runtime_active",
+      "offset": 1342,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_disconnect",
+      "symbol": "sec_disconnect",
+      "offset": 1432,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 1436,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.invalidate_epoch",
+      "symbol": "invalidate_epoch",
+      "offset": 1444,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 1466,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_owner",
+      "symbol": "orbit_runtime_owner",
+      "offset": 1470,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.now_ms",
+      "symbol": "now_ms",
+      "offset": 1520,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 1594,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_request_owner_claim",
+      "symbol": "sec_request_owner_claim",
+      "offset": 1604,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_start",
+      "symbol": "orbit_hid_start",
+      "offset": 1636,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_device_execution_indicator",
+      "symbol": "orbit_device_execution_indicator",
+      "offset": 1650,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 1698,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.pwn_placement_invalidate",
+      "symbol": "pwn_placement_invalidate",
+      "offset": 1720,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 1754,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_owner",
+      "symbol": "orbit_runtime_owner",
+      "offset": 1758,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.sec_open_physical_window",
+      "symbol": "sec_open_physical_window",
+      "offset": 1924,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 1930,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_owner",
+      "symbol": "orbit_runtime_owner",
+      "offset": 1934,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.pwn_placement_request",
+      "symbol": "pwn_placement_request",
+      "offset": 1954,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_brightness_on",
+      "symbol": "runtime_brightness_on",
+      "offset": 2028,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_brightness_off",
+      "symbol": "runtime_brightness_off",
+      "offset": 2034,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.pwn_placement_invalidate",
+      "symbol": "pwn_placement_invalidate",
+      "offset": 2042,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_display",
+      "symbol": "runtime_display",
+      "offset": 2050,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.pwn_placement_preempt",
+      "symbol": "pwn_placement_preempt",
+      "offset": 2096,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_upload_command",
+      "symbol": "orbit_upload_command",
+      "offset": 2120,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.publish",
+      "symbol": "publish",
+      "offset": 2138,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_enter",
+      "symbol": "orbit_hid_enter",
+      "offset": 2182,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_name",
+      "symbol": "orbit_hid_name",
+      "offset": 2192,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_device_name",
+      "symbol": "orbit_device_name",
+      "offset": 2196,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_hid_cancel",
+      "symbol": "orbit_hid_cancel",
+      "offset": 2236,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_device_indicator",
+      "symbol": "orbit_device_indicator",
+      "offset": 2242,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.status_ack",
+      "symbol": "status_ack",
+      "offset": 2256,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_notify",
+      "symbol": "runtime_notify",
+      "offset": 2298,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 2302,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 2330,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.pwn_placement_poll",
+      "symbol": "pwn_placement_poll",
+      "offset": 2344,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 2354,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 2382,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".rodata.cst16",
+      "symbol": "",
+      "offset": 2392,
+      "type": 2
+    },
+    {
+      "source": ".text.qring_runtime_dispatch",
+      "target": ".rodata.glyph.table",
+      "symbol": "",
+      "offset": 2396,
+      "type": 2
+    },
+    {
+      "source": ".text.pwn_uart_write",
+      "target": ".text.sum",
+      "symbol": "sum",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_write",
+      "target": ".text.qring_command_produce",
+      "symbol": "qring_command_produce",
+      "offset": 52,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_write",
+      "target": ".text.runtime_stock_uart",
+      "symbol": "runtime_stock_uart",
+      "offset": 74,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_ota_write",
+      "target": ".text.runtime_stock_ota",
+      "symbol": "runtime_stock_ota",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.invalidate_epoch",
+      "target": ".text.pwn_placement_invalidate",
+      "symbol": "pwn_placement_invalidate",
+      "offset": 24,
+      "type": 10
+    },
+    {
+      "source": ".text.invalidate_epoch",
+      "target": ".text.orbit_hid_connected",
+      "symbol": "orbit_hid_connected",
+      "offset": 104,
+      "type": 10
+    },
+    {
+      "source": ".text.invalidate_epoch",
+      "target": ".text.orbit_keyboard_disconnected",
+      "symbol": "orbit_keyboard_disconnected",
+      "offset": 108,
+      "type": 10
+    },
+    {
+      "source": ".text.invalidate_epoch",
+      "target": ".text.sec_disconnect",
+      "symbol": "sec_disconnect",
+      "offset": 120,
+      "type": 10
+    },
+    {
+      "source": ".text.invalidate_epoch",
+      "target": ".text.exit_mode",
+      "symbol": "exit_mode",
+      "offset": 160,
+      "type": 10
+    },
+    {
+      "source": ".text.exit_mode",
+      "target": ".text.pwn_placement_preempt",
+      "symbol": "pwn_placement_preempt",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.exit_mode",
+      "target": ".text.sec_pairing_ports",
+      "symbol": "sec_pairing_ports",
+      "offset": 66,
+      "type": 10
+    },
+    {
+      "source": ".text.exit_mode",
+      "target": ".text.pair_request",
+      "symbol": "pair_request",
+      "offset": 80,
+      "type": 10
+    },
+    {
+      "source": ".text.exit_mode",
+      "target": ".text.orbit_hid_exit",
+      "symbol": "orbit_hid_exit",
+      "offset": 86,
+      "type": 10
+    },
+    {
+      "source": ".text.exit_mode",
+      "target": ".text.orbit_device_restore_name",
+      "symbol": "orbit_device_restore_name",
+      "offset": 94,
+      "type": 10
+    },
+    {
+      "source": ".text.exit_mode",
+      "target": ".text.orbit_device_indicator",
+      "symbol": "orbit_device_indicator",
+      "offset": 110,
+      "type": 10
+    },
+    {
+      "source": ".text.now_ms",
+      "target": ".text.runtime_ticks",
+      "symbol": "runtime_ticks",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.peer_matches",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.peer_matches",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.peer_matches",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 38,
+      "type": 10
+    },
+    {
+      "source": ".text.peer_matches",
+      "target": ".text.sec_port_link_context",
+      "symbol": "sec_port_link_context",
+      "offset": 50,
+      "type": 10
+    },
+    {
+      "source": ".text.peer_matches",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 86,
+      "type": 10
+    },
+    {
+      "source": ".text.timer_tick",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.timer_tick",
+      "target": ".text.qring_signal_produce",
+      "symbol": "qring_signal_produce",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.status_ack",
+      "target": ".text.orbit_keyboard_authorized",
+      "symbol": "orbit_keyboard_authorized",
+      "offset": 130,
+      "type": 10
+    },
+    {
+      "source": ".text.status_ack",
+      "target": ".text.sec_level",
+      "symbol": "sec_level",
+      "offset": 174,
+      "type": 10
+    },
+    {
+      "source": ".text.status_ack",
+      "target": ".text.sec_role",
+      "symbol": "sec_role",
+      "offset": 186,
+      "type": 10
+    },
+    {
+      "source": ".text.status_ack",
+      "target": ".text.sum",
+      "symbol": "sum",
+      "offset": 194,
+      "type": 10
+    },
+    {
+      "source": ".text.status_ack",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 204,
+      "type": 2
+    },
+    {
+      "source": ".text.publish",
+      "target": ".text.sum",
+      "symbol": "sum",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.publish",
+      "target": ".text.runtime_notify",
+      "symbol": "runtime_notify",
+      "offset": 12,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_event",
+      "target": ".text.orbit_keyboard_state",
+      "symbol": "orbit_keyboard_state",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_event",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_event",
+      "target": ".text.orbit_keyboard_authorized",
+      "symbol": "orbit_keyboard_authorized",
+      "offset": 70,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".text.orbit_keyboard_state",
+      "symbol": "orbit_keyboard_state",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".text.runtime_server_register",
+      "symbol": "runtime_server_register",
+      "offset": 114,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".rodata.pwn_keyboard_schema",
+      "symbol": "pwn_keyboard_schema",
+      "offset": 144,
+      "type": 2
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".rodata.orbit_keyboard_register.offsets",
+      "symbol": "",
+      "offset": 148,
+      "type": 2
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".text.cccd",
+      "symbol": "cccd",
+      "offset": 152,
+      "type": 2
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".text.write_value",
+      "symbol": "write_value",
+      "offset": 156,
+      "type": 2
+    },
+    {
+      "source": ".text.orbit_keyboard_register",
+      "target": ".text.read_value",
+      "symbol": "read_value",
+      "offset": 160,
+      "type": 2
+    },
+    {
+      "source": ".text.read_value",
+      "target": ".text.orbit_keyboard_state",
+      "symbol": "orbit_keyboard_state",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.read_value",
+      "target": ".text.orbit_keyboard_authorized",
+      "symbol": "orbit_keyboard_authorized",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.read_value",
+      "target": ".rodata.pwn_keyboard_map",
+      "symbol": "pwn_keyboard_map",
+      "offset": 64,
+      "type": 2
+    },
+    {
+      "source": ".text.read_value",
+      "target": ".rodata.read_value.neutral",
+      "symbol": "",
+      "offset": 72,
+      "type": 2
+    },
+    {
+      "source": ".text.write_value",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 42,
+      "type": 10
+    },
+    {
+      "source": ".text.write_value",
+      "target": ".text.sec_port_link_context",
+      "symbol": "sec_port_link_context",
+      "offset": 52,
+      "type": 10
+    },
+    {
+      "source": ".text.write_value",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 64,
+      "type": 10
+    },
+    {
+      "source": ".text.write_value",
+      "target": ".text.qring_keyboard_produce",
+      "symbol": "qring_keyboard_produce",
+      "offset": 88,
+      "type": 10
+    },
+    {
+      "source": ".text.cccd",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.cccd",
+      "target": ".text.sec_port_link_context",
+      "symbol": "sec_port_link_context",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.cccd",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.cccd",
+      "target": ".text.qring_keyboard_produce",
+      "symbol": "qring_keyboard_produce",
+      "offset": 50,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.orbit_keyboard_state",
+      "symbol": "orbit_keyboard_state",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.orbit_keyboard_authorized",
+      "symbol": "orbit_keyboard_authorized",
+      "offset": 62,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 86,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_send",
+      "target": ".text.runtime_server_send",
+      "symbol": "runtime_server_send",
+      "offset": 104,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_keyboard_disconnected",
+      "target": ".text.orbit_keyboard_state",
+      "symbol": "orbit_keyboard_state",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_device_name",
+      "target": ".text.runtime_name_apply",
+      "symbol": "runtime_name_apply",
+      "offset": 60,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_device_restore_name",
+      "target": ".text.runtime_name_restore",
+      "symbol": "runtime_name_restore",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_device_execution_indicator",
+      "target": ".text.runtime_brightness_on",
+      "symbol": "runtime_brightness_on",
+      "offset": 66,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_device_execution_indicator",
+      "target": ".text.runtime_brightness_off",
+      "symbol": "runtime_brightness_off",
+      "offset": 74,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_device_execution_indicator",
+      "target": ".text.runtime_display",
+      "symbol": "runtime_display",
+      "offset": 84,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_device_indicator",
+      "target": ".text.orbit_device_execution_indicator",
+      "symbol": "orbit_device_execution_indicator",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_upload_command",
+      "target": ".text.orbit_hid_load",
+      "symbol": "orbit_hid_load",
+      "offset": 238,
+      "type": 10
+    },
+    {
+      "source": ".text.pair_request",
+      "target": ".text.submit",
+      "symbol": "submit",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.submit",
+      "target": ".text.pair_complete",
+      "symbol": "pair_complete",
+      "offset": 102,
+      "type": 10
+    },
+    {
+      "source": ".text.submit",
+      "target": ".text.pwn_placement_prepare",
+      "symbol": "pwn_placement_prepare",
+      "offset": 146,
+      "type": 10
+    },
+    {
+      "source": ".text.submit",
+      "target": ".text.pwn_placement_submitted",
+      "symbol": "pwn_placement_submitted",
+      "offset": 266,
+      "type": 10
+    },
+    {
+      "source": ".text.pair_complete",
+      "target": ".text.submit",
+      "symbol": "submit",
+      "offset": 82,
+      "type": 10
+    },
+    {
+      "source": ".text.pair_tick",
+      "target": ".text.pair_is_open",
+      "symbol": "pair_is_open",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.pair_tick",
+      "target": ".text.submit",
+      "symbol": "submit",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_init",
+      "target": ".text.pair_init",
+      "symbol": "pair_init",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_init",
+      "target": ".text.sec_port_boot_config",
+      "symbol": "sec_port_boot_config",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_connect",
+      "target": ".text.sec_port_link_context",
+      "symbol": "sec_port_link_context",
+      "offset": 44,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_connect",
+      "target": ".text.sync_window",
+      "symbol": "sync_window",
+      "offset": 70,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_connect",
+      "target": ".text.context_matches",
+      "symbol": "context_matches",
+      "offset": 78,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_connect",
+      "target": ".text.known_peer",
+      "symbol": "known_peer",
+      "offset": 90,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_connect",
+      "target": ".text.sec_port_authenticate",
+      "symbol": "sec_port_authenticate",
+      "offset": 106,
+      "type": 10
+    },
+    {
+      "source": ".text.sync_window",
+      "target": ".text.pair_is_open",
+      "symbol": "pair_is_open",
+      "offset": 12,
+      "type": 10
+    },
+    {
+      "source": ".text.sync_window",
+      "target": ".text.context_matches",
+      "symbol": "context_matches",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.sync_window",
+      "target": ".text.known_peer",
+      "symbol": "known_peer",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.sync_window",
+      "target": ".text.sec_port_authenticate",
+      "symbol": "sec_port_authenticate",
+      "offset": 86,
+      "type": 10
+    },
+    {
+      "source": ".text.sync_window",
+      "target": ".text.close_window",
+      "symbol": "close_window",
+      "offset": 98,
+      "type": 10
+    },
+    {
+      "source": ".text.context_matches",
+      "target": ".text.sec_port_link_context",
+      "symbol": "sec_port_link_context",
+      "offset": 22,
+      "type": 10
+    },
+    {
+      "source": ".text.context_matches",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.known_peer",
+      "target": ".text.sec_port_identity",
+      "symbol": "sec_port_identity",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.known_peer",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 50,
+      "type": 10
+    },
+    {
+      "source": ".text.known_peer",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 74,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_disconnect",
+      "target": ".text.close_window",
+      "symbol": "close_window",
+      "offset": 24,
+      "type": 10
+    },
+    {
+      "source": ".text.close_window",
+      "target": ".text.sec_pairing_ports",
+      "symbol": "sec_pairing_ports",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.close_window",
+      "target": ".text.pair_request",
+      "symbol": "pair_request",
+      "offset": 40,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_level",
+      "target": ".text.context_matches",
+      "symbol": "context_matches",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_level",
+      "target": ".text.sec_port_level",
+      "symbol": "sec_port_level",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_role",
+      "target": ".text.peer",
+      "symbol": "peer",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_role",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_role",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.peer",
+      "target": ".text.sec_level",
+      "symbol": "sec_level",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.peer",
+      "target": ".text.sec_port_identity",
+      "symbol": "sec_port_identity",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_open_physical_window",
+      "target": ".text.known_peer",
+      "symbol": "known_peer",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_open_physical_window",
+      "target": ".text.sec_pairing_ports",
+      "symbol": "sec_pairing_ports",
+      "offset": 44,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_open_physical_window",
+      "target": ".text.pair_request",
+      "symbol": "pair_request",
+      "offset": 58,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_open_physical_window",
+      "target": ".text.sync_window",
+      "symbol": "sync_window",
+      "offset": 68,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_pairing_applied",
+      "target": ".text.sec_pairing_ports",
+      "symbol": "sec_pairing_ports",
+      "offset": 12,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_pairing_applied",
+      "target": ".text.pair_complete",
+      "symbol": "pair_complete",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_pairing_applied",
+      "target": ".text.sync_window",
+      "symbol": "sync_window",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_tick",
+      "target": ".text.sec_pairing_ports",
+      "symbol": "sec_pairing_ports",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_tick",
+      "target": ".text.pair_tick",
+      "symbol": "pair_tick",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_tick",
+      "target": ".text.sync_window",
+      "symbol": "sync_window",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_request_owner_claim",
+      "target": ".text.sec_tick",
+      "symbol": "sec_tick",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_request_owner_claim",
+      "target": ".text.pair_is_open",
+      "symbol": "pair_is_open",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_request_owner_claim",
+      "target": ".text.peer",
+      "symbol": "peer",
+      "offset": 44,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_request_owner_claim",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 64,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_request_owner_claim",
+      "target": ".text.copy7",
+      "symbol": "copy7",
+      "offset": 78,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.sec_tick",
+      "symbol": "sec_tick",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.pair_is_open",
+      "symbol": "pair_is_open",
+      "offset": 42,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.peer",
+      "symbol": "peer",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 70,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 90,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.copy7",
+      "symbol": "copy7",
+      "offset": 104,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_confirm_owner_physical",
+      "target": ".text.close_window",
+      "symbol": "close_window",
+      "offset": 116,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.sec_tick",
+      "symbol": "sec_tick",
+      "offset": 22,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.pair_is_open",
+      "symbol": "pair_is_open",
+      "offset": 122,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.context_matches",
+      "symbol": "context_matches",
+      "offset": 142,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.close_window",
+      "symbol": "close_window",
+      "offset": 176,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.close_window",
+      "symbol": "close_window",
+      "offset": 212,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.sec_port_pair_reply",
+      "symbol": "sec_port_pair_reply",
+      "offset": 222,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.context_matches",
+      "symbol": "context_matches",
+      "offset": 240,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.sec_port_level",
+      "symbol": "sec_port_level",
+      "offset": 266,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.peer",
+      "symbol": "peer",
+      "offset": 316,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 334,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.peer",
+      "symbol": "peer",
+      "offset": 382,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.equal7",
+      "symbol": "equal7",
+      "offset": 400,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.copy7",
+      "symbol": "copy7",
+      "offset": 418,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_gap",
+      "target": ".text.close_window",
+      "symbol": "close_window",
+      "offset": 430,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_port_level",
+      "target": ".text.sec_hal_get_level",
+      "symbol": "sec_hal_get_level",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_port_identity",
+      "target": ".text.sec_hal_resolved_identity",
+      "symbol": "sec_hal_resolved_identity",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_port_link_context",
+      "target": ".text.sec_hal_link_context",
+      "symbol": "sec_hal_link_context",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_port_boot_config",
+      "target": ".text.configure_pairable",
+      "symbol": "configure_pairable",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_gap_set",
+      "symbol": "sec_hal_gap_set",
+      "offset": 38,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_bond_set",
+      "symbol": "sec_hal_bond_set",
+      "offset": 52,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_gap_set",
+      "symbol": "sec_hal_gap_set",
+      "offset": 66,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_gap_set",
+      "symbol": "sec_hal_gap_set",
+      "offset": 80,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_gap_set",
+      "symbol": "sec_hal_gap_set",
+      "offset": 94,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_bond_set",
+      "symbol": "sec_hal_bond_set",
+      "offset": 112,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_bond_set",
+      "symbol": "sec_hal_bond_set",
+      "offset": 136,
+      "type": 10
+    },
+    {
+      "source": ".text.configure_pairable",
+      "target": ".text.sec_hal_gap_set",
+      "symbol": "sec_hal_gap_set",
+      "offset": 160,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_pairing_ports",
+      "target": ".rodata.sec_pairing_ports.ports",
+      "symbol": "",
+      "offset": 4,
+      "type": 2
+    },
+    {
+      "source": ".text.sec_port_pair_reply",
+      "target": ".text.sec_hal_pair_reply",
+      "symbol": "sec_hal_pair_reply",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".rodata.sec_pairing_ports.ports",
+      "target": ".text.configure_pairable",
+      "symbol": "configure_pairable",
+      "offset": 0,
+      "type": 2
+    },
+    {
+      "source": ".rodata.sec_pairing_ports.ports",
+      "target": ".text.sec_port_apply_pairable",
+      "symbol": "sec_port_apply_pairable",
+      "offset": 4,
+      "type": 2
+    },
+    {
+      "source": ".text.event_queue_push",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 44,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_push",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 98,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_push",
+      "target": ".text.wake",
+      "symbol": "wake",
+      "offset": 106,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_push",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 122,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_push",
+      "target": ".text.__aeabi_memcpy",
+      "symbol": "__aeabi_memcpy",
+      "offset": 148,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_push",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 160,
+      "type": 10
+    },
+    {
+      "source": ".text.wake",
+      "target": ".text.runtime_queue_wakeup_request",
+      "symbol": "runtime_queue_wakeup_request",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.wake",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.wake",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 36,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 78,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 120,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.wake",
+      "symbol": "wake",
+      "offset": 128,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 136,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 174,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.__aeabi_memcpy",
+      "symbol": "__aeabi_memcpy",
+      "offset": 204,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_lifecycle",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 220,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_pop",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 22,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_pop",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 72,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_pop",
+      "target": ".text.__aeabi_memcpy",
+      "symbol": "__aeabi_memcpy",
+      "offset": 98,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_epoch",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_epoch",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_mark_fault",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_mark_fault",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_mark_fault",
+      "target": ".text.wake",
+      "symbol": "wake",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_take_fault",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.event_queue_take_fault",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 22,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_current_epoch",
+      "target": ".text.event_queue_epoch",
+      "symbol": "event_queue_epoch",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_current_epoch",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 12,
+      "type": 2
+    },
+    {
+      "source": ".text.runtime_enqueue_event",
+      "target": ".text.event_queue_push",
+      "symbol": "event_queue_push",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_enqueue_event",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 16,
+      "type": 2
+    },
+    {
+      "source": ".text.runtime_mark_queue_fault",
+      "target": ".text.event_queue_mark_fault",
+      "symbol": "event_queue_mark_fault",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_mark_queue_fault",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 12,
+      "type": 2
+    },
+    {
+      "source": ".text.runtime_take_queue_fault",
+      "target": ".text.event_queue_take_fault",
+      "symbol": "event_queue_take_fault",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_take_queue_fault",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 12,
+      "type": 2
+    },
+    {
+      "source": ".text.qring_runtime_lifecycle_produce",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr4",
+      "offset": 22,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_lifecycle_produce",
+      "target": ".text.event_queue_lifecycle",
+      "symbol": "event_queue_lifecycle",
+      "offset": 94,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_lifecycle_produce",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 108,
+      "type": 2
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".text.event_queue_pop",
+      "symbol": "event_queue_pop",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".text.qring_runtime_dispatch",
+      "symbol": "qring_runtime_dispatch",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 38,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 50,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".text.runtime_queue_wakeup_request",
+      "symbol": "runtime_queue_wakeup_request",
+      "offset": 58,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".text.runtime_mark_queue_fault",
+      "symbol": "runtime_mark_queue_fault",
+      "offset": 66,
+      "type": 10
+    },
+    {
+      "source": ".text.qring_runtime_dispatch_queued",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 76,
+      "type": 2
+    },
+    {
+      "source": ".text.orbit_hid_valid",
+      "target": ".text.__aeabi_uidivmod",
+      "symbol": "__aeabi_uidivmod",
+      "offset": 102,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_hid_load",
+      "target": ".text.orbit_hid_valid",
+      "symbol": "orbit_hid_valid",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_hid_name",
+      "target": ".rodata.str1.1",
+      "symbol": "",
+      "offset": 16,
+      "type": 2
+    },
+    {
+      "source": ".text.orbit_hid_exit",
+      "target": ".text.orbit_hid_cancel",
+      "symbol": "orbit_hid_cancel",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_hid_poll",
+      "target": ".text.orbit_hid_cancel",
+      "symbol": "orbit_hid_cancel",
+      "offset": 46,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_hid_led",
+      "target": ".text.__aeabi_uidivmod",
+      "symbol": "__aeabi_uidivmod",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_hid_led",
+      "target": ".text.__aeabi_uidivmod",
+      "symbol": "__aeabi_uidivmod",
+      "offset": 60,
+      "type": 10
+    },
+    {
+      "source": ".text.orbit_hid_led",
+      "target": ".text.__aeabi_uidivmod",
+      "symbol": "__aeabi_uidivmod",
+      "offset": 92,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_private_initialize",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_private_initialize",
+      "target": ".text.zero_bytes",
+      "symbol": "zero_bytes",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_private_initialize",
+      "target": ".text.zero_bytes",
+      "symbol": "zero_bytes",
+      "offset": 42,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_private_initialize",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 58,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_private_initialize",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 72,
+      "type": 2
+    },
+    {
+      "source": ".text.runtime_anchor_port",
+      "target": ".text.runtime_private_store_port",
+      "symbol": "runtime_private_store_port",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_malloc",
+      "target": ".text.runtime_private_store_port",
+      "symbol": "runtime_private_store_port",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_malloc",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_malloc",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 64,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_free",
+      "target": ".text.runtime_private_store_port",
+      "symbol": "runtime_private_store_port",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_free",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_free",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 56,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_hal_get_level",
+      "target": ".text.pwnring_stage_level",
+      "symbol": "pwnring_stage_level",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_hal_get_level",
+      "target": ".text.query_level",
+      "symbol": "query_level",
+      "offset": 24,
+      "type": 2
+    },
+    {
+      "source": ".text.sec_hal_link_context",
+      "target": ".text.raw_context",
+      "symbol": "raw_context",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.raw_context",
+      "target": ".text.__aeabi_memcpy",
+      "symbol": "__aeabi_memcpy",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.raw_context",
+      "target": ".rodata..L__const.raw_context.stage",
+      "symbol": "",
+      "offset": 116,
+      "type": 2
+    },
+    {
+      "source": ".text.sec_hal_resolved_identity",
+      "target": ".text.raw_context",
+      "symbol": "raw_context",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_hal_resolved_identity",
+      "target": ".text.pwnring_stage_resolve",
+      "symbol": "pwnring_stage_resolve",
+      "offset": 74,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_hal_resolved_identity",
+      "target": ".text.raw_context",
+      "symbol": "raw_context",
+      "offset": 120,
+      "type": 10
+    },
+    {
+      "source": ".text.sec_hal_resolved_identity",
+      "target": ".text.query_resolve",
+      "symbol": "query_resolve",
+      "offset": 176,
+      "type": 2
+    },
+    {
+      "source": ".text.pwnring_stage_level",
+      "target": ".rodata..L__const.pwnring_stage_level.stage",
+      "symbol": "",
+      "offset": 108,
+      "type": 2
+    },
+    {
+      "source": ".text.pwnring_stage_resolve",
+      "target": ".text.__aeabi_memcpy",
+      "symbol": "__aeabi_memcpy",
+      "offset": 40,
+      "type": 10
+    },
+    {
+      "source": ".text.pwnring_stage_resolve",
+      "target": ".rodata..L__const.pwnring_stage_resolve.stage",
+      "symbol": "",
+      "offset": 196,
+      "type": 2
+    },
+    {
+      "source": ".text.runtime_private_store_port",
+      "target": ".bss.pwn_event_queue",
+      "symbol": "runtime_event_queue_storage",
+      "offset": 44,
+      "type": 2
+    },
+    {
+      "source": ".text.pwn_stock17_ram_initialize",
+      "target": ".text.pwn_private_initialize",
+      "symbol": "pwn_private_initialize",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_app_io",
+      "target": ".text.qring_runtime_dispatch_queued",
+      "symbol": "qring_runtime_dispatch_queued",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_app_io",
+      "target": ".text.sec_port_pair_reply",
+      "symbol": "sec_port_pair_reply",
+      "offset": 42,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_name_set",
+      "target": ".text.name_length",
+      "symbol": "name_length",
+      "offset": 18,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_name_set",
+      "target": ".text.copy_name",
+      "symbol": "copy_name",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_apply",
+      "target": ".text.runtime_private_store_port",
+      "symbol": "runtime_private_store_port",
+      "offset": 4,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_apply",
+      "target": ".text.name_length",
+      "symbol": "name_length",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_apply",
+      "target": ".text.copy_name",
+      "symbol": "copy_name",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_apply",
+      "target": ".text.__aeabi_memclr4",
+      "symbol": "__aeabi_memclr",
+      "offset": 40,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_apply",
+      "target": ".text.pwn_stock17_adv_set",
+      "symbol": "pwn_stock17_adv_set",
+      "offset": 90,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_apply",
+      "target": ".text.pwn_stock17_name_set",
+      "symbol": "pwn_stock17_name_set",
+      "offset": 104,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_name_restore",
+      "target": ".text.runtime_private_store_port",
+      "symbol": "runtime_private_store_port",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_services_initialize",
+      "target": ".text.qring_hid_register",
+      "symbol": "qring_hid_register",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_invalidate",
+      "target": ".text.storage",
+      "symbol": "storage",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_invalidate",
+      "target": ".text.invalidate",
+      "symbol": "invalidate",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.storage",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.invalidate",
+      "target": ".text.pwn_placement_normal",
+      "symbol": "pwn_placement_normal",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_request",
+      "target": ".text.storage",
+      "symbol": "storage",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_request",
+      "target": ".text.model",
+      "symbol": "model",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_request",
+      "target": ".text.busy",
+      "symbol": "busy",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_request",
+      "target": ".text.pwn_placement_command",
+      "symbol": "pwn_placement_command",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_request",
+      "target": ".text.submit",
+      "symbol": "submit",
+      "offset": 88,
+      "type": 10
+    },
+    {
+      "source": ".text.model",
+      "target": ".text.invalidate",
+      "symbol": "invalidate",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.model",
+      "target": ".text.pwn_placement_normal",
+      "symbol": "pwn_placement_normal",
+      "offset": 60,
+      "type": 10
+    },
+    {
+      "source": ".text.model",
+      "target": ".text.invalidate",
+      "symbol": "invalidate",
+      "offset": 70,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.storage",
+      "symbol": "storage",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.model",
+      "symbol": "model",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.busy",
+      "symbol": "busy",
+      "offset": 44,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 50,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.orbit_runtime_owner",
+      "symbol": "orbit_runtime_owner",
+      "offset": 54,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_poll",
+      "target": ".text.submit",
+      "symbol": "submit",
+      "offset": 80,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_preempt",
+      "target": ".text.pwn_placement_poll",
+      "symbol": "pwn_placement_poll",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_normal",
+      "target": ".text.source_epoch",
+      "symbol": "source_epoch",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_command",
+      "target": ".text.synchronize",
+      "symbol": "synchronize",
+      "offset": 96,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_command",
+      "target": ".text.close_lease",
+      "symbol": "close_lease",
+      "offset": 138,
+      "type": 10
+    },
+    {
+      "source": ".text.synchronize",
+      "target": ".text.source_epoch",
+      "symbol": "source_epoch",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.synchronize",
+      "target": ".text.close_lease",
+      "symbol": "close_lease",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_placement_prepare",
+      "target": ".text.synchronize",
+      "symbol": "synchronize",
+      "offset": 14,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.runtime_anchor_port",
+      "symbol": "runtime_anchor_port",
+      "offset": 6,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 46,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 60,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.clock_ready",
+      "symbol": "clock_ready",
+      "offset": 84,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.runtime_ticks",
+      "symbol": "runtime_ticks",
+      "offset": 92,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_gpio",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 112,
+      "type": 10
+    },
+    {
+      "source": ".text.clock_ready",
+      "target": ".text.orbit_runtime_state",
+      "symbol": "orbit_runtime_state",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_timer",
+      "target": ".text.runtime_anchor_port",
+      "symbol": "runtime_anchor_port",
+      "offset": 10,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_timer",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 18,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_timer",
+      "target": ".text.clock_ready",
+      "symbol": "clock_ready",
+      "offset": 72,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_timer",
+      "target": ".text.runtime_ticks",
+      "symbol": "runtime_ticks",
+      "offset": 80,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_timer",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 88,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_timer",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 102,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_release",
+      "target": ".text.runtime_anchor_port",
+      "symbol": "runtime_anchor_port",
+      "offset": 8,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_release",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_release",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 24,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_short",
+      "target": ".text.produce",
+      "symbol": "produce",
+      "offset": 12,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_short",
+      "target": ".text.runtime_stock_single",
+      "symbol": "runtime_stock_single",
+      "offset": 24,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.runtime_anchor_port",
+      "symbol": "runtime_anchor_port",
+      "offset": 30,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 42,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.clock_ready",
+      "symbol": "clock_ready",
+      "offset": 76,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 86,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 176,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.qring_button_produce",
+      "symbol": "qring_button_produce",
+      "offset": 196,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.runtime_ticks",
+      "symbol": "runtime_ticks",
+      "offset": 210,
+      "type": 10
+    },
+    {
+      "source": ".text.produce",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 226,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_hold",
+      "target": ".text.produce",
+      "symbol": "produce",
+      "offset": 16,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_stock17_button_hold",
+      "target": ".text.runtime_stock_hold",
+      "symbol": "runtime_stock_hold",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.pwn_uart_notify_thread_context",
+      "symbol": "pwn_uart_notify_thread_context",
+      "offset": 12,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 28,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.pwn_uart_notify_state_port",
+      "symbol": "pwn_uart_notify_state_port",
+      "offset": 34,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 40,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 46,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.pwn_stock17_uart_service",
+      "symbol": "pwn_stock17_uart_service",
+      "offset": 54,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 74,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.pwn_uart_notify_update",
+      "symbol": "pwn_uart_notify_update",
+      "offset": 108,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_observe",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 120,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.pwn_uart_notify_thread_context",
+      "symbol": "pwn_uart_notify_thread_context",
+      "offset": 12,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_irq_lock",
+      "symbol": "runtime_irq_lock",
+      "offset": 20,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.pwn_uart_notify_state_port",
+      "symbol": "pwn_uart_notify_state_port",
+      "offset": 26,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 32,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 38,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.pwn_stock17_uart_service",
+      "symbol": "pwn_stock17_uart_service",
+      "offset": 48,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 68,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.pwn_uart_notify_ready",
+      "symbol": "pwn_uart_notify_ready",
+      "offset": 84,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_irq_unlock",
+      "symbol": "runtime_irq_unlock",
+      "offset": 100,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_current_epoch",
+      "symbol": "runtime_current_epoch",
+      "offset": 108,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_connection",
+      "symbol": "runtime_connection",
+      "offset": 118,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.pwn_stock17_uart_service",
+      "symbol": "pwn_stock17_uart_service",
+      "offset": 128,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_link",
+      "symbol": "runtime_link",
+      "offset": 138,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_try",
+      "target": ".text.runtime_server_send",
+      "symbol": "runtime_server_send",
+      "offset": 166,
+      "type": 10
+    },
+    {
+      "source": ".text.runtime_notify",
+      "target": ".text.pwn_uart_notify_try",
+      "symbol": "pwn_uart_notify_try",
+      "offset": 2,
+      "type": 10
+    },
+    {
+      "source": ".text.pwn_uart_notify_state_port",
+      "target": ".text.runtime_private_store_port",
+      "symbol": "runtime_private_store_port",
+      "offset": 2,
+      "type": 10
+    }
+  ],
+  "unreachable_function_symbols": [],
+  "reclaimable_bytes": 0,
+  "largest_dead_source_functions_inspected": 0,
+  "undefined_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "linker_invoked": false,
+  "object_or_source_changed": false,
+  "flash_ready": false,
+  "checker_sha256": "4eb151758f46b6c87f18e28a8f60c638d53baf88d8e5b9578cc993ef216c9e22"
+}

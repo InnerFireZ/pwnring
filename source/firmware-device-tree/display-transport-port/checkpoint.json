@@ -1,0 +1,126 @@
+{
+  "status": "Two GATT source ports handed off; local v18 queue acceptance and ordinary UART metadata qualified; native CCCD producer hookup unresolved",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "entries": {
+    "uart_write_even": "0x82dc06",
+    "uart_write_thumb": "0x82dc07",
+    "ota_write_even": "0x82daee",
+    "ota_write_thumb": "0x82daef",
+    "uart_notify": "0x82df68",
+    "uart_notify_submit": "0x82defc"
+  },
+  "facts": [
+    "UART/OTA registration success stores app callback at209c10/209c0c; failure preserves old slot and returnsff",
+    "Notify copies16 bytes before return when209bdd==2; queue read209c22/write209c24/data209c26/flag209c20; no full guard or reliable return status",
+    "Full queue control read1/write0 still copies and advances write1 equalread; no delivery ACK",
+    "UART attr2 passes full length to82bd02; OTA attr2 truncates length to8bits before82e376; postprocessing pointer unchanged",
+    "LCD83b39c polls peripheral40012014 bit20 then writes18 bytes to40012024; no visible acknowledgment established, permanentnotready stalls boundedfixture",
+    "Stock formatter83afe6 overwrites interleaved custom frame at next tested redraw;83adf6 isbxLR and provides no frame cache",
+    "Actual stock UART/OTA handlers are substituted in write ABI fixtures, not full updater/recovery proof",
+    "Server wrapper83c0d2 routes selector3108 through4926 and returns output byte; actual lower copy/completion remains unknown",
+    "Native82df9c drains UART then OTA; success exactly1 advances consumer, shared retry209c21 resets; failure retry>=20 drops pending relevant queue",
+    "Native82df16 latches scheduled209c20 before APP enqueue; modeled enqueue rejection leaves flag1 and suppresses later helper/probe wake",
+    "Native82df36 probes either pending queue only when scheduled0 and does not latch; generic server callbackff/event1/+8cause0 reaches probe",
+    "Native82e048 resets UART indices/data and OTA metadata but preserves scheduled/retry; actual getter82e4f8 provides fixed OTA buffer20a96c",
+    "Actual826898 sends IO message first, event2 second; either rejection returns0; later explicitly supplied event2 can drain an IO message left queued by event-send failure",
+    "APP task event2->IO type14/subtype13->82df9c executes through native switch83e8fc; missing IO or unrelated type17 does not clear schedule latch",
+    "Native initialization registers82d065 through83c060 selector3104; event1/serviceff callback reads only byte0 and halfword+8; no credit/connection validation in this branch",
+    "Correction: native83c0d2 uses selector3108 from literal83c214=3101+7;3208 previously recorded was incorrect"
+  ],
+  "hardware_tested": false,
+  "flash_ready": false,
+  "updated_at_utc": "2026-11-25T17:44:17.546866+00:00",
+  "consumer_checks": {
+    "report": "notify-consumer-checks.json",
+    "cases": 26,
+    "notes": "RE-STATE.md",
+    "entry": "0x82df9c",
+    "runtime_notify_bindable": false
+  },
+  "next_action": "Runtime integrates ordinary supplied-token metadata/storage glue; do not claim runtime_notify complete until UART CCCD update carries an already-qualified source token and preserves stock callback",
+  "task_route_checks": {
+    "report": "notify-task-route-checks.json",
+    "cases": 11,
+    "app_route": "826854 event2 -> IO receive ->82cfd6 type14 ->82d1f6 subtype13 ->82df9c",
+    "server_registration_selector": "0x3104",
+    "server_send_selector": "0x3108",
+    "runtime_notify_bindable": false
+  },
+  "selector_correction": {
+    "previous": "server wrapper83c0d2 selector3208",
+    "correct": "selector3108",
+    "evidence": "notify-task-route-checks.json send_selector cases; native literal83c214=3101,add7"
+  },
+  "next_capture_request": null,
+  "v14_actual_transport": {
+    "receipt": "stock-code-probe/fourteenth-live-read-checks.json",
+    "page": "stock-code-probe/fourteenth-0081be00.sample",
+    "page_sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+    "native_targets": {
+      "3104": "82157c",
+      "3108": "8216a8",
+      "3102": "820b30"
+    },
+    "abi_observations": 6,
+    "production_binding_added": false
+  },
+  "qualified_source_ports": {
+    "runtime_server_send": {
+      "source": "stock17_gatt.c",
+      "proof": "gatt-send-checks.json",
+      "cases": 11,
+      "native": "8216a8",
+      "caller_buffer_copied_before_return": true
+    },
+    "runtime_server_register": {
+      "source": "stock17_gatt_register.c",
+      "proof": "gatt-register-checks.json",
+      "cases": 14,
+      "native": "820b30/820b54/821588",
+      "retains_attribute_storage": true,
+      "async_completion_claimed": false
+    }
+  },
+  "native_service_capacity": {
+    "stock_custom_capacity": 5,
+    "required_custom_capacity": 6,
+    "additional_native_heap_bytes": 28,
+    "optional_builtin_slots": 2,
+    "stock17_patch_address": "82d7f6",
+    "original": "0520",
+    "candidate": "0620",
+    "image_patch_applied": false
+  },
+  "gatt_handoff_notes": "GATT-BINDINGS.md",
+  "phone_actions_by_this_worker": false,
+  "firmware_image_created": false,
+  "v17_actual_submit": {
+    "entry": "8113dc",
+    "sample": "stock-code-probe/seventeenth-008113dc.sample",
+    "sha256": "7d8da40583da753845ae36adfc726015670c0ba285ffcab2342c30e2f9aece90",
+    "proof": "native-submit-checks.json",
+    "cases": 4,
+    "native_header_headroom_minimum": 22,
+    "next_actual_enqueue": "813b50",
+    "cccd_gate_proven": false
+  },
+  "v18_local_notification": {
+    "proof": "notify-queue-checks.json",
+    "cases": 4,
+    "used_code": "813b50..813c00",
+    "subscription_check_in_measured_outgoing_path": false
+  },
+  "uart_subscription_metadata": {
+    "source": "uart_notify_state.c",
+    "header": "uart_notify_state.h",
+    "proof": "uart-notify-state-checks.json",
+    "address": "20ead4..20eadc",
+    "bytes": 8,
+    "provider_ready_required": true,
+    "keyboard_allocation_required": false,
+    "source_token_must_be_provided": true,
+    "native_callback_hook_qualified": false
+  },
+  "new_device_calls_authorized_for_this_worker": false,
+  "blocked_task_workaround_attempted": false
+}

@@ -1,0 +1,24 @@
+{
+  "saved_at_utc": "2026-11-25T16:07:37.637164+00:00",
+  "restart_requested": true,
+  "captures_running": false,
+  "app": "0.7.1 diagnostic/code28",
+  "ring_firmware": "stockRT11C_1.00.12_250610",
+  "flash_ready": false,
+  "firmware_written": false,
+  "production_snapshot": {
+    "flash_component_bytes": 11653,
+    "remaining_ports": 14,
+    "remaining_before_other_bindings_bytes": 175,
+    "private_total_bytes": 2724,
+    "reserved_anchor_to_end_bytes": 3024,
+    "object_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-production-prep-m0.o",
+    "object_sha256": "dc6853c59d725c3614d64c2e3c2f0e780fa97104b4513a0f51924c7587049688"
+  },
+  "native_resume": "analysis/r11c-1304-stock/platform-port/hal-check/RESUME.json",
+  "last_stock_capture": "twelfth",
+  "next_helper": "v13; not installed/captured",
+  "runtime_worker_final_checkpoint": "analysis/r11c-1304-stock/runtime-port/PREPARATION-GATES.md",
+  "workers_checkpointed": true,
+  "running_experiments": false
+}

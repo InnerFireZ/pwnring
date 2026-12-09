@@ -1,0 +1,37 @@
+{
+  "device": "R11C_1304",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+      "path": "analysis/r11c-1304-stock/stock-code-probe/code-00826400.sample",
+      "repeat_match": true
+    },
+    {
+      "address": "0x4900",
+      "bytes": 256,
+      "sha256": "67f9ccc76d9b5637c5c4a574a34cd288a20cf1000eaa404b5d52b3b317e8edff",
+      "path": "analysis/r11c-1304-stock/stock-code-probe/code-00004900.sample",
+      "repeat_match": true
+    },
+    {
+      "address": "0x12c30",
+      "bytes": 256,
+      "sha256": "2834250178fceb6d62322aab063874dc158c30247196725218c5e7d216cc2b78",
+      "path": "analysis/r11c-1304-stock/stock-code-probe/code-00012c30.sample",
+      "repeat_match": true
+    }
+  ],
+  "stock_anchor_matches_preserved_file": true,
+  "original_cccd": "0100",
+  "cccd_restoration_acknowledged": true,
+  "ota_commands": 0,
+  "pairing_or_name_commands": 0,
+  "scope": "Fixed code-only reads. Repeated samples are corroboration, not proof of full controller or recovery behavior. No RAM/bond-data reads.",
+  "helper_uninstalled": true,
+  "returned_to_pwnring": true
+}

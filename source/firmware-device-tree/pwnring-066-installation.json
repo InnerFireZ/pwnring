@@ -1,0 +1,34 @@
+{
+  "verified_at_utc": "2026-11-25T14:36:25.075772+00:00",
+  "phone_serial": "9c8ba04",
+  "version": "0.6.6",
+  "version_code": 23,
+  "apk_sha256": "9203efeacc0ac0c17fd0a93842779a5b60eb9b25659ae8f2b1b8055cdfaa31f2",
+  "installed_bytes_match_build": true,
+  "upgrade_install": true,
+  "preferences_before_after_compared": false,
+  "firmware_written": false,
+  "launched": true,
+  "caption_visible": true,
+  "ring_preview_bounds": [
+    "[65,1105][1051,1788]"
+  ],
+  "visual_contact_animation": true,
+  "payload_upload_or_execution_from_touch": false,
+  "physical_animation_test": "awaiting owner placement",
+  "host_placement_checks": 135,
+  "host_boundary_checks": 36,
+  "recorded_replay": {
+    "ring_variation_55s": {
+      "pulses": 7,
+      "labelled_placements": 7
+    },
+    "ring_statistics_30s": {
+      "pulses": 3,
+      "complete_holds": 3,
+      "short_censored_interval_not_triggered": true
+    },
+    "method": "Actual app-compiled helper; restored observed empty transitions from sample t+dt; no extrapolation beyond final sample",
+    "output": "Placement pulse PASS: 135 checks; in-circle pairs, scaling, static timer, jitter/dropouts, expiry, one-shot and lift rearm.\nCaptured replay ring-variation-55s.txt: 7 visual pulses; no extrapolation after final sample\nCaptured replay ring-statistics-30s.txt: 3 visual pulses; no extrapolation after final sample"
+  }
+}

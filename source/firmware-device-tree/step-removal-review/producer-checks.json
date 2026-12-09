@@ -1,0 +1,98 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "341007642e8a120b4e4ab8107ebd9a807b21078cf3896fb7e76268a194b8b9c1",
+  "producer_cases": [
+    {
+      "initial_steps": 0,
+      "delta": 1,
+      "expected_steps": 1,
+      "history_call": [
+        1,
+        1
+      ],
+      "substituted_history_return": "0x0",
+      "returned_r0": "0x0",
+      "only_step_word_changed": true,
+      "sp_callees_redzones_preserved": true
+    },
+    {
+      "initial_steps": 100,
+      "delta": 7,
+      "expected_steps": 107,
+      "history_call": [
+        1,
+        7
+      ],
+      "substituted_history_return": "0x12345678",
+      "returned_r0": "0x12345678",
+      "only_step_word_changed": true,
+      "sp_callees_redzones_preserved": true
+    },
+    {
+      "initial_steps": 99990,
+      "delta": 20,
+      "expected_steps": 99999,
+      "history_call": [
+        1,
+        20
+      ],
+      "substituted_history_return": "0x1",
+      "returned_r0": "0x1",
+      "only_step_word_changed": true,
+      "sp_callees_redzones_preserved": true
+    },
+    {
+      "initial_steps": 99999,
+      "delta": 0,
+      "expected_steps": 99999,
+      "history_call": [
+        1,
+        0
+      ],
+      "substituted_history_return": "0xffffffff",
+      "returned_r0": "0xffffffff",
+      "only_step_word_changed": true,
+      "sp_callees_redzones_preserved": true
+    }
+  ],
+  "shared_aggregation_cases": [
+    {
+      "mode": 0,
+      "current_minus_previous": 70,
+      "step_object_unchanged": true,
+      "sp_callees_redzones_preserved": true
+    },
+    {
+      "mode": 1,
+      "current_minus_previous": 200,
+      "step_object_unchanged": true,
+      "sp_callees_redzones_preserved": true
+    },
+    {
+      "mode": 2,
+      "current_minus_previous": 10,
+      "step_object_unchanged": true,
+      "sp_callees_redzones_preserved": true
+    },
+    {
+      "mode": 3,
+      "current_minus_previous": 30,
+      "step_object_unchanged": true,
+      "sp_callees_redzones_preserved": true
+    }
+  ],
+  "actual_producer_entry": "0x831a84",
+  "producer_code_bytes": 30,
+  "producer_known_incoming_bl": "0x83315e",
+  "producer_return_depends_on_unqualified_history_helper": true,
+  "qualified_reclaim_bytes": 0,
+  "substitutions": [
+    "all RAM and input synthetic",
+    "history helper83fc30 records type1/delta and returns supplied values; no body analysis",
+    "calendar/time8285c6/8285d6 and history lookup829832 return0 in aggregator cases",
+    "division boundaries model unsigned quotient/remainder; no native ROM execution"
+  ],
+  "firmware_modified": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

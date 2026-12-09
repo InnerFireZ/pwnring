@@ -1,0 +1,68 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "extra_qualified_bytes": 0,
+  "conditional_extra_parent_bytes": 322,
+  "conditional_extra_helper_and_pool_bytes": 262,
+  "conditional_extra_total_bytes": 584,
+  "conditional_four_byte_start_capacity": 576,
+  "narrower_first_two_parents_plus_mouse_digitizer_helpers_bytes": 374,
+  "parent_references": {
+    "0x838576": {
+      "direct_branch_encodings": [],
+      "address_words": [],
+      "adr_encodings": []
+    },
+    "0x83860a": {
+      "direct_branch_encodings": [
+        [
+          8621580,
+          "b",
+          8619536
+        ]
+      ],
+      "address_words": [],
+      "adr_encodings": []
+    },
+    "0x838754": {
+      "direct_branch_encodings": [
+        [
+          8620040,
+          "bvc",
+          8619888
+        ],
+        [
+          8620698,
+          "bl",
+          8619860
+        ]
+      ],
+      "address_words": [],
+      "adr_encodings": []
+    }
+  },
+  "nontrajectory_calls_that_would_be_removed": {
+    "0x838584": "0x82c7c2",
+    "0x8385f6": "0x829ea4",
+    "0x838604": "0x82c8c2",
+    "0x838638": "0x8347b6",
+    "0x838642": "0x82c8c2",
+    "0x83879c": "0x829ea4",
+    "0x8387b2": "0x8347b6",
+    "0x8387ba": "0x82c7c2",
+    "0x8387c4": "0x82c8c2"
+  },
+  "known_physical_causes": [
+    "0x0f",
+    "0x11",
+    "0x12",
+    "0x13"
+  ],
+  "shared_event_record": "20d82e",
+  "shared_post_call": "838af2->827128(0,0x3cb)",
+  "shared_action_dispatch": "827326->838a58",
+  "observed_cause_0d_producer": "83373e..83378e;post at83376a",
+  "concrete_gap": "Origin/normal feature role of cause0D producer83373e and first two callback-like dispatchers is not established; nontrajectory actions cannot be assumed gesture-exclusive.",
+  "production_changes": false,
+  "existing_820_contract_unchanged": true,
+  "flash_ready": false
+}

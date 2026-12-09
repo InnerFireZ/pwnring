@@ -1,0 +1,165 @@
+{
+  "show_source_only_variant": true,
+  "source_change": {
+    "original_sha256": "9284ffc86c1ad0e94b44093d0546a6feb99ec2ae4468f7f5e607bd6f700c3d5b",
+    "variant_sha256": "c574d0d4981559709019e610bc98da4cdf1fbb7c2dc00bc25b683857bba676ce",
+    "old": "if(action==PLACEMENT_SHOW){work->frame[2]=0;work->frame[3]=6;work->frame[4]=work->frame[5]=0x4f;work->frame[6]=7;}",
+    "new": "if(action==PLACEMENT_SHOW){work->frame[0]=3;work->frame[2]=0;work->frame[3]=6;work->frame[4]=work->frame[5]=0x4f;work->frame[6]=7;work->frame[7]=0x32;for(unsigned i=10;i<16;i++)work->frame[i]=0;}",
+    "only_show_template_changed": true
+  },
+  "pure_test_adapter": {
+    "checker_sha256": "00b5f62fabb7971cf7b3d6276bfbdf7900e52c245598be8ced1b3085dcaaaf90",
+    "substitutions": [
+      [
+        "HERE/'placement.c'",
+        "VARIANT/'placement.c'"
+      ],
+      [
+        "build=HERE/'build'",
+        "build=VARIANT/'pure-build'"
+      ],
+      [
+        "(HERE/'checks.json').write_text",
+        "(VARIANT/'pure-checks.json').write_text"
+      ],
+      [
+        "(HERE/'commands.json').write_text",
+        "(VARIANT/'pure-commands.json').write_text"
+      ]
+    ],
+    "changed_test_assertions": false
+  },
+  "staged_test_adapter": {
+    "checker_sha256": "cc0e929efe96fdca26fcce04ae57bb3e00a548762dd086135286483f645f732d",
+    "substitutions": [
+      [
+        "HERE/'placement_bridge.c'",
+        "BRIDGE/'placement_bridge.c'"
+      ],
+      [
+        "H/'placement-binding/placement.c'",
+        "VARIANT/'placement.c'"
+      ],
+      [
+        "H/'placement-binding/build/placement-m0.o'",
+        "VARIANT/'pure-build/placement-m0.o'"
+      ],
+      [
+        "build=HERE/'build'",
+        "build=VARIANT/'staged-build'"
+      ],
+      [
+        "(HERE/'checks.json').write_text",
+        "(VARIANT/'staged-checks.json').write_text"
+      ],
+      [
+        "(HERE/'commands.json').write_text",
+        "(VARIANT/'staged-commands.json').write_text"
+      ]
+    ],
+    "changed_test_assertions": false
+  },
+  "focused": {
+    "host_sanitizers": "Numeric frame parity PASS:14425 checks; actual device.c capture;577 payload/restore pairs",
+    "compiled_m0_checks": 14425,
+    "payload_restore_pairs": 577,
+    "actual_device_source_sha256": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+    "captured_display_is_fixture_only": true,
+    "physical_submission_or_completion_claimed": false,
+    "callee_saved_sp_and_redzone_preserved": true,
+    "standard_library_boundaries": [
+      "0x5020",
+      "0x5040",
+      "0x5060",
+      "0x5080",
+      "0x50a0"
+    ],
+    "source_sha256": {
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/placement.c": "c574d0d4981559709019e610bc98da4cdf1fbb7c2dc00bc25b683857bba676ce",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/numeric_frame_test.c": "51e04d6bd55a2ac9ca113fb87c55a4d95cd196b4724b54efed1f5b14c5fd4abf",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/device.c": "e2bf28e002af57c5bc8941c8b95ef57700d9e3aa6424425c97f48b28a042f880",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/placement.h": "4f3b6d29fc51874f84a459f32a4af3f0942b96b70677a97b1addc062ddd83f4d",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/hid_runtime.h": "c576896ad06c3f02bc89fbd3949a9ae04f7e4219ce63b61d2bd5a20f35a8e81b",
+      "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/platform.h": "1b13b868843bf2c12fc27db8179e5620a6389e297f561538d306ac6dfaf921d1"
+    }
+  },
+  "native_frame_receipt_sha256": "12ac6af9e538f357669592df35242f6b4f692761bcb27aab1c282a33ea791fcc",
+  "pure_module_bytes": 646,
+  "pure_module_delta": 12,
+  "staged_flash_bytes": 14787,
+  "staged_delta_vs168ef": 12,
+  "candidate_sha256": "50acb1ae35a2ae0033e91b36f4381592a5c6fa15664bd2fd4604606b0541ad34",
+  "candidate_path": "analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/staged-build/placement-staged-candidate.o",
+  "roots": [
+    "qring_hid_register",
+    "pwn_uart_write",
+    "pwn_ota_write",
+    "qring_command_produce",
+    "qring_gap_produce",
+    "qring_button_produce",
+    "qring_signal_produce",
+    "qring_keyboard_produce",
+    "qring_runtime_lifecycle_produce",
+    "qring_runtime_dispatch_queued",
+    "pwn_private_initialize",
+    "pwn_stock17_ram_initialize",
+    "pwn_stock17_app_io",
+    "pwn_stock17_name_get",
+    "pwn_stock17_adv_set",
+    "pwn_stock17_name_set",
+    "pwn_stock17_services_initialize",
+    "pwn_stock17_button_gpio",
+    "pwn_stock17_button_timer",
+    "pwn_stock17_button_release",
+    "pwn_stock17_button_short",
+    "pwn_stock17_button_hold",
+    "runtime_notify",
+    "pwn_uart_notify_observe",
+    "pwn_stock17_menu_next",
+    "pwn_stock17_menu_restore",
+    "pwn_stock17_heart_request_gate"
+  ],
+  "staging_exports": [
+    "pwnring_stage_level",
+    "pwnring_stage_resolve"
+  ],
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "storage": {
+    "start": "20eb38",
+    "end_exclusive": "20eb64",
+    "new_tail_bytes": 44,
+    "coordinator_bytes": 36,
+    "generation_bytes": 4,
+    "restore_attempt_latch_bytes": 4,
+    "total_private_bytes": 2868,
+    "remaining_private_bytes": 156,
+    "runtime_state_bytes": 2108,
+    "prefix_bytes": 2124,
+    "queue_bytes": 600,
+    "queue_address": "20e87c",
+    "new_writable_elf_allocation_bytes": 0
+  },
+  "frozen_inputs_unchanged": true,
+  "canonical195_inputs_unchanged": true,
+  "source_sha256": {
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/placement.c": "c574d0d4981559709019e610bc98da4cdf1fbb7c2dc00bc25b683857bba676ce",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/placement.h": "4f3b6d29fc51874f84a459f32a4af3f0942b96b70677a97b1addc062ddd83f4d",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/numeric_frame_test.c": "51e04d6bd55a2ac9ca113fb87c55a4d95cd196b4724b54efed1f5b14c5fd4abf",
+    "analysis/r11c-1304-stock/runtime-port/placement-binding/numeric-frame-review/check_variant.py": "fde65bafe7116e5974805e61067f45df97bb9c8819abcc0e557240558686834c"
+  },
+  "production_selected": false,
+  "physical_completion_claimed": false,
+  "flash_ready": false,
+  "defined_function_symbols_preserved": 179,
+  "all_defined_function_names_bindings_types_unchanged": true,
+  "unchanged_other_three_pure_export_bodies": true,
+  "actual_compiled_bridge_source_sha256": "a4a32181f76a74fd98b6b12558a1a8e542edf4c79dc7cb65ec3c2fd253da3092",
+  "pure_module_sha256": "0a2f52a4d0b0410fbf3483a0f8c110e662f8bd47bf90bc6b72d36c8dd609895f",
+  "raw_capacity_reference_bytes": 14368,
+  "nominal_raw_deficit_before_backends_and_padding": 419,
+  "provenance_finalizer_sha256": "1d17ce04fa0814846ac50b674c952abbc214470d278b71df5ae1b049fcc944a8",
+  "original_regression_control_sha256": "017c9c7a3a8a263e7c12eeacf64b37dcd7e52ff4b2858a157830b61c7c863cc8"
+}

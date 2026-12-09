@@ -1,0 +1,166 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "new_caller_sites": [
+    {
+      "address": "0x827382",
+      "target": "0x13468",
+      "role": "qc_app callback registration",
+      "expected": "ecf771d8"
+    },
+    {
+      "address": "0x827326",
+      "target": "0x838a58",
+      "role": "qc_app loop consumes queued screen actions",
+      "expected": "11f097fb"
+    },
+    {
+      "address": "0x838aaa",
+      "target": "0x8387d8",
+      "role": "queued display branch constructs frame",
+      "expected": "fff795fe"
+    },
+    {
+      "address": "0x838a1e",
+      "target": "0x83af72",
+      "role": "formatter submits complete16-byte frame",
+      "expected": "02f0a8fa"
+    },
+    {
+      "address": "0x83b19c",
+      "target": "0x829c90",
+      "role": "periodic refresh registration",
+      "expected": "eef778fd"
+    }
+  ],
+  "incoming_references": {
+    "0x827348": {
+      "direct_branches": [
+        "0x82697e"
+      ],
+      "address_words": []
+    },
+    "0x8272c2": {
+      "direct_branches": [],
+      "address_words": [
+        "0x8273a0"
+      ]
+    },
+    "0x838a58": {
+      "direct_branches": [
+        "0x827326"
+      ],
+      "address_words": []
+    },
+    "0x8387d8": {
+      "direct_branches": [
+        "0x838aaa"
+      ],
+      "address_words": []
+    },
+    "0x83b184": {
+      "direct_branches": [
+        "0x83892a",
+        "0x838964"
+      ],
+      "address_words": []
+    }
+  },
+  "task_descriptor": [
+    {
+      "name": "qc_app",
+      "callback": "0x8272c3",
+      "handle": "0x208a48",
+      "stack": 3584,
+      "priority": 1
+    }
+  ],
+  "deferred_os_boundaries": [
+    "0x133ac",
+    "0x133ac",
+    "0x133ac",
+    "0x13310"
+  ],
+  "queue_cases": [
+    {
+      "app_mode": 3,
+      "pending": 255,
+      "record_cause": "0x0f",
+      "formatter_arguments": [
+        [
+          255,
+          2
+        ]
+      ],
+      "frames": [
+        {
+          "pointer": "0x202fb8",
+          "bytes": 16,
+          "frame": "00000000000000000315000000000000"
+        }
+      ],
+      "selector_255_tests_buffer_path_not_valid_normal_content": true,
+      "actual_switch_helper": true,
+      "peripheral_send_executed": false,
+      "passed": true
+    },
+    {
+      "app_mode": 2,
+      "pending": 255,
+      "record_cause": "0x0f",
+      "formatter_arguments": [],
+      "frames": [],
+      "selector_255_tests_buffer_path_not_valid_normal_content": true,
+      "actual_switch_helper": true,
+      "peripheral_send_executed": false,
+      "passed": true
+    },
+    {
+      "app_mode": 3,
+      "pending": 0,
+      "record_cause": "0x0f",
+      "formatter_arguments": [],
+      "frames": [],
+      "selector_255_tests_buffer_path_not_valid_normal_content": true,
+      "actual_switch_helper": true,
+      "peripheral_send_executed": false,
+      "passed": true
+    }
+  ],
+  "timer_cases": [
+    {
+      "handle_present": false,
+      "registration_arguments": [
+        [
+          2153404,
+          8630247,
+          500,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "handle_present": true,
+      "registration_arguments": [],
+      "passed": true
+    }
+  ],
+  "proven_observation_boundary": "838a1e supplies16 stack-owned bytes before common orientation/send; distinguish from custom-source rendering",
+  "context_scope": "qc_app task-style callback descriptor and its foreground consumer chain established; opaque OS implementation/IPSR and refresh callback context not executed",
+  "arbitration_installed": false,
+  "all_indirect_writers_disproved": false,
+  "physical_completion_proved": false,
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/caller-context-review/check_callers.py": "fcd67ca3a4264b8bb7b71a3b472a61e1624d954bf90cb904331ba4ee4da570f3",
+    "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/check_native_transport.py": "c53ecfe1e7faa24fb7db509d884a93727ae6b71e0679606fb35c67d205dba6b0",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/display-pump-review/fail-closed-owner.json": "8ce9ab7c2c3c91db9f5bd414f2bd0f2c359008e9b6b441b1859b25008f8e5167",
+    "/home/bako/ring/analysis/r11c-1304-stock/runtime-port/display-pump-review/receipt.json": "a7708ac7592aa5bd922c0f547429c6761f7c3ad4032bd0e3bf4e6a1b74ca523e",
+    "/home/bako/ring/analysis/r11c-1304-stock/gesture-reclaim-review/check_disabled_dispatch.py": "bdd9eaf94898d2da33a5395973533fb188e556fb6f0ba7680260d82dec278aae",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/os/os_task.h": "fa8897816b888a68c21ca107b80b40220c76a5d7cb1e77ea35f725143f8ee47c",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/os/os_timer.h": "88689a5883dc12e1240efdd33f26eaaa38428bb6f1e69265478e6ccaf5f96bc3"
+  },
+  "new_driver_code": false,
+  "production_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

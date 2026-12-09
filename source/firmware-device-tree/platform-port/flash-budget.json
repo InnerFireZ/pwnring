@@ -1,0 +1,1497 @@
+{
+  "stock_package_bytes": 135708,
+  "reviewed_wrapper_ceiling_bytes": 147536,
+  "stock_flash_end": "0x8471cc",
+  "flash_limit": "0x84a000",
+  "append_only_room_bytes": 11828,
+  "objects": [
+    {
+      "source": "firmware/mods/hid_runtime.c",
+      "sha256": "86a2951aadc1a7b4f8d4ab5eea81503e00753788e27ae327d5a2f9bce7006f6d",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 3373,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.orbit_runtime_state",
+          "bytes": 36,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_runtime_state",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_keyboard_state",
+          "bytes": 44,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_state",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_runtime_owner",
+          "bytes": 56,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_runtime_owner",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_runtime_active",
+          "bytes": 48,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_runtime_active",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_keyboard_authorized",
+          "bytes": 88,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_authorized",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_hid_register",
+          "bytes": 152,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_hid_register",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_text_handler",
+          "bytes": 892,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_text_handler",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sum",
+          "bytes": 20,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sum",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.start_runtime",
+          "bytes": 68,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.start_runtime",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.now_ms",
+          "bytes": 96,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.now_ms",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.status_ack",
+          "bytes": 220,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.status_ack",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_button_single",
+          "bytes": 36,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_button_single",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.enqueue",
+          "bytes": 112,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.enqueue",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_button_hold",
+          "bytes": 48,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_button_hold",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_io_dispatch",
+          "bytes": 876,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_io_dispatch",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_disconnected",
+          "bytes": 128,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_disconnected",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.exit_mode",
+          "bytes": 80,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.exit_mode",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.qring_gap_dispatch",
+          "bytes": 116,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.qring_gap_dispatch",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.timer_tick",
+          "bytes": 14,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.timer_tick",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.publish",
+          "bytes": 24,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.publish",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.cst16",
+          "bytes": 16,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.glyph.table",
+          "bytes": 43,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/hid_core.c",
+      "sha256": "bbbde9eb02f950f7603319d4e4a81ed80921dded06a4efa2961cb48f66410272",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 1279,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.orbit_hid_valid",
+          "bytes": 396,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_valid",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_init",
+          "bytes": 20,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_init",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_load",
+          "bytes": 80,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_load",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_enter",
+          "bytes": 52,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_enter",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_name",
+          "bytes": 24,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_name",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_cancel",
+          "bytes": 44,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_cancel",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_exit",
+          "bytes": 20,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_exit",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_connected",
+          "bytes": 44,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_connected",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_arm",
+          "bytes": 48,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_arm",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_start",
+          "bytes": 68,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_start",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_poll",
+          "bytes": 164,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_poll",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_sent",
+          "bytes": 68,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_sent",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_hid_led",
+          "bytes": 136,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_hid_led",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.str1.1",
+          "bytes": 11,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/hid_upload.c",
+      "sha256": "0bb588d04b05f2927016d5d010bfd8b12b6650f9e48755d6ed7404b0ec3a1e57",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 316,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.orbit_upload_command",
+          "bytes": 308,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_upload_command",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/keyboard_adapter.c",
+      "sha256": "f92b77cd611ed25782255d9ee949e026021b7bf3e8d37245deb2d614b17d73b6",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 723,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.orbit_keyboard_register",
+          "bytes": 180,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_register",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.keyboard_read",
+          "bytes": 76,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.keyboard_read",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.keyboard_write",
+          "bytes": 72,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.keyboard_write",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.keyboard_cccd",
+          "bytes": 38,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.keyboard_cccd",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_keyboard_send",
+          "bytes": 128,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_send",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_keyboard_disconnected",
+          "bytes": 44,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_disconnected",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.orbit_keyboard_register.offsets",
+          "bytes": 7,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.keyboard_schema",
+          "bytes": 77,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.keyboard_map",
+          "bytes": 45,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.keyboard_read.neutral",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/keyboard_timer.c",
+      "sha256": "31664d60173ff3e14e2131f25b4da8f9a5c8ffba9b0469b203ef6e451c68e213",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 178,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.orbit_keyboard_timer_start",
+          "bytes": 100,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_timer_start",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_keyboard_timer_stop",
+          "bytes": 52,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_keyboard_timer_stop",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.str1.1",
+          "bytes": 10,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/security_policy.c",
+      "sha256": "14446ba54886ed72ac9c79294f037c3307215f0b02b0d98feb3d2f6116c08f57",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 954,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.sec_init",
+          "bytes": 28,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_init",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.close_window",
+          "bytes": 14,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.close_window",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_connect",
+          "bytes": 24,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_connect",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_disconnect",
+          "bytes": 26,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_disconnect",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_level",
+          "bytes": 32,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_level",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_role",
+          "bytes": 66,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_role",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.peer",
+          "bytes": 48,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.peer",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.equal7",
+          "bytes": 32,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.equal7",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_open_physical_window",
+          "bytes": 52,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_open_physical_window",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_tick",
+          "bytes": 68,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_tick",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_request_owner_claim",
+          "bytes": 72,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_request_owner_claim",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_confirm_owner_physical",
+          "bytes": 88,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_confirm_owner_physical",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.copy7",
+          "bytes": 16,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.copy7",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_gap",
+          "bytes": 276,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_gap",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/hid_device.c",
+      "sha256": "d42d8640d8b96ba266074f60df4078004d3097023b26f00cbf12548b801f53e0",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 1131,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.orbit_device_name",
+          "bytes": 216,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_device_name",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_device_restore_name",
+          "bytes": 16,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_device_restore_name",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_device_execution_indicator",
+          "bytes": 44,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_device_execution_indicator",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.show",
+          "bytes": 76,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.show",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_device_indicator",
+          "bytes": 10,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_device_indicator",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_security_show_passkey",
+          "bytes": 64,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_security_show_passkey",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.passkey_page",
+          "bytes": 140,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.passkey_page",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_device_pairing_tick",
+          "bytes": 108,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_device_pairing_tick",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_uart_write",
+          "bytes": 160,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_uart_write",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_ota_write",
+          "bytes": 68,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_ota_write",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.orbit_aux_write",
+          "bytes": 68,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.orbit_aux_write",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata..L__const.orbit_device_name.adv",
+          "bytes": 31,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.str1.1",
+          "bytes": 11,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata..L__const.orbit_device_execution_indicator.payload",
+          "bytes": 5,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.cst16",
+          "bytes": 16,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.passkey_page.digit",
+          "bytes": 10,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/security_ports.c",
+      "sha256": "9186cd20074d0e84a75b7290460a6edf4b1397b8247a8fe4c6b25a44ebc776b2",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 488,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.sec_port_level",
+          "bytes": 28,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_level",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_identity",
+          "bytes": 140,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_identity",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_pairable",
+          "bytes": 148,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_pairable",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_display_passkey",
+          "bytes": 48,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_display_passkey",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_disconnect",
+          "bytes": 12,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_disconnect",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_pair_reply",
+          "bytes": 64,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_pair_reply",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "firmware/mods/hid_libc.c",
+      "sha256": "e70d0228768bfb9827f05a23ab47b1a764caf5b2b20c9b477fe852e8851c4e34",
+      "group": "legacy_production",
+      "allocated_bytes_before_link": 66,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.__aeabi_memclr4",
+          "bytes": 16,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.__aeabi_memclr4",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.__aeabi_memcpy",
+          "bytes": 18,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.__aeabi_memcpy",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.__aeabi_uidivmod",
+          "bytes": 8,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.__aeabi_uidivmod",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "analysis/r11c-1304-stock/no-display-security/pairing_activation.c",
+      "sha256": "c47034ca3865dd4257d92d3307bced220fdb34c31d262028a295c89a451c1e66",
+      "group": "isolated_no_display",
+      "allocated_bytes_before_link": 460,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.pair_init",
+          "bytes": 16,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.pair_init",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.pair_is_open",
+          "bytes": 32,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.pair_is_open",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.pair_request",
+          "bytes": 46,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.pair_request",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.submit",
+          "bytes": 132,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.submit",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.pair_complete",
+          "bytes": 124,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.pair_complete",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.pair_tick",
+          "bytes": 62,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.pair_tick",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "analysis/r11c-1304-stock/no-display-security/security_policy.c",
+      "sha256": "c79e109b4d85e961dd9f9a6fd3f4861c40d3a6f20b8ba68d6a58a62608479b89",
+      "group": "isolated_no_display",
+      "allocated_bytes_before_link": 1590,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.sec_init",
+          "bytes": 42,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_init",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_stack_ready",
+          "bytes": 10,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_stack_ready",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_connect",
+          "bytes": 164,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_connect",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sync_window",
+          "bytes": 92,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sync_window",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.context_matches",
+          "bytes": 46,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.context_matches",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_disconnect",
+          "bytes": 30,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_disconnect",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.close_window",
+          "bytes": 46,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.close_window",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_level",
+          "bytes": 46,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_level",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_role",
+          "bytes": 70,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_role",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.peer",
+          "bytes": 56,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.peer",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.equal7",
+          "bytes": 32,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.equal7",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_open_physical_window",
+          "bytes": 60,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_open_physical_window",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_pairing_applied",
+          "bytes": 42,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_pairing_applied",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_tick",
+          "bytes": 62,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_tick",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_request_owner_claim",
+          "bytes": 98,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_request_owner_claim",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.copy7",
+          "bytes": 16,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.copy7",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_confirm_owner_physical",
+          "bytes": 124,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_confirm_owner_physical",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_gap",
+          "bytes": 410,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_gap",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    },
+    {
+      "source": "analysis/r11c-1304-stock/no-display-security/security_ports.c",
+      "sha256": "d7eb5adad62da67725e7b17fbd9edb3872ff4b13e76c3f19bf4302f09f582754",
+      "group": "isolated_no_display",
+      "allocated_bytes_before_link": 382,
+      "writable_bytes": 0,
+      "sections": [
+        {
+          "name": ".text.sec_port_level",
+          "bytes": 24,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_level",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_identity",
+          "bytes": 42,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_identity",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_link_context",
+          "bytes": 26,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_link_context",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_boot_config",
+          "bytes": 10,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_boot_config",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.configure_pairable",
+          "bytes": 176,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.configure_pairable",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_pairing_ports",
+          "bytes": 8,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_pairing_ports",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".text.sec_port_pair_reply",
+          "bytes": 32,
+          "writable": false,
+          "executable": true
+        },
+        {
+          "name": ".ARM.exidx.text.sec_port_pair_reply",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        },
+        {
+          "name": ".rodata.sec_pairing_ports.ports",
+          "bytes": 8,
+          "writable": false,
+          "executable": false
+        }
+      ]
+    }
+  ],
+  "legacy_object_allocated_sum": 8508,
+  "new_policy_object_sum": 2432,
+  "sum_with_isolated_policy_replacement": 9498,
+  "limitations": "Unlinked object section sum, not a full port or fit proof. No dead-section elimination, placement/branch thunks, BSS ownership, final corrected runtime ABI, HID service/controller integration or approved recovered regions. Existing runtime uses old policy ABI; isolated policy cannot simply be linked into it. R12 reclaimed regions must not be reused on R11C.",
+  "firmware_image_created": false,
+  "linked_image": false,
+  "flash_ready": false,
+  "compiled_arm_state_sizes": {
+    "legacy_runtime": 2056,
+    "no_display_policy": 84
+  },
+  "no_display_header_sha256": "104b88750d3fbf8fa2625c30ad3737087f35ed351b1c541df01521595b96423b"
+}

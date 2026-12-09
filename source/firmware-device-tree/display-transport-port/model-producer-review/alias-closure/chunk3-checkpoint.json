@@ -1,0 +1,26 @@
+{
+  "status": "five_configuration_functions_classified_four_loads_pending",
+  "native_cases": 20,
+  "files": {
+    "check_chunk3.py": "bbccb428be0c475b577ffa31b69b2f2cf7a3e02fc2f1f13710e30af06d882572",
+    "chunk3-checks.json": "9ef0f74a0e724f12c1f664b718744052cc8c01437e216669c9108c0be2970792",
+    "chunk3-functions.txt": "50d73af5b88c4cd39506027ab714a2f41af8cb138d0584de117a0e7ce17ed913",
+    "CHUNK3.md": "6c9253c3b07cf25dc84b2cb603fd4b57a97596d5d872c69b71bb452cda2c4fef"
+  },
+  "new_scalar_mutation_sites": [
+    "83ae14",
+    "83ae20"
+  ],
+  "predicate_read_only": true,
+  "serializer_has_caller_output": true,
+  "source_hooks_installed": false,
+  "remaining_config_loads": [
+    "83ae0a",
+    "83ae18",
+    "83ae24",
+    "83b1a2"
+  ],
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

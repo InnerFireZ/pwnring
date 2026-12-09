@@ -1,0 +1,20 @@
+Protocol checks passed: captured packet, checksums, marquee, glyphs and bounds.
+TapController checks passed: idle32/62 persistence, active74 cold restart guards, exact Off and recovery, reversed ACK/reply, atomic verification, timeouts, stale callbacks and durable reconnect recovery.
+Notification window checks passed: five-minute cutoff, new keys only, removal, restart, monotonic time and persisted expiry.
+HID compiler: golden key reports, all printable US ASCII, profiles, limits, malformed input and URL template PASS
+HidTransfer PASS: 16-bit tokens, exact chunks, owner gates, app+ATT ACK order, no auto-enter/resume, timeout/stale/error/revocation handling and token exhaustion
+FirmwareImage PASS: wrapper/hardware/version/bounds/CRC checks, immutable bytes, retired-image rejection and empty release allowlist
+FirmwareTransfer PASS: empty release gate, preflight/no writes, exact framing/blocks, serialized local+device acknowledgments, stale/error/timeout/disconnect handling and post-reboot identity verification
+HID core PASS: Java profiles through512characters, validation, key releases, cancellation, reconnect, timing, LEDs; state=1600 bytes
+HID upload PASS: max profile, ownership, CRC framing, order, duplicate chunks, commit and no automatic execution
+Traceback (most recent call last):
+  File "/home/bako/ring/analysis/r11c-1304-stock/check_components.py", line 82, in <module>
+    main()
+    ~~~~^^
+  File "/home/bako/ring/analysis/r11c-1304-stock/check_components.py", line 62, in main
+    output = run([executable, *arguments])
+  File "/home/bako/ring/analysis/r11c-1304-stock/check_components.py", line 21, in run
+    raise RuntimeError(' '.join(map(str, command))+'\n'+result.stdout+result.stderr)
+RuntimeError: /tmp/r11c-components-0n7780p1/runtime_model
+runtime_model: /home/bako/ring/firmware/mods/hid_runtime_test.c:76: int main(void): Assertion `allocation.hid.running&&allocation.hid.length==43' failed.
+

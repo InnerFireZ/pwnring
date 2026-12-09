@@ -1,0 +1,159 @@
+{
+  "source": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "functions": [
+    {
+      "start": "0x829cec",
+      "end_exclusive": "0x829d22",
+      "bytes": 54,
+      "role": "mouse6",
+      "sha256": "bd504c586e4d75be33808bbfb2c2f4d61a4d0736a29f2ed55a90fe5e0c52002f",
+      "direct_bl_encodings": [
+        "0x8385d0",
+        "0x838684"
+      ],
+      "absolute_pointer_candidates": []
+    },
+    {
+      "start": "0x829d22",
+      "end_exclusive": "0x829d4c",
+      "bytes": 42,
+      "role": "mouse neutral6",
+      "sha256": "82787b654264244ddb832651e347420baf0b48eea724993da81022c12ea90e58",
+      "direct_bl_encodings": [
+        "0x8385d4"
+      ],
+      "absolute_pointer_candidates": []
+    },
+    {
+      "start": "0x829d4c",
+      "end_exclusive": "0x829d9a",
+      "bytes": 78,
+      "role": "digitizer8",
+      "sha256": "41b541b7b9596463a932b7be8070e7a1e6d34aa4536bfa7fa69fcda10a9a590c",
+      "direct_bl_encodings": [
+        "0x8385e4",
+        "0x8385ee",
+        "0x83869c"
+      ],
+      "absolute_pointer_candidates": []
+    },
+    {
+      "start": "0x829d9a",
+      "end_exclusive": "0x829dc4",
+      "bytes": 42,
+      "role": "consumer3",
+      "sha256": "2cf530ed3cd8ee9b03fcf5a81a3198b2fb6465486bc553c4f0356c15455cc168",
+      "direct_bl_encodings": [
+        "0x8385aa",
+        "0x83862e",
+        "0x8387a8"
+      ],
+      "absolute_pointer_candidates": []
+    },
+    {
+      "start": "0x829dc4",
+      "end_exclusive": "0x829dec",
+      "bytes": 40,
+      "role": "consumer neutral3",
+      "sha256": "24bb9fe80aa7b5213ac8684438e279d430ab8f72d7079a8e0b42ba7ca5a5a378",
+      "direct_bl_encodings": [
+        "0x8385ae",
+        "0x838632",
+        "0x8387ac"
+      ],
+      "absolute_pointer_candidates": []
+    }
+  ],
+  "conditional_code_bytes": 256,
+  "conditional_pool_bytes": 16,
+  "qualified_reclaim_bytes": 0,
+  "literal_pool": [
+    {
+      "address": "0x829dec",
+      "value": "0x20db9a"
+    },
+    {
+      "address": "0x829df0",
+      "value": "0x209bcc"
+    },
+    {
+      "address": "0x829df4",
+      "value": "0x209beb"
+    },
+    {
+      "address": "0x829df8",
+      "value": "0x20db9b"
+    }
+  ],
+  "pool_pc_load_candidates": [
+    {
+      "instruction": "0x829cee",
+      "literal": "0x829dec"
+    },
+    {
+      "instruction": "0x829d10",
+      "literal": "0x829df0"
+    },
+    {
+      "instruction": "0x829d12",
+      "literal": "0x829df4"
+    },
+    {
+      "instruction": "0x829d24",
+      "literal": "0x829dec"
+    },
+    {
+      "instruction": "0x829d3a",
+      "literal": "0x829df0"
+    },
+    {
+      "instruction": "0x829d3c",
+      "literal": "0x829df4"
+    },
+    {
+      "instruction": "0x829d4e",
+      "literal": "0x829dec"
+    },
+    {
+      "instruction": "0x829d88",
+      "literal": "0x829df0"
+    },
+    {
+      "instruction": "0x829d8a",
+      "literal": "0x829df4"
+    },
+    {
+      "instruction": "0x829d9c",
+      "literal": "0x829df8"
+    },
+    {
+      "instruction": "0x829db2",
+      "literal": "0x829df0"
+    },
+    {
+      "instruction": "0x829db4",
+      "literal": "0x829df4"
+    },
+    {
+      "instruction": "0x829dc6",
+      "literal": "0x829df8"
+    },
+    {
+      "instruction": "0x829dda",
+      "literal": "0x829df0"
+    },
+    {
+      "instruction": "0x829ddc",
+      "literal": "0x829df4"
+    }
+  ],
+  "linker_sha256": "9e4c179db073c3d804ee603d780c47b5bf01144b3bca5b401bc2011aa0184b64",
+  "dec9_raw_overflow": 291,
+  "conditional_272_still_short_by": 19,
+  "gesture_only_callers_proved": false,
+  "complete_reference_proof": false,
+  "production_changes": false,
+  "firmware_modified": false,
+  "flash_ready": false
+}

@@ -1,0 +1,209 @@
+seventh-0081eb80.sample: 256 bytes, SHA256 5acbd1212f24b74ff585a61feb5c2c181e75f560867c8b519b150663951da3db
+0081eb80: 5474     strb r4, [r2, #0x11]
+0081eb82: 2000     movs r0, r4
+0081eb84: fc41     rors r4, r7
+0081eb86: c008     lsrs r0, r0, #3
+0081eb88: 0149     ldr r1, [pc, #4]
+0081eb8a: 4870     strb r0, [r1, #1]
+0081eb8c: 7047     bx lr
+0081eb8e: 0000     movs r0, r0
+0081eb90: 5474     strb r4, [r2, #0x11]
+0081eb92: 2000     movs r0, r4
+0081eb94: 014a     ldr r2, [pc, #4]
+0081eb96: 03c2     stm r2!, {r0, r1}
+0081eb98: 7047     bx lr
+0081eb9a: 0000     movs r0, r0
+0081eb9c: 6078     ldrb r0, [r4, #1]
+0081eb9e: 2000     movs r0, r4
+0081eba0: f0b5     push {r4, r5, r6, r7, lr}
+0081eba2: 85b0     sub sp, #0x14
+0081eba4: 094e     ldr r6, [pc, #0x24]
+0081eba6: 1d46     mov r5, r3
+0081eba8: 7688     ldrh r6, [r6, #2]
+0081ebaa: 0a9f     ldr r7, [sp, #0x28]
+0081ebac: 0b9c     ldr r4, [sp, #0x2c]
+0081ebae: 0c9b     ldr r3, [sp, #0x30]
+0081ebb0: 3604     lsls r6, r6, #0x10
+0081ebb2: 02d5     bpl #0x81ebba
+0081ebb4: 0020     movs r0, #0
+0081ebb6: 05b0     add sp, #0x14
+0081ebb8: f0bd     pop {r4, r5, r6, r7, pc}
+0081ebba: 0393     str r3, [sp, #0xc]
+0081ebbc: 1346     mov r3, r2
+0081ebbe: 0197     str r7, [sp, #4]
+0081ebc0: 0095     str r5, [sp]
+0081ebc2: 0294     str r4, [sp, #8]
+0081ebc4: 0022     movs r2, #0
+0081ebc6: 00f003f8 bl #0x81ebd0
+0081ebca: f4e7     b #0x81ebb6
+0081ebcc: 2403     lsls r4, r4, #0xc
+0081ebce: 2000     movs r0, r4
+0081ebd0: ffb5     push {r0, r1, r2, r3, r4, r5, r6, r7, lr}
+0081ebd2: 87b0     sub sp, #0x1c
+0081ebd4: 109d     ldr r5, [sp, #0x40]
+0081ebd6: 294e     ldr r6, [pc, #0xa4]
+0081ebd8: 139f     ldr r7, [sp, #0x4c]
+0081ebda: 102d     cmp r5, #0x10
+0081ebdc: 05d8     bhi #0x81ebea
+0081ebde: 2848     ldr r0, [pc, #0xa0]
+0081ebe0: 3978     ldrb r1, [r7]
+0081ebe2: 4078     ldrb r0, [r0, #1]
+0081ebe4: 8000     lsls r0, r0, #2
+0081ebe6: 8142     cmp r1, r0
+0081ebe8: 02d9     bls #0x81ebf0
+0081ebea: 0022     movs r2, #0
+0081ebec: 2549     ldr r1, [pc, #0x94]
+0081ebee: 40e0     b #0x81ec72
+0081ebf0: 07ac     add r4, sp, #0x1c
+0081ebf2: 0fcc     ldm r4!, {r0, r1, r2, r3}
+0081ebf4: fff768fe bl #0x81e8c8
+0081ebf8: 0400     movs r4, r0
+0081ebfa: 11d1     bne #0x81ec20
+0081ebfc: 07ac     add r4, sp, #0x1c
+0081ebfe: 0fcc     ldm r4!, {r0, r1, r2, r3}
+0081ec00: fef77afd bl #0x81d6f8
+0081ec04: 0400     movs r4, r0
+0081ec06: 0bd1     bne #0x81ec20
+0081ec08: 00f0fcfa bl #0x81f204
+0081ec0c: 0028     cmp r0, #0
+0081ec0e: 2dd0     beq #0x81ec6c
+0081ec10: fff718fc bl #0x81e444
+0081ec14: 07ac     add r4, sp, #0x1c
+0081ec16: 0fcc     ldm r4!, {r0, r1, r2, r3}
+0081ec18: fef76efd bl #0x81d6f8
+0081ec1c: 0400     movs r4, r0
+0081ec1e: 25d0     beq #0x81ec6c
+0081ec20: 1c21     movs r1, #0x1c
+0081ec22: 6846     mov r0, sp
+0081ec24: 20f478f6 bl #0x3f918
+0081ec28: 6946     mov r1, sp
+0081ec2a: 8d76     strb r5, [r1, #0x1a]
+0081ec2c: 1298     ldr r0, [sp, #0x48]
+0081ec2e: c876     strb r0, [r1, #0x1b]
+0081ec30: 2a46     mov r2, r5
+0081ec32: 6846     mov r0, sp
+0081ec34: 1199     ldr r1, [sp, #0x44]
+0081ec36: 20f407f6 bl #0x3f848
+0081ec3a: 6b46     mov r3, sp
+0081ec3c: 1c22     movs r2, #0x1c
+0081ec3e: 1121     movs r1, #0x11
+0081ec40: 2046     mov r0, r4
+0081ec42: 01f08dfa bl #0x820160
+0081ec46: 0028     cmp r0, #0
+0081ec48: 10d0     beq #0x81ec6c
+0081ec4a: 3946     mov r1, r7
+0081ec4c: 2046     mov r0, r4
+0081ec4e: 01f071fa bl #0x820134
+0081ec52: 0028     cmp r0, #0
+0081ec54: 0ad0     beq #0x81ec6c
+0081ec56: 6b46     mov r3, sp
+0081ec58: 1c22     movs r2, #0x1c
+0081ec5a: 1221     movs r1, #0x12
+0081ec5c: 2046     mov r0, r4
+0081ec5e: 01f07ffa bl #0x820160
+0081ec62: 0028     cmp r0, #0
+0081ec64: 02d0     beq #0x81ec6c
+0081ec66: 0120     movs r0, #1
+0081ec68: 0bb0     add sp, #0x2c
+0081ec6a: f0bd     pop {r4, r5, r6, r7, pc}
+0081ec6c: 0549     ldr r1, [pc, #0x14]
+0081ec6e: 0022     movs r2, #0
+0081ec70: 3431     adds r1, #0x34
+0081ec72: 3046     mov r0, r6
+0081ec74: e6f718df bl #0x5aa8
+0081ec78: 0020     movs r0, #0
+0081ec7a: f5e7     b #0x81ec68
+0081ec7c: 0035     adds r5, #0
+0081ec7e: 1023     movs r3, #0x10
+
+seventh-00820080.sample: 128 bytes, SHA256 da0800ba4d30fb3fb6447b2cc90e3ccebf2cee6d650eb580cfda9271d575bb0b
+00820080: 2018     adds r0, r4, r0
+00820082: 808a     ldrh r0, [r0, #0x14]
+00820084: f3f716fd bl #0x813ab4
+00820088: 0020     movs r0, #0
+0082008a: 10bd     pop {r4, pc}
+0082008c: 0420     movs r0, #4
+0082008e: 10bd     pop {r4, pc}
+00820090: 294b     ldr r3, [pc, #0xa4]
+00820092: 8200     lsls r2, r0, #2
+00820094: 8477     strb r4, [r0, #0x1e]
+00820096: 2000     movs r0, r4
+00820098: 0149     ldr r1, [pc, #4]
+0082009a: c860     str r0, [r1, #0xc]
+0082009c: 7047     bx lr
+0082009e: 0000     movs r0, r0
+008200a0: 5c77     strb r4, [r3, #0x1d]
+008200a2: 2000     movs r0, r4
+008200a4: f7b5     push {r0, r1, r2, r4, r5, r6, r7, lr}
+008200a6: 0646     mov r6, r0
+008200a8: 4079     ldrb r0, [r0, #5]
+008200aa: 1e4f     ldr r7, [pc, #0x78]
+008200ac: 8009     lsrs r0, r0, #6
+008200ae: 82b0     sub sp, #8
+008200b0: 1546     mov r5, r2
+008200b2: 0128     cmp r0, #1
+008200b4: 02d0     beq #0x8200bc
+008200b6: 0022     movs r2, #0
+008200b8: 1b49     ldr r1, [pc, #0x6c]
+008200ba: 2ee0     b #0x82011a
+008200bc: 0121     movs r1, #1
+008200be: 3046     mov r0, r6
+008200c0: fef7ecfb bl #0x81e89c
+008200c4: 0400     movs r4, r0
+008200c6: 05d1     bne #0x8200d4
+008200c8: 0121     movs r1, #1
+008200ca: 3046     mov r0, r6
+008200cc: fef758fb bl #0x81e780
+008200d0: 0400     movs r4, r0
+008200d2: 1bd0     beq #0x82010c
+008200d4: a078     ldrb r0, [r4, #2]
+008200d6: 0007     lsls r0, r0, #0x1c
+008200d8: 1cd5     bpl #0x820114
+008200da: 2146     mov r1, r4
+008200dc: 0622     movs r2, #6
+008200de: 1031     adds r1, #0x10
+008200e0: 0398     ldr r0, [sp, #0xc]
+008200e2: 1ff4b1f3 bl #0x3f848
+008200e6: a07d     ldrb r0, [r4, #0x16]
+008200e8: 2870     strb r0, [r5]
+008200ea: 1048     ldr r0, [pc, #0x40]
+008200ec: 0399     ldr r1, [sp, #0xc]
+008200ee: e5f776de bl #0x5dde
+008200f2: 0346     mov r3, r0
+008200f4: a07d     ldrb r0, [r4, #0x16]
+008200f6: 0090     str r0, [sp]
+008200f8: 0b49     ldr r1, [pc, #0x2c]
+008200fa: 0a48     ldr r0, [pc, #0x28]
+008200fc: 0222     movs r2, #2
+008200fe: 7439     subs r1, #0x74
+
+seventh-0081c260.sample: 64 bytes, SHA256 feb56dff0362f00493f6e3bde231f1dcf6ba9c98c666701e0fdc50ed7a293834
+0081c260: c4e0     b #0x81c3ec
+0081c262: dbe0     b #0x81c41c
+0081c264: 0868     ldr r0, [r1]
+0081c266: 16cc     ldm r4, {r1, r2, r4}
+0081c268: 03f01cff bl #0x8200a4
+0081c26c: b2e4     b #0x81bbd4
+0081c26e: 0868     ldr r0, [r1]
+0081c270: 12cc     ldm r4, {r1, r4}
+0081c272: 02f01dfd bl #0x81ecb0
+0081c276: ade4     b #0x81bbd4
+0081c278: 0868     ldr r0, [r1]
+0081c27a: 2178     ldrb r1, [r4]
+0081c27c: 2279     ldrb r2, [r4, #4]
+0081c27e: 237a     ldrb r3, [r4, #8]
+0081c280: 267c     ldrb r6, [r4, #0x10]
+0081c282: e768     ldr r7, [r4, #0xc]
+0081c284: 6569     ldr r5, [r4, #0x14]
+0081c286: a469     ldr r4, [r4, #0x18]
+0081c288: 0097     str r7, [sp]
+0081c28a: 0196     str r6, [sp, #4]
+0081c28c: 0295     str r5, [sp, #8]
+0081c28e: 02f087fc bl #0x81eba0
+0081c292: 9fe4     b #0x81bbd4
+0081c294: 0868     ldr r0, [r1]
+0081c296: 2178     ldrb r1, [r4]
+0081c298: 8446     mov ip, r0
+0081c29a: 237a     ldrb r3, [r4, #8]
+0081c29c: 207b     ldrb r0, [r4, #0xc]
+0081c29e: 267d     ldrb r6, [r4, #0x14]

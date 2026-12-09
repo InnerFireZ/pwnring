@@ -1,0 +1,191 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "0f9b9c24723e2e407026eb5ee72976cc9d65ba3e6761590ae011eec1f0910e57",
+  "initializer_entry": "0x83f5c8",
+  "cases": [
+    {
+      "initial_pattern": 0,
+      "calls": [
+        {
+          "boundary": "declared memclr4",
+          "arguments": [
+            2153448,
+            348
+          ]
+        }
+      ],
+      "native_global_writes": [
+        {
+          "address": "0x20859b",
+          "bytes": 1,
+          "value": 170
+        },
+        {
+          "address": "0x20859c",
+          "bytes": 1,
+          "value": 70
+        },
+        {
+          "address": "0x20859d",
+          "bytes": 1,
+          "value": 0
+        },
+        {
+          "address": "0x2085a4",
+          "bytes": 4,
+          "value": 113
+        },
+        {
+          "address": "0x20dbdf",
+          "bytes": 1,
+          "value": 2
+        },
+        {
+          "address": "0x208658",
+          "bytes": 1,
+          "value": 1
+        },
+        {
+          "address": "0x20859a",
+          "bytes": 1,
+          "value": 15
+        }
+      ],
+      "no_application_state_read": true,
+      "saved_registers_sp_guards_preserved": true
+    },
+    {
+      "initial_pattern": 55,
+      "calls": [
+        {
+          "boundary": "declared memclr4",
+          "arguments": [
+            2153448,
+            348
+          ]
+        }
+      ],
+      "native_global_writes": [
+        {
+          "address": "0x20859b",
+          "bytes": 1,
+          "value": 170
+        },
+        {
+          "address": "0x20859c",
+          "bytes": 1,
+          "value": 70
+        },
+        {
+          "address": "0x20859d",
+          "bytes": 1,
+          "value": 0
+        },
+        {
+          "address": "0x2085a4",
+          "bytes": 4,
+          "value": 113
+        },
+        {
+          "address": "0x20dbdf",
+          "bytes": 1,
+          "value": 2
+        },
+        {
+          "address": "0x208658",
+          "bytes": 1,
+          "value": 1
+        },
+        {
+          "address": "0x20859a",
+          "bytes": 1,
+          "value": 15
+        }
+      ],
+      "no_application_state_read": true,
+      "saved_registers_sp_guards_preserved": true
+    },
+    {
+      "initial_pattern": 165,
+      "calls": [
+        {
+          "boundary": "declared memclr4",
+          "arguments": [
+            2153448,
+            348
+          ]
+        }
+      ],
+      "native_global_writes": [
+        {
+          "address": "0x20859b",
+          "bytes": 1,
+          "value": 170
+        },
+        {
+          "address": "0x20859c",
+          "bytes": 1,
+          "value": 70
+        },
+        {
+          "address": "0x20859d",
+          "bytes": 1,
+          "value": 0
+        },
+        {
+          "address": "0x2085a4",
+          "bytes": 4,
+          "value": 113
+        },
+        {
+          "address": "0x20dbdf",
+          "bytes": 1,
+          "value": 2
+        },
+        {
+          "address": "0x208658",
+          "bytes": 1,
+          "value": 1
+        },
+        {
+          "address": "0x20859a",
+          "bytes": 1,
+          "value": 15
+        }
+      ],
+      "no_application_state_read": true,
+      "saved_registers_sp_guards_preserved": true
+    }
+  ],
+  "code_pins": [
+    {
+      "start": "0x83f5c8",
+      "end": "0x83f5ec",
+      "sha256": "e54d17a77314fbb3dabba7c2359f88e6e7a3f6d9f40dd694c7452cb9d7d63347"
+    },
+    {
+      "start": "0x83f83c",
+      "end": "0x83f8b6",
+      "sha256": "817766da1834c6a2ab25d2b351473d1553c72433b50d77e3e4917aaf71b47bdf"
+    },
+    {
+      "start": "0x83f98c",
+      "end": "0x83f9a2",
+      "sha256": "fc1262103ae83726fd61925ed83eb2c872c1538648b58001330eb72bc22e908d"
+    },
+    {
+      "start": "0x83fa04",
+      "end": "0x83fa0a",
+      "sha256": "2e9cd305fe6b02a0dab2e3f8d223d6c3eb0961e10d18c0f961bb0dd9a567f4a5"
+    },
+    {
+      "start": "0x83d592",
+      "end": "0x83d700",
+      "sha256": "5b80b1ef626b95af0a6f0aa31b08ff3c54de8994ad592b2960d1dc984a7c9522"
+    }
+  ],
+  "substitution": "ROM memclr4 recorded and modeled; body not executed; arbitrary R0 return",
+  "actual_native_division": true,
+  "qualified_reclaim_bytes": 0,
+  "flash_ready": false
+}

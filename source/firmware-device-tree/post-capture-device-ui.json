@@ -1,0 +1,12 @@
+{
+  "observed_at_utc": "2026-11-25T11:15:50.773282+00:00",
+  "source": "QRing visible device page after capture and logging cleanup",
+  "values": {
+    "tv_device_name": "R11C_1304",
+    "tv_device_address": "XX:XX:XX:XX:XX:XX",
+    "tv_firmware_version": "1.00.12",
+    "tv_ble_status": "Connected",
+    "tv_device_battery": "Battery:90%"
+  },
+  "firmware_transferred_by_assistant": false
+}

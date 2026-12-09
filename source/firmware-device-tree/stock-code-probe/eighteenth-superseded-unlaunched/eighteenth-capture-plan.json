@@ -1,0 +1,44 @@
+{
+  "version_code": 18,
+  "expected_operations": 13,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x813afc",
+      "bytes": 512,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x813afc": "Actual callback registration target of native816434 BL in captured tenth816404 page.512B covers that function and transport actual813b50 submission target from measured811416 plus neighbor813c00, combining two exact current call edges in one code-only region."
+  },
+  "512_byte_budget": {
+    "prior_actual_512_read_durations_ms": [
+      550,
+      552,
+      584,
+      565,
+      531,
+      548
+    ],
+    "per_operation_timeout_ms": 5000,
+    "overall_timeout_ms": 120000
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false
+}

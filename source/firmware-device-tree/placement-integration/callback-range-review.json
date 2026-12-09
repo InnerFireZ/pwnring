@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-11-26T05:21:28.678868+00:00",
+  "contract_sha256": "646120049a50a3a71b128f11183e027c1e34c1b73bcbda434a8ff90e032fa894",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "review": "Source/ABI/closure/poisoned-cold checks inspected; exact ranges, guards and evidence hashes independently checked",
+  "offline_packing_experiment_allowed": true,
+  "raw_additional_bytes": 392,
+  "conservative_aligned_bytes": 388,
+  "canonical_packing_modified": false,
+  "physical_behavior_qualified": false,
+  "release_approved": false,
+  "flash_ready": false,
+  "limitations": [
+    "Cold boot with prior original HID registration retired only",
+    "Computed interior ingress not globally disproved",
+    "Native source/display/boot activation remain separate requirements"
+  ]
+}

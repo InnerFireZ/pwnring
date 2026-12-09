@@ -1,0 +1,90 @@
+{
+  "scope": "three supplied SDK source/document checks; public callback ordering/context only",
+  "inputs": [
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/dlps.h",
+      "sha256": "cf2bb03804daa6538564da6156ec7ca51db8f177bb4e2ad4fa3de851bcb8fbd6"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/peripheral/rtl876x_io_dlps.h",
+      "sha256": "eac09dfcdd2b6bd07acfb07dd9ff4bd179664b8a751ced7d3e1fe5162975bb61"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/doc/EN/RTL8762E Deep Low Power State User Guide EN.pdf",
+      "sha256": "435afbece458963d9c400fd68f13b2c72a428245ddebfc9d9e492bf5c4fc0153"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/peripheral/rtl876x_io_dlps.c",
+      "sha256": "3bef08e96d3079e236e7ddb6883a8f177f7c721af0f9cfdb12ea22cbc42b274e"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/io_sample/UART/DLPS/io_uart.c",
+      "sha256": "19f6052749fc5587f9cccb70e362c17e11b117492548c6b06386d44621e76d0d"
+    },
+    {
+      "path": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/sample/io_sample/UART/DLPS/ble_peripheral/main.c",
+      "sha256": "15d541d6a04155c738fcef1ffb573a280ece6f692036d8afbc338219a7ddcd22"
+    },
+    {
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/display-transport-port/resource-gate-review/resource-checks.json",
+      "sha256": "fe3d8b0d492df2798bc629971b76e81a03fcd97aa903aacbbca7b5223a871596"
+    }
+  ],
+  "checks": [
+    {
+      "check": 1,
+      "name": "public callback/stage API",
+      "facts": [
+        "DLPSEnterCheckFunc bool; check registered at PLATFORM_PM_CHECK",
+        "HW control registered independently for named stage",
+        "IO enter/exit pointers enabled by USE_USER_DEFINE_DLPS_ENTER_CB/EXIT_CB",
+        "dlps_check_cb_reg returns true after forwarding without checking dispatcher result"
+      ]
+    },
+    {
+      "check": 2,
+      "name": "DLPS User Guide",
+      "facts": [
+        "\u00a72.1: idle task, others blocked/suspended, no ISR; checks in idle",
+        "\u00a76.2: any inquiry false disallows DLPS",
+        "\u00a72.3: successful admission precedes platform store/entry; BT may sleep while platform stays active",
+        "\u00a76.3 p22: OS scheduling and interrupts off in enter callback; avoid OS APIs/time-costing work"
+      ],
+      "not_guaranteed": [
+        "IRQ/scheduler exclusion during inquiry",
+        "atomic check-to-enter interval",
+        "registration-order/all-check traversal",
+        "rollback or notification after a prior true and later veto"
+      ]
+    },
+    {
+      "check": 3,
+      "name": "public IO transition implementation and UART reference sample",
+      "facts": [
+        "DLPS_IORegister registers IO enter for STORE and exit for PEND",
+        "public enter performs CPU/Pinmux save before User_IO_EnterDlpsCB",
+        "public exit calls user exit after enabled UART restore",
+        "source comment states interrupts masked during enter/exit store/restore",
+        "UART example check only returns boolean; pad enter/exit implemented separately"
+      ],
+      "conditions": [
+        "DLPS_EN",
+        "USE_USER_DEFINE_DLPS_ENTER_CB",
+        "USE_USER_DEFINE_DLPS_EXIT_CB",
+        "peripheral USE_*_DLPS switches"
+      ]
+    }
+  ],
+  "documented_enter_exclusion": true,
+  "documented_check_idle_task": true,
+  "documented_check_exclusion": false,
+  "documented_check_to_enter_atomicity": false,
+  "documented_rollback_after_veto": false,
+  "usable_contract": "pure read-only TX-active predicate can request platform sleep veto under documented SDK; a true result is not an ownership reservation",
+  "ring_callback_consumer_conformance_proved": false,
+  "driver_or_provider_implemented": false,
+  "canonical_changes": false,
+  "rom_bodies_read_or_executed": false,
+  "device_actions": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,17 @@
+{
+  "status": "bounded_application_chunk_complete",
+  "cases": 9,
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "files": {
+    "check_resource_gate.py": "5d50d95cb902c54163a2c3ad40ad7e9b21752530c981b3121b534762c0ef990d",
+    "resource-checks.json": "fe3d8b0d492df2798bc629971b76e81a03fcd97aa903aacbbca7b5223a871596",
+    "three-functions.txt": "44bc49f0ecb4517472574d0be82a194dd2d45690d24436641696a45f28e1d38c",
+    "RE-STATE.md": "2210dcecaa620f783945170727aea930901ff72e11bab4006cc1aa72f595b6a4"
+  },
+  "aggregate_veto_callable": true,
+  "current_display_busy_check": false,
+  "external_callback_sequencing_qualified": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

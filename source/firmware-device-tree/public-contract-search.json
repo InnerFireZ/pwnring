@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-11-26T13:11:19.579146+00:00",
+  "scope": "Public vendor evidence only; no protected workflow or new binary analysis.",
+  "queries": [
+    "\"RT11C\" firmware source",
+    "site.docs.realmcu.com \"os_sem_give\" interrupt",
+    "\"RT11C_V1.0\" firmware",
+    "\"os_sem_give\" interrupt; docs.realmcu.com domain filter",
+    "\"RT11C\" ring firmware QRing",
+    "Realtek BEE3 SDK 1.4.1 semaphore interrupt context; realmcu.com filter"
+  ],
+  "primary_source": {
+    "url": "https://www.realmcu.com/img/ipd/en_638324676932758544.pdf",
+    "title": "RTL8762E SDK User Guide",
+    "version": "V1.4, 2023-05-30",
+    "reviewed_sections": [
+      "4.2",
+      "4.3",
+      "4.4"
+    ],
+    "observed": "Generic ROM FreeRTOS and OSIF abstraction, with vendor-provided OSIF implementations possible. No semaphore API legal-context/replay contract in the reviewed sections.",
+    "inference": "This guide cannot establish current-ring writer contexts, qc_app replay guarantees, UART ownership or ring-specific updater compatibility."
+  },
+  "exact_target_search_result": "No authoritative RT11C ring implementation/contract found in this bounded search; not proof that none exists.",
+  "changed_release_evidence": false,
+  "flash_ready": false
+}

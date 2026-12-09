@@ -1,0 +1,23 @@
+{
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "vendor_symbol": "update_ram_layout=0x4a79 (Thumb)",
+  "stock_call": "0x82669e",
+  "executed_argument_setup": "0x826684..0x82669e",
+  "app_global_bytes": 28672,
+  "data_heap_bytes": 29696,
+  "shared_cache_bytes": 0,
+  "app_global_start": "0x207c00",
+  "app_global_end": "0x20ec00",
+  "stock_initialized_end_including_overlay": "0x20e030",
+  "gap_bytes": 3024,
+  "arm_runtime_size_bytes": 2056,
+  "arm_runtime_alignment": 4,
+  "candidate_state_start": "0x20e040",
+  "candidate_state_end": "0x20e848",
+  "candidate_pointer_slot": "0x20e030",
+  "remaining_global_bytes": 952,
+  "aligned_literal_references_inside_gap": [],
+  "classification": "Candidate only: stock init does not clear this tail; zero-init, full dynamic ownership audit and corrected policy integration remain required. No new addresses are bound into runtime.",
+  "firmware_images_created": false,
+  "flash_ready": false
+}

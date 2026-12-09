@@ -1,0 +1,180 @@
+{
+  "source": "/home/bako/ring/firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "source_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "image_base": "0x825fb0",
+  "functions": [
+    {
+      "entry": "0x83ebd0",
+      "size": 58,
+      "sha256": "f3cb47f144fb74e26009e5c54bc7d3d05acf6814317b74a5930b2c69d47a447d",
+      "bytes_hex": "014610b5002000290fd00c4a5078081a002810dd5179002908d0fff7c0f90022074bfff7c7f9fff73ff910bdfff7b7f9044a054bf5e7052010bd",
+      "literals": [
+        {
+          "site": "0x83ebda",
+          "address": "0x83ec0c",
+          "value": "0x208598"
+        },
+        {
+          "site": "0x83ebf0",
+          "address": "0x83ec10",
+          "value": "0x40040000"
+        },
+        {
+          "site": "0x83ec00",
+          "address": "0x83ec14",
+          "value": "0x33333333"
+        },
+        {
+          "site": "0x83ec02",
+          "address": "0x83ec18",
+          "value": "0x40073333"
+        }
+      ],
+      "nonliteral_memory": [
+        [
+          "0x83ebdc",
+          "ldrb",
+          "r0, [r2, #1]"
+        ],
+        [
+          "0x83ebe4",
+          "ldrb",
+          "r1, [r2, #5]"
+        ]
+      ],
+      "calls": [
+        {
+          "site": "0x83ebea",
+          "target": "#0x83df6e"
+        },
+        {
+          "site": "0x83ebf2",
+          "target": "#0x83df84"
+        },
+        {
+          "site": "0x83ebf6",
+          "target": "#0x83de78"
+        },
+        {
+          "site": "0x83ebfc",
+          "target": "#0x83df6e"
+        }
+      ],
+      "instructions": [
+        "0083ebd0: mov r1, r0",
+        "0083ebd2: push {r4, lr}",
+        "0083ebd4: movs r0, #0",
+        "0083ebd6: cmp r1, #0",
+        "0083ebd8: beq #0x83ebfa",
+        "0083ebda: ldr r2, [pc, #0x30]",
+        "0083ebdc: ldrb r0, [r2, #1]",
+        "0083ebde: subs r0, r1, r0",
+        "0083ebe0: cmp r0, #0",
+        "0083ebe2: ble #0x83ec06",
+        "0083ebe4: ldrb r1, [r2, #5]",
+        "0083ebe6: cmp r1, #0",
+        "0083ebe8: beq #0x83ebfc",
+        "0083ebea: bl #0x83df6e",
+        "0083ebee: movs r2, #0",
+        "0083ebf0: ldr r3, [pc, #0x1c]",
+        "0083ebf2: bl #0x83df84",
+        "0083ebf6: bl #0x83de78",
+        "0083ebfa: pop {r4, pc}",
+        "0083ebfc: bl #0x83df6e",
+        "0083ec00: ldr r2, [pc, #0x10]",
+        "0083ec02: ldr r3, [pc, #0x14]",
+        "0083ec04: b #0x83ebf2",
+        "0083ec06: movs r0, #5",
+        "0083ec08: pop {r4, pc}"
+      ]
+    },
+    {
+      "entry": "0x83f8bc",
+      "size": 24,
+      "sha256": "02fea25a46ff3557e0e7097d3e4ef73737716382c2fd350947964d2328ea1300",
+      "bytes_hex": "10b505498979042905d9fff783f903490a898018088110bd",
+      "literals": [
+        {
+          "site": "0x83f8be",
+          "address": "0x83f8d4",
+          "value": "0x208598"
+        },
+        {
+          "site": "0x83f8ca",
+          "address": "0x83f8d8",
+          "value": "0x20dbdc"
+        }
+      ],
+      "nonliteral_memory": [
+        [
+          "0x83f8c0",
+          "ldrb",
+          "r1, [r1, #6]"
+        ],
+        [
+          "0x83f8cc",
+          "ldrh",
+          "r2, [r1, #8]"
+        ],
+        [
+          "0x83f8d0",
+          "strh",
+          "r0, [r1, #8]"
+        ]
+      ],
+      "calls": [
+        {
+          "site": "0x83f8c6",
+          "target": "#0x83ebd0"
+        }
+      ],
+      "instructions": [
+        "0083f8bc: push {r4, lr}",
+        "0083f8be: ldr r1, [pc, #0x14]",
+        "0083f8c0: ldrb r1, [r1, #6]",
+        "0083f8c2: cmp r1, #4",
+        "0083f8c4: bls #0x83f8d2",
+        "0083f8c6: bl #0x83ebd0",
+        "0083f8ca: ldr r1, [pc, #0xc]",
+        "0083f8cc: ldrh r2, [r1, #8]",
+        "0083f8ce: adds r0, r0, r2",
+        "0083f8d0: strh r0, [r1, #8]",
+        "0083f8d2: pop {r4, pc}"
+      ]
+    }
+  ],
+  "ieee754_literal_interpretations": [
+    2.5,
+    2.9
+  ],
+  "direct_global_reads": [
+    "0x208599:u8",
+    "0x20859d:u8",
+    "0x20859e:u8",
+    "0x20dbe4:u16"
+  ],
+  "direct_global_writes": [
+    "0x20dbe4:u16"
+  ],
+  "direct_changed_coefficient_reads": false,
+  "coefficient_bytes_excluded": [
+    "0x20dbe1",
+    "0x20dbe2"
+  ],
+  "caller_return": "inputR0 unchanged if profile+6<=4; otherwise full32-bit oldAccumulator+helperResult, with low16 stored",
+  "opaque_application_callees": [
+    "0x83df6e",
+    "0x83df84",
+    "0x83de78"
+  ],
+  "transitive_global_effects_proved": false,
+  "source_functions_reviewed": 2,
+  "changed_original_refusals": 1,
+  "rom_bodies_read_or_executed": false,
+  "native_execution": false,
+  "device_actions": 0,
+  "canonical_changes": false,
+  "retirement_approved": false,
+  "flash_ready": false,
+  "checker_sha256": "0ce56b0635ef6ef301e896855b99d1164c1f0bd43134b9c1826093d3859faa58"
+}

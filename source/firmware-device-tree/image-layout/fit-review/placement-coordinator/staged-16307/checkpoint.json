@@ -1,0 +1,32 @@
+{
+  "status": "corrected-staged-independent-review-complete",
+  "candidate_sha256": "16307e88e2d6d716d4612d4c3df38e202f1b87d6d2e91d5b34d4254a3b85a4fd",
+  "subject_bridge_sha256": "80e14fdf3e39ba676fa09f2465a2debcab53c1a5de39f9330e77fa7d4e930d78",
+  "focused_sanitized_checks": 70,
+  "old_regression_main_executed": false,
+  "new_findings": [],
+  "flash_bytes": 14787,
+  "absolute_raw_capacity_shortfall_before_backend": 419,
+  "unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "strict_link_rejected": true,
+  "target_tail_bytes": 44,
+  "remaining_private_bytes": 156,
+  "canonical_changes": false,
+  "native_or_physical_behavior_qualified": false,
+  "no_executable_or_ota": true,
+  "flash_ready": false,
+  "files": {
+    "fit.json": "d6eb3fc0f86f27b0bd95e9d1d45cd241baec7dc0a1d0bf2f479971d4551d847c",
+    "focused-review.json": "e1001938740e3c44f662aa99b0a96e8dfe3ea0a6edd608be9caef78dfcf8deb0",
+    "REVIEW.md": "81c811bc8dd59d849000d96e79d677e1fa627a69c8e34ef8e600f9c16e2e86f3",
+    "focused_main.c": "36f15f9f3fd3fd0a0acf13cac751dd0b41f30b69db31d1d06e04155fcb919c82",
+    "check_focused.py": "4d4dff7994b165825f7d7c9545be5008e4d436c05b7abd731daba2ca01477afc",
+    "focused_fixture_prefix.h": "333257b547b846e7d792c58df57de05aea29f5b4ff6d722eee6b7354afb05df7",
+    "checks.json": "96f229fd0ac3ae5d55c725b51a14aa9485958e3784180b5592821f2e4a20440e",
+    "commands.json": "1ca294ed22c72fe1737a2b2f35a066de42e69f59f0c48bb49d155fbfb7f052d5"
+  },
+  "fit_script_sha256": "a4de7ae2e60b93a89b61b559933c4aa5de46b6381fa794704e9e1d10f465b77c"
+}

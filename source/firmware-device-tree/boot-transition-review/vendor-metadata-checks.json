@@ -1,0 +1,82 @@
+{
+  "check": "vendor-header-source-metadata-only",
+  "command": [
+    "/usr/bin/clang",
+    "--target=arm-none-eabi",
+    "-mcpu=cortex-m0plus",
+    "-mthumb",
+    "-std=c11",
+    "-fsyntax-only",
+    "-Werror",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform",
+    "/home/bako/ring/analysis/r11c-1304-stock/boot-transition-review/vendor_layout_check.c"
+  ],
+  "images": {
+    "RT11C_1.00.12_250610.bin": {
+      "sha256": "cb9cc77ff9db034d36f302bb6b85617d36970455e6e7a7b3200917d4520e968a",
+      "bytes": 135816,
+      "payload_bytes": 134712,
+      "image_id": "0x2793",
+      "control": "0x981",
+      "executable_base": "0x826400",
+      "load_base": "0x826400",
+      "load_bytes": 0,
+      "image_base": "0x826000",
+      "uuid": "f94c6b7e11c5eb118282f74a0c0cef5b",
+      "sdk_version": [
+        1,
+        4,
+        1,
+        0
+      ],
+      "sdk_commit": "0x1201a39e",
+      "customer": "sdk#####"
+    },
+    "RT11C_1.00.17_251215.bin": {
+      "sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+      "bytes": 135708,
+      "payload_bytes": 134604,
+      "image_id": "0x2793",
+      "control": "0x981",
+      "executable_base": "0x826400",
+      "load_base": "0x826400",
+      "load_bytes": 0,
+      "image_base": "0x826000",
+      "uuid": "f94c6b7e11c5eb118282f74a0c0cef5b",
+      "sdk_version": [
+        1,
+        4,
+        1,
+        0
+      ],
+      "sdk_commit": "0x1201a39e",
+      "customer": "sdk#####"
+    }
+  },
+  "vendor_declared_rom_uuid": "f94c6b7e11c5eb118282f74a0c0cef5b",
+  "rejected": [
+    "different_sdk_version",
+    "different_sdk_commit",
+    "different_customer",
+    "different_image_identity",
+    "truncated_payload"
+  ],
+  "source_hashes": {
+    "/home/bako/ring/analysis/r11c-1304-stock/boot-transition-review/vendor_layout_check.c": "e939b82c22820842adf1b0ec3d1947298d772787e935781a9a9646694a796059",
+    "/home/bako/ring/analysis/r11c-1304-stock/boot-transition-review/check_vendor_metadata.py": "9b2897d37b71ad466b51ee3ec9df81129ea415d3ddb9162bff3d940aa00bd88d",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/patch_header_check.h": "d8e52a0c0b8e3b492a2f73c6a6c89ab55fc9db02367223d2cbaa797d479ba45d",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/version.h": "e2f9a660a10dd714435a9b4c01913b0fb35947330905637ce99089f55426c817",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/rtl876x_ic_type.h": "70a3facca514f938b28e8f28909a2c37c3d428d165741f4bd725dc38423837b5",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/rom_uuid.h": "dc0260059fffcac192925198435ba079c76d7a31b515e026ac571a49c279de22",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/mcu/rtl876x/system_rtl876x.c": "3efbe81124e93c8b7d34d4b6ad6ab864ad8922518bb9acd41707c7962f811234",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/board/evb/silent_ota/flash_map.h": "e7d1b901c45e9eb3adc3563915d4893c536dc6a3f823aa1164f9645c8ef2d71e",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/platform/dfu_flash.c": "c1ef74ef441b12b9e54d44769f50b26b70acc89619cdf0c9e871ea8378b59b2d",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/app/dfu_api.h": "83cf7bafce7e0cc8be7e41e1a0904fa57823194ec56667ced06992a9db04fd85",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/src/app/silent_ota/silent_ota_application.c": "7dc3039c49d09f703037cf3fa3b7eb782853d5cf0a5a29fb485cb66aa5c541d2",
+    "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/doc/EN/RTL8762E OTA User Guide EN.pdf": "c19db6373503c90f18cd407ffc1f4096265c9e2549997fe05aa6fb4e13f4d6c2"
+  },
+  "conclusion": "same vendor layout and SDK build record; target transition NOT qualified",
+  "device_calls": 0,
+  "firmware_artifacts_written": 0,
+  "flash_ready": false
+}

@@ -1,0 +1,37 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: /home/bako/ring/analysis/r11c-1304-stock/clock-api-probe/ProbeActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/home/bako/ring/android/.tools/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/home/bako/ring/android/.tools/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+{
+  "apk": "/home/bako/ring/analysis/r11c-1304-stock/clock-api-probe/pwnring-clock-api-probe.apk",
+  "sha256": "d3c08b3637fc045140e4a425297811fba7d7f9bb5f5424e6f6391d1e421f4965",
+  "bytes": 24973,
+  "package": "com.bako.pwnringstockprobe",
+  "trace": "/data/user/0/com.bako.pwnringstockprobe/files/trace.jsonl",
+  "plan_check": "PASS: four exact C0 ranges read twice, 128 packet mutations rejected; repeated stock/literal/current-pointer gates; no write commands",
+  "purpose": "Fixed allowlisted read twice with identity pin stock R11C1.00.12; exact address/length in ProbePlan.java",
+  "installed": false,
+  "source_sha256": {
+    "ProbePlan.java": "eecd2b543e8374ba89224abe3d5eb91ddd271f06a409e94c35ee2def12bf1ca9",
+    "ProbeActivity.java": "ebc88d6f2a50c910e45d0bf6be9aaef64df83eb0ac7592aba26c8b100ba03f93",
+    "AndroidManifest.xml": "83933d7a28bdbb6c144cfbe6401c2cc354ee823c537223b313a5f99188927886",
+    "build.py": "6527bef599a9db45526e92b4733bc7bd24c422130aa42e53191a9f7eb1bc208e",
+    "Protocol.java": "1cf12445c83e001f165e5662bc6ca80175e3f28e38839f5b82f2d91408568d4f"
+  }
+}

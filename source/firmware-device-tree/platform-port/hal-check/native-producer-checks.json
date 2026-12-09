@@ -1,0 +1,228 @@
+{
+  "checks": [
+    {
+      "name": "emitter",
+      "mode": 0,
+      "callback_present": true,
+      "queue_results": [],
+      "callbacks": [
+        {
+          "message_copy": "0000050003563412",
+          "callback_wrapper_on_stack": true
+        }
+      ],
+      "queue_order": [],
+      "passed": true
+    },
+    {
+      "name": "emitter",
+      "mode": 0,
+      "callback_present": false,
+      "queue_results": [],
+      "callbacks": [],
+      "queue_order": [],
+      "passed": true
+    },
+    {
+      "name": "emitter",
+      "mode": 1,
+      "callback_present": true,
+      "queue_results": [
+        1,
+        1
+      ],
+      "callbacks": [],
+      "queue_order": [
+        "0x22222222",
+        "0x11111111"
+      ],
+      "passed": true
+    },
+    {
+      "name": "emitter",
+      "mode": 1,
+      "callback_present": true,
+      "queue_results": [
+        0
+      ],
+      "callbacks": [],
+      "queue_order": [
+        "0x22222222"
+      ],
+      "passed": true
+    },
+    {
+      "name": "emitter",
+      "mode": 1,
+      "callback_present": true,
+      "queue_results": [
+        1,
+        0
+      ],
+      "callbacks": [],
+      "queue_order": [
+        "0x22222222",
+        "0x11111111"
+      ],
+      "passed": true
+    },
+    {
+      "name": "state_constructor",
+      "current": 1,
+      "previous": 0,
+      "emitted": true,
+      "previous_snapshot_updated_after_callback": true,
+      "passed": true
+    },
+    {
+      "name": "state_constructor",
+      "current": 0,
+      "previous": 0,
+      "emitted": false,
+      "previous_snapshot_updated_after_callback": false,
+      "passed": true
+    },
+    {
+      "name": "state_constructor",
+      "current": 2,
+      "previous": 0,
+      "emitted": false,
+      "previous_snapshot_updated_after_callback": false,
+      "passed": true
+    },
+    {
+      "name": "state_constructor",
+      "current": 64,
+      "previous": 0,
+      "emitted": true,
+      "previous_snapshot_updated_after_callback": true,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ecd0",
+      "connection": 0,
+      "active": 1,
+      "success": true,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ecd0",
+      "connection": 0,
+      "active": 0,
+      "success": false,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ecd0",
+      "connection": 1,
+      "active": 1,
+      "success": false,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ecd0",
+      "connection": 0,
+      "active": 2,
+      "success": true,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ed08",
+      "connection": 0,
+      "active": 1,
+      "success": true,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ed08",
+      "connection": 0,
+      "active": 0,
+      "success": false,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ed08",
+      "connection": 1,
+      "active": 1,
+      "success": false,
+      "passed": true
+    },
+    {
+      "name": "link_context",
+      "entry": "0x81ed08",
+      "connection": 0,
+      "active": 2,
+      "success": false,
+      "passed": true
+    },
+    {
+      "name": "authenticate",
+      "connection_check": false,
+      "mock_internal_result": 0,
+      "api_status": 4,
+      "internal_result_ignored": false,
+      "passed": true
+    },
+    {
+      "name": "authenticate",
+      "connection_check": false,
+      "mock_internal_result": 1,
+      "api_status": 4,
+      "internal_result_ignored": false,
+      "passed": true
+    },
+    {
+      "name": "authenticate",
+      "connection_check": true,
+      "mock_internal_result": 0,
+      "api_status": 0,
+      "internal_result_ignored": true,
+      "passed": true
+    },
+    {
+      "name": "authenticate",
+      "connection_check": true,
+      "mock_internal_result": 1,
+      "api_status": 0,
+      "internal_result_ignored": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "source_sha256": {
+    "eighth-00816154.sample": "118426c031ae00d4f5c49e3b7d5d0ae5f9c5789ae4e9ce24848057ac4966f955",
+    "eighth-00816254.sample": "2d16585ecde7a48fa71fc4c713eb9cf5168d05b2423a6cac27ef5b586a0178ab",
+    "seventh-00820080.sample": "da0800ba4d30fb3fb6447b2cc90e3ccebf2cee6d650eb580cfda9271d575bb0b",
+    "eighth-00820100.sample": "83a62aaf3423c62645654301092c0bdad03f7f356285cc89e913adf2bf70e171",
+    "eighth-0081e0a4.sample": "6740edc012c83311085376087d74c279f00ef05d9e5462a9d6180e5a8130d76c",
+    "eighth-0081d934.sample": "e50c9eb0405cd4191104480252d1589f061e7d016f909029ce534f5782b1b416",
+    "eighth-0081ecd0.sample": "c957021febcf4615e0a79905f46fcccb496f6cbc0feaeaa05b63ebdd79d75353",
+    "ninth-00816094.sample": "4625d05ceb614be64d9832441dd99dcfb13f1eb2dcf8d8d96dde858e7fd5137c"
+  },
+  "substitutions": [
+    "ROM logger5aa8",
+    "ROM memcpy3f848",
+    "Queue send12ed6",
+    "Callback202100",
+    "Connection validator81f6b4",
+    "Authentication request811942"
+  ],
+  "proof": "Actual captured state construction, synchronous B0 callback branch, queue branch, current connection table addressing and authentication wrapper. All RAM is synthetic.",
+  "limits": [
+    "Callback producer thread and global ordering across different callers remain unverified.",
+    "Current raw peer address plus handle is useful context, not a unique generation token.",
+    "Authentication status0 ignores internal request result and never proves completion."
+  ],
+  "producer_callback_boundary_verified": true,
+  "producer_epoch_ordering_verified": false,
+  "hardware_bindings_enabled": false,
+  "live_controller_operations": false,
+  "flash_ready": false
+}

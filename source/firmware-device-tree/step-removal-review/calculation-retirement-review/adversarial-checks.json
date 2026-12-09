@@ -1,0 +1,428 @@
+{
+  "checker_sha256": "0e0b500a6e4a59ce8b230dfc22e0492cf0826443e93bc739da5f0e8048d49a41",
+  "contract_sha256": "f4e3be9b1ac66cbdb0bdd2a1e597245cf6d17b50dda7325d7c97f1257ede5a3e",
+  "check1_live_reinit_profile": [
+    {
+      "mode": 3,
+      "order": [
+        "0x83f5c8",
+        "0x83f820"
+      ],
+      "retained_and_returns_equal": true,
+      "mixed_outputs_preserved": true
+    },
+    {
+      "mode": 3,
+      "order": [
+        "0x83f820",
+        "0x83f5c8"
+      ],
+      "retained_and_returns_equal": true,
+      "mixed_outputs_preserved": true
+    },
+    {
+      "mode": 5,
+      "order": [
+        "0x83f5c8",
+        "0x83f820"
+      ],
+      "retained_and_returns_equal": true,
+      "mixed_outputs_preserved": true
+    },
+    {
+      "mode": 5,
+      "order": [
+        "0x83f820",
+        "0x83f5c8"
+      ],
+      "retained_and_returns_equal": true,
+      "mixed_outputs_preserved": true
+    }
+  ],
+  "check2_numeric_inherited_state": [
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x0"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x0"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x0"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x0"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x1"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x0",
+        "0x3ff00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x1"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x0",
+        "0x3ff00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x1"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x0",
+        "0x3ff00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x1"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x0",
+        "0x3ff00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x80000000"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x0",
+        "0x41e00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x80000000"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x0",
+        "0x41e00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x80000000"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x0",
+        "0x41e00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0x80000000"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x0",
+        "0x41e00000"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0xffffffff"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0xffe00000",
+        "0x41efffff"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0xffffffff"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0xffe00000",
+        "0x41efffff"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0xffffffff"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0xffe00000",
+        "0x41efffff"
+      ]
+    },
+    {
+      "entry": "0x83df7e",
+      "arguments": [
+        "0xffffffff"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0xffe00000",
+        "0x41efffff"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x0"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x0"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x0"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x0"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x3ff80000"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x1"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x3ff80000"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x1"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x3ff80000"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x1"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x3ff80000"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x1"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0xbff80000"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0xbff80000"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0xbff80000"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0xbff80000"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x0"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x41cdcd65"
+      ],
+      "poison": "0x0",
+      "result": [
+        "0x3b9aca00"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x41cdcd65"
+      ],
+      "poison": "0x12345678",
+      "result": [
+        "0x3b9aca00"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x41cdcd65"
+      ],
+      "poison": "0x80000000",
+      "result": [
+        "0x3b9aca00"
+      ]
+    },
+    {
+      "entry": "0x83dee4",
+      "arguments": [
+        "0x0",
+        "0x41cdcd65"
+      ],
+      "poison": "0xffffffff",
+      "result": [
+        "0x3b9aca00"
+      ]
+    }
+  ],
+  "check3_native_mixed_order": [
+    {
+      "initial": 0,
+      "step_weight": 255,
+      "independent_delta": 638,
+      "old_drain": 893,
+      "new_drain": 638
+    },
+    {
+      "initial": 65520,
+      "step_weight": 255,
+      "independent_delta": 638,
+      "old_drain": 877,
+      "new_drain": 622
+    },
+    {
+      "initial": 65535,
+      "step_weight": 255,
+      "independent_delta": 638,
+      "old_drain": 892,
+      "new_drain": 637
+    }
+  ],
+  "new_retained_reader_found": false,
+  "frozen_artifacts_unchanged": true,
+  "limits": [
+    "Cold-only refers to code installed before execution, not disabling retained live reinitialization.",
+    "Independent contributions are preserved modulo16; identical reporting time or integer attribution across mixed overflow is not claimed.",
+    "Synthetic RAM and declared exact348-byte clear model; no ROM/device action or hardware proof."
+  ],
+  "canonical_changes": false,
+  "flash_ready": false
+}

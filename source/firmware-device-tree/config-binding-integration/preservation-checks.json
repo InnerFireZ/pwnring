@@ -1,0 +1,268 @@
+{
+  "passed": true,
+  "original_nonboot_relocations_exact": 458,
+  "total_allocated_relocations": 472,
+  "fixed_original_hook_records_checked": 23,
+  "all_guarded_symbolic_patch_records": 33,
+  "hooks": [
+    {
+      "address": "0x826708",
+      "expected": "fff7a2fe",
+      "target_symbol": "pwn_stock17_ram_initialize",
+      "target": "0x83e91d",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x826878",
+      "expected": "06f0adfb",
+      "target_symbol": "pwn_stock17_app_io",
+      "target": "0x829d51",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x8269ac",
+      "expected": "06f022ff",
+      "target_symbol": "pwn_stock17_services_initialize",
+      "target": "0x8488d9",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x82d40a",
+      "expected": "0ef022fd",
+      "target_symbol": "pwn_stock17_name_get",
+      "target": "0x848705",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x82d5c4",
+      "expected": "0ef0a6fe",
+      "target_symbol": "pwn_stock17_adv_set",
+      "target": "0x848739",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x82d5d0",
+      "expected": "0ef0a7fc",
+      "target_symbol": "pwn_stock17_name_set",
+      "target": "0x848791",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x82d626",
+      "expected": "0ef075fe",
+      "target_symbol": "pwn_stock17_adv_set",
+      "target": "0x848739",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b5e4",
+      "expected": "fff7aaff",
+      "target_symbol": "pwn_stock17_button_gpio",
+      "target": "0x83a8b1",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b536",
+      "expected": "eef7abfb",
+      "target_symbol": "pwn_stock17_button_timer",
+      "target": "0x848961",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b4f8",
+      "expected": "fff756fe",
+      "target_symbol": "pwn_stock17_button_short",
+      "target": "0x829cef",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b4dc",
+      "expected": "fdf7f5fa",
+      "target_symbol": "pwn_stock17_button_hold",
+      "target": "0x849ced",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b472",
+      "expected": "00200872",
+      "target_symbol": "pwn_stock17_button_release",
+      "target": "0x829d25",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b224",
+      "expected": "401cc0b2",
+      "target_symbol": "pwn_stock17_menu_next",
+      "target": "0x83f18f",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x83b24e",
+      "expected": "68790028",
+      "target_symbol": "pwn_stock17_menu_restore",
+      "target": "0x83f19f",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x82b400",
+      "expected": "fdf765fc",
+      "target_symbol": "pwn_stock17_heart_request_gate",
+      "target": "0x848b35",
+      "kind": "symbolic_BL"
+    },
+    {
+      "address": "0x826730",
+      "expected": "14580000",
+      "replacement": "ac640000",
+      "purpose": "expanded stock BSS length",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x82d7f6",
+      "expected": "0520",
+      "replacement": "0620",
+      "purpose": "service capacity 5 to 6",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x838648",
+      "expected": "70b5",
+      "replacement": "7047",
+      "purpose": "disable trajectory callback with retained BX LR",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x8386be",
+      "expected": "10b5",
+      "replacement": "7047",
+      "purpose": "disable trajectory starter with retained BX LR",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x83b470",
+      "expected": "9949",
+      "replacement": "08b5",
+      "purpose": "standalone release: push r3/lr for aligned call",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x83b476",
+      "expected": "7047",
+      "replacement": "08bd",
+      "purpose": "standalone release: restore r3/pc",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x83a964",
+      "expected": "3eb51549",
+      "replacement": "ff207047",
+      "purpose": "retire original HID registration: return invalid service 255",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x83b2a6",
+      "expected": "0321",
+      "replacement": "0121",
+      "purpose": "cold menu default: normal page 1 instead of retired heart page 3",
+      "kind": "fixed_metadata"
+    },
+    {
+      "address": "0x83ae1e",
+      "expected": "ef49",
+      "kind": "B16",
+      "target_symbol": "pwn_cfg_scalar12_veneer",
+      "target": "0x83a84c",
+      "replacement": "15e5"
+    },
+    {
+      "address": "0x83ae8e",
+      "expected": "10b5",
+      "kind": "B16",
+      "target_symbol": "pwn_cfg_bulk_veneer",
+      "target": "0x83a854",
+      "replacement": "e1e4"
+    },
+    {
+      "address": "0x8272b0",
+      "expected": "13f0f5ff",
+      "kind": "symbolic_BL",
+      "target_symbol": "pwn_cfg_defaults_write",
+      "target": "0x83eb2f"
+    },
+    {
+      "address": "0x83f0e8",
+      "expected": "f8b54f4c0546206c0f46c100081a6900691840180a21fef748fa410020644018c117890f08188010a842204601dc5830",
+      "replacement": "f8b50a4c0546206c0f46c100081a6900691840180a21fef748fa41002064052f01db0120f8bd0020f8bdc046e8db2000",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json"
+    },
+    {
+      "address": "0x83f240",
+      "expected": "f0b50c46064637215e48090185b08e4202da0020",
+      "replacement": "dc229200904203db052901db0120704700207047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/reclaim-contract.json"
+    },
+    {
+      "address": "0x83f068",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json"
+    },
+    {
+      "address": "0x83f8e8",
+      "expected": "0549",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/emitter-leaf-review/root-range-review.json"
+    },
+    {
+      "address": "0x83f832",
+      "expected": "fff775f9",
+      "replacement": "c046c046",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    },
+    {
+      "address": "0x83eb20",
+      "expected": "f8b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    },
+    {
+      "address": "0x83e918",
+      "expected": "10b5",
+      "replacement": "7047",
+      "source_review": "analysis/r11c-1304-stock/step-removal-review/calculation-retirement-review/profile-producer-review/root-range-review.json"
+    }
+  ],
+  "old_attempts_unmodified_sha256": {
+    "strict-attempt.json": "867316f1137a5690a6d68ccc47dc8847de6d6291bbe9396128004b5224fc1d23",
+    "strict-failure.map": "37be00e36069cd383bb6841d31d793e7db55acea321604785f1ee75277992cae",
+    "strict-failure-map.ld": "25fb742becde2e5a0328f2a290b07d4f872be25c49cfcea7efb74ddf2ea55bc0",
+    "numeric-step-menu-combined.o": "a38a9dedaa3bbe5cb97462bf00c67cb385ed35e47caf84d37abf84f4acfa9897"
+  },
+  "files_sha256": {
+    "configuration-bound-candidate.o": "ed4e21a171ab9baf7a447fa621988acf82740111c362fa638f24099eecd8b9c6",
+    "stock17_boot_cfg_bound.c": "ed37eb0f9a7c49a7cef4952fadb617926e7044146cdaa77dad5e97ce66071e1f",
+    "revision_storage.c": "e8ba25c30451a39d527ddc4d0d4e8bfc133c9d3dcd993c1c64a4b728e08902b0",
+    "scalar_veneer.S": "b375c09a8055b0da4d40069cfc063c95b5032a70a43d9c48f899f8d3d2a81412",
+    "boot.o": "3bd8eb216b91c59af9d51b33ccbd2022e51541c3fba8ee1a98a3c9166c2731b9",
+    "state.o": "bcd5f87dee5934c17b4c3e64b951bca83d0e9700783588731ce79e0a87e10c57",
+    "scalar-veneer.o": "e44bf19e2512259f73a282ae959b54ca69bb3aef54b2acbe9a4499ff1df85eca",
+    "without-old-boot.o": "bebbf78f6199f8b5c2bc56324b71d475c102f58ffb162a7dd2d67bad8ca9c6e6",
+    "strict-configuration.ld": "a7a9d3ec5c283479f96185788a04f8246307a27d80f5f8d4e9b09d9330bc40a8",
+    "strict-failure.map": "4f80a95e1b0e4d3eff928fbe2bd0ee61455e5676e6d5e499a3a33d14507a4ae4",
+    "strict-attempt.json": "5f9e7b7cc659433c20e7dedf54b43eb4e953cd7d1d6307b03916761a1e3d155d",
+    "combine-checks.json": "6f979a3b3bbdefb7d276b856aaafbd73a9864c97fa901872afbcb8a9e7f27ba9",
+    "map-checks.json": "987e457f98cb199435e0c85481e539f6ff94d8cce8fd44a1fcb97d35b79f552b",
+    "symbolic-patches.json": "960b663fe82af60174216ac529ff9b8f9f577ad9bc8eeabebd6257d2c07c8386",
+    "check_integration.py": "840365c3f0dfaa0e3d507ce34f634ba2419b16dacd6c6e4b846757fc04e02982",
+    "check_map.py": "e068e18fcfe570415e49c3f4473ae7cb18c63330b7ffcc14bc4a4373e9692d06"
+  },
+  "planner_sha256": "e9f0401eaa8cd522f7ae3f3f1995c3d2a7f414a545d2688daa33dd86edbf9378",
+  "canonical195_inputs_unchanged": true,
+  "original_getter_body_unchanged": true,
+  "boot_matches_cold_prototype": true,
+  "no_new_link_in_this_check": true,
+  "no_serialization": true,
+  "no_model_submit_substitution": true,
+  "production_selected": false,
+  "flash_ready": false
+}

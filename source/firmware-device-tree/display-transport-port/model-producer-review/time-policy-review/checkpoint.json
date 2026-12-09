@@ -1,0 +1,21 @@
+{
+  "status": "time_policy_admission_only_no_new_owner_hook_needed_in_reviewed_paths",
+  "cases": 12,
+  "files": {
+    "check_policy.py": "c8e7ab75af25cb971983a5d2f4b56d2c6142c102af326eb87525c5fb1b122152",
+    "policy-checks.json": "28b5a2da74a96f45df9baa216176c52d8028d8b92ce4d07154ed2923728aa85e",
+    "three-functions.txt": "a3defb05a80d359983842c5b232393b98e2bd703d2e380bf4306af78fdddb030",
+    "RE-STATE.md": "14f6d4093d24a14a64fe99618b41abe2b6684635dc8dfdc6680566392abc0234"
+  },
+  "time_crossing_owner_mutation": false,
+  "release_hits_existing_owner_hooks": true,
+  "opaque_context": [
+    "83b588 caller",
+    "829c90 timer backend"
+  ],
+  "core_changes": false,
+  "hooks_installed": false,
+  "canonical_changes": false,
+  "device_calls": 0,
+  "flash_ready": false
+}

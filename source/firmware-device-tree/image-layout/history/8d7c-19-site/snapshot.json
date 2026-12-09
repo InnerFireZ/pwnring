@@ -1,0 +1,76 @@
+{
+  "files": {
+    "current-ring.ld": {
+      "original_sha256": "e8d0054ccbb971003f18633db7c92a584d983f010ce5db7f025440a20324a519",
+      "snapshot_sha256": "e8d0054ccbb971003f18633db7c92a584d983f010ce5db7f025440a20324a519"
+    },
+    "validate_elf.py": {
+      "original_sha256": "25ea745571fb1e972fb2c98eae01f89baf16e931261e82afc5ed3221d6acbbae",
+      "snapshot_sha256": "1e503a9940695febb0ce8da0349dba60b10be83a984c0ff8361e0f1462a18419"
+    },
+    "reviewed_patches.py": {
+      "original_sha256": "7872e39a73ff7542a8514fb947ecfc7e80c3f46e49d9ec4d303170751c564105",
+      "snapshot_sha256": "7872e39a73ff7542a8514fb947ecfc7e80c3f46e49d9ec4d303170751c564105"
+    },
+    "assemble_current.py": {
+      "original_sha256": "d666928f056c3c2acaab49cc9e5ef3815521797aae83c5b941cc7dd8b1454fd5",
+      "snapshot_sha256": "d666928f056c3c2acaab49cc9e5ef3815521797aae83c5b941cc7dd8b1454fd5"
+    },
+    "link_current.py": {
+      "original_sha256": "18fcc94ed27cfb85c3ac11b4bb7df05f76cf90a68a586c21c7182a49055dc140",
+      "snapshot_sha256": "18fcc94ed27cfb85c3ac11b4bb7df05f76cf90a68a586c21c7182a49055dc140"
+    },
+    "metadata.py": {
+      "original_sha256": "943749e0896971e36ad6fd05ede25d71043c21c7514563c79b6f208fc4caa6b0",
+      "snapshot_sha256": "922e95de342137aa36e046bc7491e74cf374d84758850bb3e2c17c9c2d985173"
+    },
+    "check_legacy_hid_packing.py": {
+      "original_sha256": "aefb95f6a5349f1c946a467cfa84ef51657c16fbea1e1cf80d94f2f1f40f5e22",
+      "snapshot_sha256": "aefb95f6a5349f1c946a467cfa84ef51657c16fbea1e1cf80d94f2f1f40f5e22"
+    },
+    "check_trajectory_packing.py": {
+      "original_sha256": "94a782fe00a1eeded0ac61cebf0c486546c278ce223e0bf30f5edfd7c2754fc2",
+      "snapshot_sha256": "94a782fe00a1eeded0ac61cebf0c486546c278ce223e0bf30f5edfd7c2754fc2"
+    },
+    "legacy-hid-packing-freeze.json": {
+      "original_sha256": "e3b017c6620c63a782aefe9d8bc62dddcd9ac6b09d6bf7804a7b9f56e77ee682",
+      "snapshot_sha256": "e3b017c6620c63a782aefe9d8bc62dddcd9ac6b09d6bf7804a7b9f56e77ee682"
+    },
+    "legacy-hid-packing-checks.json": {
+      "original_sha256": "6ade5b96135b316a886ff0bff34254bf5e348d1eaa6c3b8e9194a254ee506c3e",
+      "snapshot_sha256": "6ade5b96135b316a886ff0bff34254bf5e348d1eaa6c3b8e9194a254ee506c3e"
+    },
+    "legacy-hid-candidate-placement.json": {
+      "original_sha256": "8e83fc62892a4095e1a0d7d50c0e66441670298b5a03d92a0e78ca0b585b7577",
+      "snapshot_sha256": "8e83fc62892a4095e1a0d7d50c0e66441670298b5a03d92a0e78ca0b585b7577"
+    },
+    "legacy-hid-candidate-placement.map": {
+      "original_sha256": "6169ce94e7abdc77b3d3bce1b74e81c71f4e50522f9d186d5eef2ebc7724dc55",
+      "snapshot_sha256": "6169ce94e7abdc77b3d3bce1b74e81c71f4e50522f9d186d5eef2ebc7724dc55"
+    },
+    "trajectory-packing-checks.json": {
+      "original_sha256": "1ea397c929e3cc73412451fbc92fb5610dff3715fd9069e5341c393865766e59",
+      "snapshot_sha256": "1ea397c929e3cc73412451fbc92fb5610dff3715fd9069e5341c393865766e59"
+    },
+    "reviewed-patch-checks.json": {
+      "original_sha256": "8e073847208c370bb26189f1f038ff6f88edc92beeabb3e448fcb77c644db912",
+      "snapshot_sha256": "8e073847208c370bb26189f1f038ff6f88edc92beeabb3e448fcb77c644db912"
+    },
+    "assembly-checks.json": {
+      "original_sha256": "8b042b7bbecf1e1c482d05cd9ee43b772e9348bc0218d788864ee9af22e260c2",
+      "snapshot_sha256": "8b042b7bbecf1e1c482d05cd9ee43b772e9348bc0218d788864ee9af22e260c2"
+    },
+    "link-checks.json": {
+      "original_sha256": "947195e41395bcf2127b8ff1052aad32cbda07483817d16ad7ae39c9e726e91d",
+      "snapshot_sha256": "947195e41395bcf2127b8ff1052aad32cbda07483817d16ad7ae39c9e726e91d"
+    }
+  },
+  "path_only_adaptations": [
+    "metadata.py ROOT parents3->5",
+    "validate_elf.py ROOT parents3->5"
+  ],
+  "candidate": "8d7c3ea8fa6226bea1ad1262493e3f7292c5f82619708637a5ab532903927920",
+  "elf": "5c7dc7ff819098e4233781e1402c2c7791ae49cf15d3e398efd9228736145bc5",
+  "patch_sites": 19,
+  "flash_ready": false
+}

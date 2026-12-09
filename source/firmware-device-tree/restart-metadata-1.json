@@ -1,0 +1,9 @@
+{
+  "appId": 1,
+  "downloadUrl": "http://api2.qcwxkjvip.com/download/ota/RT11C_V1.0/RT11C_1.00.17_251215.bin",
+  "hardwareVersion": "RT11C_V1.0",
+  "isEnforceUpdate": "1",
+  "openOrNot": 2,
+  "os": 1,
+  "version": "RT11C_1.00.17_251215"
+}

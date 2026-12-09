@@ -1,0 +1,20 @@
+{
+  "root_reviewed_present_section_map": true,
+  "combined_sha256": "a38a9dedaa3bbe5cb97462bf00c67cb385ed35e47caf84d37abf84f4acfa9897",
+  "map_sha256": "37be00e36069cd383bb6841d31d793e7db55acea321604785f1ee75277992cae",
+  "linker_script_sha256": "25fb742becde2e5a0328f2a290b07d4f872be25c49cfcea7efb74ddf2ea55bc0",
+  "worker_receipt_sha256": "483b2e41675d03f5c58d55eabcae4845fd9219a16659db8ebc401cc3e13bb29e",
+  "mapped_allocated_outputs": 19,
+  "append_headroom_before_missing_code": 168,
+  "queue_address": "0x20e87c",
+  "queue_bytes": 600,
+  "exact_two_unbound_ports": [
+    "runtime_placement_model",
+    "runtime_placement_submit"
+  ],
+  "no_additional_link_attempt": true,
+  "executable_created": false,
+  "full_fit_or_relocations_validated": false,
+  "production_selected": false,
+  "flash_ready": false
+}

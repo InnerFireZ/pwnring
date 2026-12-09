@@ -1,0 +1,201 @@
+{
+  "checks": [
+    {
+      "source_command": "0x8",
+      "source_state": 3,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "0000050000000000"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 4,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "0000050000010000"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 5,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "000005000001ed05"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 5,
+      "source_cause": "0x123",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "0000050000012301"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 4,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 0,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 4,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x5678",
+      "record_peer": "414141414141",
+      "auth_events": [],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 4,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 2,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "0000050000010000"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x124",
+      "source_state": 0,
+      "source_cause": "0x5e6",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "000005000001e605"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x124",
+      "source_state": 0,
+      "source_cause": "0x5e3",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "000005000001e305"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x124",
+      "source_state": 0,
+      "source_cause": "0x5ef",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "000005000001ef05"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x124",
+      "source_state": 0,
+      "source_cause": "0x5e7",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "000005000001e705"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x124",
+      "source_state": 0,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [],
+      "passed": true
+    },
+    {
+      "source_command": "0x124",
+      "source_state": 0,
+      "source_cause": "0x5e6",
+      "record_nonzero_flag": 0,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "actual_chain": "source8/124:81dd18->81d9bc/81dde4->actual81f784->816094->81622c->B0 callback",
+  "handle_lookup": "Actual81f784 loops count207781/table207784/stride0x38; accepts nonzero record+0 and matching u16 record+0x14, returns record pointer. No peer/generation check.",
+  "started_order": "Source8/state3 clears record+4 before AUTH5 STARTED0 callback.",
+  "completion": "Source8/state4 emits COMPLETE1/cause0; state5 emits COMPLETE1/source cause and replaces zero cause with5ed. Source124 recognized errors emit COMPLETE1/nonzero cause.",
+  "synthetic_handle_reuse_counterexample": [
+    {
+      "source_command": "0x8",
+      "source_state": 4,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "414141414141",
+      "auth_events": [
+        "0000050000010000"
+      ],
+      "passed": true
+    },
+    {
+      "source_command": "0x8",
+      "source_state": 4,
+      "source_cause": "0x0",
+      "record_nonzero_flag": 1,
+      "record_handle": "0x1234",
+      "record_peer": "424242424242",
+      "auth_events": [
+        "0000050000010000"
+      ],
+      "passed": true
+    }
+  ],
+  "counterexample_limit": "Same old source bytes plus a same-handle record with changed peer emit identical AUTH success bytes. This demonstrates absent generation/peer validation in these instructions, not observed live stale-event delivery.",
+  "substitutions": [
+    "synthetic RAM and callback202100",
+    "ROM logger5aa8"
+  ],
+  "captured_not_substituted": [
+    "source dispatcher",
+    "AUTH source bodies",
+    "source handle lookup81f784",
+    "AUTH constructor",
+    "B0 emitter"
+  ],
+  "source_handle_lookup_precedes_auth_event": true,
+  "native_validator_body_qualified": true,
+  "source_instance_freshness_proven": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

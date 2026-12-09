@@ -1,0 +1,582 @@
+{
+  "public_api": "os_sys_time_get",
+  "actual_entry": "0x13162",
+  "documented_return": "uint64_t milliseconds since scheduler start; fallback modulo32",
+  "frequency_hz": 1000,
+  "current_kernel_hz": 100,
+  "resolution_ms": 10,
+  "capture_traces": [
+    "65a4db222fd16220768c62abb2aaadab5c5e4dccda083b2cbe5998aeaf78d20a",
+    "f88fb00fb14e5aeced57a3e169afef8883a2736c9936d3dea1cd663420d57157"
+  ],
+  "native_input_sha256": {
+    "0x10014": "f5db5a06a4220d98876c3872e6a629bed5a72d06f084f0d55236f660094d3aab",
+    "0x20037d": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+    "0x200484": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37",
+    "0x3f97a": "f06f7ac99c1128431e4db37e937829c84ad9d087403d3e8dceaa9ea81932a83b",
+    "0x3f9d0": "c3f31fd94c07dcb041d2147bb9c13fadab05e34082ed50dde4c279fd904f3844"
+  },
+  "sdk_sha256": {
+    "inc/os/os_sched.h": "d0b16b2a1a6dc03f7f4bd7388305b50ee2994f1acfd0c7f739c7a807c9aafadb",
+    "bin/gcc/rom_symbol_gcc.axf": "d32d4ea3ba3e8225a84ba73fc133b46ee113da6b747b2c24f5b034fb5dce78ef",
+    "inc/platform/otp.h": "29c7c9169fe72f30cd64f5d98cb8aa188274656930d98e878a6c1d2bed3b7b30"
+  },
+  "compiled_provider_cases": [
+    {
+      "kernel_ticks": "0x0",
+      "reported_ms": "0x0",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x1",
+      "reported_ms": "0xa",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x2",
+      "reported_ms": "0x14",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x9",
+      "reported_ms": "0x5a",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xa",
+      "reported_ms": "0x64",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x63",
+      "reported_ms": "0x3de",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x64",
+      "reported_ms": "0x3e8",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3e7",
+      "reported_ms": "0x2706",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3e8",
+      "reported_ms": "0x2710",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x7fffffff",
+      "reported_ms": "0xfffffff6",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x80000000",
+      "reported_ms": "0x0",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xfffffffe",
+      "reported_ms": "0xffffffec",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xffffffff",
+      "reported_ms": "0xfffffff6",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x66150ddc",
+      "reported_ms": "0xfcd28a98",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x29824f8b",
+      "reported_ms": "0x9f171b6e",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8515f6e",
+      "reported_ms": "0x532dba4c",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x66549ff5",
+      "reported_ms": "0xff4e3f92",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xc563b0d0",
+      "reported_ms": "0xb5e4e820",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3f41cdef",
+      "reported_ms": "0x78920b56",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xc72aa282",
+      "reported_ms": "0xc7aa5914",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x350afff9",
+      "reported_ms": "0x126dffba",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x4f4c2904",
+      "reported_ms": "0x18f99a28",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x9d08a093",
+      "reported_ms": "0x225645be",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x5434acd6",
+      "reported_ms": "0x4a0ec05c",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x60defe3d",
+      "reported_ms": "0xc8b5ee62",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xd5032a78",
+      "reported_ms": "0x521fa8b0",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x763beb77",
+      "reported_ms": "0x9e5732a6",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x1bea526a",
+      "reported_ms": "0x17273824",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x10855ec1",
+      "reported_ms": "0xa535b38a",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x77cea92c",
+      "reported_ms": "0xae129bb8",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x2ea1129b",
+      "reported_ms": "0xd24aba0e",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x9929a73e",
+      "reported_ms": "0xfba0886c",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xf13d2585",
+      "reported_ms": "0x6c637732",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8379d920",
+      "reported_ms": "0x22c27b40",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xaa41b9ff",
+      "reported_ms": "0xa69143f6",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3bc7ff52",
+      "reported_ms": "0x55cff934",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xe4539689",
+      "reported_ms": "0xeb43e15a",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xd6092e54",
+      "reported_ms": "0x5c5bcf48",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x498fc5a3",
+      "reported_ms": "0xdf9db85e",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8e65eea6",
+      "reported_ms": "0x8ffb527c",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x62e835cd",
+      "reported_ms": "0xdd121a02",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8ae5cc8",
+      "reported_ms": "0x56cf9fd0",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x35c95987",
+      "reported_ms": "0x19dd7f46",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xef83493a",
+      "reported_ms": "0x5b20dc44",
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xdbf0c751",
+      "reported_ms": "0x9767c92a",
+      "passed": true
+    }
+  ],
+  "wrap_cases": [
+    {
+      "old_kernel_ticks": "0xfffffffe",
+      "new_kernel_ticks": "0xffffffff",
+      "elapsed_ms": 10,
+      "passed": true
+    },
+    {
+      "old_kernel_ticks": "0xffffffff",
+      "new_kernel_ticks": "0x0",
+      "elapsed_ms": 10,
+      "passed": true
+    },
+    {
+      "old_kernel_ticks": "0x7fffffff",
+      "new_kernel_ticks": "0x80000000",
+      "elapsed_ms": 10,
+      "passed": true
+    }
+  ],
+  "synthetic_patch_abi_cases": [
+    {
+      "synthetic_uint64_ms": "0x0",
+      "low32_preserved": true,
+      "passed": true
+    },
+    {
+      "synthetic_uint64_ms": "0x1",
+      "low32_preserved": true,
+      "passed": true
+    },
+    {
+      "synthetic_uint64_ms": "0xffffffff",
+      "low32_preserved": true,
+      "passed": true
+    },
+    {
+      "synthetic_uint64_ms": "0x100000001",
+      "low32_preserved": true,
+      "passed": true
+    },
+    {
+      "synthetic_uint64_ms": "0x12345678fedcba98",
+      "low32_preserved": true,
+      "passed": true
+    },
+    {
+      "synthetic_uint64_ms": "0xffffffffffffffff",
+      "low32_preserved": true,
+      "passed": true
+    }
+  ],
+  "final_absolute_ms_cases": [
+    {
+      "kernel_ticks": "0x0",
+      "absolute_ms": "0x0",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x1",
+      "absolute_ms": "0xa",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x2",
+      "absolute_ms": "0x14",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x9",
+      "absolute_ms": "0x5a",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xa",
+      "absolute_ms": "0x64",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x63",
+      "absolute_ms": "0x3de",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x64",
+      "absolute_ms": "0x3e8",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3e7",
+      "absolute_ms": "0x2706",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3e8",
+      "absolute_ms": "0x2710",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x7fffffff",
+      "absolute_ms": "0xfffffff6",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x80000000",
+      "absolute_ms": "0x0",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xfffffffe",
+      "absolute_ms": "0xffffffec",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xffffffff",
+      "absolute_ms": "0xfffffff6",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x66150ddc",
+      "absolute_ms": "0xfcd28a98",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x29824f8b",
+      "absolute_ms": "0x9f171b6e",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8515f6e",
+      "absolute_ms": "0x532dba4c",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x66549ff5",
+      "absolute_ms": "0xff4e3f92",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xc563b0d0",
+      "absolute_ms": "0xb5e4e820",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3f41cdef",
+      "absolute_ms": "0x78920b56",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xc72aa282",
+      "absolute_ms": "0xc7aa5914",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x350afff9",
+      "absolute_ms": "0x126dffba",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x4f4c2904",
+      "absolute_ms": "0x18f99a28",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x9d08a093",
+      "absolute_ms": "0x225645be",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x5434acd6",
+      "absolute_ms": "0x4a0ec05c",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x60defe3d",
+      "absolute_ms": "0xc8b5ee62",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xd5032a78",
+      "absolute_ms": "0x521fa8b0",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x763beb77",
+      "absolute_ms": "0x9e5732a6",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x1bea526a",
+      "absolute_ms": "0x17273824",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x10855ec1",
+      "absolute_ms": "0xa535b38a",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x77cea92c",
+      "absolute_ms": "0xae129bb8",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x2ea1129b",
+      "absolute_ms": "0xd24aba0e",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x9929a73e",
+      "absolute_ms": "0xfba0886c",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xf13d2585",
+      "absolute_ms": "0x6c637732",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8379d920",
+      "absolute_ms": "0x22c27b40",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xaa41b9ff",
+      "absolute_ms": "0xa69143f6",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x3bc7ff52",
+      "absolute_ms": "0x55cff934",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xe4539689",
+      "absolute_ms": "0xeb43e15a",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xd6092e54",
+      "absolute_ms": "0x5c5bcf48",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x498fc5a3",
+      "absolute_ms": "0xdf9db85e",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8e65eea6",
+      "absolute_ms": "0x8ffb527c",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x62e835cd",
+      "absolute_ms": "0xdd121a02",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x8ae5cc8",
+      "absolute_ms": "0x56cf9fd0",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0x35c95987",
+      "absolute_ms": "0x19dd7f46",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xef83493a",
+      "absolute_ms": "0x5b20dc44",
+      "only_clock_state_updated": true,
+      "passed": true
+    },
+    {
+      "kernel_ticks": "0xdbf0c751",
+      "absolute_ms": "0x9767c92a",
+      "only_clock_state_updated": true,
+      "passed": true
+    }
+  ],
+  "actual_kernel_and_division_executed": true,
+  "clock_input_substitution": "Only kernel tick word20134c; synthetic patch cases explicitly separate",
+  "independent_fixture_sha256": "9ce10bceca9ccf15fa824fee2d4d435a451bbe72ba463aaf4d3cf0cf5056ab05",
+  "no_pre_scheduler_api_call_required": true,
+  "scheduler_lifetime_contract": "Normal APP after scheduler start; raw counter/fractional/crystal domains not used",
+  "hardware_timing_or_sleep_reset_tested": false,
+  "flash_ready": false
+}

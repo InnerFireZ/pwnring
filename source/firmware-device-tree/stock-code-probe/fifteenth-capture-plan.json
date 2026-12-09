@@ -1,0 +1,68 @@
+{
+  "version_code": 15,
+  "expected_operations": 25,
+  "fixed_reads": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "repeats": 2
+    },
+    {
+      "address": "0x81dabc",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x81f784",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x82157c",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x8216a8",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x820b30",
+      "bytes": 256,
+      "repeats": 2
+    },
+    {
+      "address": "0x81bbd4",
+      "bytes": 64,
+      "repeats": 2
+    },
+    {
+      "address": "0x81c416",
+      "bytes": 32,
+      "repeats": 2
+    }
+  ],
+  "new_range_provenance": {
+    "0x81dabc": "Continuation after measured14 AUTH source8 handler81d9bc reaches sample end; PC-relative literals81db38.. required even for early branches.",
+    "0x81f784": "Actual source-handle lookup called at81d9c4,81de08; range also captures next81f81c source dispatcher prefix.",
+    "0x82157c": "Actual3104 BL81be02 in fourteenth81be00.",
+    "0x8216a8": "Actual3108 BL81be62 in fourteenth81be00.",
+    "0x820b30": "Actual3102 BL81bdd6 in pinned sixth81bd00.",
+    "0x81bbd4": "Actual return branch81be66/81bdda after3108/3102 calls.",
+    "0x81c416": "Actual return branch81be06 after3104 call."
+  },
+  "no_new_ram_or_key_reads": true,
+  "firmware_written": false,
+  "flash_ready": false
+}

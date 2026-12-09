@@ -1,0 +1,14 @@
+{
+  "canonical_sha256": "a70e1121f280c8566373743472fd67370fb40c40b2ef329b3ad30c6239d93192",
+  "staged_sha256": "a63c1f0a563690b5f1842e16bdc727cd03459f1c6238b22ba362acf8d5ffbfdb",
+  "byte_exact_blocks": [
+    "status_ack including reserved12..14 and status semantics",
+    "consume_command header/checksum/nonzero token/owner/cache/conflicting-token guards",
+    "enqueue/all supplied-origin producers/peer_matches",
+    "entire original guarded dispatch body, only internal function name changed",
+    "UART and OTA entry signatures/forwarding"
+  ],
+  "canonical_modified": false,
+  "new_backend_ports_implemented": false,
+  "flash_ready": false
+}

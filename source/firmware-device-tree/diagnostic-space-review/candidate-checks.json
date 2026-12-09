@@ -1,0 +1,84 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "df85f85f731182d712a7fd07dcc6465b53eaa6517d29cc94cf52c9c3ef6d88a0",
+  "public_trace_header": "/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/platform/trace.h",
+  "public_trace_header_sha256": "5ea2617ae41335096f01000087dd1a78abf84da333122add3388f76e51bb432d",
+  "public_logger_contract": "void log_buffer(info,log_str_index,param_num,...); used by DBG_BUFFER",
+  "symbol_mapping": "5aa9=log_buffer supplied and independently verified by root; no ROM implementation inspected",
+  "scanned_address_ranges": [
+    [
+      "0x826700",
+      "0x826a00"
+    ],
+    [
+      "0x830000",
+      "0x833740"
+    ],
+    [
+      "0x838000",
+      "0x838b60"
+    ],
+    [
+      "0x83ad00",
+      "0x83b700"
+    ]
+  ],
+  "observed_logger_bl_sites": [
+    "0x8268e4",
+    "0x8332ce",
+    "0x83ad26",
+    "0x83ad3e",
+    "0x83ad6a",
+    "0x83ad8a",
+    "0x83adea"
+  ],
+  "reviewed_functions": [
+    {
+      "entry": "0x826898",
+      "log_sites": [
+        "0x8268e4"
+      ],
+      "classification": "APP IO/event queue failure reporting; preserve error/fault contract",
+      "qualified_bytes": 0
+    },
+    {
+      "entry": "0x8332aa",
+      "log_sites": [
+        "0x8332ce"
+      ],
+      "classification": "nonzero sensor/status error report plus separate diagnostic helper; callback return contract not qualified for deletion",
+      "qualified_bytes": 0
+    },
+    {
+      "entry": "0x83ad1c",
+      "log_sites": [
+        "0x83ad26",
+        "0x83ad3e"
+      ],
+      "classification": "indexed callback/record management, not established ordinary UI diagnostic-only function; excluded",
+      "qualified_bytes": 0
+    },
+    {
+      "entry": "0x83ad52",
+      "log_sites": [
+        "0x83ad6a",
+        "0x83ad8a",
+        "0x83adea"
+      ],
+      "classification": "callback registration/allocation and error branches, not established ordinary UI diagnostic-only function; excluded",
+      "qualified_bytes": 0
+    }
+  ],
+  "qualified_reclaim_bytes": 0,
+  "qualified_string_or_literal_bytes": 0,
+  "overwrites_proposed": [],
+  "limits": [
+    "Only these bounded already-reviewed areas/functions were assessed; not an all-firmware logging audit",
+    "No logger-side effects, latency, synchronization or hardware behavior inferred from its void prototype",
+    "Trace indexes are not claimed as embedded ASCII strings or free space; queue-source/timer names and shared literals remain intact"
+  ],
+  "canonical_changes": false,
+  "firmware_image_created": false,
+  "device_calls": false,
+  "flash_ready": false
+}

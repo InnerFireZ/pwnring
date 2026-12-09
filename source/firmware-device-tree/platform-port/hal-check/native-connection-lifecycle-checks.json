@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "native_lifecycle": [
+    {
+      "phase": "PEERA1:connecting",
+      "subtype": 2,
+      "state": 1,
+      "cause": 0,
+      "event": "0000020000010000"
+    },
+    {
+      "phase": "PEERA1:connected",
+      "subtype": 2,
+      "state": 2,
+      "cause": 0,
+      "event": "0000020000020000"
+    },
+    {
+      "phase": "PEERA1:auth_started",
+      "subtype": 5,
+      "state": 0,
+      "cause": 0,
+      "event": "0000050000000000"
+    },
+    {
+      "phase": "PEERA1:auth_complete",
+      "subtype": 5,
+      "state": 1,
+      "cause": 0,
+      "event": "0000050000010000"
+    },
+    {
+      "phase": "PEERA1:disconnected",
+      "subtype": 2,
+      "state": 0,
+      "cause": 534,
+      "event": "0000020000001602"
+    },
+    {
+      "phase": "PEERB2:connecting",
+      "subtype": 2,
+      "state": 1,
+      "cause": 0,
+      "event": "0000020000010000"
+    },
+    {
+      "phase": "PEERB2:connected",
+      "subtype": 2,
+      "state": 2,
+      "cause": 0,
+      "event": "0000020000020000"
+    },
+    {
+      "phase": "PEERB2:auth_started",
+      "subtype": 5,
+      "state": 0,
+      "cause": 0,
+      "event": "0000050000000000"
+    },
+    {
+      "phase": "PEERB2:auth_complete",
+      "subtype": 5,
+      "state": 1,
+      "cause": 0,
+      "event": "0000050000010000"
+    },
+    {
+      "phase": "synthetic_old_peer_source_after_reuse",
+      "subtype": 5,
+      "state": 1,
+      "cause": 0,
+      "event": "0000050000010000"
+    },
+    {
+      "phase": "PEERB2:disconnected",
+      "subtype": 2,
+      "state": 0,
+      "cause": 534,
+      "event": "0000020000001602"
+    }
+  ],
+  "native_actions": [
+    "accept",
+    "zero56",
+    "disconnect_ack_after_clear",
+    "accept",
+    "zero56",
+    "disconnect_ack_after_clear"
+  ],
+  "actual_native": "top source dispatcher81f298, connection dispatcher81f81c, allocator81f620, source12a pending81f96c, source12c connected81f8ac, AUTH8 source81d9bc, source12f->81fa38->81f700, cleanup81fbcc, constructors and directB0 emitter",
+  "allocation": "Reuses an existing nonzero record with the same16bit handle without resetting it. Otherwise selects zero-flag slot, sets handle/flag1/id/state0/byte44ff; no generation token.",
+  "disconnect_order": "Actual source12f native81f700 emits CONNECT0 while old record state2/peer/handle remain, then actual81fbcc zeroes all56bytes after callback (ROM memset modeled).",
+  "synthetic_reuse_result": "After complete real-native disconnect/clear/reallocation for peerB on the same handle, manually dispatching retained peerA AUTH source yields successful AUTH5 for currentconn0. This is a synthetic ordering counterexample, not proof the real producer queues that interleaving.",
+  "source73_correction": "Actual source73 handler81fb74 is D0 report callback, not disconnect. Real qualified disconnect is source12f (and successful12e) through81f700.",
+  "substitutions": [
+    "all RAM and input source packets synthetic",
+    "B0 callback/logger/ROM copy+zero",
+    "controller acceptance81326e/disconnect ACK813478",
+    "preceding vendor/L2CAP source handler814460"
+  ],
+  "source_instance_freshness_proven": false,
+  "hardware_tested": false,
+  "firmware_image_created": false,
+  "flash_ready": false
+}

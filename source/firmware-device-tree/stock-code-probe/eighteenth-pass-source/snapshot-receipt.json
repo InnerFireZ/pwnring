@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "eighteenth-002016ac.sample": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+    "ProbePlan.java": "265e32302d0cb833d3eb66f9cd471b7d3916464bbaa9871ee63917ecdb6594e6",
+    "pwnring-stock-code-probe.apk": "15cf982bea632be81298a5f0e5cf719924b04fc0e3de92a20812e4b967c57a2f",
+    "eighteenth-live-trace.jsonl": "89ce98f69dd90157f7620a7a1601697205d92a360ed486449651c18b33e80c9f",
+    "build.py": "dddc9b566b9a1e3c8bddeea5bc928f328afcd0c698048bcf57637c142d21fd0c",
+    "eighteenth-00004b00.sample": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+    "eighteenth-0000029c.sample": "4bdf255ce56baf577d2ef177655e03bbb2746954f1390005fba8963ef6b0f41e",
+    "eighteenth-build-report.json": "8d8d010841e49daeaf839b9708b596a2972e6c90dbaa63ea99977db269ee0c52",
+    "AndroidManifest.xml": "f1425cd2cfcbdeae96362c24c266f9b012feaba8e8c484fd55f799da7a42271f",
+    "ProbeActivity.java": "0339b30df427a00510de735666c1be660eb4e64e4033badb8ca0bc07641acaf5",
+    "eighteenth-00813afc.sample": "65f433f056f6159040351d3791a68f8ee640221ddccda2988dc6c035aa6555a8",
+    "eighteenth-capture-plan.json": "15819c04642b098d00828e384302a0630273128ddeadc84bb03e80b00dd87dd6",
+    "eighteenth-00826400.sample": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+    "verify_eighteenth.py": "25722a234e86f8e7f653b396a659c68da12892e357e44788c40e1ae996200ca6"
+  },
+  "device_actions": "Read-only fixed code ranges, UART CCCD restored, helper removed",
+  "firmware_written": false
+}

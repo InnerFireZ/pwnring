@@ -1,0 +1,108 @@
+{
+  "stock_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "checker_sha256": "963d6c91b006f4a475b49f835841ccff3d5c6191b02318da0f3f01865da82da2",
+  "native_emitter_cases": [
+    {
+      "case": "no emission",
+      "initial_accepted_count": 0,
+      "carry": 0,
+      "input_delta": 0,
+      "pending_steps_after": 5,
+      "derived_calls": [],
+      "other_output_bytes_preserved_in_this_local_slice": true,
+      "sp_saved_registers_redzones_preserved": true
+    },
+    {
+      "case": "first accepted batch",
+      "initial_accepted_count": 2,
+      "carry": 0,
+      "input_delta": 1,
+      "pending_steps_after": 8,
+      "derived_calls": [
+        [
+          "0x83eb20",
+          3
+        ],
+        [
+          "0x83f8e8",
+          8
+        ]
+      ],
+      "other_output_bytes_preserved_in_this_local_slice": true,
+      "sp_saved_registers_redzones_preserved": true
+    },
+    {
+      "case": "steady accepted batch",
+      "initial_accepted_count": 3,
+      "carry": 2,
+      "input_delta": 1,
+      "pending_steps_after": 8,
+      "derived_calls": [
+        [
+          "0x83eb20",
+          21
+        ],
+        [
+          "0x83f8e8",
+          3
+        ]
+      ],
+      "other_output_bytes_preserved_in_this_local_slice": true,
+      "sp_saved_registers_redzones_preserved": true
+    }
+  ],
+  "driver_reset_tail_cases": [
+    {
+      "previous_counter": 78,
+      "last_timestamp": 0,
+      "clear_boundary_arguments": [],
+      "rom_body_executed": false
+    },
+    {
+      "previous_counter": 79,
+      "last_timestamp": 0,
+      "clear_boundary_arguments": [
+        [
+          "0x20dbe8",
+          348
+        ]
+      ],
+      "rom_body_executed": false
+    }
+  ],
+  "shared_clear_span": [
+    "0x20dbe8",
+    "0x20dd44"
+  ],
+  "vector_fields_inside_clear_span": [
+    "0x20dd38",
+    "0x20dd3c",
+    "0x20dd40"
+  ],
+  "actual_step_delta_writes": [
+    "0x83f0b0",
+    "0x83f0c2"
+  ],
+  "emitter_entry": "0x83f068",
+  "emitter_known_direct_caller": [
+    "0x83f3a6"
+  ],
+  "calculation_driver": "0x83f5f4",
+  "dedicated_calculation_body_next": "0x83f240",
+  "calculation_independence_or_retirement_qualified": false,
+  "qualified_reclaim_bytes": 0,
+  "substitutions": [
+    "all RAM and input synthetic",
+    "calibration83eb20 and derived-output83f8e8 record calls and return supplied value without side effects; not full callee proof"
+  ],
+  "limits": [
+    "Actual emitter and selected reset-tail instructions execute; no native producer/sensor/ROM/device execution",
+    "Reset-tail cases stop at the clear boundary and prove passed range, not ROM clear implementation or complete driver ABI",
+    "Preserved vectors and other pending bytes are local-emitter-slice observations with explicitly substituted derived callees",
+    "Full driver also updates pending activity/status bytes and clears a span overlapping vector workspace; complete independent calculation/data closure remains open"
+  ],
+  "canonical_changes": false,
+  "firmware_image_created": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

@@ -1,0 +1,76 @@
+{
+  "checked_at_utc": "2026-11-25T14:48:43.457825+00:00",
+  "hardware": "RT11C_V1.0",
+  "firmware": "RT11C_1.00.12_250610",
+  "address": "XX:XX:XX:XX:XX:XX",
+  "operation_count": 23,
+  "all_operations_successful": true,
+  "uart_restore_acknowledged": true,
+  "samples": [
+    {
+      "address": "0x826400",
+      "bytes": 256,
+      "sha256": "3984f4d81bdbd3db58faa9ad343ed1edf3a8167da7c8620124a0317de8effb8e",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-00826400.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-00004b00.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-002016ac.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x816154",
+      "bytes": 256,
+      "sha256": "118426c031ae00d4f5c49e3b7d5d0ae5f9c5789ae4e9ce24848057ac4966f955",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-00816154.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x816254",
+      "bytes": 256,
+      "sha256": "2d16585ecde7a48fa71fc4c713eb9cf5168d05b2423a6cac27ef5b586a0178ab",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-00816254.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x820100",
+      "bytes": 64,
+      "sha256": "83a62aaf3423c62645654301092c0bdad03f7f356285cc89e913adf2bf70e171",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-00820100.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x81e0a4",
+      "bytes": 128,
+      "sha256": "6740edc012c83311085376087d74c279f00ef05d9e5462a9d6180e5a8130d76c",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-0081e0a4.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x81d934",
+      "bytes": 128,
+      "sha256": "e50c9eb0405cd4191104480252d1589f061e7d016f909029ce534f5782b1b416",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-0081d934.sample",
+      "repeats_match": true
+    },
+    {
+      "address": "0x81ecd0",
+      "bytes": 128,
+      "sha256": "c957021febcf4615e0a79905f46fcccb496f6cbc0feaeaa05b63ebdd79d75353",
+      "path": "/home/bako/ring/analysis/r11c-1304-stock/stock-code-probe/eighth-0081ecd0.sample",
+      "repeats_match": true
+    }
+  ],
+  "firmware_written": false,
+  "pairing_requested": false
+}

@@ -1,0 +1,57 @@
+{
+  "candidate_sha256": "168ef091815255d3b28852a0164c2871ef51b621633127465a63c35ce2772f0d",
+  "raw_flash_bytes": 14775,
+  "candidate_attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-m0plus\"\n  Tag_CPU_arch: v6S-M\n  Tag_CPU_arch_profile: Microcontroller\n  Tag_ARM_ISA_use: No\n  Tag_THUMB_ISA_use: Thumb-1\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_GOT_use: direct\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Size\n  Tag_CPU_unaligned_access: None\n  Tag_ABI_FP_16bit_format: IEEE 754",
+  "installed_tool_checks": [
+    {
+      "command": [
+        "/usr/bin/clang",
+        "--version"
+      ],
+      "output": "Debian clang version 21.1.8 (13)\nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/lib/llvm-21/bin\n"
+    },
+    {
+      "command": [
+        "/usr/lib/llvm-21/bin/llc",
+        "--version"
+      ],
+      "output": "Debian LLVM version 21.1.8\n  Optimized build.\n  Default target: x86_64-pc-linux-gnu\n  Host CPU: znver5\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    m68k        - Motorola 68000 family\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv64     - 64-bit RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    },
+    {
+      "command": [
+        "/usr/bin/clang",
+        "--help"
+      ],
+      "output": "  -fno-sanitize-address-outline-instrumentation\n  -fsanitize-address-outline-instrumentation\n  -mno-outline-atomics    Don't generate local calls to out-of-line atomic operations\n  -mno-outline            Disable function outlining (AArch64 only)\n  -moutline-atomics       Generate local calls to out-of-line atomic operations\n  -moutline               Enable function outlining (AArch64 only)\n"
+    },
+    {
+      "command": [
+        "/usr/lib/llvm-21/bin/llc",
+        "--help-hidden"
+      ],
+      "output": "  --append-content-hash-outlined-name                                        - This appends the content hash to the globally outlined function name. It's beneficial for enhancing the precision of the stable hash and for ordering the outlined functions.\n  --disable-global-outlining                                                 - Disable global outlining only by ignoring the codegen data generation or use\n  --enable-linkonceodr-ir-outlining                                          - Enable the IR outliner on linkonceodr functions\n  --enable-linkonceodr-outlining                                             - Enable the machine outliner on linkonceodr functions\n  --enable-machine-outliner                                                  - Enable the machine outliner\n  --enable-machine-outliner=<value>                                          - Enable the machine outliner\n    =never                                                                   -   Disable all outlining\n  --force-loop-cold-block                                                    - Force outlining cold blocks from loops.\n  --frame-helper-size-threshold=<int>                                        - The minimum number of instructions that are outlined in a frame helper (default = 2)\n  --hwasan-use-short-granules                                                - use short granules in allocas and outlined checks\n  --ir-outliner                                                              - Enable ir outliner pass\n  --loop-to-cold-block-ratio=<uint>                                          - Outline loop blocks from loop chain if (frequency of loop) / (frequency of block) is greater than this ratio\n  --machine-outliner-reruns=<uint>                                           - Number of times to rerun the outliner after the initial outline\n  --min-region-size-ratio=<number>                                           - Minimum ratio comparing relative sizes of each outline candidate and original function\n  --outline-region-freq-percent=<int>                                        - Relative frequency of outline region to the entry block\n  --outliner-benefit-threshold=<uint>                                        - The minimum size in bytes before an outlining candidate is accepted\n  --outliner-leaf-descendants                                                - Consider all leaf descendants of internal nodes of the suffix tree as candidates for outlining (if false, only leaf children are considered)\n  --pi-force-live-exit-outline                                               - Force outline regions with live exits\n  --pi-mark-coldcc                                                           - Mark outline function calls with ColdCC\n  --sample-profile-merge-inlinee                                             - Merge past inlinee's profile to outline version if sample profile loader decided not to inline a call site. It will only be enabled when top-down order of profile loading is enabled. \n  --tail-dup-placement                                                       - Perform tail duplication during placement. Creates more fallthrough opportunities in outline branches.\n"
+    }
+  ],
+  "compiler_binary": "/usr/lib/llvm-21/bin/clang",
+  "compiler_binary_sha256": "bed5e21439b93ad0ec1d2121805ef4228ed36b86e33b31419d9b249058da052a",
+  "matching_upstream_version": "llvmorg-21.1.8",
+  "primary_source": "https://github.com/llvm/llvm-project/blob/llvmorg-21.1.8/llvm/lib/Target/ARM/ARMBaseInstrInfo.cpp#L5690-L5709",
+  "upstream_function": "ARMBaseInstrInfo::isFunctionSafeToOutlineFrom",
+  "upstream_lines": [
+    5704,
+    5705,
+    5706
+  ],
+  "upstream_excerpt": "// FIXME: Thumb1 outlining is not handled\nif (MF.getInfo<ARMFunctionInfo>()->isThumb1OnlyFunction())\n  return false;",
+  "reasoning": "Pinned Cortex-M0+ object uses Thumb1; matching LLVM backend refuses outlining from Thumb1 functions",
+  "thumb1_support": false,
+  "feature_available_saving_bytes": 0,
+  "compile_configurations_attempted": 0,
+  "measured_recompile_saving_bytes": null,
+  "candidate_proposed": false,
+  "candidate_changed": false,
+  "linker_or_gc_lto_icf_invoked": false,
+  "llvm_distro_source_or_binary_gate_independently_disassembled": false,
+  "flash_ready": false,
+  "checker_sha256": "12c16e56ecc27c18db3da73c6bbfd3cd00c1ad766be1aea42a70f28d85268f93"
+}

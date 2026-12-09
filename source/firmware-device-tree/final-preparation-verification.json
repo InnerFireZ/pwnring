@@ -1,0 +1,12 @@
+{
+  "apk": "/home/bako/ring/android/dist/pwnring-0.6.0-r11c-preparation.apk",
+  "bytes": 82555,
+  "sha256": "5e3f48a35269bef00429ce650fc1271e45fb5b391b197bef349444925464483b",
+  "all18_offline_checks_passed": true,
+  "tested_source_hashes_match": true,
+  "signed_app_build_passed": true,
+  "same_package_and_signer": true,
+  "original_stock_files_unchanged": true,
+  "installed": false,
+  "flash_ready": false
+}

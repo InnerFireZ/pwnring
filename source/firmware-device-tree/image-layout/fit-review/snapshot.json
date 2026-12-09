@@ -1,0 +1,1185 @@
+{
+  "object_sha256": "3ee3eac0227f2b80092a03fe22efd8b15b0e7ca7746504fe2ecdd2a3b6d515b3",
+  "receipt_matches": true,
+  "receipt_sha256": "3ee3eac0227f2b80092a03fe22efd8b15b0e7ca7746504fe2ecdd2a3b6d515b3",
+  "source_path": "analysis/r11c-1304-stock/runtime-port/build/r11c-runtime-production-prep-m0.o",
+  "allocated_bytes": 12625,
+  "flash_section_bytes": 12025,
+  "unresolved": [
+    "runtime_name_apply",
+    "runtime_name_restore",
+    "runtime_notify",
+    "runtime_ticks",
+    "sec_port_apply_pairable"
+  ],
+  "sections": [
+    {
+      "i": 1,
+      "name": ".text.orbit_runtime_state",
+      "type": "SHT_PROGBITS",
+      "bytes": 36,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 3,
+      "name": ".text.orbit_keyboard_state",
+      "type": "SHT_PROGBITS",
+      "bytes": 40,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 5,
+      "name": ".text.orbit_runtime_owner",
+      "type": "SHT_PROGBITS",
+      "bytes": 80,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 7,
+      "name": ".text.orbit_runtime_active",
+      "type": "SHT_PROGBITS",
+      "bytes": 48,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 9,
+      "name": ".text.orbit_keyboard_authorized",
+      "type": "SHT_PROGBITS",
+      "bytes": 112,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 11,
+      "name": ".text.qring_hid_register",
+      "type": "SHT_PROGBITS",
+      "bytes": 200,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 13,
+      "name": ".text.qring_command_produce",
+      "type": "SHT_PROGBITS",
+      "bytes": 122,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 15,
+      "name": ".text.sum",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 16,
+      "name": ".text.enqueue",
+      "type": "SHT_PROGBITS",
+      "bytes": 22,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 18,
+      "name": ".text.qring_gap_produce",
+      "type": "SHT_PROGBITS",
+      "bytes": 100,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 20,
+      "name": ".text.qring_button_produce",
+      "type": "SHT_PROGBITS",
+      "bytes": 70,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 22,
+      "name": ".text.qring_signal_produce",
+      "type": "SHT_PROGBITS",
+      "bytes": 64,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 24,
+      "name": ".text.qring_keyboard_produce",
+      "type": "SHT_PROGBITS",
+      "bytes": 114,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 26,
+      "name": ".text.qring_runtime_dispatch",
+      "type": "SHT_PROGBITS",
+      "bytes": 2348,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 28,
+      "name": ".text.invalidate_epoch",
+      "type": "SHT_PROGBITS",
+      "bytes": 196,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 30,
+      "name": ".text.exit_mode",
+      "type": "SHT_PROGBITS",
+      "bytes": 144,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 32,
+      "name": ".text.now_ms",
+      "type": "SHT_PROGBITS",
+      "bytes": 76,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 34,
+      "name": ".text.peer_matches",
+      "type": "SHT_PROGBITS",
+      "bytes": 100,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 36,
+      "name": ".text.pwn_uart_write",
+      "type": "SHT_PROGBITS",
+      "bytes": 96,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 38,
+      "name": ".text.pwn_ota_write",
+      "type": "SHT_PROGBITS",
+      "bytes": 22,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 40,
+      "name": ".text.timer_tick",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 42,
+      "name": ".text.status_ack",
+      "type": "SHT_PROGBITS",
+      "bytes": 228,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 44,
+      "name": ".text.publish",
+      "type": "SHT_PROGBITS",
+      "bytes": 18,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 46,
+      "name": ".rodata.cst16",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 4,
+      "flags": 18
+    },
+    {
+      "i": 47,
+      "name": ".rodata.glyph.table",
+      "type": "SHT_PROGBITS",
+      "bytes": 43,
+      "align": 1,
+      "flags": 2
+    },
+    {
+      "i": 51,
+      "name": ".text.orbit_keyboard_event",
+      "type": "SHT_PROGBITS",
+      "bytes": 94,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 53,
+      "name": ".text.orbit_keyboard_register",
+      "type": "SHT_PROGBITS",
+      "bytes": 172,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 55,
+      "name": ".text.read_value",
+      "type": "SHT_PROGBITS",
+      "bytes": 76,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 57,
+      "name": ".text.write_value",
+      "type": "SHT_PROGBITS",
+      "bytes": 112,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 59,
+      "name": ".text.cccd",
+      "type": "SHT_PROGBITS",
+      "bytes": 56,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 61,
+      "name": ".text.orbit_keyboard_send",
+      "type": "SHT_PROGBITS",
+      "bytes": 118,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 63,
+      "name": ".text.orbit_keyboard_disconnected",
+      "type": "SHT_PROGBITS",
+      "bytes": 34,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 65,
+      "name": ".rodata.orbit_keyboard_register.offsets",
+      "type": "SHT_PROGBITS",
+      "bytes": 7,
+      "align": 1,
+      "flags": 2
+    },
+    {
+      "i": 66,
+      "name": ".rodata.read_value.neutral",
+      "type": "SHT_PROGBITS",
+      "bytes": 8,
+      "align": 1,
+      "flags": 2
+    },
+    {
+      "i": 67,
+      "name": ".text.orbit_device_name",
+      "type": "SHT_PROGBITS",
+      "bytes": 66,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 69,
+      "name": ".text.orbit_device_restore_name",
+      "type": "SHT_PROGBITS",
+      "bytes": 8,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 71,
+      "name": ".text.orbit_device_execution_indicator",
+      "type": "SHT_PROGBITS",
+      "bytes": 100,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 73,
+      "name": ".text.orbit_device_indicator",
+      "type": "SHT_PROGBITS",
+      "bytes": 10,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 75,
+      "name": ".text.orbit_upload_command",
+      "type": "SHT_PROGBITS",
+      "bytes": 308,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 77,
+      "name": ".text.pair_init",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 78,
+      "name": ".text.pair_is_open",
+      "type": "SHT_PROGBITS",
+      "bytes": 32,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 79,
+      "name": ".text.pair_request",
+      "type": "SHT_PROGBITS",
+      "bytes": 46,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 81,
+      "name": ".text.submit",
+      "type": "SHT_PROGBITS",
+      "bytes": 132,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 83,
+      "name": ".text.pair_complete",
+      "type": "SHT_PROGBITS",
+      "bytes": 124,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 85,
+      "name": ".text.pair_tick",
+      "type": "SHT_PROGBITS",
+      "bytes": 62,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 87,
+      "name": ".text.sec_init",
+      "type": "SHT_PROGBITS",
+      "bytes": 42,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 89,
+      "name": ".text.sec_stack_ready",
+      "type": "SHT_PROGBITS",
+      "bytes": 10,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 90,
+      "name": ".text.sec_connect",
+      "type": "SHT_PROGBITS",
+      "bytes": 118,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 92,
+      "name": ".text.sync_window",
+      "type": "SHT_PROGBITS",
+      "bytes": 104,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 94,
+      "name": ".text.context_matches",
+      "type": "SHT_PROGBITS",
+      "bytes": 46,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 96,
+      "name": ".text.known_peer",
+      "type": "SHT_PROGBITS",
+      "bytes": 88,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 98,
+      "name": ".text.sec_disconnect",
+      "type": "SHT_PROGBITS",
+      "bytes": 30,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 100,
+      "name": ".text.close_window",
+      "type": "SHT_PROGBITS",
+      "bytes": 46,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 102,
+      "name": ".text.sec_level",
+      "type": "SHT_PROGBITS",
+      "bytes": 46,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 104,
+      "name": ".text.sec_role",
+      "type": "SHT_PROGBITS",
+      "bytes": 70,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 106,
+      "name": ".text.peer",
+      "type": "SHT_PROGBITS",
+      "bytes": 56,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 108,
+      "name": ".text.equal7",
+      "type": "SHT_PROGBITS",
+      "bytes": 32,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 109,
+      "name": ".text.sec_open_physical_window",
+      "type": "SHT_PROGBITS",
+      "bytes": 76,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 111,
+      "name": ".text.sec_pairing_applied",
+      "type": "SHT_PROGBITS",
+      "bytes": 42,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 113,
+      "name": ".text.sec_tick",
+      "type": "SHT_PROGBITS",
+      "bytes": 62,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 115,
+      "name": ".text.sec_request_owner_claim",
+      "type": "SHT_PROGBITS",
+      "bytes": 98,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 117,
+      "name": ".text.copy7",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 118,
+      "name": ".text.sec_confirm_owner_physical",
+      "type": "SHT_PROGBITS",
+      "bytes": 124,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 120,
+      "name": ".text.sec_gap",
+      "type": "SHT_PROGBITS",
+      "bytes": 450,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 122,
+      "name": ".text.sec_port_level",
+      "type": "SHT_PROGBITS",
+      "bytes": 24,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 124,
+      "name": ".text.sec_port_identity",
+      "type": "SHT_PROGBITS",
+      "bytes": 42,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 126,
+      "name": ".text.sec_port_link_context",
+      "type": "SHT_PROGBITS",
+      "bytes": 26,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 128,
+      "name": ".text.sec_port_boot_config",
+      "type": "SHT_PROGBITS",
+      "bytes": 10,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 130,
+      "name": ".text.configure_pairable",
+      "type": "SHT_PROGBITS",
+      "bytes": 176,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 132,
+      "name": ".text.sec_pairing_ports",
+      "type": "SHT_PROGBITS",
+      "bytes": 8,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 134,
+      "name": ".text.sec_port_pair_reply",
+      "type": "SHT_PROGBITS",
+      "bytes": 32,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 136,
+      "name": ".rodata.sec_pairing_ports.ports",
+      "type": "SHT_PROGBITS",
+      "bytes": 8,
+      "align": 4,
+      "flags": 2
+    },
+    {
+      "i": 138,
+      "name": ".rodata.pwn_keyboard_map",
+      "type": "SHT_PROGBITS",
+      "bytes": 45,
+      "align": 1,
+      "flags": 2
+    },
+    {
+      "i": 139,
+      "name": ".rodata.pwn_keyboard_schema",
+      "type": "SHT_PROGBITS",
+      "bytes": 77,
+      "align": 1,
+      "flags": 2
+    },
+    {
+      "i": 140,
+      "name": ".text.__aeabi_memclr4",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 141,
+      "name": ".text.__aeabi_memcpy",
+      "type": "SHT_PROGBITS",
+      "bytes": 18,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 142,
+      "name": ".text.event_queue_push",
+      "type": "SHT_PROGBITS",
+      "bytes": 170,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 144,
+      "name": ".text.wake",
+      "type": "SHT_PROGBITS",
+      "bytes": 46,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 146,
+      "name": ".text.event_queue_lifecycle",
+      "type": "SHT_PROGBITS",
+      "bytes": 230,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 148,
+      "name": ".text.event_queue_pop",
+      "type": "SHT_PROGBITS",
+      "bytes": 122,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 150,
+      "name": ".text.event_queue_epoch",
+      "type": "SHT_PROGBITS",
+      "bytes": 22,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 152,
+      "name": ".text.event_queue_mark_fault",
+      "type": "SHT_PROGBITS",
+      "bytes": 40,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 154,
+      "name": ".text.event_queue_take_fault",
+      "type": "SHT_PROGBITS",
+      "bytes": 34,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 156,
+      "name": ".bss.pwn_event_queue",
+      "type": "SHT_NOBITS",
+      "bytes": 600,
+      "align": 4,
+      "flags": 3
+    },
+    {
+      "i": 157,
+      "name": ".text.runtime_current_epoch",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 159,
+      "name": ".text.runtime_enqueue_event",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 161,
+      "name": ".text.runtime_mark_queue_fault",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 163,
+      "name": ".text.runtime_take_queue_fault",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 165,
+      "name": ".text.qring_runtime_lifecycle_produce",
+      "type": "SHT_PROGBITS",
+      "bytes": 112,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 167,
+      "name": ".text.qring_runtime_dispatch_queued",
+      "type": "SHT_PROGBITS",
+      "bytes": 80,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 169,
+      "name": ".text.__aeabi_uidivmod",
+      "type": "SHT_PROGBITS",
+      "bytes": 32,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 170,
+      "name": ".text.__aeabi_uidiv",
+      "type": "SHT_PROGBITS",
+      "bytes": 24,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 171,
+      "name": ".text.orbit_hid_valid",
+      "type": "SHT_PROGBITS",
+      "bytes": 352,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 173,
+      "name": ".text.orbit_hid_load",
+      "type": "SHT_PROGBITS",
+      "bytes": 80,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 175,
+      "name": ".text.orbit_hid_enter",
+      "type": "SHT_PROGBITS",
+      "bytes": 52,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 176,
+      "name": ".text.orbit_hid_name",
+      "type": "SHT_PROGBITS",
+      "bytes": 24,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 178,
+      "name": ".text.orbit_hid_cancel",
+      "type": "SHT_PROGBITS",
+      "bytes": 44,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 179,
+      "name": ".text.orbit_hid_exit",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 181,
+      "name": ".text.orbit_hid_connected",
+      "type": "SHT_PROGBITS",
+      "bytes": 44,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 182,
+      "name": ".text.orbit_hid_arm",
+      "type": "SHT_PROGBITS",
+      "bytes": 48,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 183,
+      "name": ".text.orbit_hid_start",
+      "type": "SHT_PROGBITS",
+      "bytes": 68,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 184,
+      "name": ".text.orbit_hid_poll",
+      "type": "SHT_PROGBITS",
+      "bytes": 164,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 186,
+      "name": ".text.orbit_hid_sent",
+      "type": "SHT_PROGBITS",
+      "bytes": 68,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 187,
+      "name": ".text.orbit_hid_led",
+      "type": "SHT_PROGBITS",
+      "bytes": 136,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 189,
+      "name": ".rodata.str1.1",
+      "type": "SHT_PROGBITS",
+      "bytes": 11,
+      "align": 1,
+      "flags": 50
+    },
+    {
+      "i": 190,
+      "name": ".text.runtime_display",
+      "type": "SHT_PROGBITS",
+      "bytes": 24,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 191,
+      "name": ".text.runtime_stock_single",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 192,
+      "name": ".text.runtime_stock_hold",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 193,
+      "name": ".text.runtime_stock_gap",
+      "type": "SHT_PROGBITS",
+      "bytes": 64,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 194,
+      "name": ".text.runtime_irq_lock",
+      "type": "SHT_PROGBITS",
+      "bytes": 8,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 195,
+      "name": ".text.runtime_irq_unlock",
+      "type": "SHT_PROGBITS",
+      "bytes": 6,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 196,
+      "name": ".text.pwn_private_initialize",
+      "type": "SHT_PROGBITS",
+      "bytes": 80,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 198,
+      "name": ".text.zero_bytes",
+      "type": "SHT_PROGBITS",
+      "bytes": 30,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 199,
+      "name": ".text.runtime_anchor_port",
+      "type": "SHT_PROGBITS",
+      "bytes": 40,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 201,
+      "name": ".text.runtime_malloc",
+      "type": "SHT_PROGBITS",
+      "bytes": 88,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 203,
+      "name": ".text.runtime_free",
+      "type": "SHT_PROGBITS",
+      "bytes": 68,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 205,
+      "name": ".text.sec_hal_get_level",
+      "type": "SHT_PROGBITS",
+      "bytes": 28,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 207,
+      "name": ".text.query_level",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 208,
+      "name": ".text.sec_hal_link_context",
+      "type": "SHT_PROGBITS",
+      "bytes": 8,
+      "align": 2,
+      "flags": 6
+    },
+    {
+      "i": 210,
+      "name": ".text.raw_context",
+      "type": "SHT_PROGBITS",
+      "bytes": 136,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 212,
+      "name": ".text.sec_hal_resolved_identity",
+      "type": "SHT_PROGBITS",
+      "bytes": 180,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 214,
+      "name": ".text.query_resolve",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 215,
+      "name": ".text.sec_hal_gap_set",
+      "type": "SHT_PROGBITS",
+      "bytes": 112,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 216,
+      "name": ".text.sec_hal_bond_set",
+      "type": "SHT_PROGBITS",
+      "bytes": 76,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 217,
+      "name": ".text.sec_hal_pair_reply",
+      "type": "SHT_PROGBITS",
+      "bytes": 92,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 218,
+      "name": ".text.sec_port_authenticate",
+      "type": "SHT_PROGBITS",
+      "bytes": 28,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 219,
+      "name": ".rodata..L__const.raw_context.stage",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 4,
+      "flags": 2
+    },
+    {
+      "i": 220,
+      "name": ".text.pwnring_stage_level",
+      "type": "SHT_PROGBITS",
+      "bytes": 120,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 222,
+      "name": ".text.pwnring_stage_resolve",
+      "type": "SHT_PROGBITS",
+      "bytes": 208,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 224,
+      "name": ".rodata..L__const.pwnring_stage_level.stage",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 2
+    },
+    {
+      "i": 225,
+      "name": ".rodata..L__const.pwnring_stage_resolve.stage",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 4,
+      "flags": 2
+    },
+    {
+      "i": 226,
+      "name": ".text.runtime_stock_uart",
+      "type": "SHT_PROGBITS",
+      "bytes": 28,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 227,
+      "name": ".text.runtime_stock_ota",
+      "type": "SHT_PROGBITS",
+      "bytes": 28,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 228,
+      "name": ".text.runtime_brightness_on",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 229,
+      "name": ".text.runtime_brightness_off",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 230,
+      "name": ".text.runtime_connection",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 231,
+      "name": ".text.runtime_link",
+      "type": "SHT_PROGBITS",
+      "bytes": 12,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 232,
+      "name": ".text.runtime_disconnect",
+      "type": "SHT_PROGBITS",
+      "bytes": 16,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 233,
+      "name": ".text.runtime_server_send",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 234,
+      "name": ".text.runtime_server_register",
+      "type": "SHT_PROGBITS",
+      "bytes": 20,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 235,
+      "name": ".text.runtime_private_store_port",
+      "type": "SHT_PROGBITS",
+      "bytes": 60,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 237,
+      "name": ".text.pwn_stock17_ram_initialize",
+      "type": "SHT_PROGBITS",
+      "bytes": 24,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 239,
+      "name": ".text.runtime_timer_start",
+      "type": "SHT_PROGBITS",
+      "bytes": 84,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 240,
+      "name": ".text.runtime_frequency",
+      "type": "SHT_PROGBITS",
+      "bytes": 32,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 241,
+      "name": ".text.runtime_queue_wakeup_request",
+      "type": "SHT_PROGBITS",
+      "bytes": 52,
+      "align": 4,
+      "flags": 6
+    },
+    {
+      "i": 242,
+      "name": ".text.pwn_stock17_app_io",
+      "type": "SHT_PROGBITS",
+      "bytes": 72,
+      "align": 4,
+      "flags": 6
+    }
+  ]
+}

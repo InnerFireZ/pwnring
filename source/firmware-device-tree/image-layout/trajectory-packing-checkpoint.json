@@ -1,0 +1,37 @@
+{
+  "contract_sha256": "d200fdb0741bcfa47594afbfd375c9162b88c9563e25c1bb02086da8dcf8d2aa",
+  "object_sha256": "dec9b89ba59d6283541c2167377a7af7b9de93c33d7cd76a40f22185672435a2",
+  "source_sha256": {
+    "current-ring.ld": "6f27a65b482fc3c8bce66bbc99ac99198e113f71082b0b930c945fd19944cf41",
+    "validate_elf.py": "93efdada94b2f64e86fdbf87cda51e5e914c705e5a543e92625966696cfe457f",
+    "reviewed_patches.py": "f9fa7e565be0b2f0556b43a54947dcb9d16df286e3475882e99c9f449a68ac10",
+    "assemble_current.py": "8c36f6274e2ba1779d55f5fff360c50c9ab5a9fce327a17eecc4d00dea726b1d",
+    "check_trajectory_packing.py": "0d0252000e4bf347b059731e65aaa1c57e59b651aa6fe88d2ad1ade97bdd603b",
+    "check_reviewed_patches.py": "ac535147a58a1618908900658fe249eb70978d2fd10af71b39e69694c7efbdfe",
+    "check_assembly.py": "fb6fbfc177490d4f80906886ac7d144fcd64e8e2c088e5bbf232374793635c1e",
+    "reclaim-support/prototype.py": "aa9ebd14702d333340c74810f9e139f267bd151d89b042192899839f469627fb",
+    "reclaim-support/check_reclaim_support.py": "27adb24ab0aac36a22a926c7aa9138579ae9fa9462e86611b5eb2454e0a7d0eb",
+    "TRAJECTORY-PACKING.md": "e38dedd88ae68c810d0eae0774fb12f9fe99092631601e6c8b2b6c6bd98d5198"
+  },
+  "tests": {
+    "linker_rejections": 9,
+    "validator_rejections": 28,
+    "planner_rejections": 12,
+    "assembly_fixtures": 4,
+    "assembly_rejections": 33,
+    "fixed_trajectory_rejections": 10,
+    "historical_prototype_rejections": 22
+  },
+  "patch_sites": 11,
+  "reclaim_bytes_actually_selected": 818,
+  "rounded_append_headroom_before_missing_providers": 524,
+  "missing_functions": [
+    "runtime_notify",
+    "sec_port_apply_pairable"
+  ],
+  "undefined_substitutions": false,
+  "production_elf_published": false,
+  "complete_activation_manifest": false,
+  "install_approved": false,
+  "flash_ready": false
+}

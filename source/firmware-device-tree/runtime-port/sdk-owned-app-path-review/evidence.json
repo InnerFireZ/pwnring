@@ -1,0 +1,20 @@
+{
+  "source_units_sha256": {
+    "src/app/keyboard/app_task.c": "35fb23519b1065d50d2835e1816167c897d30a6619f45560fa2b499f5de8bcfc",
+    "src/app/keyboard/keyboard_app.c": "2ba151cfe80a2f5efe0d07bee2aada66d269918835cc0e86521aaece988bd753",
+    "src/ble/profile/server/hids_kb.c": "4f21ff73e0a3bfb85fcce8914a998ee1e1983579767b7b036c9bef2750dc0a67"
+  },
+  "source_units_reviewed": 3,
+  "review_sha256": "6ca120bd3f85a631794b81758717432c54a29393b8610799269ccc8c1a183f98",
+  "direct_sdk_owned_design_implementable": true,
+  "current_native_callback_installation_proven": false,
+  "sdk_callback_semantics_trusted_api_boundary": true,
+  "cross_event_class_precedence_not_proved_by_loop_source": true,
+  "requires_our_APP_and_service_ownership": true,
+  "implementation_created": false,
+  "tests_or_link_invoked": false,
+  "canonical195_inputs_unchanged": true,
+  "native_auth_lifecycle_rom_analysis": false,
+  "device_operations": false,
+  "flash_ready": false
+}

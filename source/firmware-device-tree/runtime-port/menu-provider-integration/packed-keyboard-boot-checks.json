@@ -1,0 +1,242 @@
+{
+  "cases": [
+    {
+      "dirty_fill": "a5",
+      "optional_builtins_modeled": 0,
+      "legacy_service_retired": true,
+      "actual_keyboard_service_before": 5,
+      "actual_keyboard_service_after": 4,
+      "retained_native_records_identical": true,
+      "retained_native_records_sha256": "c44ccbd4cf85054a61c9d448c60d15be857bea403a2be98bdcf28c4eadb3c430",
+      "baseline_executed_in_this_run": false,
+      "repeated_registration_preserves_state_and_table": true,
+      "packed_runtime_reads": 12,
+      "passed": true
+    },
+    {
+      "dirty_fill": "a5",
+      "optional_builtins_modeled": 1,
+      "legacy_service_retired": true,
+      "actual_keyboard_service_before": 5,
+      "actual_keyboard_service_after": 4,
+      "retained_native_records_identical": true,
+      "retained_native_records_sha256": "c44ccbd4cf85054a61c9d448c60d15be857bea403a2be98bdcf28c4eadb3c430",
+      "baseline_executed_in_this_run": false,
+      "repeated_registration_preserves_state_and_table": true,
+      "packed_runtime_reads": 12,
+      "passed": true
+    },
+    {
+      "dirty_fill": "5a178ec3",
+      "optional_builtins_modeled": 0,
+      "legacy_service_retired": true,
+      "actual_keyboard_service_before": 5,
+      "actual_keyboard_service_after": 4,
+      "retained_native_records_identical": true,
+      "retained_native_records_sha256": "c44ccbd4cf85054a61c9d448c60d15be857bea403a2be98bdcf28c4eadb3c430",
+      "baseline_executed_in_this_run": false,
+      "repeated_registration_preserves_state_and_table": true,
+      "packed_runtime_reads": 12,
+      "passed": true
+    },
+    {
+      "dirty_fill": "5a178ec3",
+      "optional_builtins_modeled": 1,
+      "legacy_service_retired": true,
+      "actual_keyboard_service_before": 5,
+      "actual_keyboard_service_after": 4,
+      "retained_native_records_identical": true,
+      "retained_native_records_sha256": "c44ccbd4cf85054a61c9d448c60d15be857bea403a2be98bdcf28c4eadb3c430",
+      "baseline_executed_in_this_run": false,
+      "repeated_registration_preserves_state_and_table": true,
+      "packed_runtime_reads": 12,
+      "passed": true
+    },
+    {
+      "ordinary_service_failure": "0x82dc78",
+      "actual_keyboard_service": 3,
+      "failure_boundary": "existing native registration wrapper rejected before append",
+      "passed": true
+    },
+    {
+      "ordinary_service_failure": "0x82db62",
+      "actual_keyboard_service": 3,
+      "failure_boundary": "existing native registration wrapper rejected before append",
+      "passed": true
+    },
+    {
+      "ordinary_service_failure": "0x82da50",
+      "actual_keyboard_service": 3,
+      "failure_boundary": "existing native registration wrapper rejected before append",
+      "passed": true
+    },
+    {
+      "ordinary_service_failure": "0x82de96",
+      "actual_keyboard_service": 3,
+      "failure_boundary": "existing native registration wrapper rejected before append",
+      "passed": true
+    },
+    {
+      "dirty_fill": "a5",
+      "missing_expanded_cold_zero_refuses_private_registration": true,
+      "passed": true
+    },
+    {
+      "dirty_fill": "5a178ec3",
+      "missing_expanded_cold_zero_refuses_private_registration": true,
+      "passed": true
+    }
+  ],
+  "candidate_object_sha256": "64e090b50153fba75b661223cd2564c185d3a25eb7fe5c37b653edeb8898c02b",
+  "executable_sha256": "bf578f45e90fce963f844ae8344f2b306554ade8eb62bfd4b23457d956d744db",
+  "actual_packed_executable": true,
+  "fixture_source_sha256": "528c315dccb80c6e9a3dafc4f55afce72ddb67f758777f2311698375c07708ac",
+  "base_cold_fixture_sha256": "5e8d9dbf86689727bb7f054617a718a8d959c760df920f1b8d63aab99e297b01",
+  "native_inputs": [
+    {
+      "address": "0x81b8a8",
+      "bytes": 512,
+      "sha256": "f2f5e373a174101baf98fad656bc957d10ea78b3d0f73314c11b2419d0479d17",
+      "file": "stock-code-probe/active-dispatcher-0081b8a8-512.sample"
+    },
+    {
+      "address": "0x81bc00",
+      "bytes": 256,
+      "sha256": "867d101eac11b9c70e64a40557f6265a515ce0a529b3ee68620d208d3dd138b1",
+      "file": "stock-code-probe/fourth-0081bc00.sample"
+    },
+    {
+      "address": "0x81baa8",
+      "bytes": 256,
+      "sha256": "f8541b1baae6823da53177c10b2d5440c24192e395bb72c1ae4765f6cdab3aef",
+      "file": "stock-code-probe/fifth-0081baa8.sample"
+    },
+    {
+      "address": "0x80e768",
+      "bytes": 48,
+      "sha256": "0cfc073618cfd424ba9a06461069db7de7be0f2d9b50c4b93fcecff5e520144e",
+      "file": "stock-code-probe/fifth-0080e768.sample"
+    },
+    {
+      "address": "0x81bd00",
+      "bytes": 256,
+      "sha256": "370e6c2c3623ede304397674377d2c5b2f6f21bf0da7230a34623590bf75cc72",
+      "file": "stock-code-probe/sixth-0081bd00.sample"
+    },
+    {
+      "address": "0x81c100",
+      "bytes": 256,
+      "sha256": "79455d941ca61a7144c8709ea293901a7c8e1fd078fa7a6dd8436bad0a7e6119",
+      "file": "stock-code-probe/sixth-0081c100.sample"
+    },
+    {
+      "address": "0x81c000",
+      "bytes": 256,
+      "sha256": "92104cacc22b0d20f6d3e3616e124906008a405f8586f9d7e2dabb0ef58ed983",
+      "file": "stock-code-probe/sixth-0081c000.sample"
+    },
+    {
+      "address": "0x81c260",
+      "bytes": 64,
+      "sha256": "feb56dff0362f00493f6e3bde231f1dcf6ba9c98c666701e0fdc50ed7a293834",
+      "file": "stock-code-probe/seventh-0081c260.sample"
+    },
+    {
+      "address": "0x4900",
+      "bytes": 256,
+      "sha256": "67f9ccc76d9b5637c5c4a574a34cd288a20cf1000eaa404b5d52b3b317e8edff",
+      "path": "analysis/r11c-1304-stock/stock-code-probe/code-00004900.sample",
+      "repeat_match": true
+    },
+    {
+      "address": "0x81be00",
+      "bytes": 256,
+      "sha256": "51dc4148c8838755272a5b9efeb323af24cd6f0b3c94adcdd6f6f83144b5fa93",
+      "repeats_match": true,
+      "file": "stock-code-probe/fourteenth-0081be00.sample"
+    },
+    {
+      "address": "0x4b00",
+      "bytes": 256,
+      "sha256": "b2a8d71414d2d39bb9b8016741f0d92ef66a085fc2c5d9a16c6ebbf1c89514f4",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-00004b00.sample"
+    },
+    {
+      "address": "0x2016ac",
+      "bytes": 4,
+      "sha256": "da0629b215962589ece4b48c83846656e91971d4124fd7db26e18c09f98337e4",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-002016ac.sample"
+    },
+    {
+      "address": "0x82157c",
+      "bytes": 256,
+      "sha256": "3303870d8ea8f8abb987c68dc11bdba85c73abe7d75d65e70d5e1aa650324a25",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-0082157c.sample"
+    },
+    {
+      "address": "0x8216a8",
+      "bytes": 256,
+      "sha256": "1f83f887ff08d7935937a61eef55c9c100aaa3d532c98c7016b63d6f5539af2d",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-008216a8.sample"
+    },
+    {
+      "address": "0x820b30",
+      "bytes": 256,
+      "sha256": "23ab1186cedf159bb2dcc4a6d63725c6e9880f93796ff40b578f41b148844826",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-00820b30.sample"
+    },
+    {
+      "address": "0x81bbd4",
+      "bytes": 64,
+      "sha256": "2b797ee3b01e7e00e97da2a8d62d362cf616cb02271681f9f8abdb1a2608e6ec",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-0081bbd4.sample"
+    },
+    {
+      "address": "0x81c416",
+      "bytes": 32,
+      "sha256": "0ed851550153c8794054b4c3d760c36c35b95d54612a25f8ab22641205551252",
+      "repeats_match": true,
+      "file": "stock-code-probe/fifteenth-0081c416.sample"
+    },
+    {
+      "address": "0x821518",
+      "bytes": 100,
+      "sha256": "c868adba3d9cec5ca7ef988044d608b4bae559518111c9f7aca5b8a4f44f7180",
+      "repeats_match": true,
+      "file": "stock-code-probe/sixteenth-00821518.sample"
+    },
+    {
+      "address": "0x82167c",
+      "bytes": 44,
+      "sha256": "8a73753b3df5c8dc1bc0a825491c3cf98d56e8c57081c904dc06a7b3563583a9",
+      "repeats_match": true,
+      "file": "stock-code-probe/sixteenth-0082167c.sample"
+    }
+  ],
+  "diagnostic_baseline_reference_sha256": "f817593bb9f7d349d128a1708a070d6efd451ff90562ea126aa284f13dfae23e",
+  "custom_keyboard_full_boot_proven": true,
+  "scope": "Observed cold BSS/data/overlay, private provider, original service initialization and actual custom runtime/keyboard registration under explicit helper models; no whole-chip boot or radio claim",
+  "substitutions": [
+    "Existing ROM copy/clear/compare/log boundaries",
+    "Native table allocator returns synthetic storage",
+    "Server-init platform readiness boundary returns1; hardware readiness not proved",
+    "Optional builtin initializer body; no claim its services are installed",
+    "Stock feature/auxiliary profile/final-initializer subhelper bodies",
+    "Seven cached configuration setter status0 results, no native submission/completion",
+    "Existing attribute-count arithmetic quotient",
+    "Four explicit ordinary registration failure boundaries"
+  ],
+  "pre_scheduler_clock_calls": 0,
+  "actual_native_registration_and_retained_runtime_attributes": true,
+  "original_general_callback_preserved": true,
+  "actual_async_activation_executed": false,
+  "actual_hardware_stack_ready_proven": false,
+  "hardware_tested": false,
+  "flash_ready": false
+}

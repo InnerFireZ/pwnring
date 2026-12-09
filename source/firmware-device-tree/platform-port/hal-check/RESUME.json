@@ -1,0 +1,39 @@
+{
+  "last_verified_capture": "seventeenth",
+  "next_helper_version": 18,
+  "apk_sha256": "15cf982bea632be81298a5f0e5cf719924b04fc0e3de92a20812e4b967c57a2f",
+  "next_current_ranges": [
+    {
+      "address": "0x813afc",
+      "bytes": 512,
+      "repeats": 2
+    },
+    {
+      "address": "0x29c",
+      "bytes": 64,
+      "repeats": 2
+    }
+  ],
+  "expected_operations": 15,
+  "thirteenth_capture_files_present": [
+    "thirteenth-0081d314.sample",
+    "thirteenth-00826400.sample",
+    "thirteenth-0081dd18.sample",
+    "thirteenth-002016ac.sample",
+    "thirteenth-00004b00.sample"
+  ],
+  "producer_epoch_proven": false,
+  "phone_action_by_agent": false,
+  "rea_context_open": false,
+  "flash_ready": false,
+  "resume_notes": "platform-port/hal-check/RE-STATE.md",
+  "last_offline_check": {
+    "fixture": "check_native_state_delivery.py",
+    "receipt": "native-state-delivery-checks.json",
+    "cases": 5,
+    "passed": true,
+    "fact": "Native previous-state advances even without callback or on queue failure; unchanged state is not retried."
+  },
+  "phone_reserved_for": "Root coordinates next guarded code-only capture after app installation; worker performs no phone actions",
+  "last_verified_capture_receipt": "stock-code-probe/seventeenth-live-read-checks.json"
+}

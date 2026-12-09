@@ -1,0 +1,29 @@
+{
+  "candidate_sha256": "cf6cdb28340f0e106bb3fdb92bb26bfe1edb144cff51419885d22f144ce69d9f",
+  "subject_source_sha256": "da3b13b1553a9fde46f66958603886f9589467871bf95b778ef96a2a95d755ee",
+  "witness_source_sha256": "8d97ab8696c122a60c471b914fae05a5239e2055593a51330c15ea32b6e622a6",
+  "command": [
+    "/usr/bin/clang",
+    "-std=c11",
+    "-O1",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "-DPWNRING_PLACEMENT_HOST_FIXTURE",
+    "-I/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-cf6c",
+    "-I/home/bako/ring/analysis/r11c-1304-stock/runtime-port",
+    "-I/home/bako/ring/firmware/mods",
+    "-I/tmp/orbit-r11c-sdk-reference/vendor/realtek/BEE3_SDK_V1.4.1/sdk/inc/bluetooth/profile",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-cf6c/restore_retry_review.c",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-cf6c/placement.c",
+    "/home/bako/ring/analysis/r11c-1304-stock/image-layout/fit-review/placement-coordinator/staged-cf6c/placement_bridge.c",
+    "-o",
+    "/tmp/pwn-restore-review-egha5_1l/check"
+  ],
+  "result": "WITNESS:failed RESTORE attempts1 initially,2 after same-command postlude,3 after cached-command postlude",
+  "model_scope": "Host-only declared current model/submission and state interfaces; no real native backend",
+  "production_changes": false,
+  "flash_ready": false
+}

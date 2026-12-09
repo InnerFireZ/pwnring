@@ -1,0 +1,97 @@
+{
+  "source_application": "firmware/original/R11C_1304/RT11C_1.00.17_251215.bin",
+  "original_sha256": "2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
+  "target": "Current R11C_1304 stock17 candidate only; not a patch for running stock12 or older variants",
+  "sites": [
+    {
+      "address": "0x83b588",
+      "role": "physical GPIO-high press call",
+      "bytes": "fff7c4ff",
+      "target": "0x83b514"
+    },
+    {
+      "address": "0x83b536",
+      "role": "accepted press timer request",
+      "bytes": "eef7abfb",
+      "target": "0x829c90"
+    },
+    {
+      "address": "0x83b4c8",
+      "role": "poll timer rearm",
+      "bytes": "eef7e2fb",
+      "target": "0x829c90"
+    },
+    {
+      "address": "0x83b4dc",
+      "role": "physical hold",
+      "bytes": "fdf7f5fa",
+      "target": "0x838aca"
+    },
+    {
+      "address": "0x83b4f8",
+      "role": "physical short",
+      "bytes": "fff756fe",
+      "target": "0x83b1a8"
+    },
+    {
+      "address": "0x83b506",
+      "role": "ordinary other-release action",
+      "bytes": "fdf7e0fa",
+      "target": "0x838aca"
+    },
+    {
+      "address": "0x83b52a",
+      "role": "accepted press type=1",
+      "bytes": "4172",
+      "instruction": "strb r1, [r0, #9]"
+    },
+    {
+      "address": "0x83b52c",
+      "role": "accepted physical down=1",
+      "bytes": "0172",
+      "instruction": "strb r1, [r0, #8]"
+    },
+    {
+      "address": "0x83b5a8",
+      "role": "ACTUAL GPIO-low inline down clear",
+      "bytes": "0872",
+      "instruction": "strb r0, [r1, #8]"
+    },
+    {
+      "address": "0x83b474",
+      "role": "standalone release down clear",
+      "bytes": "0872",
+      "instruction": "strb r0, [r1, #8]"
+    }
+  ],
+  "physical_gpio_sample": {
+    "entry": "83b53c",
+    "input_register": "40001050",
+    "pin": 9,
+    "mask": "0x200",
+    "high_call": "83b588 ->83b514",
+    "low_clear": "83b5a8"
+  },
+  "button_state": {
+    "base": "20858c",
+    "down": "208594",
+    "type": "208595",
+    "counter": "208596"
+  },
+  "prior_receipt": "analysis/r11c-1304-stock/runtime-port/physical-start-checks.json",
+  "prior_receipt_sha256": "f23be0095d03c7182ee4504385d15d2f3f26cd3e18692f0bbd33bc0ec455fbd9",
+  "prior_existing_native_sequence_cases": 9,
+  "integration_improvement": "Standalone83b470 is insufficient for release/cancel coverage: the real GPIO-low branch clears down inline at83b5a8",
+  "timestamp_and_context_gap": {
+    "genuine_os_millisecond_source_qualified_here": false,
+    "irq_registration_and_call_context_qualified": false,
+    "native_poll_count_is_elapsed_time": false,
+    "accepted_down_has_timestamp_store": false
+  },
+  "adapter_created": false,
+  "production_files_edited": false,
+  "device_calls": false,
+  "new_rom_capture": false,
+  "blocked_lifecycle_or_auth_analysis": false,
+  "flash_ready": false
+}
