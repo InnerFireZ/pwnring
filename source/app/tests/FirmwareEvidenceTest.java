@@ -3,7 +3,7 @@ import java.nio.file.*;
 import java.util.*;
 
 public final class FirmwareEvidenceTest {
-    static final String ADDR="XX:XX:XX:XX:XX:XX",HW="RT11C_V1.0",FROM="RT11C_1.04.02_261128",TO="RT11C_1.04.03_261129";
+    static final String ADDR="30:31:47:33:13:04",HW="RT11C_V1.0",FROM="RT11C_1.04.02_261128",TO="RT11C_1.04.03_261129";
     static FirmwareImage selected;static int checks;
     static void check(boolean b,String why){checks++;if(!b)throw new AssertionError(why);}
     static FirmwareTransfer.Preflight pf(long session,String version){return new FirmwareTransfer.Preflight(ADDR,HW,version,80,1000,session,244,true,true,true);}

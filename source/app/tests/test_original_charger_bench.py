@@ -15,7 +15,7 @@ class AlertDialog {interface Click{void run(Object d,int w);}String title,detail
 class WindowManager{static class LayoutParams{static final int FLAG_KEEP_SCREEN_ON=128;}}
 class Window{void addFlags(int n){}}
 public class D18Check {
- static final String MAC="XX:XX:XX:XX:XX:XX",HW="RT11C_V1.0",FW="RT11C_1.04.11_261130",TO="RT11C_1.04.12_261130",SHA="26ee0ba474b6d0c35f54af5b0ff8f85c6c27626eb7eddaa66afbfc1ddd7c84e9";
+ static final String MAC="30:31:47:33:13:04",HW="RT11C_V1.0",FW="RT11C_1.04.11_261130",TO="RT11C_1.04.12_261130",SHA="26ee0ba474b6d0c35f54af5b0ff8f85c6c27626eb7eddaa66afbfc1ddd7c84e9";
  static final int EXPECTED_PACKAGE_BYTES=64616;
  static Path assets;static FirmwareImage exact,old04;static int checks;
  static void ok(boolean v,String why){checks++;if(!v)throw new AssertionError(why);}
@@ -41,7 +41,7 @@ public class D18Check {
   ok(FirmwareCatalog.forHardware(HW).loadExperimental(n->Files.newInputStream(assets.resolve(n)),MAC,FW).sha256.equals(SHA),"uniquecatalogasset");
   byte[] bad=exact.bytes();bad[bad.length-1]^=1;try{FirmwareImage.parse(bad);throw new AssertionError("badpackage");}catch(IllegalArgumentException yes){checks++;}
   Port p=new Port();noStart(p,"nakedbenchcannotbypassbattery");ok(!p.engine.attestExternalBenchPower(exact,false),"explicitfalse");noStart(p,"falseattest");
-  for(int which=0;which<8;which++){p=new Port();String mac=which==0?"XX:XX:XX:XX:XX:XX":MAC,hw=which==1?"RT11CR_V1.0":HW,fw=which==2?"RT11C_1.04.03_261129":FW;p.current=pf(mac,hw,fw,-1,-1,1,which==3?19:20,which!=4,which!=5,which!=6);ok(!p.engine.attestExternalBenchPower(which==7?old04:exact,true),"wrongadmission"+which);noStart(p,"wrongadmission0TX"+which);}
+  for(int which=0;which<8;which++){p=new Port();String mac=which==0?"30:31:47:33:46:06":MAC,hw=which==1?"RT11CR_V1.0":HW,fw=which==2?"RT11C_1.04.03_261129":FW;p.current=pf(mac,hw,fw,-1,-1,1,which==3?19:20,which!=4,which!=5,which!=6);ok(!p.engine.attestExternalBenchPower(which==7?old04:exact,true),"wrongadmission"+which);noStart(p,"wrongadmission0TX"+which);}
   p=new Port();ok(p.engine.attestExternalBenchPower(exact,true),"attest");p.now=31001;noStart(p,"expired");ok(!p.engine.hasExternalBenchPowerAttestation(exact),"expiredcleared");
   p=new Port();ok(p.engine.attestExternalBenchPower(exact,true),"clockticket");p.now=999;noStart(p,"clockrollback");
   p=new Port();ok(p.engine.attestExternalBenchPower(exact,true),"sessionticket");p.current=ready(2);noStart(p,"sessionchanged");

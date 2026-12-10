@@ -46,7 +46,7 @@ class Service {
  boolean ready=true,disconnecting,hardwareVerified=true,hidTrafficPaused,hidHandoffRequested,accessoryOwner,ownerRecoveryPending,ownerClaimPending;int accessoryRequest=-1,accessoryNonce;
  Runnable ownerClaimTimeout;
  boolean nearbyAllowed=true,desired=true;BluetoothManager manager=new BluetoothManager();Prefs prefs=new Prefs();
- String selectedRingAddress(){return "XX:XX:XX:XX:XX:XX";}
+ String selectedRingAddress(){return "12:34:56:78:9A:BC";}
  void closeLink(){ready=false;}
  boolean canConnect(){return nearbyAllowed;}
  <T>T getSystemService(Class<T> kind){return kind.cast(manager);}

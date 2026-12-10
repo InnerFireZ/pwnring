@@ -34,7 +34,7 @@ public final class RingService extends Service {
     private ScanCallback hidReturnScan;
     private BluetoothGattCharacteristic write, notify;
     private Op active;
-    private Runnable opTimeout, connectTimeout, batteryPoll, singleTap, buttonControlTimeout, disconnectTimeout, reconnect, notificationTick, ownerClaimTimeout, hidReturnTimeout;
+    private Runnable opTimeout, connectTimeout, batteryPoll, singleTap, buttonControlTimeout, disconnectTimeout, reconnect, notificationTick, ownerClaimTimeout, hidReturnTimeout, hidReturnFallback;
     private boolean desired, ready, scrolling, paused, notificationStream, ledBlankActive;
     private boolean accessoryOwner;
     private int accessoryNonce, accessoryRequest = -1;
@@ -60,6 +60,7 @@ public final class RingService extends Service {
     private int battery = -1, batteryCharging = -1, capabilities, buttonEvents, retries, streamToken, frameCount;
     private String deviceName = "", status = "Disconnected", firmware = "", preview = "     ", lastButton = "No button event yet", lastEvent = "Ready when you are";
     private String currentText = "", lastNotificationApp = "", manualText = "", manualPreview = "     ", requestedDisplay = "     ";
+    private Runnable bootTextOff;
     private boolean manualScroll, manualPaused;
     private int manualPosition;
     private List<String> windows = Collections.emptyList();
@@ -144,6 +145,7 @@ public final class RingService extends Service {
     }
     private boolean canConnect() { return Build.VERSION.SDK_INT < 31 || checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) == PackageManager.PERMISSION_GRANTED; }
     private String selectedRingAddress(){return prefs.getString(Protocol.RING_ADDRESS_PREF,"");}
+    private boolean systemHold;
     private void beginConnect() {
         if (!desired || !canConnect()) return;
         stopHidReturnScan();
@@ -151,6 +153,7 @@ public final class RingService extends Service {
         BluetoothManager manager = getSystemService(BluetoothManager.class);
         BluetoothAdapter adapter = manager == null ? null : manager.getAdapter();
         if (adapter == null || !adapter.isEnabled()) { status = "Waiting for Bluetooth"; changed(); return; }
+        systemHold=!selectedRingAddress().isEmpty()&&manager.getConnectionState(adapter.getRemoteDevice(selectedRingAddress()),BluetoothProfile.GATT)==BluetoothProfile.STATE_CONNECTED;
         status = "Connecting to your ring…"; changed();
         try {
             gatt = adapter.getRemoteDevice(selectedRingAddress())
@@ -215,6 +218,7 @@ public final class RingService extends Service {
         if (old != null) { try { old.disconnect(); } catch (RuntimeException ignored) {} old.close(); }
     }
     private void fail(String message, boolean retry) {
+
         // Give voltage one retry on a fresh link; repeated failures leave percent available.
         if(active!=null && active.batteryRead){
             if(BAS_LEVEL.equals(active.characteristic.getUuid()))basReadSuppressed=true;
@@ -224,7 +228,7 @@ public final class RingService extends Service {
             }
         }
         if(disconnecting){finishDisconnect();return;}
-        streamToken++; scrolling = paused = false; closeLink(); status = message; changed();
+        streamToken++; scrolling = paused = false; closeLink(); status = message + (retry && systemHold ? " · Android Bluetooth is holding the ring as a keyboard — Unpair it in Bluetooth settings" : ""); changed();
         if (retry && desired && autoConnectEnabled() && !autoConnectPaused()) {
             int delay=Protocol.reconnectDelayMs(retries);retries=Math.min(5,retries+1);
             reconnect=()->{if(desired && !ready && gatt==null)beginConnect();};
@@ -245,7 +249,8 @@ public final class RingService extends Service {
         send(value,success,false);
     }
     private void send(byte[] value, Runnable success, boolean accessoryHandshake) {
-        if (!ready || write == null || !Protocol.valid(value) || (hidTrafficPaused && !hidFrame(value) && !rebootFrame(value) && !Arrays.equals(value,Protocol.frame(3)))) return;
+
+        if (!ready || write == null || !Protocol.valid(value) || (hidTrafficPaused && !hidFrame(value) && !rebootFrame(value) && !Arrays.equals(value,Protocol.frame(3)))) { return; }
         Op op = new Op(); op.kind = 1; op.characteristic = write; op.value = value.clone();
         op.accessoryHandshake=accessoryHandshake;
         op.accessoryOwnerRequired=isAccessoryFirmware() && value[0]!=3 && !(value[0]==0x72 && value[1]==(byte)0xf3);
@@ -316,12 +321,15 @@ public final class RingService extends Service {
     }
     private void complete(int kind, UUID id, int result, byte[] value) {
         if (active == null || active.kind != kind) return;
+
         UUID expected = kind == 2 ? active.descriptor.getUuid() : active.characteristic.getUuid();
         if (!expected.equals(id)) return;
         handler.removeCallbacks(opTimeout);
         Op done = active; active = null;
         if (result != BluetoothGatt.GATT_SUCCESS) {
             if(done.batteryRead){done.success.accept(null);pump();return;}
+            /* Flip is best-effort (RAM-only, re-sent on owner reconnect): a reject here must not tear the link. */
+            if(done.value!=null&&done.value.length==16&&done.value[0]==0x72&&(done.value[1]&255)==0xf0&&(done.value[2]&255)==5){done.success.accept(null);pump();return;}
             fail("Ring rejected a Bluetooth request", true); return;
         }
         if(done.accessoryOwnerRequired&&!accessoryOwner){pump();return;}
@@ -373,7 +381,9 @@ public final class RingService extends Service {
         @Override public void onCharacteristicChanged(BluetoothGatt link, BluetoothGattCharacteristic c, byte[] value) { received(link, c, value); }
         private void received(BluetoothGatt link, BluetoothGattCharacteristic c, byte[] value) {
             if (!Protocol.NOTIFY.equals(c.getUuid()) || value == null) return;
-            byte[] copy = value.clone(); handler.post(() -> { if (link == gatt) onFrame(copy); });
+            byte[] copy = value.clone();
+
+            handler.post(() -> { if (link == gatt) onFrame(copy); });
         }
     };
     private boolean retryDeviceIdentity(BluetoothGatt link){
@@ -475,6 +485,7 @@ public final class RingService extends Service {
             send(Protocol.clockSync(local.get(Calendar.HOUR_OF_DAY)*3600+local.get(Calendar.MINUTE)*60+local.get(Calendar.SECOND)),null);
         }
         if (Protocol.controlsFirmware(firmware)) send(Protocol.frame(0x72, 0xf0, 1), null);
+        if ((Protocol.ACCESSORY_FIRMWARE_50.equals(firmware) || Protocol.ACCESSORY_FIRMWARE_51.equals(firmware)) && displayFlipEnabled()) send(Protocol.displayFlip(true), null);
         changed();
     }
     private void onFrame(byte[] b) {
@@ -551,6 +562,15 @@ public final class RingService extends Service {
             lastEvent=success;
         } catch(RuntimeException error){lastEvent="Android could not control media";}
     }
+    // Placement boot flourish on the physical ring: static "1337" for 5 s, then blank.
+    // The streamToken/currentText guard skips the blank when the user sent other text meanwhile.
+    public void placementBootText(){
+        sendText("1337",false);
+        final int token=streamToken;
+        handler.removeCallbacks(bootTextOff);
+        bootTextOff=()->{ if(streamToken==token&&"1337".equals(currentText)){writeDisplay("     ",null);bootTextOff=null;} };
+        handler.postDelayed(bootTextOff,5000);
+    }
     public void sendText(String value, boolean scroll) {
         String normalized = Protocol.normalize(value);
         if (normalized.isEmpty()) { lastEvent = "Enter a message first"; changed(); return; }
@@ -595,6 +615,9 @@ public final class RingService extends Service {
     void forwardNotification(String appName) { if (normalControlsAvailable() && notificationsEnabled()) { lastNotificationApp = Protocol.notificationText(appName); lastEvent = "Notification app name requested"; temporary(lastNotificationApp,true); changed(); } }
     public void setPauseMs(int ms) { prefs.edit().putInt("pause",Math.max(0,Math.min(1000,ms))).apply(); lastEvent = getPauseMs()==0 ? "Speed: fastest" : String.format(Locale.ROOT,"Speed: %.2f s",getPauseMs()/1000f); changed(); }
     public void setNotificationsEnabled(boolean value) { prefs.edit().putBoolean("notifications",value).apply(); changed(); }
+    /** FW50: ring display 180° for opposite-hand wear. Ring state is RAM-only — re-sent by startNormalControls. */
+    public boolean displayFlipEnabled(){ return prefs.getBoolean("display_flip",false); }
+    public void setDisplayFlip(boolean on){ prefs.edit().putBoolean("display_flip",on).apply(); if(Protocol.ACCESSORY_FIRMWARE_50.equals(firmware)||Protocol.ACCESSORY_FIRMWARE_51.equals(firmware)) send(Protocol.displayFlip(on),null); changed(); }
     public boolean autoConnectEnabled(){return prefs.getBoolean("auto_connect",true);}
     public boolean autoConnectPaused(){return prefs.getBoolean("manual_disconnect",false)||prefs.getBoolean("hid_handoff",false);}
     public boolean shouldStartAutomatically(){return !selectedRingAddress().isEmpty() && autoConnectEnabled() && !autoConnectPaused() && !desired && !disconnecting;}
@@ -607,6 +630,8 @@ public final class RingService extends Service {
     private void stopHidReturnScan(){
         if(hidReturnTimeout!=null)handler.removeCallbacks(hidReturnTimeout);
         hidReturnTimeout=null;
+        if(hidReturnFallback!=null)handler.removeCallbacks(hidReturnFallback);
+        hidReturnFallback=null;
         if(hidReturnScanner!=null&&hidReturnScan!=null)try{hidReturnScanner.stopScan(hidReturnScan);}catch(RuntimeException ignored){}
         hidReturnScanner=null;hidReturnScan=null;
     }
@@ -630,6 +655,9 @@ public final class RingService extends Service {
             status="Keyboard active · waiting for automatic return";
             lastEvent="Pair the intended host. PWNRing will reconnect after the ring restores its normal advertised name.";changed();
             scanner.startScan(null,new ScanSettings.Builder().setScanMode(ScanSettings.SCAN_MODE_LOW_LATENCY).build(),scan);
+            /* B5: ColorOS can deliver null/cached names, so a name-gated scan alone can stall the full 300 s. */
+            hidReturnFallback=()->resumeAfterHidReturn(scan);
+            handler.postDelayed(hidReturnFallback,20000);
             hidReturnTimeout=()->stopWaitingForHidReturn(scan,"Automatic return timed out. Tap Connect after the ring returns.");
             handler.postDelayed(hidReturnTimeout,300000);
         }catch(RuntimeException error){stopWaitingForHidReturn(hidReturnScan,"Automatic return scan could not start. Tap Connect after the ring returns.");}
@@ -890,7 +918,7 @@ public final class RingService extends Service {
             int red=prefs.getInt("red_style",2);style=color==2?red:color==1?(red==1?2:1):0;
         }
         byte[] frame = (capabilities & 4) != 0 ? Protocol.text(output,style) : Protocol.text(output);
-        send(frame, () -> { boolean changedPreview=!preview.equals(output);preview=output;frameCount++;if(listener!=null && changedPreview)listener.onUpdate();if(done!=null)done.run(); });
+        send(frame, () -> { preview=output;frameCount++;if(listener!=null)listener.onUpdate();if(done!=null)done.run(); });
     }
     public void blinkLed(String color,int pattern,int repeats) {
         if (!hasLedControls()) { lastEvent="External LED controls are not available on this firmware"; changed(); return; }
@@ -907,6 +935,38 @@ public final class RingService extends Service {
         indicatorStyle=(step&1)==0?style:0;
         Runnable next=()->handler.postDelayed(()->blinkStep(token,style,step+1,total,delay),delay);
         if(scrolling&&!paused)next.run(); else sendDisplay(preview,next);
+    }
+    // Timed LED effect: type 0 = all 4 LEDs, 1 = outer red/green, >=2 = inner pattern (mode = type-1).
+    // Inner FW self-stops patterns 5 s after each request (board.c elapsed<5000), so the mode frame is
+    // re-sent every 3.5 s while the window runs; this needs no FW change.
+    public void startLedEffect(int seconds,int type,int intervalMs){
+        if(!hasLedControls()){lastEvent="External LED controls are not available on this firmware";changed();return;}
+        ledToken++;
+        final int token=ledToken;
+        int red=prefs.getInt("red_style",2),green=red==1?2:1;
+        long interval=Math.max(300,intervalMs);
+        final int speed=intervalMs>=1000?1:0;
+        final boolean outer=type<2;
+        final int mode=type>=2?type-1:(supportsInternalLedMode(5)?5:0);
+        final long endAt=SystemClock.elapsedRealtime()+Math.max(1,Math.min(seconds,3600))*1000L;
+        manualLedActive=true;ledBlankActive=ledOnly();
+        if(mode>0&&normalControlsAvailable())setInternalLed(mode,speed);
+        if(mode>0&&normalControlsAvailable()){Runnable rearm=new Runnable(){public void run(){if(token!=ledToken)return;setInternalLed(mode,speed);handler.postDelayed(this,3500);}};handler.postDelayed(rearm,3500);}
+        lastEvent="LED effect: "+seconds+" s"+(type==0?", all 4 LEDs alternating":type==1?", outer red/green alternating":", inner pattern "+mode);
+        changed();
+        final Runnable[] stepBox=new Runnable[1];
+        stepBox[0]=()->{
+            if(token!=ledToken)return;
+            if(outer){indicatorStyle=(indicatorStyle==red)?green:(indicatorStyle==green?red:red);sendDisplay(preview,null);}
+            if(SystemClock.elapsedRealtime()>=endAt){indicatorStyle=0;ledBlankActive=false;manualLedActive=false;if(normalControlsAvailable())setInternalLed(0,0);updateNotificationBlink();lastEvent="LED effect finished";changed();return;}
+            handler.postDelayed(stepBox[0],interval);
+        };
+        handler.postDelayed(stepBox[0],interval);
+    }
+    public void stopLedEffect(){
+        ledToken++;indicatorStyle=0;ledBlankActive=false;manualLedActive=false;
+        if(normalControlsAvailable())setInternalLed(0,0);
+        updateNotificationBlink();lastEvent="LED effect stopped";changed();
     }
     public boolean notificationLedsEnabled(){return prefs.getBoolean("notification_leds",true);}
     public int getUnreadMessages(){return unreadMessages;}
@@ -960,7 +1020,7 @@ public final class RingService extends Service {
     public void setLedOnly(boolean value){prefs.edit().putBoolean("led_only",value).apply();changed();}
     public void ledsOff() { prefs.edit().putBoolean("notification_leds",false).apply();cancelNotificationBlink();ledToken++;indicatorStyle=0;manualLedActive=false;if(hasLedControls())sendDisplay(preview,null);ledBlankActive=false;lastEvent=hasLedControls()?"Indicators-off requested; notification lights paused":"Notification lights paused; ring indicators unavailable";changed(); }
     public void setListener(Listener value) { listener=value; if(value!=null)value.onUpdate(); }
-    public String getDeviceName(){return deviceName;} public String getStatus(){return status;} public String getFirmware(){return firmware;} public String getPreview(){return preview;}
+    public String getDeviceName(){return deviceName;} public String getStatus(){return status;} public String getFirmware(){return firmware;} public String getPreview(){return preview;} public int getFrameCount(){return frameCount;}
     private static int estimatedBatteryPercent(int millivolts,boolean charging){
         // This ring showed about 120 mV of charge lift; taper it away toward its 4.08 V full point.
         if(charging)millivolts-=millivolts<=3900?120:millivolts<4080?(4080-millivolts)*2/3:0;

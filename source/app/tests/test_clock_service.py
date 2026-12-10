@@ -8,7 +8,8 @@ start=source.index('private void startNormalControls()');end=source.index('priva
 method=source[start:end]
 java='''import java.util.*;import com.bako.ringlab.Protocol;
 class Handler {void postDelayed(Runnable r,long ms){}}
-class Service {boolean ready=true,hidTrafficPaused,owner=true,accessoryOwner;String firmware=Protocol.R11C_HID_FIRMWARE;Runnable batteryPoll;Handler handler=new Handler();List<byte[]> sent=new ArrayList<>();
+class Service {boolean ready=true,hidTrafficPaused,owner=true,accessoryOwner,flipOn;String firmware=Protocol.R11C_HID_FIRMWARE;Runnable batteryPoll;Handler handler=new Handler();List<byte[]> sent=new ArrayList<>();
+ boolean displayFlipEnabled(){return flipOn;}
  boolean canControlHid(){return owner;}boolean isHidAvailable(){return ready&&Protocol.hidFirmware(firmware);}boolean isAccessoryFirmware(){return false;}void changed(){}void send(byte[] b,Runnable done){sent.add(b);}
 '''+method+'''void start(){startNormalControls();}}
 public class ClockServiceCheck {
@@ -23,7 +24,11 @@ public class ClockServiceCheck {
   s=new Service();s.ready=false;s.start();check(s.sent.isEmpty());
   s=new Service();s.firmware="RT11CR_1.02.01_260424";s.start();check(count(s)==1&&s.sent.size()==2);
   for(String fw:new String[]{"RT11C_1.00.12_250610","RT11CR_1.01.11_260424","RT11C_1.04.03_261128","RT11C_1.04.02_261129","unknown"}){s=new Service();s.firmware=fw;s.start();check(count(s)==0);}
-  System.out.println("Clock startup PASS: actual service method, owner/current-version gate, paused/disconnected refusal");
+  s=new Service();s.firmware=Protocol.ACCESSORY_FIRMWARE_50;s.start();check(count(s)==1&&s.sent.size()==2);
+  s=new Service();s.firmware=Protocol.ACCESSORY_FIRMWARE_50;s.flipOn=true;s.start();check(count(s)==1&&s.sent.size()==3&&(s.sent.get(2)[1]&255)==0xf0&&(s.sent.get(2)[2]&255)==5&&(s.sent.get(2)[3]&255)==1);
+  s=new Service();s.firmware=Protocol.ACCESSORY_FIRMWARE_51;s.flipOn=true;s.start();check(count(s)==1&&s.sent.size()==3&&(s.sent.get(2)[1]&255)==0xf0&&(s.sent.get(2)[2]&255)==5&&(s.sent.get(2)[3]&255)==1);
+  s=new Service();s.firmware=Protocol.ACCESSORY_FIRMWARE_49;s.flipOn=true;s.start();check(count(s)==1&&s.sent.stream().noneMatch(x->(x[1]&255)==0xf0&&(x[2]&255)==5));
+  System.out.println("Clock startup PASS: actual service method, owner/current-version gate, paused/disconnected refusal, FW50 flip re-send on reconnect");
  }}'''
 with tempfile.TemporaryDirectory(prefix='pwnring-clock-service-') as temp:
  out=Path(temp);test=out/'ClockServiceCheck.java';test.write_text(java)

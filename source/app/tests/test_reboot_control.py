@@ -10,7 +10,7 @@ activity = (SRC / "MainActivity.java").read_text()
 setup = (SRC / "FirmwareActivity.java").read_text()
 
 assert 'ACCESSORY_FIRMWARE = "RT11C_1.04.29_261130"' in protocol
-assert "supportsReboot(String firmware) { return ACCESSORY_FIRMWARE.equals(firmware) || ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware); }" in protocol
+assert "supportsReboot(String firmware) { return ACCESSORY_FIRMWARE.equals(firmware) || ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware) || ACCESSORY_FIRMWARE_48.equals(firmware) || ACCESSORY_FIRMWARE_49.equals(firmware) || ACCESSORY_FIRMWARE_50.equals(firmware) || ACCESSORY_FIRMWARE_51.equals(firmware); }" in protocol
 assert "byte[] reboot() { return frame(0x72,0xf6); }" in protocol
 assert "hidTrafficPaused && !hidFrame(value) && !rebootFrame(value)" in service
 assert "hid.hasRebootCapability()||Protocol.supportsReboot(firmware)" in service
@@ -29,10 +29,11 @@ assert 'hidReboot=button("Reboot",false)' not in hid_panel
 assert 'hidAdvanced.setVisibility(View.GONE)' in hid_panel
 assert 'hidArm=button("Upload & arm for next host",false)' in hid_panel
 assert 'hidDisarm=button("Disarm next-connection run",false)' in hid_panel
-assert 'firmwareOneShot=button(firmwareChoices,"FW47 · beta"' in setup
+assert 'firmwareFlip=button(firmwareChoices,"FW51 · beta"' in setup
+assert 'firmwareFix' not in setup
 assert 'firmwareStock=button(firmwareChoices,"FW17 · original"' in setup
 assert 'firmwareCharge' not in setup
 assert 'firmwareLatest' not in setup
 assert 'firmware25' not in setup and 'firmware28' not in setup and 'firmware29' not in setup
-assert 'firmwareOneShot.setVisibility(View.VISIBLE);firmwareStock.setVisibility(View.VISIBLE);' in setup
+assert 'firmwareFlip.setVisibility(View.VISIBLE);firmwareStock.setVisibility(View.VISIBLE);' in setup
 print("Android live reboot capability and FW47-beta/original firmware menu checks passed")

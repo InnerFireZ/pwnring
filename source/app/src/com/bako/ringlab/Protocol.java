@@ -27,6 +27,10 @@ public final class Protocol {
     public static final String ACCESSORY_FIRMWARE_45 = "RT11C_1.04.45_261205";
     public static final String ACCESSORY_FIRMWARE_46 = "RT11C_1.04.46_261206";
     public static final String ACCESSORY_FIRMWARE_47 = "RT11C_1.04.47_261206";
+    public static final String ACCESSORY_FIRMWARE_48 = "RT11C_1.04.48_261208";
+    public static final String ACCESSORY_FIRMWARE_49 = "RT11C_1.04.49_261208";
+    public static final String ACCESSORY_FIRMWARE_50 = "RT11C_1.04.50_261209";
+    public static final String ACCESSORY_FIRMWARE_51 = "RT11C_1.04.51_261210";
     public static final String ACCESSORY_FIRMWARE_41 = "RT11C_1.04.41_261201";
     public static final String ACCESSORY_FIRMWARE_31 = "RT11C_1.04.31_261201";
     public static final String ACCESSORY_FIRMWARE_30 = "RT11C_1.04.30_261201";
@@ -34,7 +38,7 @@ public final class Protocol {
     public static final String ACCESSORY_FIRMWARE_25 = "RT11C_1.04.25_261130";
     private static final String LEGACY_ACCESSORY_FIRMWARE = "RT11C_1.04.26_261130";
     public static boolean accessoryFirmware(String version) {
-        return ACCESSORY_FIRMWARE_47.equals(version) || ACCESSORY_FIRMWARE_46.equals(version) || ACCESSORY_FIRMWARE_45.equals(version) || ACCESSORY_FIRMWARE_44.equals(version) || ACCESSORY_FIRMWARE_42.equals(version) || ACCESSORY_FIRMWARE_41.equals(version) || ACCESSORY_FIRMWARE_31.equals(version) || ACCESSORY_FIRMWARE_30.equals(version) || ACCESSORY_FIRMWARE.equals(version) || ACCESSORY_FIRMWARE_28.equals(version) || LEGACY_ACCESSORY_FIRMWARE.equals(version) || ACCESSORY_FIRMWARE_25.equals(version);
+        return ACCESSORY_FIRMWARE_51.equals(version) || ACCESSORY_FIRMWARE_50.equals(version) || ACCESSORY_FIRMWARE_49.equals(version) || ACCESSORY_FIRMWARE_48.equals(version) || ACCESSORY_FIRMWARE_47.equals(version) || ACCESSORY_FIRMWARE_46.equals(version) || ACCESSORY_FIRMWARE_45.equals(version) || ACCESSORY_FIRMWARE_44.equals(version) || ACCESSORY_FIRMWARE_42.equals(version) || ACCESSORY_FIRMWARE_41.equals(version) || ACCESSORY_FIRMWARE_31.equals(version) || ACCESSORY_FIRMWARE_30.equals(version) || ACCESSORY_FIRMWARE.equals(version) || ACCESSORY_FIRMWARE_28.equals(version) || LEGACY_ACCESSORY_FIRMWARE.equals(version) || ACCESSORY_FIRMWARE_25.equals(version);
     }
     public static boolean customFirmwareCandidate(String version) { return version != null && version.matches("RT11C_1\\.04\\.(2[7-9]|[3-9]\\d)_\\d{6}"); }
     public static byte[] internalLed(int mode, int speed) {
@@ -100,13 +104,15 @@ public final class Protocol {
         if (mode < 0 || mode > 3) throw new IllegalArgumentException("Invalid button mode");
         return frame(0x72, 0xf0, 4, mode);
     }
+    /** FW50: flip the ring display 180° for opposite-hand wear (RING-only; RAM state re-sent on reconnect). */
+    public static byte[] displayFlip(boolean on) { return frame(0x72, 0xf0, 5, on ? 1 : 0); }
     public static byte[] clockSync(int secondsSinceMidnight) {
         if(secondsSinceMidnight<0 || secondsSinceMidnight>=86400)throw new IllegalArgumentException("Invalid local time");
         int s=secondsSinceMidnight;
         return frame(0x72,0xf5,1,s&255,(s>>>8)&255,(s>>>16)&255,(s>>>24)&255);
     }
-    public static boolean supportsReboot(String firmware) { return ACCESSORY_FIRMWARE.equals(firmware) || ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware); }
-    public static boolean supportsHidAutoReturn(String firmware) { return ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware); }
+    public static boolean supportsReboot(String firmware) { return ACCESSORY_FIRMWARE.equals(firmware) || ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware) || ACCESSORY_FIRMWARE_48.equals(firmware) || ACCESSORY_FIRMWARE_49.equals(firmware) || ACCESSORY_FIRMWARE_50.equals(firmware) || ACCESSORY_FIRMWARE_51.equals(firmware); }
+    public static boolean supportsHidAutoReturn(String firmware) { return ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware) || ACCESSORY_FIRMWARE_48.equals(firmware); }
     public static byte[] reboot() { return frame(0x72,0xf6); }
     public static byte[] frame(int command, int... args) {
         if (command < 0 || command > 255 || args.length > 14) throw new IllegalArgumentException("Invalid command");

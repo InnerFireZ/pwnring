@@ -55,7 +55,7 @@ class Hid{boolean busy,connected,known=true;int refreshes;boolean isBusy(){retur
 class Service{
  static class Op{int kind;BluetoothGattCharacteristic characteristic;BluetoothGattDescriptor descriptor;byte[]value,hidRequest;Consumer<byte[]>success;boolean batteryRead,accessoryOwnerRequired,accessoryHandshake;}
  final ArrayDeque<Op>queue=new ArrayDeque<>();Op active;BluetoothGatt gatt=new BluetoothGatt();BluetoothGattCharacteristic write=new BluetoothGattCharacteristic("6e400002-b5a3-f393-e0a9-e50e24dcca9e"),notify;Handler handler=new Handler();Hid hid=new Hid();
- boolean identityRefreshAttempted,ready=true,disconnecting,hardwareVerified=true,hidTrafficPaused=true,hidHandoffRequested,handoff,basReadSuppressed,voltageReadSuppressed,voltageReconnectRetried,desired=true,accessoryOwner,ownerRecoveryPending,ownerClaimPending;
+ boolean identityRefreshAttempted,ready=true,disconnecting,hardwareVerified=true,hidTrafficPaused=true,hidHandoffRequested,handoff,basReadSuppressed,voltageReadSuppressed,voltageReconnectRetried,desired=true,accessoryOwner,ownerRecoveryPending,ownerClaimPending,systemHold;
  boolean manualLedActive,ledBlankActive,scrolling,paused,notificationStream,manualScroll,manualPaused;int battery=-1,batteryCharging=-1,basBattery=-1,batteryMillivolts=-1,capabilities,buttonEvents,retries,streamToken,ledToken,indicatorStyle,manualPosition,buttonMode,pendingButtonMode,changes,reconnects,stops,accessoryRequest=-1,accessoryNonce;long firstTap;
  String firmware="RT11C_1.04.12_261130",status="",deviceName="",lastEvent="",manualText="",requestedDisplay="";static final int STOP_FOREGROUND_REMOVE=1;
  Runnable opTimeout,connectTimeout,batteryPoll,singleTap,reconnect,buttonControlTimeout,disconnectTimeout,ownerClaimTimeout;

@@ -14,14 +14,15 @@ def method(name):
     return source[start:end]
 constant=next(line for line in source.splitlines() if 'private static final float RING_RADIUS' in line)
 exit_field=next(line for line in source.splitlines() if 'private final Runnable exitCheck=' in line)
-# Recognition is phone-local; upload is an explicit, separately guarded action.
+# Recognition is phone-local and sends no HID upload traffic; the placement hook is the
+# single sanctioned side channel (ring boot text), fired once per recognized placement.
 assert 'PlacementListener' not in source and 'notifyPlacement' not in source
 main=(ROOT/'src/com/bako/ringlab/MainActivity.java').read_text()
 service=(ROOT/'src/com/bako/ringlab/RingService.java').read_text()
 assert 'setPlacementListener' not in main and 'placementRecognized(' not in service
 assert not (ROOT/'src/com/bako/ringlab/PlacementController.java').exists()
 assert 'boolean placement(' not in (ROOT/'src/com/bako/ringlab/HidTransfer.java').read_text()
-methods='\n'.join(method(name) for name in ['ringScale','insidePlacementArea','onTouchEvent','performClick','onWindowFocusChanged','onDetachedFromWindow','lcdFrame','updateDisplayDescription','updatePlacement','startLoadingPulse','startBootFlash','confirmLift','loadingFrame','cancelPlacement','hasLocalTextPreview','playTextPreview','clearTextPreview','showLocalTextFrame'])
+methods='\n'.join(method(name) for name in ['ringScale','insidePlacementArea','onTouchEvent','performClick','onWindowFocusChanged','onDetachedFromWindow','lcdFrame','setFrame','updateDisplayDescription','updatePlacement','startLoadingPulse','startBootFlash','confirmLift','loadingFrame','cancelPlacement','hasLocalTextPreview','playTextPreview','clearTextPreview','showLocalTextFrame'])
 assert 'float scale = ringScale(getWidth(), getHeight());' in source
 assert 'oval.set(-RING_RADIUS, -RING_RADIUS, RING_RADIUS, RING_RADIUS);' in source
 java=r'''
@@ -41,7 +42,7 @@ class RingPatternModel {boolean matched;boolean observe(MotionEvent event,float 
 class Parent {boolean locked;void requestDisallowInterceptTouchEvent(boolean value){locked=value;}}
 class Animation {boolean cancelled;void cancel(){cancelled=true;}}
 class FakeView {
- PreviewTouchTrace touchTrace=new PreviewTouchTrace();Parent parent=new Parent();boolean connected,accessoryPreview,placementRecognized,exiting,liftPending,candidatePresent,bootText;Runnable bootOff;
+ PreviewTouchTrace touchTrace=new PreviewTouchTrace();Parent parent=new Parent();boolean connected,accessoryPreview,placementRecognized,exiting,liftPending,candidatePresent,bootText,lcdBlanked;Runnable bootOff,blankOff,loadTick,placementAction;int lastStamp;
  String frame="",description="";int clicks,entries,exits;float loadingProgress;
  PlacementPulse placement=new PlacementPulse();Animation loading;Map<Runnable,Long> timers=new HashMap<>();
  RingPatternModel pattern=new RingPatternModel();boolean patternEnabled,patternMatched;
@@ -73,16 +74,38 @@ public final class RingPreviewTouchCheck extends FakeView {
   check(insidePlacementArea(234.45f,55.5f,360,111));check(!insidePlacementArea(234.46f,55.5f,360,111));
   check(insidePlacementArea(144.45f,222,180,444));check(!insidePlacementArea(144.46f,222,180,444));
   check(!insidePlacementArea(0,0,0,0));check(!insidePlacementArea(Float.NaN,111,360,222));
-  check(lcdFrame(false,false,"HELLO").isEmpty());check(lcdFrame(false,true,"HELLO").equals("HELLO"));
-  check(lcdFrame(true,false,"").equals("1337"));check(lcdFrame(true,true,"HELLO").equals("1337"));
-  check(lcdFrame(false,true,"     ").equals("     "));check(lcdFrame(false,true,null).isEmpty());
+  check(lcdFrame(false,false,false,"HELLO").isEmpty());check(lcdFrame(false,false,true,"HELLO").equals("HELLO"));
+  check(lcdFrame(true,false,false,"").equals("1337"));check(lcdFrame(true,false,true,"HELLO").equals("1337"));
+  check(lcdFrame(false,true,true,"HELLO").isEmpty());check(lcdFrame(false,false,true,null).isEmpty());
+  check(lcdFrame(false,false,true,"     ").equals("     "));
+  // Preview auto-off: the newest send relights even identical text after 5 s; a plain refresh with the
+  // same write stamp must not keep the view lit.
+  RingPreviewTouchCheck auto=new RingPreviewTouchCheck();auto.connected=true;
+  auto.setFrame("HELLO",true,1);check(!auto.lcdBlanked&&auto.description.equals("Ring display: HELLO")&&auto.timers.size()==1);
+  auto.setFrame("HELLO",true,1);auto.time(5001);check(auto.lcdBlanked&&auto.timers.isEmpty());
+  auto.setFrame("HELLO",true,2);check(!auto.lcdBlanked&&auto.description.equals("Ring display: HELLO")&&auto.timers.size()==1);
+  auto.time(10001);check(auto.lcdBlanked&&auto.timers.isEmpty());
+  auto.setFrame("HELLO",true,2);check(auto.lcdBlanked&&auto.timers.size()==1);
+  auto.time(15001);check(auto.lcdBlanked&&auto.timers.isEmpty());
   RingPreviewTouchCheck accessory=new RingPreviewTouchCheck();accessory.connected=true;accessory.accessoryPreview=true;accessory.placementRecognized=true;accessory.frame="HELLO";accessory.updateDisplayDescription();
   check(accessory.description.equals("Ring display: HELLO"));
   // boot flourish: placement lights "1337" for 1.5 s, then the preview goes dark again
   RingPreviewTouchCheck boot=new RingPreviewTouchCheck();boot.patternEnabled=true;boot.pattern.matched=true;
   check(boot.event(0,180,111)&&boot.bootText&&boot.description.equals("Placement preview: 1337."));
-  boot.time(1501);check(!boot.bootText&&boot.bootOff==null&&boot.description.equals("Ring display. Disconnected."));
+  boot.time(4999);check(boot.bootText&&boot.description.equals("Placement preview: 1337."));
+  boot.time(5001);check(!boot.bootText&&boot.bootOff==null&&boot.description.equals("Ring display. Disconnected."));
   boot.onDetachedFromWindow();
+  // Single touch on the ring preview is the place gesture on every phone: overlays play, "1337" holds 5 s.
+  RingPreviewTouchCheck tap=new RingPreviewTouchCheck();
+  check(tap.event(0,180,111)&&tap.entries==1&&tap.placementRecognized&&tap.bootText&&!tap.loading.cancelled);
+  tap.time(5001);check(!tap.bootText&&tap.bootOff==null&&tap.entries==1&&tap.description.equals("Ring display. Disconnected."));
+  tap.onDetachedFromWindow();
+  // The placement hook is the one sanctioned side channel: fires once per recognition, never on
+  // focus loss or detach, and stops once the 5 s boot flash has expired.
+  RingPreviewTouchCheck hooked=new RingPreviewTouchCheck();final int[] placeHits={0};hooked.placementAction=()->placeHits[0]++;
+  check(hooked.event(0,180,111)&&placeHits[0]==1&&hooked.placementRecognized&&hooked.bootText);
+  hooked.time(5001);check(placeHits[0]==1&&!hooked.bootText);
+  hooked.onWindowFocusChanged(false);hooked.onDetachedFromWindow();check(placeHits[0]==1);
   RingPreviewTouchCheck text=new RingPreviewTouchCheck();
   text.playTextPreview("hello world",true,100);
   check(!text.connected&&text.description.equals("Phone preview: HELLO"));
@@ -109,9 +132,9 @@ public final class RingPreviewTouchCheck extends FakeView {
   RingPreviewTouchCheck outside=new RingPreviewTouchCheck();check(outside.event(0,290,111)&&!outside.parent.locked);check(outside.event(2,300,100)&&!outside.parent.locked);check(outside.event(1,300,100)&&outside.entries==0&&outside.clicks==0);
   RingPreviewTouchCheck enter=new RingPreviewTouchCheck();check(enter.event(0,290,111)&&!enter.parent.locked);check(enter.event(5,290,111,175,108,180,111,185,114));check(enter.entries==1&&enter.placementRecognized&&enter.parent.locked);
   RingPreviewTouchCheck parentOwns=new RingPreviewTouchCheck();check(parentOwns.event(0,290,111));check(parentOwns.event(3,290,111));check(!parentOwns.event(2,THREE)&&parentOwns.entries==0&&parentOwns.timers.isEmpty());
-  RingPreviewTouchCheck pair=new RingPreviewTouchCheck();check(pair.event(0,135,111,225,111));pair.time(10000);check(pair.entries==0&&pair.timers.isEmpty());pair.event(2,72,4,288,218);pair.time(20000);check(pair.entries==0);
+  RingPreviewTouchCheck pair=new RingPreviewTouchCheck();check(pair.event(0,135,111,225,111)&&pair.entries==1&&pair.placementRecognized);pair.time(10000);check(!pair.bootText&&pair.parent.locked);pair.event(2,72,4,288,218);pair.time(10001);check(pair.entries==1);
   RingPreviewTouchCheck corners=new RingPreviewTouchCheck();check(corners.event(0,72,4,288,4,288,218));check(corners.entries==1&&corners.parent.locked);
-  RingPreviewTouchCheck mixed=new RingPreviewTouchCheck();mixed.event(0,175,108,180,111,290,111);mixed.time(1000);check(mixed.entries==0&&mixed.parent.locked);
+  RingPreviewTouchCheck mixed=new RingPreviewTouchCheck();check(mixed.event(0,175,108,180,111,290,111)&&mixed.entries==1&&mixed.parent.locked);mixed.time(1000);check(mixed.entries==1);
   RingPreviewTouchCheck beyond=new RingPreviewTouchCheck();beyond.event(0,290,1,300,111,290,221);beyond.time(1000);check(beyond.entries==0&&!beyond.parent.locked);
 '''
 java+=r'''
@@ -119,12 +142,12 @@ java+=r'''
   check(grace.placementRecognized&&grace.exits==0);grace.event(0,THREE);grace.time(600);check(grace.entries==1&&grace.exits==0&&!grace.liftPending&&grace.loadingProgress==.2f);
   RingPreviewTouchCheck whole=new RingPreviewTouchCheck();whole.connected=true;whole.frame="HELLO";whole.event(0,THREE);whole.loadingFrame(.2f);whole.time(100);whole.event(1,THREE);whole.time(600);
   check(whole.liftPending&&whole.placementRecognized&&whole.exits==0&&whole.entries==1);whole.loadingFrame(.9f);check(whole.exits==0);whole.time(2000);whole.loadingFrame(1);whole.runDue();
-  check(whole.exits==1&&!whole.placementRecognized&&whole.description.equals("Ring display: HELLO"));
+  check(whole.exits==1&&!whole.placementRecognized&&whole.description.equals("Placement preview: 1337."));// 5 s boot flash keeps "1337" on the preview past the lift
   RingPreviewTouchCheck returns=new RingPreviewTouchCheck();returns.event(0,THREE);returns.loadingFrame(.2f);returns.time(100);returns.event(1,THREE);returns.time(600);check(returns.liftPending);
   returns.time(700);returns.event(0,THREE);check(returns.entries==1&&!returns.liftPending&&returns.loadingProgress==.2f);returns.loadingFrame(1);returns.runDue();check(returns.exits==0&&returns.placementRecognized);
   RingPreviewTouchCheck jitter=new RingPreviewTouchCheck();jitter.event(0,THREE);jitter.time(20);jitter.event(2,180,111);jitter.time(40);jitter.event(2,135,111,225,111);jitter.time(60);jitter.event(2,THREE);
   check(jitter.entries==1&&!jitter.loading.cancelled&&jitter.placementRecognized);
-  RingPreviewTouchCheck cancel=new RingPreviewTouchCheck();cancel.event(0,THREE);cancel.event(3,THREE);check(!cancel.placementRecognized&&!cancel.liftPending&&cancel.timers.isEmpty()&&cancel.loading.cancelled);check(!cancel.event(2,THREE));
+  RingPreviewTouchCheck cancel=new RingPreviewTouchCheck();cancel.event(0,THREE);cancel.event(3,THREE);check(!cancel.placementRecognized&&!cancel.liftPending&&cancel.timers.isEmpty());check(!cancel.event(2,THREE));
   RingPreviewTouchCheck focus=new RingPreviewTouchCheck();focus.event(0,THREE);focus.event(1,THREE);focus.onWindowFocusChanged(false);focus.time(3000);check(!focus.placementRecognized&&!focus.liftPending&&focus.timers.isEmpty()&&focus.exits==0&&focus.loadingProgress==0);
   RingPreviewTouchCheck detach=new RingPreviewTouchCheck();detach.event(0,THREE);detach.event(1,THREE);detach.onDetachedFromWindow();detach.time(3000);check(!detach.placementRecognized&&detach.exits==0&&detach.timers.isEmpty());
   RingPreviewTouchCheck edgeLoss=new RingPreviewTouchCheck();edgeLoss.event(0,THREE);edgeLoss.event(2,290,111);edgeLoss.time(500);check(edgeLoss.liftPending&&edgeLoss.placementRecognized);edgeLoss.loadingFrame(1);edgeLoss.runDue();check(edgeLoss.exits==1&&!edgeLoss.parent.locked);
@@ -132,7 +155,7 @@ java+=r'''
   check(learned.entries==1&&learned.placementRecognized);learned.time(10);learned.event(3,180,111);learned.time(510);
   check(learned.liftPending&&learned.placementRecognized&&!learned.loading.cancelled);learned.loadingFrame(1);learned.runDue();check(learned.exits==1&&!learned.placementRecognized);
   RingPreviewTouchCheck learnedFocus=new RingPreviewTouchCheck();learnedFocus.patternEnabled=true;learnedFocus.pattern.matched=true;learnedFocus.event(0,180,111);learnedFocus.onWindowFocusChanged(false);
-  check(!learnedFocus.placementRecognized&&!learnedFocus.pattern.matched&&learnedFocus.loading.cancelled);
+  check(!learnedFocus.placementRecognized&&!learnedFocus.pattern.matched&&learnedFocus.timers.isEmpty());
   System.out.println("Ring preview controller PASS: "+checks+" checks; margin, outside-start delivery/scrolling, strict3 box activation, two-contact rejection,499ms return,500ms lift, full-entry latch, cancellation cleanup; learned recognition sends no traffic; explicit HID upload/enter/cancel/exit retained.");
  }
 }

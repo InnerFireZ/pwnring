@@ -32,6 +32,11 @@ public final class FirmwareImage {
     }
     private static final String FW46_SHA="f46fa1b09e9497b14da90d8f8d9707a43ac75e54c1690e1ce3c5092966624ac4";
     private static final String FW47_SHA="746248cb05b57aa5518d7572f61835d614834c393072e2985bcf20e2463a0b71";
+    private static final String FW48_SHA="a05e1c877f267d561ec5e818367c04d5d12f25041cbaa64a21e0716b0bc87ed2";
+    private static final String FW49_SHA="ab9a01d57e8338e92a62f8882171590e9e42ea1f5286494390f6de83c8feddf0";
+    private static final String FW50_SHA="c1bdc60fab958fc6167592691db911583b5763c8f5fb0d4cba467779e2b3b0f7";
+    // FW51 = FW50 + the stock control-write gate that rejected 0xf0/5 before the runtime flip branch (flip-write status=10 root cause).
+    private static final String FW51_SHA="9700db9ca08e04e4788c31d655b10ae84841eae0751b3bbe723f1d502a322e5a";
     // FW47 = FW46 + one-shot HID exit (ring releases itself after each run; never waits for the victim).
     // FW46 stays bundled as the rollback target. FW45 bundle retired.
     private static final Release[] RELEASES = {
@@ -48,7 +53,12 @@ public final class FirmwareImage {
         new Release(null,FW46_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_44,Protocol.ACCESSORY_FIRMWARE_46,244,false),
         new Release(null,FW46_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_45,Protocol.ACCESSORY_FIRMWARE_46,244,false),
         new Release(null,FW47_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_46,Protocol.ACCESSORY_FIRMWARE_47,244,false),
-        new Release(null,FW46_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_47,Protocol.ACCESSORY_FIRMWARE_46,244,false)
+        new Release(null,FW48_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_47,Protocol.ACCESSORY_FIRMWARE_48,244,false),
+        new Release(null,FW49_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_48,Protocol.ACCESSORY_FIRMWARE_49,244,false),
+        new Release(null,FW50_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_49,Protocol.ACCESSORY_FIRMWARE_50,244,false),
+        // FW50→FW49 rollback replaced by FW50→FW51 upgrade + FW51→FW50 rollback: one route per source (reviewedReleaseFor ambiguity guard).
+        new Release(null,FW51_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_50,Protocol.ACCESSORY_FIRMWARE_51,244,false),
+        new Release(null,FW50_SHA,Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_51,Protocol.ACCESSORY_FIRMWARE_50,244,false)
     };
     // User-selected R11C route; every transfer remains bound to the exact scanned address and live source identity.
     static Release experimentalFor(String address,String hardware,String sourceVersion) {
@@ -58,7 +68,7 @@ public final class FirmwareImage {
         if(address==null||!address.matches("[0-9A-F]{2}(:[0-9A-F]{2}){5}")||!Protocol.HARDWARE.equals(hardware))return null;
         if(targetVersion==null)targetVersion=Protocol.STOCK_FIRMWARE;
         boolean upgradeSource=Protocol.stockFirmware(sourceVersion)||
-                sourceVersion!=null&&sourceVersion.matches("RT11C_1\\.04\\.(2[5-9]|3[01]|4[1-7])_\\d{6}");
+                sourceVersion!=null&&sourceVersion.matches("RT11C_1\\.04\\.(2[5-9]|3[01]|4[1-8])_\\d{6}");
         if(upgradeSource&&!Protocol.STOCK_FIRMWARE.equals(sourceVersion)&&Protocol.STOCK_FIRMWARE.equals(targetVersion))
             return new Release(address,"2d0f480efde36a17bdd1896020fff2a4f2b3105da72077b1d0b9664a29aaf1c2",
                     Protocol.HARDWARE,sourceVersion,Protocol.STOCK_FIRMWARE,244,false);

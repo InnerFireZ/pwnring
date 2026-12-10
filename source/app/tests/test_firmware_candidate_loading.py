@@ -85,7 +85,7 @@ public class FirmwareCandidateLoadingCheck {
  }
  FirmwareCatalog.Entry target;
  FirmwareImage reference,image;
- String address="XX:XX:XX:XX:XX:XX",hardware=HW,firmware=FROM,betaTargetVersion=Protocol.ACCESSORY_FIRMWARE_28,message="";
+ String address="30:31:47:33:13:04",hardware=HW,firmware=FROM,betaTargetVersion=Protocol.ACCESSORY_FIRMWARE_28,message="";
  boolean missingCandidate,missingReference;int candidateReads,referenceReads;
  FirmwareCatalog.Assets getAssets(){return name->{
   if(name.startsWith("firmware/reference/")){
@@ -103,12 +103,12 @@ public class FirmwareCandidateLoadingCheck {
   check(entry.candidateAvailable(FROM),"exact installed source has a reviewed candidate");
   FirmwareImage image=entry.loadCandidate(bytes(exact),FROM);
   check(image.isApprovedFor(HW,FROM)&&image.version.equals(TO),"loaded candidate independently approved");
-  check(image.isApprovedFor("XX:XX:XX:XX:XX:XX",HW,FROM),"current-unit destination approved");
-  for(String address:new String[]{null,"", "XX:XX:XX:XX:XX:XX", "XX:XX:XX:XX:XX:XX "})
+  check(image.isApprovedFor("30:31:47:33:13:04",HW,FROM),"current-unit destination approved");
+  for(String address:new String[]{null,"", "30:31:47:33:13:05", "30:31:47:33:13:04 "})
    check(!image.isApprovedFor(address,HW,FROM)&&image.blockReason(address,HW,FROM).contains("R11C_1304"),"different destination cannot use reviewed image");
   FirmwareTransferTest.Fake transfer=new FirmwareTransferTest.Fake();
   check(transfer.transfer.start(image,true)&&transfer.writes.size()==1&&transfer.transfer.flashStarted(),"current-unit reviewed transfer starts on fake port");
-  FirmwareTransfer.Preflight wrong=new FirmwareTransfer.Preflight("XX:XX:XX:XX:XX:XX",HW,FROM,80,1000,1,244,true,true,true);
+  FirmwareTransfer.Preflight wrong=new FirmwareTransfer.Preflight("30:31:47:33:13:05",HW,FROM,80,1000,1,244,true,true,true);
   FirmwareTransferTest.Fake other=new FirmwareTransferTest.Fake();other.current=wrong;
   check(!other.transfer.start(image,true)&&other.writes.isEmpty()&&!other.transfer.flashStarted()&&other.transfer.status().contains("R11C_1304"),"wrong unit rejected before any OTA write");
   transfer.current=wrong;transfer.writes.get(0).accepted.run();transfer.transfer.onAck(FirmwareTransferTest.ack(1,0),1);
@@ -147,11 +147,11 @@ public class FirmwareCandidateLoadingCheck {
 
   FirmwareCandidateLoadingCheck screen=new FirmwareCandidateLoadingCheck();screen.selectCatalogTarget();
   check(screen.candidateReady()&&screen.image!=screen.reference&&screen.candidateReads==1&&screen.referenceReads==1,"real activity selects reviewed candidate separately from reference");
-  screen.address="XX:XX:XX:XX:XX:XX";
+  screen.address="30:31:47:33:13:05";
   check(!screen.candidateReady(),"activity keeps another unit read-only with matching hardware/source");
   screen.selectCatalogTarget();
   check(screen.reference!=null&&screen.image!=null&&!screen.candidateReady(),"another unit can read reference/identity but cannot prepare installation");
-  screen.address="XX:XX:XX:XX:XX:XX";
+  screen.address="30:31:47:33:13:04";
   screen.missingCandidate=true;screen.selectCatalogTarget();
   check(!screen.candidateReady()&&screen.image==null&&screen.message.contains("disabled"),"missing candidate clears previous approval");
   screen.missingCandidate=false;screen.selectCatalogTarget();byte[] original=exact;exact=corrupt;screen.selectCatalogTarget();

@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[1]
 service=(root/'src/com/bako/ringlab/RingService.java').read_text()
 protocol=(root/'src/com/bako/ringlab/Protocol.java').read_text()
 
-assert 'supportsHidAutoReturn(String firmware) { return ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware); }' in protocol
+assert 'supportsHidAutoReturn(String firmware) { return ACCESSORY_FIRMWARE_30.equals(firmware) || ACCESSORY_FIRMWARE_41.equals(firmware) || ACCESSORY_FIRMWARE_42.equals(firmware) || ACCESSORY_FIRMWARE_45.equals(firmware) || ACCESSORY_FIRMWARE_46.equals(firmware) || ACCESSORY_FIRMWARE_47.equals(firmware) || ACCESSORY_FIRMWARE_48.equals(firmware); }' in protocol
 assert 'CAP_AUTO_RETURN=8' in (root/'src/com/bako/ringlab/HidTransfer.java').read_text()
 assert 'hid.hasAutoReturnCapability()||Protocol.supportsHidAutoReturn(firmware)' in service
 assert 'record.getDeviceName()' in service

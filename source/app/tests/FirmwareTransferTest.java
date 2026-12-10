@@ -32,7 +32,7 @@ public final class FirmwareTransferTest {
         }
     }
     static FirmwareTransfer.Preflight preflight(long session,int battery,long readAt,boolean ready) {
-        return new FirmwareTransfer.Preflight("XX:XX:XX:XX:XX:XX",FirmwareImageTest.HW,FirmwareImageTest.SOURCE,battery,readAt,session,244,ready,ready,ready);
+        return new FirmwareTransfer.Preflight("30:31:47:33:13:04",FirmwareImageTest.HW,FirmwareImageTest.SOURCE,battery,readAt,session,244,ready,ready,ready);
     }
     static FirmwareImage image(){
         byte[] b=Arrays.copyOf(FirmwareImageTest.fixture(FirmwareImageTest.HW,FirmwareImageTest.TARGET),0x2804);
@@ -44,7 +44,7 @@ public final class FirmwareTransferTest {
     static Fake engine(int fragment,boolean withoutResponse)throws Exception {
         Fake fake=new Fake();FirmwareImage image=image();
         Class<?> type=Class.forName("com.bako.ringlab.FirmwareImage$Release");Constructor<?> c=type.getDeclaredConstructors()[0];c.setAccessible(true);
-        Object release=c.newInstance("XX:XX:XX:XX:XX:XX",image.sha256,image.hardware,FirmwareImageTest.SOURCE,image.version,fragment,withoutResponse);
+        Object release=c.newInstance("30:31:47:33:13:04",image.sha256,image.hardware,FirmwareImageTest.SOURCE,image.version,fragment,withoutResponse);
         field(fake.transfer,"initial",fake.current);field(fake.transfer,"image",image);field(fake.transfer,"bytes",image.bytes());field(fake.transfer,"release",release);
         field(fake.transfer,"state",FirmwareTransfer.State.TRANSFERRING);field(fake.transfer,"flashStarted",true);
         Method request=FirmwareTransfer.class.getDeclaredMethod("request",int.class,byte[].class);request.setAccessible(true);request.invoke(fake.transfer,1,new byte[0]);return fake;
@@ -88,13 +88,13 @@ public final class FirmwareTransferTest {
         f=engine(20,true);check(!f.transfer.stopBeforeStart()&&f.transfer.state()==FirmwareTransfer.State.TRANSFERRING);
         acknowledge(f,1);check(f.writes.size()==1);f.writes.get(0).accepted.run();check(f.writes.size()==2); // app ACK before Android callback
         f=engine(20,true);int restrictedWrites=f.writes.size();
-        FirmwareTransfer.Preflight wrongUnit=new FirmwareTransfer.Preflight("XX:XX:XX:XX:XX:XX",FirmwareImageTest.HW,FirmwareImageTest.SOURCE,80,1000,1,244,true,true,true);
+        FirmwareTransfer.Preflight wrongUnit=new FirmwareTransfer.Preflight("30:31:47:33:13:05",FirmwareImageTest.HW,FirmwareImageTest.SOURCE,80,1000,1,244,true,true,true);
         field(f.transfer,"initial",wrongUnit);f.current=wrongUnit;f.writes.get(0).accepted.run();acknowledge(f,1);
         check(f.transfer.state()==FirmwareTransfer.State.FAILED&&f.writes.size()==restrictedWrites); // release destination pin survives matching substituted initial/current snapshots
         for(int size:new int[]{20,244})for(boolean noResponse:new boolean[]{false,true}){
             f=completed(size,noResponse);f.transfer.onDisconnected(1);check(f.transfer.state()==FirmwareTransfer.State.WAITING_READBACK);
             check(!f.transfer.onReadback(preflight(1,80,1000,true))&&f.transfer.state()==FirmwareTransfer.State.WAITING_READBACK);
-            FirmwareTransfer.Preflight verified=new FirmwareTransfer.Preflight("XX:XX:XX:XX:XX:XX",FirmwareImageTest.HW,FirmwareImageTest.TARGET,80,1000,2,244,true,false,true);
+            FirmwareTransfer.Preflight verified=new FirmwareTransfer.Preflight("30:31:47:33:13:04",FirmwareImageTest.HW,FirmwareImageTest.TARGET,80,1000,2,244,true,false,true);
             check(f.transfer.onReadback(verified)&&f.transfer.state()==FirmwareTransfer.State.VERIFIED&&f.timers.isEmpty());
         }
         f=firstBlock(20);int start=f.writes.size()-1;byte[] block=f.frame();check(block.length==1032&&f.writes.size()-start==52);

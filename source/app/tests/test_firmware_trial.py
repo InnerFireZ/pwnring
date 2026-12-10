@@ -19,7 +19,7 @@ class AlertDialog {
 class WindowManager {static class LayoutParams{static final int FLAG_KEEP_SCREEN_ON=128;}}
 class Window {int flags;void addFlags(int f){flags|=f;}}
 public class TrialCheck {
- static final String ADDR="XX:XX:XX:XX:XX:XX",HW="RT11C_V1.0",FROM="RT11C_1.00.12_250610",TO="RT11C_1.04.01_251215";
+ static final String ADDR="30:31:47:33:13:04",HW="RT11C_V1.0",FROM="RT11C_1.00.12_250610",TO="RT11C_1.04.01_251215";
  static int checks;static Path assets;static byte[] original;
  static void check(boolean b,String why){checks++;if(!b)throw new AssertionError(why);}
  static class Write {byte[] b;Runnable accepted;Write(byte[] b,Runnable a){this.b=b.clone();accepted=a;}}

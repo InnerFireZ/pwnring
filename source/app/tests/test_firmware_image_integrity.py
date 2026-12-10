@@ -13,7 +13,7 @@ public class NormalImageIntegrityCheck {
  static void outer(byte[] b){long sum=0;for(int i=80;i<b.length;i++)sum+=b[i]&255;for(int i=0;i<4;i++)b[12+i]=(byte)(sum>>(8*i));}
  static void reject(byte[] b){try{FirmwareImage.parse(b);throw new AssertionError("bad application checksum/header accepted");}catch(IllegalArgumentException expected){checks++;}}
  public static void main(String[] a)throws Exception {
-  for(int i=0;i<3;i++){byte[] b=Files.readAllBytes(Paths.get(a[i]));FirmwareImage image=FirmwareImage.parse(b);check(image.hardware.equals("RT11C_V1.0")&&Arrays.equals(image.bytes(),b));check(!image.applicationCrcPresent&&!image.isApprovedFor("XX:XX:XX:XX:XX:XX",image.hardware,"RT11C_1.00.12_250610"));}
+  for(int i=0;i<3;i++){byte[] b=Files.readAllBytes(Paths.get(a[i]));FirmwareImage image=FirmwareImage.parse(b);check(image.hardware.equals("RT11C_V1.0")&&Arrays.equals(image.bytes(),b));check(!image.applicationCrcPresent&&!image.isApprovedFor("30:31:47:33:13:04",image.hardware,"RT11C_1.00.12_250610"));}
   byte[] crc=Files.readAllBytes(Paths.get(a[3]));check((crc[86]&255)==0&&(crc[87]&255)==0x2c);check(FirmwareImage.parse(crc).applicationCrcPresent);for(int i=452;i<484;i++)check((crc[i]&255)==255);
   reject(Files.readAllBytes(Paths.get(a[4])));
   byte[] b=crc.clone();b[86]=b[87]=0;outer(b);reject(b); // CRC zero is a SHA selection, never a validation bypass.

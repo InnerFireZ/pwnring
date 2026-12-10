@@ -112,7 +112,7 @@ public class FirmwareSetupFlowCheck extends BaseActivity {
  enum Step {NONE,HARDWARE,FIRMWARE,MTU,UART_ENABLE,OTA_ENABLE}
  static final int PERMISSIONS=71;
  static final int MODE_PRIVATE=0;
- static final String ADDR="XX:XX:XX:XX:XX:XX";
+ static final String ADDR="12:34:56:78:9A:BC";
  Handler handler=new Handler();BluetoothManager manager=new BluetoothManager();Object callback=new Object();
  Prefs prefs=new Prefs();boolean finished,scanning;
  Runnable operationTimeout,acceptedWrite;BluetoothDevice selected;BluetoothGatt gatt;
@@ -132,6 +132,7 @@ public class FirmwareSetupFlowCheck extends BaseActivity {
  void clearOwnerProbe(){} void refresh(){refreshes++;}void stopScan(){stops++;}void startScan(){scans++;}
  void newTransfer(){transfers++;transfer=new FirmwareTransfer();}
  void problem(String reason){message=reason;refresh();}
+ String linkHint(){return exclusiveConnection?"":" · Android Bluetooth is holding the ring as an input device — open its settings and Unpair it, then tap Check ring again";}
  void abort(String reason){aborts++;closeGatt();message=reason;refresh();}
  void subscribe(BluetoothGattCharacteristic characteristic,boolean enable){if(characteristic!=uartRx||!enable)throw new AssertionError();subscriptions++;}
  void activeService(){RingService.running=new RingService();RingService.running.active=true;}
@@ -173,7 +174,7 @@ public class FirmwareSetupFlowCheck extends BaseActivity {
   check(f.manager.adapter.device.connects==1&&f.transfers==1&&f.step==Step.HARDWARE,"check continues after handoff");
   check(f.manager.adapter.requestedAddress.equals(FirmwareSetupFlowCheck.ADDR)&&f.scans==0,"saved ring check needs no advertisement");
   check(f.hardware.isEmpty()&&f.firmware.isEmpty()&&!f.servicesVerified&&f.image==null,"label and address cannot supply identity or image approval");
-  f=new FirmwareSetupFlowCheck();f.address="XX:XX:XX:XX:XX:XX";f.connectSelected(false);
+  f=new FirmwareSetupFlowCheck();f.address="30:31:47:33:AA:BB";f.connectSelected(false);
   check(f.manager.adapter.requestedAddress.equals(f.address)&&!f.canSaveSelectedRing(),"saved replacement address is used and freshly checked");
   f.step=Step.NONE;f.hardware="RT11CR_V1.0";f.firmware="RT11C_1.00.12_250610";
   f.saveSelectedRing();check(f.prefs.saved==null&&!f.finished,"wrong model cannot replace saved ring");

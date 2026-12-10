@@ -1,7 +1,6 @@
 package com.bako.ringlab;
 
 import android.content.Context;
-import android.animation.ValueAnimator;
 import android.os.SystemClock;
 import android.graphics.Canvas;
 import android.graphics.Paint;
@@ -25,11 +24,16 @@ public final class RingPreview extends View {
     private final PreviewTouchTrace touchTrace=new PreviewTouchTrace();
     private final RingPatternModel pattern=new RingPatternModel();
     private boolean patternEnabled,patternMatched;
-    private ValueAnimator loading;
     private float loadingProgress;
+    private long loadStart;
+    private final Runnable loadTick=this::tickLoading;
     private boolean placementRecognized, exiting, liftPending;
     private boolean bootText;
     private Runnable bootOff;
+    private Runnable placementAction;
+    private boolean lcdBlanked;
+    private Runnable blankOff;
+    private int lastStamp;
     private final Runnable exitCheck=this::confirmLift;
 
     public RingPreview(Context context) {
@@ -41,6 +45,9 @@ public final class RingPreview extends View {
     void traceActivityTouch(MotionEvent event){touchTrace.activity(event,this);}
     void setTouchTraining(boolean enabled){touchTrace.setRecording(enabled);}
     void setPatternModel(boolean enabled){patternEnabled=enabled;pattern.reset();}
+    // Placement fires this once per recognized placement; MainActivity turns it into the ring
+    // boot-text write. Visual-only recognition stays traffic-free until this hook exists.
+    void setPlacementAction(Runnable action){placementAction=action;}
     String touchDiagnosticState(){return "captured="+touchCaptured+" candidate="+candidatePresent+" latched="+placementRecognized+" liftPending="+liftPending+" exiting="+exiting;}
 
     @Override public boolean onTouchEvent(MotionEvent event) {
@@ -84,19 +91,21 @@ public final class RingPreview extends View {
         }
         float cx=getWidth()/2f,cy=getHeight()/2f,radius=RING_RADIUS*ringScale(getWidth(),getHeight());
         patternMatched=patternEnabled&&pattern.observe(event,cx,cy,radius);
-        boolean triggered=patternEnabled?placement.update(SystemClock.uptimeMillis(),candidatePresent,patternMatched)
-                :placement.update(SystemClock.uptimeMillis(),candidatePresent?points:new float[0],cx,cy,radius);
+        // Any touch on the ring preview places it: the init flourish runs on every phone, even
+        // one the calibrated model never matched. shortcut: per-phone retrain only feeds the bonus.
+        boolean matched=patternMatched||candidatePresent;
+        boolean triggered=placement.update(SystemClock.uptimeMillis(),candidatePresent,matched);
         if(triggered)startLoadingPulse();
     }
     private void startLoadingPulse(){
-        if(!placementRecognized){placementRecognized=true;startBootFlash();updateDisplayDescription();animateLoading(false);}
+        if(!placementRecognized){placementRecognized=true;startBootFlash();updateDisplayDescription();animateLoading(false);if(placementAction!=null)placementAction.run();}
     }
-    // boot flourish: the ring preview lights "1337" for 1.5 s after placement, then goes off
+    // boot flourish: the ring preview lights "1337" for 5 s after placement, then goes back to normal
     private void startBootFlash(){
         if(bootOff!=null)removeCallbacks(bootOff);
         bootText=true;
         bootOff=()->{bootOff=null;bootText=false;updateDisplayDescription();invalidate();};
-        postDelayed(bootOff,1500);
+        postDelayed(bootOff,5000);
     }
     private void confirmLift(){
         if(candidatePresent||!placementRecognized)return;
@@ -110,17 +119,23 @@ public final class RingPreview extends View {
         if(liftPending&&!exiting&&value>=1)post(exitCheck);
     }
     private void animateLoading(boolean exit){
-        if(loading!=null)loading.cancel();
-        exiting=exit;loadingProgress=0;
-        loading=ValueAnimator.ofFloat(0f,1f);loading.setDuration(exit?800:2000);
-        loading.addUpdateListener(value->loadingFrame((Float)value.getAnimatedValue()));loading.start();
+        exiting=exit;loadingProgress=0;loadStart=SystemClock.uptimeMillis();
+        removeCallbacks(loadTick);post(loadTick);
+    }
+    // ValueAnimator obeys the device-wide animator duration scale; phones with developer-options
+    // scale 0 finish the init flourish in one frame. Drive progress off the wall clock instead.
+    // shortcut: revert to ValueAnimator once scale-0 phones are out of scope.
+    private void tickLoading(){
+        float t=Math.min(1f,(SystemClock.uptimeMillis()-loadStart)/(float)(exiting?800:2000));
+        loadingFrame(t);
+        if(t<1)postDelayed(loadTick,16);
     }
     private void cancelPlacement(){
-        removeCallbacks(exitCheck);placement.reset();placementRecognized=exiting=liftPending=candidatePresent=false;
+        removeCallbacks(exitCheck);removeCallbacks(loadTick);placement.reset();placementRecognized=exiting=liftPending=candidatePresent=false;
         if(bootOff!=null){removeCallbacks(bootOff);bootOff=null;}bootText=false;
         pattern.reset();patternMatched=false;
         updateDisplayDescription();
-        if(loading!=null)loading.cancel();loadingProgress=0;invalidate();
+        loadingProgress=0;invalidate();
     }
     @Override public void onWindowFocusChanged(boolean focused){
         if(!focused){touchCaptured=false;cancelPlacement();}
@@ -179,13 +194,26 @@ public final class RingPreview extends View {
         accessoryPreview=enabled;updateDisplayDescription();invalidate();
     }
 
-    public void setFrame(String value, boolean ready) {
+    public void setFrame(String value, boolean ready, int stamp) {
         String next = value == null ? "" : value;
-        if (frame.equals(next) && connected == ready) return;
-        frame = next;
-        connected = ready;
-        updateDisplayDescription();
-        invalidate();
+        // The service bumps its write stamp on every send, so an identical re-send still counts
+        // as a change; plain refreshes (same stamp) must not keep the view lit.
+        boolean changed = !frame.equals(next) || connected != ready || lastStamp != stamp;
+        if (changed) {
+            frame = next;
+            connected = ready;
+            lastStamp = stamp;
+            lcdBlanked = false;
+            updateDisplayDescription();
+            invalidate();
+        }
+        // Preview LCD auto-off: blank 5 s after the newest sent frame. Re-arm only on a real
+        // change or after blanking, so service refreshes can't keep the view lit forever.
+        if (connected && !next.isEmpty() && (changed || lcdBlanked)) {
+            if (blankOff != null) removeCallbacks(blankOff);
+            blankOff = () -> { blankOff = null; lcdBlanked = true; updateDisplayDescription(); invalidate(); };
+            postDelayed(blankOff, 5000);
+        }
     }
 
     @Override protected void onDraw(Canvas canvas) {
@@ -249,7 +277,7 @@ public final class RingPreview extends View {
         canvas.drawRoundRect(oval, 12, 12, paint);
         paint.setStrokeCap(Paint.Cap.ROUND);
         boolean placed=bootText && !hasLocalTextPreview();
-        String shown=hasLocalTextPreview()?localTextFrame:lcdFrame(placed,connected,frame);
+        String shown=hasLocalTextPreview()?localTextFrame:lcdFrame(placed,lcdBlanked,connected,frame);
         for (int i = 0; i < (placed?4:5); i++) {
             int mask = i < shown.length() ? Protocol.glyph(shown.charAt(i)) : 0;
             digit(canvas, (placed?-77.5f:-96) + i * 43, -15, mask);
@@ -259,14 +287,14 @@ public final class RingPreview extends View {
         if(loadingProgress>0&&loadingProgress<1)drawLoadingOverlay(canvas);
     }
 
-    private static String lcdFrame(boolean placed,boolean ready,String accepted){return placed?"1337":ready&&accepted!=null?accepted:"";}
+    private static String lcdFrame(boolean placed,boolean blanked,boolean ready,String accepted){return placed?"1337":blanked?"":ready&&accepted!=null?accepted:"";}
     private void updateDisplayDescription(){
         if (hasLocalTextPreview()) {
             setContentDescription("Phone preview: " + localTextFrame);
             return;
         }
         boolean placed=bootText;
-        String shown=lcdFrame(placed,connected,frame);
+        String shown=lcdFrame(placed,lcdBlanked,connected,frame);
         setContentDescription(placed?"Placement preview: 1337.":connected?"Ring display: "+(shown.trim().isEmpty()?"blank":shown):"Ring display. Disconnected.");
     }
     private void drawLoadingOverlay(Canvas canvas) {

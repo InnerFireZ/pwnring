@@ -32,6 +32,7 @@ int writeCallbackResult=-1,writeCallbackInstanceId=-1,otaAttemptFragmentBytes=-1
 
  int connectionResult=-1,connectionState=-1,lastDisconnectResult=-1,lastDisconnectState=-1;long connectionSessionId=-1,lastDisconnectSessionId=-1;
  FirmwareTransfer transfer;String message="",address=TrialCheck.ADDR,hardware="",firmware="";long sessionId=2,batteryAt=-1;int battery=-1,attPayload=20;boolean destroyed,preparing,servicesVerified,otaSubscribed,exclusiveConnection,readback=true,batteryCheck=true;Object acceptedWrite;BluetoothGatt gatt=new BluetoothGatt();Handler handler=new Handler();Runnable operationTimeout;enum Step{NONE,HARDWARE}Step step=Step.NONE;File directory;
+ String linkHint(){return exclusiveConnection?"":" · Android Bluetooth is holding the ring as an input device — open its settings and Unpair it, then tap Check ring again";}
  boolean finishing;int readbackConnects;
  boolean isFinishing(){return finishing;}
  void connectSelected(boolean forReadback){if(!forReadback)throw new AssertionError();readbackConnects++;}

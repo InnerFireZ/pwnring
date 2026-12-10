@@ -67,10 +67,10 @@ public final class MainActivity extends Activity {
     private TextView presetLabel, buttonAvailability, lastButton, ledAvailability, accessLabel, connectionHint, ownerHint, batteryLow, notificationLedStatus, hogpHint;
     private EditText message;
     private Button internalStart,internalStop;
-    private Spinner internalPattern;
+    private Spinner ledTypeSpinner;
     private SeekBar speed;
-    private Switch notifications, ledsOnly, buttonLock, autoConnect, notificationLeds;
-    private Button connect, ownerAction, show, scroll, stop, savePreset, red, green, ledsOff, access, openBtSettings;
+    private Switch notifications, ledsOnly, buttonLock, autoConnect, notificationLeds, flipDisplay;
+    private Button connect, ownerAction, show, scroll, stop, savePreset, ledsOff, access, openBtSettings;
     private TextView hidStatus, hidAccess;
     private Button hidUpload, hidPhone, hidHost, hidArm, hidDisarm, hidTemplate, hidCancel, hidExit, hidReboot;
     private LinearLayout hidAdvanced;
@@ -257,6 +257,7 @@ public final class MainActivity extends Activity {
         content.addView(deviceCard);
 
         preview = new RingPreview(this);
+        preview.setPlacementAction(()->{if(service!=null)service.placementBootText();});
         content.addView(preview, new LinearLayout.LayoutParams(-1, dp(180)));
         displayMode = text("PLACE RING TO PREVIEW", 9, MUTED);
         displayMode.setLetterSpacing(.16f);
@@ -366,6 +367,10 @@ public final class MainActivity extends Activity {
         scroll.setOnClickListener(v -> sendMessage(true));
         addPair(sendRow, show, scroll);
         composer.addView(sendRow);
+        flipDisplay=new Switch(this);
+        flipDisplay.setText("Flip display (other hand)");flipDisplay.setTextColor(TEXT);flipDisplay.setTextSize(15);flipDisplay.setMinHeight(dp(56));
+        flipDisplay.setOnCheckedChangeListener((button,checked)->{if(!refreshing&&service!=null)service.setDisplayFlip(checked);});
+        composer.addView(flipDisplay);
         LinearLayout secondary = row();
         savePreset = button("Save for button", false);
         savePreset.setOnClickListener(v -> {
@@ -471,6 +476,35 @@ public final class MainActivity extends Activity {
         LinearLayout card = card();
         title(card, "Outer indicators", null);
         ledAvailability = body(card, "Connect your ring to check LED availability.");
+        internalLedAvailability=body(card,"");
+        sectionLabel(card,"Time");
+        Spinner ledTime=new Spinner(this);
+        ledTime.setContentDescription("LED effect time");
+        ledTime.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,new String[]{"1 second","5 seconds","20 seconds","60 seconds"}));
+        card.addView(ledTime);
+        sectionLabel(card,"Type");
+        ledTypeSpinner=new Spinner(this);
+        ledTypeSpinner.setContentDescription("LED effect type");
+        ledTypeSpinner.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,
+                new String[]{"All 4 LEDs · alternating","Outer red/green · alternating","Inner · red steady","Inner · green steady","Inner · red blink","Inner · green blink","Inner · red/green alternating","Inner · pulse","Inner · all LEDs"}));
+        ledTypeSpinner.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
+            @Override public void onItemSelected(AdapterView<?> parent, View view, int position, long id) { refresh(); }
+            @Override public void onNothingSelected(AdapterView<?> parent) { }
+        });
+        card.addView(ledTypeSpinner);
+        sectionLabel(card,"Interval");
+        Spinner ledInterval=new Spinner(this);
+        ledInterval.setContentDescription("LED effect interval");
+        ledInterval.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,new String[]{"500 ms","1 second"}));
+        card.addView(ledInterval);
+        LinearLayout actions=row();internalStart=button("Start",true);internalStop=button("Stop",false);
+        internalStart.setOnClickListener(v->{
+            if(service==null)return;
+            service.startLedEffect(new int[]{1,5,20,60}[ledTime.getSelectedItemPosition()],ledTypeSpinner.getSelectedItemPosition(),ledInterval.getSelectedItemPosition()==0?500:1000);
+        });
+        internalStop.setOnClickListener(v->{if(service!=null)service.stopLedEffect();});
+        addPair(actions,internalStart,internalStop);
+        card.addView(actions);
         ledsOnly=new Switch(this);
         ledsOnly.setText("LEDs only");
         ledsOnly.setTextColor(TEXT);
@@ -478,52 +512,17 @@ public final class MainActivity extends Activity {
         ledsOnly.setMinHeight(dp(56));
         ledsOnly.setOnCheckedChangeListener((button,checked)->{if(!refreshing&&service!=null)service.setLedOnly(checked);});
         card.addView(ledsOnly,new LinearLayout.LayoutParams(-1,-2));
-        LinearLayout flashes = row();
-        red = button("Blink red", false);
-        green = button("Blink green", false);
-        red.setOnClickListener(v -> { if (service != null) service.blinkLed("red", 1, 3); });
-        green.setOnClickListener(v -> { if (service != null) service.blinkLed("green", 1, 3); });
-        addPair(flashes, red, green);
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
-        lp.topMargin = dp(18);
-        card.addView(flashes, lp);
         ledsOff = button("Outer indicators off", false);
         ledsOff.setOnClickListener(v -> { if (service != null) service.ledsOff(); });
         LinearLayout.LayoutParams offParams = new LinearLayout.LayoutParams(-1, dp(48));
         offParams.topMargin = dp(8);
         card.addView(ledsOff, offParams);
-        LinearLayout internalLights=card();
-        title(internalLights,"Internal lights","Patterns run for up to five seconds.");
-        internalLedAvailability=body(internalLights,"");
-        internalPattern=new Spinner(this);
-        Spinner tempo=new Spinner(this);
-        internalPattern.setContentDescription("Internal LED pattern");
-        internalPattern.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,
-                new String[]{"Red steady","Green steady","Red blink","Green blink","Red and green alternating",
-                        "Pulse LEDs","All internal LEDs"}));
-        tempo.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,new String[]{"500 ms","1 second"}));
-        internalLights.addView(internalPattern);internalLights.addView(tempo);
-        LinearLayout actions=row();internalStart=button("Start",true);internalStop=button("Stop",false);
-        internalStart.setOnClickListener(v->{
-            int mode=internalLedMode();
-            if(service!=null && mode>0)service.setInternalLed(mode,tempo.getSelectedItemPosition());
-        });
-        internalStop.setOnClickListener(v->{if(service!=null)service.setInternalLed(0,0);});
-        internalPattern.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
-            @Override public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
-                refresh();
-            }
-            @Override public void onNothingSelected(AdapterView<?> parent) { }
-        });
-        addPair(actions,internalStart,internalStop);
-        internalLights.addView(actions);
-        panels[3].addView(internalLights);
         panels[3].addView(card);
     }
 
     private int internalLedMode() {
-        int selection=internalPattern.getSelectedItemPosition();
-        int mode=selection+1;
+        int selection=ledTypeSpinner==null?-1:ledTypeSpinner.getSelectedItemPosition();
+        int mode=selection>=2?selection-1:-1;
         if(mode>=1&&mode<=5)return mode;
         return mode>=6&&service!=null&&service.supportsInternalLedMode(mode)?mode:-1;
     }
@@ -872,6 +871,7 @@ public final class MainActivity extends Activity {
         batteryDetail.setVisibility(detail.isEmpty() ? View.GONE : View.VISIBLE);
         batteryLow.setVisibility(Protocol.lowBattery(charge)?View.VISIBLE:View.GONE);
         autoConnect.setEnabled(service!=null);autoConnect.setChecked(service==null?prefs.getBoolean("auto_connect",true):service.autoConnectEnabled());
+        flipDisplay.setChecked(service==null?prefs.getBoolean("display_flip",false):service.displayFlipEnabled());
         boolean paused=autoConnect.isChecked() && service!=null && service.autoConnectPaused();
         connectionHint.setVisibility(paused?View.VISIBLE:View.GONE);
         if(paused)connectionHint.setText("Paused after Disconnect — tap Connect.");
@@ -891,9 +891,10 @@ public final class MainActivity extends Activity {
         device.setText(service!=null && !service.getDeviceName().isEmpty()?service.getDeviceName():"Ring");
         boolean accessory=service!=null&&service.isAccessoryFirmware();
         preview.setAccessoryPreview(accessory || tabs[1].isSelected());
-        preview.setFrame(service == null ? "" : service.getPreview(), ready);
+        preview.setFrame(service == null ? "" : service.getPreview(), ready, service == null ? 0 : service.getFrameCount());
         boolean internalAvailable=accessory&&service.normalControlsAvailable();
-        boolean patternAvailable=internalLedMode()>0;
+        int ledTypeSel=ledTypeSpinner==null?0:ledTypeSpinner.getSelectedItemPosition();
+        boolean patternAvailable=ledTypeSel<2||internalLedMode()>0;
         internalLedAvailability.setVisibility(internalAvailable&&patternAvailable?View.GONE:View.VISIBLE);
         internalLedAvailability.setText(!patternAvailable?"This firmware does not support this pattern.":
                 !ready?"Connect a ring.":accessory?"Restore owner access in the ring card above.":"Current firmware has no Bluetooth light control.");
@@ -939,8 +940,6 @@ public final class MainActivity extends Activity {
         ledAvailability.setText(!ready ? "Connect a ring." : "Outer indicators are unavailable on this connection.");
         ledsOnly.setEnabled(service!=null);
         ledsOnly.setChecked(service!=null&&service.ledOnly());
-        enabled(red, ledControls);
-        enabled(green, ledControls);
         enabled(ledsOff, ledControls);
         notificationLeds.setEnabled(service!=null);
         notificationLeds.setChecked(service==null || service.notificationLedsEnabled());

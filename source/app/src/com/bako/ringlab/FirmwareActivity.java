@@ -38,7 +38,7 @@ public final class FirmwareActivity extends Activity {
     private LinearLayout devices;
     private TextView status, deviceName, identity, review, progress;
     private ProgressBar activityProgress;
-    private Button find, read, useRing, install, verify, firmwareOneShot, firmwareStock, batteryCheckButton;
+    private Button find, read, useRing, install, verify, firmwareFlip, firmwareStock, batteryCheckButton;
     private BluetoothLeScanner scanner;
     private ScanCallback scanCallback;
     private Runnable scanTimeout, operationTimeout, acceptedWrite;
@@ -50,7 +50,7 @@ public final class FirmwareActivity extends Activity {
     // Bundled reference bases are never assigned as install candidates.
     private FirmwareImage image;
     private FirmwareTransfer transfer;
-    private String address="", hardware="", firmware="", betaTargetVersion=Protocol.ACCESSORY_FIRMWARE_47, message="Choose or check a ring to read its hardware and firmware.";
+    private String address="", hardware="", firmware="", betaTargetVersion=Protocol.ACCESSORY_FIRMWARE_51, message="Choose or check a ring to read its hardware and firmware.";
     private Step step=Step.NONE;
     private long sessionId, scanId, batteryAt=-1;
     private int battery=-1, attPayload=20;
@@ -127,9 +127,9 @@ public final class FirmwareActivity extends Activity {
         text(release,"PWNRING FIRMWARE",10,MUTED).setLetterSpacing(.13f);
         review=text(release,"",14,TEXT);
         LinearLayout firmwareChoices=row();release.addView(firmwareChoices);
-        firmwareOneShot=button(firmwareChoices,"FW47 · beta",false,()->selectBeta(Protocol.ACCESSORY_FIRMWARE_47));
+        firmwareFlip=button(firmwareChoices,"FW51 · beta",false,()->selectBeta(Protocol.ACCESSORY_FIRMWARE_51));
         firmwareStock=button(firmwareChoices,"FW17 · original",false,()->selectBeta(Protocol.STOCK_FIRMWARE));
-        LinearLayout.LayoutParams oneShot=new LinearLayout.LayoutParams(0,dp(48),1);oneShot.topMargin=dp(12);oneShot.leftMargin=dp(8);firmwareOneShot.setLayoutParams(oneShot);
+        LinearLayout.LayoutParams flip=new LinearLayout.LayoutParams(0,dp(48),1);flip.topMargin=dp(12);flip.leftMargin=dp(8);firmwareFlip.setLayoutParams(flip);
         LinearLayout.LayoutParams stock=new LinearLayout.LayoutParams(0,dp(48),1);stock.topMargin=dp(12);stock.leftMargin=dp(8);firmwareStock.setLayoutParams(stock);
         batteryCheckButton=button(release,"50% battery check: ON",false,()->{batteryCheck=!batteryCheck;refresh();});
         install=button(release,"Install firmware",true,()->prepareInstallation());
@@ -146,11 +146,11 @@ public final class FirmwareActivity extends Activity {
         target=FirmwareCatalog.forHardware(hardware);reference=null;image=null;
         if(target==null){message="This hardware has no bundled firmware target.";return;}
         boolean latest=target.candidateAvailable(firmware),stock=target.experimentalAvailable(address,firmware,Protocol.STOCK_FIRMWARE);
-        if(Protocol.ACCESSORY_FIRMWARE_47.equals(betaTargetVersion)&&!latest&&stock)betaTargetVersion=Protocol.STOCK_FIRMWARE;
-        else if(Protocol.STOCK_FIRMWARE.equals(betaTargetVersion)&&!stock&&latest)betaTargetVersion=Protocol.ACCESSORY_FIRMWARE_47;
+        if(Protocol.ACCESSORY_FIRMWARE_51.equals(betaTargetVersion)&&!latest&&stock)betaTargetVersion=Protocol.STOCK_FIRMWARE;
+        else if(Protocol.STOCK_FIRMWARE.equals(betaTargetVersion)&&!stock&&latest)betaTargetVersion=Protocol.ACCESSORY_FIRMWARE_51;
         try {
             reference=target.loadReference(name->getAssets().open(name));
-            image=Protocol.ACCESSORY_FIRMWARE_47.equals(betaTargetVersion)||Protocol.ACCESSORY_FIRMWARE_46.equals(betaTargetVersion)?
+            image=Protocol.ACCESSORY_FIRMWARE_51.equals(betaTargetVersion)||Protocol.ACCESSORY_FIRMWARE_50.equals(betaTargetVersion)||Protocol.ACCESSORY_FIRMWARE_49.equals(betaTargetVersion)||Protocol.ACCESSORY_FIRMWARE_48.equals(betaTargetVersion)||Protocol.ACCESSORY_FIRMWARE_47.equals(betaTargetVersion)||Protocol.ACCESSORY_FIRMWARE_46.equals(betaTargetVersion)?
                     target.loadCandidate(name->getAssets().open(name),firmware):
                     target.loadExperimental(name->getAssets().open(name),address,firmware,betaTargetVersion);
             if(image!=null&&!betaTargetVersion.equals(image.version))image=null;
@@ -158,7 +158,7 @@ public final class FirmwareActivity extends Activity {
         }catch(Exception error){image=null;message="The bundled firmware could not be verified. Installation is disabled.";}
     }
     private void selectBeta(String version) {
-        if(!Protocol.STOCK_FIRMWARE.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_46.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_47.equals(version))return;
+        if(!Protocol.STOCK_FIRMWARE.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_46.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_47.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_48.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_49.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_50.equals(version)&&!Protocol.ACCESSORY_FIRMWARE_51.equals(version))return;
         betaTargetVersion=version;if(!hardware.isEmpty())selectCatalogTarget();refresh();
     }
     private boolean candidateReady() {
@@ -356,7 +356,7 @@ public final class FirmwareActivity extends Activity {
                     }
                     if(readback&&transfer!=null){transfer.onReadback(preflight());message=transfer.status();}refresh();
                 }
-            }catch(RuntimeException error){abort("Could not read a valid ring identity");}
+            }catch(RuntimeException error){abort("Could not read a valid ring identity"+linkHint());}
         });}
         @Override public void onDescriptorWrite(BluetoothGatt link,BluetoothGattDescriptor d,int result){
             notificationDiagnostic("descriptor_callback",link,null,d,result);handler.post(()->{
@@ -606,7 +606,7 @@ public final class FirmwareActivity extends Activity {
     }
     private void waitFor(Step next) {
         clearWait();step=next;final long session=sessionId;
-        operationTimeout=()->{if(!destroyed&&session==sessionId&&step==next)abort("Ring operation timed out; no automatic retry will be made");};handler.postDelayed(operationTimeout,10000);refresh();
+        operationTimeout=()->{if(!destroyed&&session==sessionId&&step==next)abort("Ring operation timed out; no automatic retry will be made"+linkHint());};handler.postDelayed(operationTimeout,10000);refresh();
     }
     private void clearWait(){if(operationTimeout!=null)handler.removeCallbacks(operationTimeout);operationTimeout=null;}
     private void closeGatt() {
@@ -620,6 +620,7 @@ public final class FirmwareActivity extends Activity {
         closeGatt();message=reason;refresh();
     }
     private void problem(String reason){message=reason;refresh();}
+    private String linkHint(){return exclusiveConnection?"":" · Android Bluetooth is holding the ring as an input device — open its settings and Unpair it, then tap Check ring again";}
     private void writeFirmwareFile(File path,byte[] data,boolean immutable)throws java.io.IOException {
         // All exports run on the Activity thread; completed receipts are never replaced.
         if(immutable&&path.exists())return;
@@ -673,14 +674,14 @@ public final class FirmwareActivity extends Activity {
                 (image.isExternalPowerBenchFor(address,hardware,firmware)?"Opened bench update: ":"User-authorized test firmware: ")+image.version+"\nBound to this selected R11C address and exact source version.\nProduction release approval pending.\nSHA-256: "+image.sha256:
                 "Approved package: "+image.version+"\n"+reason;if(!exclusiveConnection)reason+="\nDisconnect other Bluetooth links, then check again before installing.";}
         review.setText(reason);
-        boolean fw47Choice=target!=null&&FirmwareImage.hasCandidateTo(hardware,firmware,Protocol.ACCESSORY_FIRMWARE_47);
+        boolean fw51Choice=target!=null&&FirmwareImage.hasCandidateTo(hardware,firmware,Protocol.ACCESSORY_FIRMWARE_51);
         boolean stockChoice=target!=null&&target.experimentalAvailable(address,firmware,Protocol.STOCK_FIRMWARE);
-        firmwareOneShot.setVisibility(View.VISIBLE);firmwareStock.setVisibility(View.VISIBLE);
-        firmwareOneShot.setText((Protocol.ACCESSORY_FIRMWARE_47.equals(betaTargetVersion)?"✓ ":"")+"FW47 · beta");
-        firmwareOneShot.setTextColor(Protocol.ACCESSORY_FIRMWARE_47.equals(betaTargetVersion)?RED:TEXT);
+        firmwareFlip.setVisibility(View.VISIBLE);firmwareStock.setVisibility(View.VISIBLE);
+        firmwareFlip.setText((Protocol.ACCESSORY_FIRMWARE_51.equals(betaTargetVersion)?"✓ ":"")+"FW51 · beta");
+        firmwareFlip.setTextColor(Protocol.ACCESSORY_FIRMWARE_51.equals(betaTargetVersion)?RED:TEXT);
         firmwareStock.setText((Protocol.STOCK_FIRMWARE.equals(betaTargetVersion)?"✓ ":"")+"FW17 · original");
         firmwareStock.setTextColor(Protocol.STOCK_FIRMWARE.equals(betaTargetVersion)?RED:TEXT);
-        enabled(firmwareOneShot,fw47Choice&&!locked);enabled(firmwareStock,stockChoice&&!locked);
+        enabled(firmwareFlip,fw51Choice&&!locked);enabled(firmwareStock,stockChoice&&!locked);
         batteryCheckButton.setText("50% battery check: "+(batteryCheck?"ON":"OFF"));enabled(batteryCheckButton,!locked&&!awaitingReadback);
         enabled(install,!locked&&gatt!=null&&servicesVerified&&candidateReady()&&normalStopped()&&exclusiveConnection);
         install.setText(candidateReady()?(image.isExternalPowerBenchFor(address,hardware,firmware)?"Install bench update":image.isExperimentalFor(address,hardware,firmware)?"Install beta firmware":"Install firmware"):"Installation unavailable");

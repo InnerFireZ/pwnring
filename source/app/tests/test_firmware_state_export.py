@@ -19,7 +19,7 @@ int writeCallbackResult=-1,writeCallbackInstanceId=-1,otaAttemptFragmentBytes=-1
 
  int connectionResult=-1,connectionState=-1,lastDisconnectResult=-1,lastDisconnectState=-1;long connectionSessionId=-1,lastDisconnectSessionId=-1;
 
- FirmwareTransfer transfer=new FirmwareTransfer();String message="Firmware bytes accepted",address="XX:XX:XX:XX:XX:XX",hardware="RT11C_V1.0",firmware="RT11C_1.00.12_250610";long sessionId=7,batteryAt=1000;int battery=80;boolean readback,batteryCheck=true;enum Step{OTA_FRAGMENT}Step step=Step.OTA_FRAGMENT;File directory;File getFilesDir(){return directory;}
+ FirmwareTransfer transfer=new FirmwareTransfer();String message="Firmware bytes accepted",address="30:31:47:33:13:04",hardware="RT11C_V1.0",firmware="RT11C_1.00.12_250610";long sessionId=7,batteryAt=1000;int battery=80;boolean readback,batteryCheck=true;enum Step{OTA_FRAGMENT}Step step=Step.OTA_FRAGMENT;File directory;File getFilesDir(){return directory;}
 '''+method('private void writeFirmwareFile(')+'\n'+method('private void exportState()')+r'''
  public static void main(String[] args)throws Exception{
   FirmwareStateCheck f=new FirmwareStateCheck();f.directory=new File(args[0]);f.exportState();Map<String,Object> v=JSONObject.last;

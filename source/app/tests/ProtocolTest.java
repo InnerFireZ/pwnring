@@ -19,6 +19,7 @@ public final class ProtocolTest {
         check(Protocol.accessoryFirmware(Protocol.ACCESSORY_FIRMWARE_41)&&Protocol.hidFirmware(Protocol.ACCESSORY_FIRMWARE_41)&&Protocol.supportedDevice(Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_41)&&Protocol.supportsHidArm(Protocol.ACCESSORY_FIRMWARE_41)&&Protocol.supportsReboot(Protocol.ACCESSORY_FIRMWARE_41)&&Protocol.supportsHidAutoReturn(Protocol.ACCESSORY_FIRMWARE_41),"FW41 exposes the hardware-proven HID return and reboot path");
         check(Protocol.accessoryFirmware(Protocol.ACCESSORY_FIRMWARE_45)&&Protocol.hidFirmware(Protocol.ACCESSORY_FIRMWARE_45)&&Protocol.supportedDevice(Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_45)&&Protocol.supportsHidArm(Protocol.ACCESSORY_FIRMWARE_45)&&Protocol.supportsReboot(Protocol.ACCESSORY_FIRMWARE_45)&&Protocol.supportsHidAutoReturn(Protocol.ACCESSORY_FIRMWARE_45),"FW45 exposes the tested universal HID release path");
         check(Protocol.accessoryFirmware(Protocol.ACCESSORY_FIRMWARE_42)&&Protocol.hidFirmware(Protocol.ACCESSORY_FIRMWARE_42)&&Protocol.supportedDevice(Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_42)&&Protocol.supportsHidArm(Protocol.ACCESSORY_FIRMWARE_42)&&Protocol.supportsReboot(Protocol.ACCESSORY_FIRMWARE_42)&&Protocol.supportsHidAutoReturn(Protocol.ACCESSORY_FIRMWARE_42),"FW42 exposes the tested universal HID release path");
+        check(Protocol.accessoryFirmware(Protocol.ACCESSORY_FIRMWARE_48)&&Protocol.hidFirmware(Protocol.ACCESSORY_FIRMWARE_48)&&Protocol.supportedDevice(Protocol.HARDWARE,Protocol.ACCESSORY_FIRMWARE_48)&&Protocol.supportsHidArm(Protocol.ACCESSORY_FIRMWARE_48)&&Protocol.supportsReboot(Protocol.ACCESSORY_FIRMWARE_48)&&Protocol.supportsHidAutoReturn(Protocol.ACCESSORY_FIRMWARE_48),"FW48 exposes the display-wire fix on the proven HID path");
         check(!Protocol.supportsHidAutoReturn(Protocol.ACCESSORY_FIRMWARE)&&!Protocol.supportsHidAutoReturn(null),"auto-return remains limited to proven firmware identities");
         for(String fw:new String[]{null,"RT11C_1.04.02_251215","RT11C_1.04.03_261128","RT11C_1.04.02_261129","RT11C_1.04.02_261128 ","RT11C_1.04.02_261128-extra"})
             check(!Protocol.hidFirmware(fw)&&!Protocol.textFirmware(fw)&&!Protocol.controlsFirmware(fw),"unlisted versions and malformed identities stay rejected");
@@ -76,6 +77,10 @@ public final class ProtocolTest {
             try { Protocol.buttonMode(mode); throw new AssertionError("accepted invalid button mode"); }
             catch(IllegalArgumentException expected) {}
         }
+        byte[] flipOn=Protocol.displayFlip(true), flipOff=Protocol.displayFlip(false);
+        check(Protocol.valid(flipOn) && flipOn[0]==0x72 && flipOn[1]==(byte)0xf0 && flipOn[2]==5 && flipOn[3]==1,"FW50 flip-on frame");
+        check(Protocol.valid(flipOff) && flipOff[2]==5 && flipOff[3]==0,"FW50 flip-off frame");
+        check(Protocol.accessoryFirmware(Protocol.ACCESSORY_FIRMWARE_50) && Protocol.supportsReboot(Protocol.ACCESSORY_FIRMWARE_50),"FW50 recognized");
         check(!Protocol.lowBattery(-1) && Protocol.lowBattery(0) && Protocol.lowBattery(14) && Protocol.lowBattery(15) && !Protocol.lowBattery(16) && !Protocol.lowBattery(101),"ring battery15percent threshold and invalid reading");
         check(Protocol.reconnectDelayMs(0)==3000 && Protocol.reconnectDelayMs(1)==6000 && Protocol.reconnectDelayMs(4)==48000 && Protocol.reconnectDelayMs(5)==60000 && Protocol.reconnectDelayMs(Integer.MAX_VALUE)==60000,"bounded reconnect backoff");
         try { Protocol.reconnectDelayMs(-1); throw new AssertionError("accepted invalid retry"); } catch(IllegalArgumentException expected) {}

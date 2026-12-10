@@ -61,6 +61,7 @@ class Service {
  Handler handler=new Handler();Hid hid=new Hid();
  Runnable batteryPoll,singleTap,reconnect,buttonControlTimeout,disconnectTimeout,opTimeout,connectTimeout,ownerClaimTimeout;
  boolean ready=true,disconnecting,hidTrafficPaused=true,hidHandoffRequested,handoff,hardwareVerified=true,accessoryOwner,ownerRecoveryPending,ownerClaimPending;
+ boolean displayFlipEnabled(){return false;}
  boolean manualLedActive,ledBlankActive,scrolling,paused,notificationStream,manualScroll,manualPaused;
  int basBattery=-1,batteryMillivolts=-1;String BAS_PERCENT_FIRMWARE="RT11C_1.04.12_261130",BAS_VOLTAGE_FIRMWARE="RT11C_1.04.13_261130",BENCH_CHARGER_DIAGNOSTIC="RT11C_1.04.15_261130",BAS_BUS_DIAGNOSTIC="RT11C_1.04.16_261130",BAS_ABORT_DIAGNOSTIC="RT11C_1.04.17_261130",BAS_INDEX_DIAGNOSTIC="RT11C_1.04.18_261130",BAS_PAD_DIAGNOSTIC="RT11C_1.04.19_261130",BAS_WAKE_DIAGNOSTIC="RT11C_1.04.20_261130",BAS_PRESTACK_DIAGNOSTIC="RT11C_1.04.21_261130",BAS_HOLD_DIAGNOSTIC="RT11C_1.04.22_261130",BAS_POLICY_DIAGNOSTIC="RT11C_1.04.23_261130",BAS_POLICY24_DIAGNOSTIC="RT11C_1.04.24_261130";
  int battery=-1,batteryCharging=-1,capabilities,buttonEvents,retries,changes,warnings,streamToken,ledToken,indicatorStyle,accessoryRequest=-1,accessoryNonce;

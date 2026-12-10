@@ -86,6 +86,7 @@ public class IdentityCheck {
     void waitFor(Step value){step=value;}
     void clearWait(){}
     void refresh(){}
+    String linkHint(){return "";}
     void abort(String reason){throw new AssertionError(reason);}
     void selectCatalogTarget(){message="identity captured";}
     boolean canSaveSelectedRing(){return "RT11C_1.00.12_250610".equals(firmware)&&!readback;}

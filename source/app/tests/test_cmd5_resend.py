@@ -6,7 +6,7 @@ java=r'''package com.bako.ringlab;
 import java.io.*;import java.nio.file.*;import java.util.*;
 public class Cmd5ResendCheck{
  static int checks;static void ok(boolean v,String why){checks++;if(!v)throw new AssertionError(why);}
- static final String MAC="XX:XX:XX:XX:XX:XX",HW="RT11C_V1.0",SOURCE="RT11C_1.00.17_251215",TARGET="RT11C_1.04.45_261205";
+ static final String MAC="30:31:47:33:13:04",HW="RT11C_V1.0",SOURCE="RT11C_1.00.17_251215",TARGET="RT11C_1.04.45_261205";
  static class Write{byte[] b;Runnable accepted;Write(byte[] b,Runnable r){this.b=b.clone();accepted=r;}}
  static class Port implements FirmwareTransfer.Port{
   long now=1000;FirmwareTransfer.Preflight current;List<Write>writes=new ArrayList<Write>();ArrayDeque<Runnable>immediate=new ArrayDeque<Runnable>();List<Runnable>timers=new ArrayList<Runnable>();Map<Runnable,Long>delay=new HashMap<Runnable,Long>();int cursor;
