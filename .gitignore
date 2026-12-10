@@ -4,3 +4,6 @@ __pycache__/
 *.o
 *.d
 *.map
+
+# local build-tools symlink (points outside the repo)
+.tools
